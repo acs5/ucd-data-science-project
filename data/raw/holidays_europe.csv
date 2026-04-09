@@ -1,0 +1,1699 @@
+country,Date,Name,Type,Country Name,Country Code
+Albania,2023-01-01,New Year's Day,['National holiday'],Albania,AL
+Albania,2023-01-02,New Year's Day (Day 2),['National holiday'],Albania,AL
+Albania,2023-01-03,Day off for New Year's Day,['National holiday'],Albania,AL
+Albania,2023-02-14,Valentine's Day,['Observance'],Albania,AL
+Albania,2023-03-08,Mothers' Day,['Observance'],Albania,AL
+Albania,2023-03-14,Summer Day,['National holiday'],Albania,AL
+Albania,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Albania,AL
+Albania,2023-03-22,Nevruz Day,['National holiday'],Albania,AL
+Albania,2023-03-23,Ramadan Start,['Observance'],Albania,AL
+Albania,2023-03-26T02:00:00+01:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Albania,AL
+Albania,2023-04-07,Good Friday,['Observance'],Albania,AL
+Albania,2023-04-08,Holy Saturday,['Observance'],Albania,AL
+Albania,2023-04-09,Easter Sunday,['National holiday'],Albania,AL
+Albania,2023-04-10,Day off for Easter Sunday,['National holiday'],Albania,AL
+Albania,2023-04-10,Easter Monday,['Observance'],Albania,AL
+Albania,2023-04-14,Good Friday (Orthodox),"['Observance', 'Orthodox']",Albania,AL
+Albania,2023-04-15,Easter Saturday (Orthodox),"['Observance', 'Orthodox']",Albania,AL
+Albania,2023-04-16,Easter Sunday (Orthodox),"['National holiday', 'Orthodox']",Albania,AL
+Albania,2023-04-17,Easter Monday (Orthodox),"['Observance', 'Orthodox']",Albania,AL
+Albania,2023-04-17,Day off for Easter Sunday (Orthodox),['National holiday'],Albania,AL
+Albania,2023-04-21,Eid al-Fitr,['National holiday'],Albania,AL
+Albania,2023-05-01,International Worker’s Day,['National holiday'],Albania,AL
+Albania,2023-06-18,Fathers' Day,['Observance'],Albania,AL
+Albania,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Albania,AL
+Albania,2023-06-28,Feast of the Sacrifice,['National holiday'],Albania,AL
+Albania,2023-09-05,Mother Teresa Beatification Day,['National holiday'],Albania,AL
+Albania,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Albania,AL
+Albania,2023-10-29T03:00:00+02:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Albania,AL
+Albania,2023-10-31,Halloween,['Observance'],Albania,AL
+Albania,2023-11-28,Flag and Independence Day,['National holiday'],Albania,AL
+Albania,2023-11-29,Liberation Day,['National holiday'],Albania,AL
+Albania,2023-12-08,National Youth Day,['National holiday'],Albania,AL
+Albania,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Albania,AL
+Albania,2023-12-24,Christmas Eve,['Observance'],Albania,AL
+Albania,2023-12-25,Christmas Day,['National holiday'],Albania,AL
+Albania,2023-12-31,New Year's Eve,['Observance'],Albania,AL
+Andorra,2023-01-01,New Year's Day,['National holiday'],Andorra,AD
+Andorra,2023-01-06,Epiphany,['National holiday'],Andorra,AD
+Andorra,2023-02-20,Carnival,['National holiday'],Andorra,AD
+Andorra,2023-03-14,Constitution Day,['National holiday'],Andorra,AD
+Andorra,2023-03-19,Father's Day,['Observance'],Andorra,AD
+Andorra,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Andorra,AD
+Andorra,2023-03-26T02:00:00+01:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Andorra,AD
+Andorra,2023-04-06,Maundy Thursday (Starting Noon),['National holiday'],Andorra,AD
+Andorra,2023-04-07,Good Friday,['National holiday'],Andorra,AD
+Andorra,2023-04-08,Holy Saturday,['Common local holiday'],Andorra,AD
+Andorra,2023-04-09,Easter Sunday,['Observance'],Andorra,AD
+Andorra,2023-04-10,Easter Monday,['National holiday'],Andorra,AD
+Andorra,2023-05-01,May Day,['National holiday'],Andorra,AD
+Andorra,2023-05-07,Mother's Day,['Observance'],Andorra,AD
+Andorra,2023-05-18,Ascension Day,['Observance'],Andorra,AD
+Andorra,2023-05-28,Whit Sunday,['Observance'],Andorra,AD
+Andorra,2023-05-29,Whit Monday,['National holiday'],Andorra,AD
+Andorra,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Andorra,AD
+Andorra,2023-08-15,Assumption of Mary,['National holiday'],Andorra,AD
+Andorra,2023-09-08,National Day,['National holiday'],Andorra,AD
+Andorra,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Andorra,AD
+Andorra,2023-10-29T03:00:00+02:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Andorra,AD
+Andorra,2023-11-01,All Saints' Day,['National holiday'],Andorra,AD
+Andorra,2023-12-08,Feast of the Immaculate Conception,['National holiday'],Andorra,AD
+Andorra,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Andorra,AD
+Andorra,2023-12-24,Christmas Eve,['Common local holiday'],Andorra,AD
+Andorra,2023-12-25,Christmas Day,['National holiday'],Andorra,AD
+Andorra,2023-12-26,Boxing Day,['National holiday'],Andorra,AD
+Andorra,2023-12-31,New Year's Eve (Bank holiday),['Common local holiday'],Andorra,AD
+Austria,2023-01-01,New Year's Day,['National holiday'],Austria,AT
+Austria,2023-01-06,Epiphany,['National holiday'],Austria,AT
+Austria,2023-03-19,Saint Joseph's Day,['Local holiday'],Austria,AT
+Austria,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Austria,AT
+Austria,2023-03-26T02:00:00+01:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Austria,AT
+Austria,2023-04-02,Palm Sunday,['Observance'],Austria,AT
+Austria,2023-04-07,Good Friday,['Observance'],Austria,AT
+Austria,2023-04-09,Easter Sunday,['Observance'],Austria,AT
+Austria,2023-04-10,Easter Monday,['National holiday'],Austria,AT
+Austria,2023-05-01,Labor Day / May Day,['National holiday'],Austria,AT
+Austria,2023-05-04,Saint Florian's Day,['Local holiday'],Austria,AT
+Austria,2023-05-14,Mother's Day,['Observance'],Austria,AT
+Austria,2023-05-18,Ascension Day,['National holiday'],Austria,AT
+Austria,2023-05-28,Whit Sunday,['Observance'],Austria,AT
+Austria,2023-05-29,Whit Monday,['National holiday'],Austria,AT
+Austria,2023-06-08,Corpus Christi,['National holiday'],Austria,AT
+Austria,2023-06-11,Father's Day,['Observance'],Austria,AT
+Austria,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Austria,AT
+Austria,2023-08-15,Assumption of Mary,['National holiday'],Austria,AT
+Austria,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Austria,AT
+Austria,2023-09-24,European Heritage Days,['Observance'],Austria,AT
+Austria,2023-09-24,Saint Rupert's Day,['Local holiday'],Austria,AT
+Austria,2023-09-25,Yom Kippur,['Optional holiday'],Austria,AT
+Austria,2023-10-10,Plebiscite Day,['Local holiday'],Austria,AT
+Austria,2023-10-26,National Day,['National holiday'],Austria,AT
+Austria,2023-10-29T03:00:00+02:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Austria,AT
+Austria,2023-10-31,Reformation Day,['Observance'],Austria,AT
+Austria,2023-11-01,All Saints' Day,['National holiday'],Austria,AT
+Austria,2023-11-02,All Souls' Day,['Observance'],Austria,AT
+Austria,2023-11-11,Saint Martin's Day,['Local holiday'],Austria,AT
+Austria,2023-11-15,Saint Leopold's Day,['Local holiday'],Austria,AT
+Austria,2023-12-03,First Advent Sunday,['Observance'],Austria,AT
+Austria,2023-12-08,Immaculate Conception,['National holiday'],Austria,AT
+Austria,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Austria,AT
+Austria,2023-12-24,Christmas Eve,['Half-day holiday'],Austria,AT
+Austria,2023-12-25,Christmas Day,['National holiday'],Austria,AT
+Austria,2023-12-26,St. Stephen's Day,['National holiday'],Austria,AT
+Austria,2023-12-31,New Year's Eve,['Observance'],Austria,AT
+Belarus,2023-01-01,New Year's Day,['National holiday'],Belarus,BY
+Belarus,2023-01-02,New Year Holiday,['National holiday'],Belarus,BY
+Belarus,2023-01-07,Orthodox Christmas Day,"['National holiday', 'Orthodox']",Belarus,BY
+Belarus,2023-02-14,Valentine's Day,['Observance'],Belarus,BY
+Belarus,2023-02-23,Defender of the Fatherland Day,['Observance'],Belarus,BY
+Belarus,2023-03-08,Women's Day,['National holiday'],Belarus,BY
+Belarus,2023-03-15,Constitution Day,['Observance'],Belarus,BY
+Belarus,2023-03-21T00:24:20+03:00,March Equinox,['Season'],Belarus,BY
+Belarus,2023-04-02,Union Day of Belarus and Russia,['Observance'],Belarus,BY
+Belarus,2023-04-09,Catholic Easter Sunday,['Observance'],Belarus,BY
+Belarus,2023-04-16,Orthodox Easter Sunday,"['Observance', 'Orthodox']",Belarus,BY
+Belarus,2023-04-24,Radonitsa Holiday,['National holiday'],Belarus,BY
+Belarus,2023-04-25,Radonitsa,['National holiday'],Belarus,BY
+Belarus,2023-04-26,Day of Remembrance of the Chernobyl Tragedy,['Observance'],Belarus,BY
+Belarus,2023-04-29,Special Working Day,['Observance'],Belarus,BY
+Belarus,2023-05-01,Labour Day,['National holiday'],Belarus,BY
+Belarus,2023-05-08,Public Holiday,['National holiday'],Belarus,BY
+Belarus,2023-05-09,Victory Day,['National holiday'],Belarus,BY
+Belarus,2023-05-13,Special Working Day,['Weekend'],Belarus,BY
+Belarus,2023-05-14,Day of the National Emblem and Flag of Belarus,['Observance'],Belarus,BY
+Belarus,2023-06-21T17:57:49+03:00,June Solstice,['Season'],Belarus,BY
+Belarus,2023-06-22,Remembrance Day of Victims of the Great Patriotic War,['Observance'],Belarus,BY
+Belarus,2023-07-03,Independence Day of the Republic of Belarus,['National holiday'],Belarus,BY
+Belarus,2023-07-06,Kupalle (Day 1),['Observance'],Belarus,BY
+Belarus,2023-07-07,Kupalle (Day 2),['Observance'],Belarus,BY
+Belarus,2023-09-17,National Unity Day,['Observance'],Belarus,BY
+Belarus,2023-09-23T09:50:01+03:00,September Equinox,['Season'],Belarus,BY
+Belarus,2023-10-14,Mother's Day,['Observance'],Belarus,BY
+Belarus,2023-10-21,Father's Day,['Observance'],Belarus,BY
+Belarus,2023-11-02,Remembrance Day,['Observance'],Belarus,BY
+Belarus,2023-11-06,October Revolution Day Holiday,['National holiday'],Belarus,BY
+Belarus,2023-11-07,October Revolution Day,['National holiday'],Belarus,BY
+Belarus,2023-11-11,Special Working Day,['Observance'],Belarus,BY
+Belarus,2023-12-22T06:27:21+03:00,December Solstice,['Season'],Belarus,BY
+Belarus,2023-12-25,Catholic Christmas Day,['National holiday'],Belarus,BY
+Belarus,2023-12-31,New Year's Eve,['Observance'],Belarus,BY
+Belgium,2023-01-01,New Year's Day,['National holiday'],Belgium,BE
+Belgium,2023-01-06,Epiphany,['Observance'],Belgium,BE
+Belgium,2023-02-14,Valentine's Day,['Observance'],Belgium,BE
+Belgium,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Belgium,BE
+Belgium,2023-03-26T02:00:00+01:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Belgium,BE
+Belgium,2023-04-07,Good Friday,['Observance'],Belgium,BE
+Belgium,2023-04-09,Easter Sunday,['National holiday'],Belgium,BE
+Belgium,2023-04-10,Easter Monday,['National holiday'],Belgium,BE
+Belgium,2023-05-01,Labor Day / May Day,['National holiday'],Belgium,BE
+Belgium,2023-05-08,Iris Day,['Local holiday'],Belgium,BE
+Belgium,2023-05-14,Mother's Day,['Observance'],Belgium,BE
+Belgium,2023-05-18,Ascension Day,['National holiday'],Belgium,BE
+Belgium,2023-05-19,Day after Ascension Day,['Observance'],Belgium,BE
+Belgium,2023-05-28,Whit Sunday,['National holiday'],Belgium,BE
+Belgium,2023-05-29,Whit Monday,['National holiday'],Belgium,BE
+Belgium,2023-06-11,Father's Day,['Observance'],Belgium,BE
+Belgium,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Belgium,BE
+Belgium,2023-07-11,Day of the Flemish Community,['Local holiday'],Belgium,BE
+Belgium,2023-07-21,Belgian National Day,['National holiday'],Belgium,BE
+Belgium,2023-08-15,Assumption of Mary,['National holiday'],Belgium,BE
+Belgium,2023-09-17,Day of the Walloon Region,['Local holiday'],Belgium,BE
+Belgium,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Belgium,BE
+Belgium,2023-09-27,Day of the French Community,['Local holiday'],Belgium,BE
+Belgium,2023-10-29T03:00:00+02:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Belgium,BE
+Belgium,2023-10-31,Halloween,['Observance'],Belgium,BE
+Belgium,2023-11-01,All Saints' Day,['National holiday'],Belgium,BE
+Belgium,2023-11-11,Armistice Day,['National holiday'],Belgium,BE
+Belgium,2023-11-15,Day of the German-speaking Community,['Local holiday'],Belgium,BE
+Belgium,2023-12-06,St. Nicholas Day,['Observance'],Belgium,BE
+Belgium,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Belgium,BE
+Belgium,2023-12-24,Christmas Eve,['Observance'],Belgium,BE
+Belgium,2023-12-25,Christmas Day,['National holiday'],Belgium,BE
+Belgium,2023-12-26,Boxing Day,['Observance'],Belgium,BE
+Belgium,2023-12-31,New Year's Eve,['Observance'],Belgium,BE
+Bosnia and Herzegovina,2023-01-01,New Year's Day,['National holiday'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-01-02,New Year's (Day 2),['National holiday'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-01-03,New Year Holiday,['Local holiday'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-01-06,Orthodox Christmas Eve,"['Orthodox', 'Optional holiday']",Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-01-07,Orthodox Christmas Day,"['Orthodox', 'Optional holiday']",Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-01-09,Day of the Republika Srpska,['Local holiday'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-01-14,Orthodox New Year,"['Local holiday', 'Orthodox']",Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-02-14,Valentine's Day,['Observance'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-03-01,Independence Day,['National holiday'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-03-08,Mothers' Day,['Observance'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-03-08,Brčko District Establishment Day,['Local holiday'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-03-23,Ramadan Start,['Observance'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-04-07,Good Friday,['Optional holiday'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-04-08,Holy Saturday,['Observance'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-04-09,Easter Sunday,['Optional holiday'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-04-10,Easter Monday,['Optional holiday'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-04-14,Orthodox Good Friday,"['Orthodox', 'Optional holiday']",Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-04-15,Orthodox Holy Saturday,"['Observance', 'Orthodox']",Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-04-16,Orthodox Easter Sunday,"['Orthodox', 'Optional holiday']",Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-04-17,Orthodox Easter Monday,"['Orthodox', 'Optional holiday']",Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-04-21,End of Ramadan,['Optional holiday'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-04-22,End of Ramadan Holiday,['Optional holiday'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-05-01,Labor Day,['National holiday'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-05-02,Labor Day (Day 2),['National holiday'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-05-09,Victory Day,['Observance'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-05-09,Victory Day,['Local holiday'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-06-18,Fathers' Day,['Observance'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-06-28,Feast of the Sacrifice,['Optional holiday'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-10-31,Halloween,['Observance'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-11-01,All Saints' Day,['Local holiday'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-11-21,Dayton Peace Agreement Day,['Local holiday'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-11-25,Statehood Day,['Local holiday'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-12-24,Christmas Eve,['Optional holiday'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-12-25,Christmas Day,['Optional holiday'],Bosnia and Herzegovina,BA
+Bosnia and Herzegovina,2023-12-31,New Year's Eve,['Observance'],Bosnia and Herzegovina,BA
+Bulgaria,2023-01-01,New Year's Day,['National holiday'],Bulgaria,BG
+Bulgaria,2023-01-02,Day off for New Year's Day,['National holiday'],Bulgaria,BG
+Bulgaria,2023-02-01,Day of Remembrance and Respect to Victims of the Communist Regime,['Observance'],Bulgaria,BG
+Bulgaria,2023-03-01,Baba Marta,['Observance'],Bulgaria,BG
+Bulgaria,2023-03-03,Liberation Day,['National holiday'],Bulgaria,BG
+Bulgaria,2023-03-08,Mother’s Day,['Observance'],Bulgaria,BG
+Bulgaria,2023-03-20T23:24:20+02:00,March Equinox,['Season'],Bulgaria,BG
+Bulgaria,2023-03-26T03:00:00+02:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Bulgaria,BG
+Bulgaria,2023-04-14,Good Friday,['National holiday'],Bulgaria,BG
+Bulgaria,2023-04-15,Holy Saturday,['National holiday'],Bulgaria,BG
+Bulgaria,2023-04-16,Easter Sunday,['National holiday'],Bulgaria,BG
+Bulgaria,2023-04-17,Easter Monday,['National holiday'],Bulgaria,BG
+Bulgaria,2023-05-01,Labor Day,['National holiday'],Bulgaria,BG
+Bulgaria,2023-05-06,St. George's Day,['National holiday'],Bulgaria,BG
+Bulgaria,2023-05-08,Day off for St. George's Day,['National holiday'],Bulgaria,BG
+Bulgaria,2023-05-24,Culture and Literacy Day,['National holiday'],Bulgaria,BG
+Bulgaria,2023-06-21T17:57:49+03:00,June Solstice,['Season'],Bulgaria,BG
+Bulgaria,2023-07-01,July Morning,['Observance'],Bulgaria,BG
+Bulgaria,2023-09-06,Unification Day,['National holiday'],Bulgaria,BG
+Bulgaria,2023-09-22,Independence Day,['National holiday'],Bulgaria,BG
+Bulgaria,2023-09-23T09:50:01+03:00,September Equinox,['Season'],Bulgaria,BG
+Bulgaria,2023-10-29T04:00:00+03:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Bulgaria,BG
+Bulgaria,2023-11-01,Revival Day,['Optional holiday'],Bulgaria,BG
+Bulgaria,2023-12-22T05:27:21+02:00,December Solstice,['Season'],Bulgaria,BG
+Bulgaria,2023-12-24,Christmas Eve,['National holiday'],Bulgaria,BG
+Bulgaria,2023-12-25,Christmas Day,['National holiday'],Bulgaria,BG
+Bulgaria,2023-12-26,Father’s Day,['Observance'],Bulgaria,BG
+Bulgaria,2023-12-26,Second day of Christmas,['National holiday'],Bulgaria,BG
+Bulgaria,2023-12-27,Christmas holiday,['National holiday'],Bulgaria,BG
+Croatia,2023-01-01,New Year's Day,['National holiday'],Croatia,HR
+Croatia,2023-01-06,Epiphany,['National holiday'],Croatia,HR
+Croatia,2023-01-07,Orthodox Christmas Day,['Optional holiday'],Croatia,HR
+Croatia,2023-01-09,Međimurje Unification Day,['Observance'],Croatia,HR
+Croatia,2023-01-15,Day of the International Recognition of the Republic of Croatia,['Observance'],Croatia,HR
+Croatia,2023-01-15,Day of Peaceful Reintegration of the Croatian Danube Region,['Observance'],Croatia,HR
+Croatia,2023-03-15,Day of the Establishment of the National Protection in the Republic of Croatia,['Observance'],Croatia,HR
+Croatia,2023-03-19,Father’s Day,['Observance'],Croatia,HR
+Croatia,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Croatia,HR
+Croatia,2023-03-23,Ramadan Start,['Observance'],Croatia,HR
+Croatia,2023-04-09,Easter Sunday,['National holiday'],Croatia,HR
+Croatia,2023-04-10,Easter Monday,['National holiday'],Croatia,HR
+Croatia,2023-04-16,Orthodox Easter Day,['Optional holiday'],Croatia,HR
+Croatia,2023-04-17,Orthodox Easter Monday,['Optional holiday'],Croatia,HR
+Croatia,2023-04-21,Ramadan Bayram,['Optional holiday'],Croatia,HR
+Croatia,2023-04-30,Day of the Deaths of Zrinski and Frankopan,['Observance'],Croatia,HR
+Croatia,2023-05-01,Labor Day / May Day,['National holiday'],Croatia,HR
+Croatia,2023-05-09,Europe Day and Victory Day Over Fascism,['Observance'],Croatia,HR
+Croatia,2023-05-14,Mother’s Day,['Observance'],Croatia,HR
+Croatia,2023-05-30,Statehood Day,['National holiday'],Croatia,HR
+Croatia,2023-06-08,Corpus Christi,['National holiday'],Croatia,HR
+Croatia,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Croatia,HR
+Croatia,2023-06-22,Day of Antifascist Struggle,['National holiday'],Croatia,HR
+Croatia,2023-06-25,Independence Day,['Observance'],Croatia,HR
+Croatia,2023-06-28,Kurban Bayram,['Optional holiday'],Croatia,HR
+Croatia,2023-08-05,Victory Day,['National holiday'],Croatia,HR
+Croatia,2023-08-15,Assumption of Mary,['National holiday'],Croatia,HR
+Croatia,2023-08-23,European Day of Remembrance of Victims of Totalitarian and Authoritarian Regimes,['Observance'],Croatia,HR
+Croatia,2023-08-30,Day of Remembrance of Missing Persons in the Homeland War,['Observance'],Croatia,HR
+Croatia,2023-09-16,Rosh Hashana,['Optional holiday'],Croatia,HR
+Croatia,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Croatia,HR
+Croatia,2023-09-25,Yom Kippur,['Optional holiday'],Croatia,HR
+Croatia,2023-09-25,"Unification Day of Istria, Rijeka, Zadar, and the Islands",['Observance'],Croatia,HR
+Croatia,2023-10-08,Day of the Croatian Parliament,['Observance'],Croatia,HR
+Croatia,2023-11-01,All Saints' Day,['National holiday'],Croatia,HR
+Croatia,2023-11-18,Remembrance Day,['National holiday'],Croatia,HR
+Croatia,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Croatia,HR
+Croatia,2023-12-25,Christmas Day,['National holiday'],Croatia,HR
+Croatia,2023-12-26,St Stephen's Day,['National holiday'],Croatia,HR
+Cyprus,2023-01-01,New Year's Day,['National holiday'],Cyprus,CY
+Cyprus,2023-01-06,Epiphany,['National holiday'],Cyprus,CY
+Cyprus,2023-02-27,Green Monday,['National holiday'],Cyprus,CY
+Cyprus,2023-03-20T23:24:20+02:00,March Equinox,['Season'],Cyprus,CY
+Cyprus,2023-03-25,Greek Independence Day,['National holiday'],Cyprus,CY
+Cyprus,2023-03-26T03:00:00+02:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Cyprus,CY
+Cyprus,2023-04-01,Cyprus National Holiday,['National holiday'],Cyprus,CY
+Cyprus,2023-04-14,Good Friday (Orthodox),"['National holiday', 'Orthodox']",Cyprus,CY
+Cyprus,2023-04-15,Holy Saturday (Orthodox),"['Observance', 'Orthodox']",Cyprus,CY
+Cyprus,2023-04-16,Easter Sunday (Orthodox),"['Observance', 'Orthodox']",Cyprus,CY
+Cyprus,2023-04-17,Easter Monday (Orthodox),"['National holiday', 'Orthodox']",Cyprus,CY
+Cyprus,2023-04-18,Orthodox Easter Tuesday (banks only),"['Common local holiday', 'Orthodox']",Cyprus,CY
+Cyprus,2023-05-01,Labour Day/May Day,['National holiday'],Cyprus,CY
+Cyprus,2023-06-05,Orthodox Pentecost Monday,"['National holiday', 'Orthodox']",Cyprus,CY
+Cyprus,2023-06-21T17:57:49+03:00,June Solstice,['Season'],Cyprus,CY
+Cyprus,2023-08-15,Assumption of the Virgin Mary,['National holiday'],Cyprus,CY
+Cyprus,2023-09-23T09:50:01+03:00,September Equinox,['Season'],Cyprus,CY
+Cyprus,2023-10-01,Cyprus Independence Day,['National holiday'],Cyprus,CY
+Cyprus,2023-10-28,Ochi Day,['National holiday'],Cyprus,CY
+Cyprus,2023-10-29T04:00:00+03:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Cyprus,CY
+Cyprus,2023-12-22T05:27:21+02:00,December Solstice,['Season'],Cyprus,CY
+Cyprus,2023-12-24,Christmas Eve,['Observance'],Cyprus,CY
+Cyprus,2023-12-25,Christmas Day,['National holiday'],Cyprus,CY
+Cyprus,2023-12-26,Boxing Day,['National holiday'],Cyprus,CY
+Cyprus,2023-12-31,New Year's Eve,['Observance'],Cyprus,CY
+Czechia,2023-01-01,New Year's Day,['National holiday'],Czechia,CZ
+Czechia,2023-01-01,Restoration of the Czech Independence Day,['National holiday'],Czechia,CZ
+Czechia,2023-02-14,St. Valentine's Day,['Observance'],Czechia,CZ
+Czechia,2023-02-22,Carnival / Ash Wednesday,['Christian'],Czechia,CZ
+Czechia,2023-03-08,International Women's Day,['Observance'],Czechia,CZ
+Czechia,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Czechia,CZ
+Czechia,2023-04-02,Palm Sunday,['Christian'],Czechia,CZ
+Czechia,2023-04-06,Maundy Thursday,['Christian'],Czechia,CZ
+Czechia,2023-04-07,Good Friday,['National holiday'],Czechia,CZ
+Czechia,2023-04-08,Holy Saturday,['Christian'],Czechia,CZ
+Czechia,2023-04-09,Easter Sunday,['Christian'],Czechia,CZ
+Czechia,2023-04-10,Easter Monday,['National holiday'],Czechia,CZ
+Czechia,2023-05-01,Labor Day / May Day,['National holiday'],Czechia,CZ
+Czechia,2023-05-08,Victory in Europe Day,['National holiday'],Czechia,CZ
+Czechia,2023-05-14,Mother's Day,['Observance'],Czechia,CZ
+Czechia,2023-05-18,Ascension Day,['Christian'],Czechia,CZ
+Czechia,2023-05-28,Whit Sunday,['Christian'],Czechia,CZ
+Czechia,2023-05-29,Whit Monday,['Christian'],Czechia,CZ
+Czechia,2023-06-01,Children's Day,['Observance'],Czechia,CZ
+Czechia,2023-06-04,Trinity,['Christian'],Czechia,CZ
+Czechia,2023-06-18,Father's Day,['Observance'],Czechia,CZ
+Czechia,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Czechia,CZ
+Czechia,2023-07-05,Day of Saints Cyril and Methodius,['National holiday'],Czechia,CZ
+Czechia,2023-07-06,Jan Hus Day,['National holiday'],Czechia,CZ
+Czechia,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Czechia,CZ
+Czechia,2023-09-28,St. Wenceslas Day,['National holiday'],Czechia,CZ
+Czechia,2023-10-28,Independent Czechoslovak State Day,['National holiday'],Czechia,CZ
+Czechia,2023-11-17,Struggle for Freedom and Democracy Day,['National holiday'],Czechia,CZ
+Czechia,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Czechia,CZ
+Czechia,2023-12-24,Christmas Eve,['National holiday'],Czechia,CZ
+Czechia,2023-12-25,Christmas Day,['National holiday'],Czechia,CZ
+Czechia,2023-12-26,St. Stephen's Day,['National holiday'],Czechia,CZ
+Denmark,2023-01-01,New Year's Day,['National holiday'],Denmark,DK
+Denmark,2023-02-14,Valentine's Day,['Observance'],Denmark,DK
+Denmark,2023-02-19,Carnival,['Observance'],Denmark,DK
+Denmark,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Denmark,DK
+Denmark,2023-03-26T02:00:00+01:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Denmark,DK
+Denmark,2023-04-02,Palm Sunday,['Observance'],Denmark,DK
+Denmark,2023-04-06,Maundy Thursday,['National holiday'],Denmark,DK
+Denmark,2023-04-07,Good Friday,['National holiday'],Denmark,DK
+Denmark,2023-04-09,Easter Sunday,['National holiday'],Denmark,DK
+Denmark,2023-04-10,Easter Monday,['National holiday'],Denmark,DK
+Denmark,2023-05-01,Labor Day / May Day,['Optional holiday'],Denmark,DK
+Denmark,2023-05-05,Great Prayer Day,['National holiday'],Denmark,DK
+Denmark,2023-05-05,Liberation Day,['Observance'],Denmark,DK
+Denmark,2023-05-14,Mother’s Day,['Observance'],Denmark,DK
+Denmark,2023-05-18,Ascension Day,['National holiday'],Denmark,DK
+Denmark,2023-05-28,Whit Sunday,['National holiday'],Denmark,DK
+Denmark,2023-05-29,Whit Monday,['National holiday'],Denmark,DK
+Denmark,2023-06-05,Father’s Day,['Observance'],Denmark,DK
+Denmark,2023-06-05,Constitution Day,['Optional holiday'],Denmark,DK
+Denmark,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Denmark,DK
+Denmark,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Denmark,DK
+Denmark,2023-10-29T03:00:00+02:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Denmark,DK
+Denmark,2023-10-31,Halloween,['Observance'],Denmark,DK
+Denmark,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Denmark,DK
+Denmark,2023-12-24,Christmas Eve,['Observance'],Denmark,DK
+Denmark,2023-12-24,Christmas Eve,['Observance'],Denmark,DK
+Denmark,2023-12-25,Christmas Day,['National holiday'],Denmark,DK
+Denmark,2023-12-26,2nd Christmas Day,['National holiday'],Denmark,DK
+Denmark,2023-12-31,New Year's Eve,['Observance'],Denmark,DK
+Denmark,2023-12-31,New Year's Eve,['Observance'],Denmark,DK
+Estonia,2023-01-01,New Year's Day,['National holiday'],Estonia,EE
+Estonia,2023-01-06,Epiphany,['Observance'],Estonia,EE
+Estonia,2023-02-02,Anniversary of Tartu Peace Treaty,['Observance'],Estonia,EE
+Estonia,2023-02-24,Independence Day,['National holiday'],Estonia,EE
+Estonia,2023-03-14,Mother Tongue Day,['Observance'],Estonia,EE
+Estonia,2023-03-20T23:24:20+02:00,March Equinox,['Season'],Estonia,EE
+Estonia,2023-04-07,Good Friday,['National holiday'],Estonia,EE
+Estonia,2023-04-09,Easter Sunday,['National holiday'],Estonia,EE
+Estonia,2023-05-01,Labor Day,['National holiday'],Estonia,EE
+Estonia,2023-05-14,Mothers' Day,['Observance'],Estonia,EE
+Estonia,2023-05-28,Pentecost,['National holiday'],Estonia,EE
+Estonia,2023-06-04,Flag Day,['Observance'],Estonia,EE
+Estonia,2023-06-14,Day of Mourning,['Observance'],Estonia,EE
+Estonia,2023-06-21T17:57:49+03:00,June Solstice,['Season'],Estonia,EE
+Estonia,2023-06-23,Victory Day,['National holiday'],Estonia,EE
+Estonia,2023-06-24,Midsummer Day,['National holiday'],Estonia,EE
+Estonia,2023-08-20,Independence Restoration Day,['National holiday'],Estonia,EE
+Estonia,2023-08-23,Day of Remembrance for Victims of Communism and Nazism,['Observance'],Estonia,EE
+Estonia,2023-09-10,Grandparents' Day,['Observance'],Estonia,EE
+Estonia,2023-09-22,Resistance Day,['Observance'],Estonia,EE
+Estonia,2023-09-23T09:50:01+03:00,September Equinox,['Season'],Estonia,EE
+Estonia,2023-10-21,Finno-Ugric Day,['Observance'],Estonia,EE
+Estonia,2023-11-02,All Soul's Day,['Observance'],Estonia,EE
+Estonia,2023-11-12,Father's Day,['Observance'],Estonia,EE
+Estonia,2023-11-16,Day of Declaration of Sovereignty,['Observance'],Estonia,EE
+Estonia,2023-12-22T05:27:21+02:00,December Solstice,['Season'],Estonia,EE
+Estonia,2023-12-24,Christmas Eve,['National holiday'],Estonia,EE
+Estonia,2023-12-25,Christmas Day,['National holiday'],Estonia,EE
+Estonia,2023-12-26,Boxing Day,['National holiday'],Estonia,EE
+Finland,2023-01-01,New Year's Day,['National holiday'],Finland,FI
+Finland,2023-01-06,Epiphany,['National holiday'],Finland,FI
+Finland,2023-02-14,Valentine’s Day,['Observance'],Finland,FI
+Finland,2023-03-20T23:24:20+02:00,March Equinox,['Season'],Finland,FI
+Finland,2023-04-07,Good Friday,['National holiday'],Finland,FI
+Finland,2023-04-09,Easter Sunday,['Observance'],Finland,FI
+Finland,2023-04-10,Easter Monday,['National holiday'],Finland,FI
+Finland,2023-05-01,May Day,['National holiday'],Finland,FI
+Finland,2023-05-14,Mother's Day,['Observance'],Finland,FI
+Finland,2023-05-18,Ascension Day,['National holiday'],Finland,FI
+Finland,2023-05-28,Whit Sunday,['Observance'],Finland,FI
+Finland,2023-06-21T17:57:49+03:00,June Solstice,['Season'],Finland,FI
+Finland,2023-06-23,Midsummer Eve,['National holiday'],Finland,FI
+Finland,2023-06-24,Midsummer,['National holiday'],Finland,FI
+Finland,2023-09-23T09:50:01+03:00,September Equinox,['Season'],Finland,FI
+Finland,2023-11-04,All Saints' Day,['National holiday'],Finland,FI
+Finland,2023-11-12,Father's Day,['Observance'],Finland,FI
+Finland,2023-12-06,Independence Day,['National holiday'],Finland,FI
+Finland,2023-12-22T05:27:21+02:00,December Solstice,['Season'],Finland,FI
+Finland,2023-12-24,Christmas Eve,"['National holiday', 'Christian']",Finland,FI
+Finland,2023-12-25,Christmas Day,['National holiday'],Finland,FI
+Finland,2023-12-26,Boxing Day,['National holiday'],Finland,FI
+Finland,2023-12-31,New Year's Eve,['Observance'],Finland,FI
+France,2023-01-01,New Year's Day,['National holiday'],France,FR
+France,2023-03-20T22:24:20+01:00,March Equinox,['Season'],France,FR
+France,2023-03-26T02:00:00+01:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],France,FR
+France,2023-04-07,Good Friday,['Local holiday'],France,FR
+France,2023-04-09,Easter Sunday,['Observance'],France,FR
+France,2023-04-10,Easter Monday,['National holiday'],France,FR
+France,2023-05-01,Labor Day / May Day,['National holiday'],France,FR
+France,2023-05-08,WWII Victory Day,['National holiday'],France,FR
+France,2023-05-18,Ascension Day,['National holiday'],France,FR
+France,2023-05-28,Whit Sunday,['Observance'],France,FR
+France,2023-05-29,Whit Monday,['National holiday'],France,FR
+France,2023-06-04,Mother's Day,['Observance'],France,FR
+France,2023-06-18,Father's Day,['Observance'],France,FR
+France,2023-06-21T16:57:49+02:00,June Solstice,['Season'],France,FR
+France,2023-07-14,Bastille Day,['National holiday'],France,FR
+France,2023-08-15,Assumption of Mary,['National holiday'],France,FR
+France,2023-09-23T08:50:01+02:00,September Equinox,['Season'],France,FR
+France,2023-10-29T03:00:00+02:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],France,FR
+France,2023-11-01,All Saints' Day,['National holiday'],France,FR
+France,2023-11-11,Armistice Day,['National holiday'],France,FR
+France,2023-12-22T04:27:21+01:00,December Solstice,['Season'],France,FR
+France,2023-12-24,Christmas Eve,['Observance'],France,FR
+France,2023-12-25,Christmas Day,['National holiday'],France,FR
+France,2023-12-26,St Stephen's Day,['Local holiday'],France,FR
+France,2023-12-31,New Year's Eve,['Observance'],France,FR
+Germany,2023-01-01,New Year's Day,['National holiday'],Germany,DE
+Germany,2023-01-06,Epiphany,"['Observance', 'Christian']",Germany,DE
+Germany,2023-01-06,Epiphany,['Common local holiday'],Germany,DE
+Germany,2023-01-22,Franco-German Day,['Observance'],Germany,DE
+Germany,2023-01-27,Remembrance Day for the Victims of National Socialism,['Observance'],Germany,DE
+Germany,2023-02-14,Valentine's Day,['Observance'],Germany,DE
+Germany,2023-02-16,Hizir Fast,['Observance'],Germany,DE
+Germany,2023-02-20,Shrove Monday,['Observance'],Germany,DE
+Germany,2023-02-21,Carnival Tuesday,['Observance'],Germany,DE
+Germany,2023-02-22,Carnival / Ash Wednesday,"['Observance', 'Christian']",Germany,DE
+Germany,2023-03-08,International Women's Day,['Observance'],Germany,DE
+Germany,2023-03-08,International Women's Day,['Observance'],Germany,DE
+Germany,2023-03-08,International Women's Day,['Observance'],Germany,DE
+Germany,2023-03-08,International Women's Day,['Common local holiday'],Germany,DE
+Germany,2023-03-08,International Women's Day,['Common local holiday'],Germany,DE
+Germany,2023-03-17,St. Patrick's Day,"['Observance', 'Christian']",Germany,DE
+Germany,2023-03-18,Anniversary of the March Revolution,['Observance'],Germany,DE
+Germany,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Germany,DE
+Germany,2023-03-21,Alevitic New Year,['Observance'],Germany,DE
+Germany,2023-03-26T02:00:00+01:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Germany,DE
+Germany,2023-04-02,Palm Sunday,"['Observance', 'Christian']",Germany,DE
+Germany,2023-04-06,Maundy Thursday,"['Observance', 'Christian']",Germany,DE
+Germany,2023-04-06,Maundy Thursday,"['Observance', 'Christian']",Germany,DE
+Germany,2023-04-06,First Day of Passover,"['Observance', 'Hebrew']",Germany,DE
+Germany,2023-04-07,Good Friday,"['National holiday', 'Christian']",Germany,DE
+Germany,2023-04-07,Second Day of Passover,"['Observance', 'Hebrew']",Germany,DE
+Germany,2023-04-08,Holy Saturday,"['Observance', 'Christian']",Germany,DE
+Germany,2023-04-09,Easter Sunday,"['Christian', 'Common local holiday']",Germany,DE
+Germany,2023-04-09,Easter Sunday,"['Observance', 'Christian']",Germany,DE
+Germany,2023-04-10,Easter Monday,"['National holiday', 'Christian']",Germany,DE
+Germany,2023-04-11,Sixth Day of Passover,"['Observance', 'Hebrew']",Germany,DE
+Germany,2023-04-12,Seventh Day of Passover,"['Observance', 'Hebrew']",Germany,DE
+Germany,2023-04-22,Eid ul Fitr,"['Observance', 'Muslim']",Germany,DE
+Germany,2023-04-23,German Beer Day,['Observance'],Germany,DE
+Germany,2023-04-27,Girls' Day / Boys' Day,['Observance'],Germany,DE
+Germany,2023-04-30,Walpurgis Night,['Observance'],Germany,DE
+Germany,2023-05-01,May Day,['National holiday'],Germany,DE
+Germany,2023-05-05,Europe Day (Council of Europe),['Observance'],Germany,DE
+Germany,2023-05-08,Anniversary of the End of World War II,['Observance'],Germany,DE
+Germany,2023-05-09,Europe Day (European Union),['Observance'],Germany,DE
+Germany,2023-05-14,Mother's Day,['Observance'],Germany,DE
+Germany,2023-05-18,Father's Day,['Observance'],Germany,DE
+Germany,2023-05-18,Ascension Day,"['National holiday', 'Christian']",Germany,DE
+Germany,2023-05-23,Constitution Day,['Observance'],Germany,DE
+Germany,2023-05-26,First Day of Shavuot,"['Observance', 'Hebrew']",Germany,DE
+Germany,2023-05-27,Second Day of Shavuot,"['Observance', 'Hebrew']",Germany,DE
+Germany,2023-05-28,Whit Sunday,"['Observance', 'Christian']",Germany,DE
+Germany,2023-05-28,Whit Sunday,"['Christian', 'Common local holiday']",Germany,DE
+Germany,2023-05-29,Whit Monday,"['National holiday', 'Christian']",Germany,DE
+Germany,2023-06-01,International Childrens' Day,['Observance'],Germany,DE
+Germany,2023-06-03,European Bicycle Day,['Observance'],Germany,DE
+Germany,2023-06-08,Corpus Christi,"['Christian', 'Common local holiday']",Germany,DE
+Germany,2023-06-17,Remembrance of the Victims of SED Injustice,['Observance'],Germany,DE
+Germany,2023-06-17,Anniversary of the Popular Uprising in the GDR,['Observance'],Germany,DE
+Germany,2023-06-18,Car-free Sunday,['Observance'],Germany,DE
+Germany,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Germany,DE
+Germany,2023-06-24,St. John,"['Observance', 'Christian']",Germany,DE
+Germany,2023-06-24,Architecture Day,['Observance'],Germany,DE
+Germany,2023-06-29,St Peter and Paul,"['Observance', 'Christian']",Germany,DE
+Germany,2023-06-29,Eid al-Adha,"['Observance', 'Muslim']",Germany,DE
+Germany,2023-07-28,Ashura,"['Observance', 'Muslim']",Germany,DE
+Germany,2023-08-08,Peace Festival in Augsburg,['Local holiday'],Germany,DE
+Germany,2023-08-15,Assumption of Mary,"['Christian', 'Common local holiday']",Germany,DE
+Germany,2023-08-15,Assumption of Mary,"['Observance', 'Christian']",Germany,DE
+Germany,2023-09-01,Anti War Day,['Observance'],Germany,DE
+Germany,2023-09-09,German Language Day,['Observance'],Germany,DE
+Germany,2023-09-10,European Heritage Days,['Observance'],Germany,DE
+Germany,2023-09-16,Rosh Hashana,"['Observance', 'Hebrew']",Germany,DE
+Germany,2023-09-17,Second Day of Rosh Hashana,"['Observance', 'Hebrew']",Germany,DE
+Germany,2023-09-20,German World Children's Day,['Observance'],Germany,DE
+Germany,2023-09-20,German World Children's Day,['Common local holiday'],Germany,DE
+Germany,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Germany,DE
+Germany,2023-09-25,Yom Kippur,"['Observance', 'Hebrew']",Germany,DE
+Germany,2023-09-30,German Food Bank Day,['Observance'],Germany,DE
+Germany,2023-09-30,First day of Sukkot,"['Observance', 'Hebrew']",Germany,DE
+Germany,2023-10-01,Harvest Festival,['Observance'],Germany,DE
+Germany,2023-10-01,Second Day of Sukkot,"['Observance', 'Hebrew']",Germany,DE
+Germany,2023-10-03,Day of German Unity,['National holiday'],Germany,DE
+Germany,2023-10-05,Sixth Day of Sukkot,"['Observance', 'Hebrew']",Germany,DE
+Germany,2023-10-06,Seventh Day of Sukkot,"['Observance', 'Hebrew']",Germany,DE
+Germany,2023-10-07,Shemini Atzeret,"['Observance', 'Hebrew']",Germany,DE
+Germany,2023-10-08,Simchat Torah,"['Observance', 'Hebrew']",Germany,DE
+Germany,2023-10-08,Grandparents' Day,['Observance'],Germany,DE
+Germany,2023-10-29T03:00:00+02:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Germany,DE
+Germany,2023-10-30,World Thrift Day,['Observance'],Germany,DE
+Germany,2023-10-31,Reformation Day,['Common local holiday'],Germany,DE
+Germany,2023-10-31,Reformation Day,"['Observance', 'Christian']",Germany,DE
+Germany,2023-10-31,Halloween,['Observance'],Germany,DE
+Germany,2023-11-01,All Saints' Day,"['Christian', 'Common local holiday']",Germany,DE
+Germany,2023-11-01,All Saints' Day,"['Observance', 'Christian']",Germany,DE
+Germany,2023-11-02,All Souls' Day,"['Observance', 'Christian']",Germany,DE
+Germany,2023-11-09,Night of Broken Glass Remembrance Day,['Observance'],Germany,DE
+Germany,2023-11-09,9th of November,['Observance'],Germany,DE
+Germany,2023-11-09,Fall of the Berlin Wall,['Observance'],Germany,DE
+Germany,2023-11-11,St. Martin's Day,"['Observance', 'Christian']",Germany,DE
+Germany,2023-11-19,National Day of Mourning,['Observance'],Germany,DE
+Germany,2023-11-22,Repentance Day,['Observance'],Germany,DE
+Germany,2023-11-22,Repentance Day,"['Christian', 'Common local holiday']",Germany,DE
+Germany,2023-11-22,Repentance Day,"['Observance', 'Christian']",Germany,DE
+Germany,2023-11-26,Sunday of the Dead,['Observance'],Germany,DE
+Germany,2023-12-03,First Advent Sunday,"['Observance', 'Christian']",Germany,DE
+Germany,2023-12-06,Saint Nicholas Day,"['Observance', 'Christian']",Germany,DE
+Germany,2023-12-08,Feast of the Immaculate Conception,"['Observance', 'Christian']",Germany,DE
+Germany,2023-12-10,Second Advent Sunday,"['Observance', 'Christian']",Germany,DE
+Germany,2023-12-17,Third Advent Sunday,"['Observance', 'Christian']",Germany,DE
+Germany,2023-12-19,Remembrance Day for Roma and Sinti killed by Genocide,['Observance'],Germany,DE
+Germany,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Germany,DE
+Germany,2023-12-24,Fourth Advent Sunday,"['Observance', 'Christian']",Germany,DE
+Germany,2023-12-24,Christmas Eve,['Half-day holiday'],Germany,DE
+Germany,2023-12-25,Christmas Day,"['National holiday', 'Christian']",Germany,DE
+Germany,2023-12-26,Boxing Day,"['National holiday', 'Christian']",Germany,DE
+Germany,2023-12-31,New Year's Eve,['Half-day holiday'],Germany,DE
+Greece,2023-01-01,New Year's Day,['National holiday'],Greece,GR
+Greece,2023-01-06,Epiphany,['National holiday'],Greece,GR
+Greece,2023-01-30,The Three Holy Hierarchs,['Observance'],Greece,GR
+Greece,2023-02-14,Valentine's Day,['Observance'],Greece,GR
+Greece,2023-02-27,Clean Monday,['National holiday'],Greece,GR
+Greece,2023-03-20T23:24:20+02:00,March Equinox,['Season'],Greece,GR
+Greece,2023-03-25,Greek Independence Day,['National holiday'],Greece,GR
+Greece,2023-03-25,Annunciation of the Virgin Mary,['National holiday'],Greece,GR
+Greece,2023-04-14,Orthodox Good Friday,['National holiday'],Greece,GR
+Greece,2023-04-16,Orthodox Easter Sunday,['Observance'],Greece,GR
+Greece,2023-04-17,Orthodox Easter Monday,['National holiday'],Greece,GR
+Greece,2023-05-01,Labor Day / May Day,['National holiday'],Greece,GR
+Greece,2023-05-14,Mother’s Day,['Observance'],Greece,GR
+Greece,2023-06-04,Orthodox Holy Spirit Sunday,['Observance'],Greece,GR
+Greece,2023-06-05,Orthodox Holy Spirit Monday,['National holiday'],Greece,GR
+Greece,2023-06-18,Father's Day,['Observance'],Greece,GR
+Greece,2023-06-21T17:57:49+03:00,June Solstice,['Season'],Greece,GR
+Greece,2023-07-24,The Restoration of Democracy,['Observance'],Greece,GR
+Greece,2023-08-15,Dormition of the Holy Virgin,['National holiday'],Greece,GR
+Greece,2023-09-23T09:50:01+03:00,September Equinox,['Season'],Greece,GR
+Greece,2023-10-28,The Ochi day,['National holiday'],Greece,GR
+Greece,2023-11-17,Polytechneio,['Observance'],Greece,GR
+Greece,2023-11-21,Armed Forces Day,['Observance'],Greece,GR
+Greece,2023-12-22T05:27:21+02:00,December Solstice,['Season'],Greece,GR
+Greece,2023-12-25,Christmas Day,['National holiday'],Greece,GR
+Greece,2023-12-26,Synaxis of the Mother of God,['National holiday'],Greece,GR
+Hungary,2023-01-01,New Year's Day,['National holiday'],Hungary,HU
+Hungary,2023-03-15,1848 Revolution Memorial Day,['National holiday'],Hungary,HU
+Hungary,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Hungary,HU
+Hungary,2023-04-07,Good Friday,['National holiday'],Hungary,HU
+Hungary,2023-04-09,Easter Sunday,['Observance'],Hungary,HU
+Hungary,2023-04-10,Easter Monday,['National holiday'],Hungary,HU
+Hungary,2023-05-01,Labor Day / May Day,['National holiday'],Hungary,HU
+Hungary,2023-05-07,Mother’s Day,['Observance'],Hungary,HU
+Hungary,2023-05-28,Whit Sunday,['Observance'],Hungary,HU
+Hungary,2023-05-29,Whit Monday,['National holiday'],Hungary,HU
+Hungary,2023-06-18,Father’s Day,['Observance'],Hungary,HU
+Hungary,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Hungary,HU
+Hungary,2023-08-20,Hungary National Day,['National holiday'],Hungary,HU
+Hungary,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Hungary,HU
+Hungary,2023-10-23,1956 Revolution Memorial Day,['National holiday'],Hungary,HU
+Hungary,2023-11-01,All Saints' Day,['National holiday'],Hungary,HU
+Hungary,2023-12-06,Saint Nicholas Day,['Observance'],Hungary,HU
+Hungary,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Hungary,HU
+Hungary,2023-12-24,Christmas Eve,"['Observance', 'Christian']",Hungary,HU
+Hungary,2023-12-25,Christmas Day,['National holiday'],Hungary,HU
+Hungary,2023-12-26,Second Day of Christmas,['National holiday'],Hungary,HU
+Hungary,2023-12-31,New Year's Eve,['Observance'],Hungary,HU
+Iceland,2023-01-01,New Year's Day,['National holiday'],Iceland,IS
+Iceland,2023-01-06,Twelfth Night,['Observance'],Iceland,IS
+Iceland,2023-02-14,Valentine's Day,['Observance'],Iceland,IS
+Iceland,2023-02-22,Ash Wednesday,['Observance'],Iceland,IS
+Iceland,2023-03-20T21:24:20+00:00,March Equinox,['Season'],Iceland,IS
+Iceland,2023-04-06,Maundy Thursday,['National holiday'],Iceland,IS
+Iceland,2023-04-07,Good Friday,['National holiday'],Iceland,IS
+Iceland,2023-04-08,Holy Saturday,['Observance'],Iceland,IS
+Iceland,2023-04-09,Easter Sunday,['National holiday'],Iceland,IS
+Iceland,2023-04-10,Easter Monday,['National holiday'],Iceland,IS
+Iceland,2023-04-20,First Day of Summer,['National holiday'],Iceland,IS
+Iceland,2023-05-01,Labour Day,['National holiday'],Iceland,IS
+Iceland,2023-05-14,Mothers' Day,['Observance'],Iceland,IS
+Iceland,2023-05-18,Ascension Day,['National holiday'],Iceland,IS
+Iceland,2023-05-28,Whit Sunday,['National holiday'],Iceland,IS
+Iceland,2023-05-29,Whit Monday,['National holiday'],Iceland,IS
+Iceland,2023-06-17,Icelandic Republic Day,['National holiday'],Iceland,IS
+Iceland,2023-06-21T14:57:49+00:00,June Solstice,['Season'],Iceland,IS
+Iceland,2023-08-07,Commerce Day,['National holiday'],Iceland,IS
+Iceland,2023-09-23T06:50:01+00:00,September Equinox,['Season'],Iceland,IS
+Iceland,2023-10-31,Halloween,['Observance'],Iceland,IS
+Iceland,2023-11-12,Fathers' Day,['Observance'],Iceland,IS
+Iceland,2023-12-01,Independence Day,['Observance'],Iceland,IS
+Iceland,2023-12-22T03:27:21+00:00,December Solstice,['Season'],Iceland,IS
+Iceland,2023-12-24,Christmas Eve (from noon),['National holiday'],Iceland,IS
+Iceland,2023-12-25,Christmas Day,['National holiday'],Iceland,IS
+Iceland,2023-12-26,Second Day of Christmas,['National holiday'],Iceland,IS
+Iceland,2023-12-31,New Year's Eve (from noon),['National holiday'],Iceland,IS
+Ireland,2023-01-01,New Year's Day,['National holiday'],Ireland,IE
+Ireland,2023-02-01,St. Brigid’s Day,['Observance'],Ireland,IE
+Ireland,2023-02-06,St. Brigid’s Day,['National holiday'],Ireland,IE
+Ireland,2023-03-17,St. Patrick's Day,['National holiday'],Ireland,IE
+Ireland,2023-03-19,Mother's Day,['Observance'],Ireland,IE
+Ireland,2023-03-20T21:24:20+00:00,March Equinox,['Season'],Ireland,IE
+Ireland,2023-04-07,Good Friday,['Observance'],Ireland,IE
+Ireland,2023-04-09,Easter,['Observance'],Ireland,IE
+Ireland,2023-04-10,Easter Monday,['National holiday'],Ireland,IE
+Ireland,2023-05-01,May Day,['National holiday'],Ireland,IE
+Ireland,2023-06-05,June Bank Holiday,['National holiday'],Ireland,IE
+Ireland,2023-06-18,Father’s Day,['Observance'],Ireland,IE
+Ireland,2023-06-21T15:57:49+01:00,June Solstice,['Season'],Ireland,IE
+Ireland,2023-08-07,August Bank Holiday,['National holiday'],Ireland,IE
+Ireland,2023-09-23T07:50:01+01:00,September Equinox,['Season'],Ireland,IE
+Ireland,2023-10-30,October Bank Holiday,['National holiday'],Ireland,IE
+Ireland,2023-12-22T03:27:21+00:00,December Solstice,['Season'],Ireland,IE
+Ireland,2023-12-24,Christmas Eve,['Observance'],Ireland,IE
+Ireland,2023-12-25,Christmas Day,['National holiday'],Ireland,IE
+Ireland,2023-12-26,St. Stephen's Day,['National holiday'],Ireland,IE
+Ireland,2023-12-31,New Year's Eve,['Observance'],Ireland,IE
+Italy,2023-01-01,New Year's Day,['National holiday'],Italy,IT
+Italy,2023-01-06,Epiphany,['National holiday'],Italy,IT
+Italy,2023-02-22,Ash Wednesday,['Observance'],Italy,IT
+Italy,2023-03-19,Father's Day,['Observance'],Italy,IT
+Italy,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Italy,IT
+Italy,2023-04-07,Good Friday,['Observance'],Italy,IT
+Italy,2023-04-09,Easter Sunday,['National holiday'],Italy,IT
+Italy,2023-04-10,Easter Monday,['National holiday'],Italy,IT
+Italy,2023-04-25,Liberation Day,['National holiday'],Italy,IT
+Italy,2023-04-25,The Feast of St Mark (Venice),['Local holiday'],Italy,IT
+Italy,2023-05-01,Labor Day / May Day,['National holiday'],Italy,IT
+Italy,2023-05-14,Mother's Day,['Observance'],Italy,IT
+Italy,2023-06-02,Republic Day,['National holiday'],Italy,IT
+Italy,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Italy,IT
+Italy,2023-06-24,"The Feast of St. John (Florence, Genoa, Turin)",['Local holiday'],Italy,IT
+Italy,2023-06-29,The Feast of St. Peter and St. Paul (Rome),['Local holiday'],Italy,IT
+Italy,2023-08-15,Assumption of Mary,['National holiday'],Italy,IT
+Italy,2023-08-15,Ferragosto,['Observance'],Italy,IT
+Italy,2023-09-19,The Feast of Saint Januarius (Naples),['Local holiday'],Italy,IT
+Italy,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Italy,IT
+Italy,2023-11-01,All Saints' Day,['National holiday'],Italy,IT
+Italy,2023-12-07,The Feast of St. Ambrose (Milan),['Local holiday'],Italy,IT
+Italy,2023-12-08,Feast of the Immaculate Conception,['National holiday'],Italy,IT
+Italy,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Italy,IT
+Italy,2023-12-25,Christmas Day,['National holiday'],Italy,IT
+Italy,2023-12-26,St. Stephen's Day,['National holiday'],Italy,IT
+Italy,2023-12-31,New Year's Eve,['Observance'],Italy,IT
+Kosovo,2023-01-01,New Year's Day,['National holiday'],Kosovo,XK
+Kosovo,2023-01-02,Day off for New Year's Day,['National holiday'],Kosovo,XK
+Kosovo,2023-01-02,Second Day of New Year,['National holiday'],Kosovo,XK
+Kosovo,2023-01-07,Christmas Day,"['National holiday', 'Orthodox']",Kosovo,XK
+Kosovo,2023-01-09,Day off for Christmas Day,"['National holiday', 'Orthodox']",Kosovo,XK
+Kosovo,2023-02-15,Day of Ashakalia,['Observance'],Kosovo,XK
+Kosovo,2023-02-17,Independence Day of the Republic of Kosovo,['National holiday'],Kosovo,XK
+Kosovo,2023-03-06,Day of Memorial and Respect for Veterans,['Observance'],Kosovo,XK
+Kosovo,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Kosovo,XK
+Kosovo,2023-03-23,Ramadan Start,['Observance'],Kosovo,XK
+Kosovo,2023-03-26T02:00:00+01:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Kosovo,XK
+Kosovo,2023-04-08,Day of Romas,['Observance'],Kosovo,XK
+Kosovo,2023-04-09,Constitution Day of the Republic of Kosovo,['National holiday'],Kosovo,XK
+Kosovo,2023-04-09,Easter,['National holiday'],Kosovo,XK
+Kosovo,2023-04-10,Day off for Constitution Day of the Republic of Kosovo,['National holiday'],Kosovo,XK
+Kosovo,2023-04-10,Easter Monday,['National holiday'],Kosovo,XK
+Kosovo,2023-04-16,Orthodox Easter Day,"['National holiday', 'Orthodox']",Kosovo,XK
+Kosovo,2023-04-17,Orthodox Easter Monday,"['National holiday', 'Orthodox']",Kosovo,XK
+Kosovo,2023-04-21,Eid al-Fitr,['National holiday'],Kosovo,XK
+Kosovo,2023-04-23,Day of Turks,['Observance'],Kosovo,XK
+Kosovo,2023-05-01,International Labour Day,['National holiday'],Kosovo,XK
+Kosovo,2023-05-06,Day of Gorans,['Observance'],Kosovo,XK
+Kosovo,2023-05-09,Europe Day,['National holiday'],Kosovo,XK
+Kosovo,2023-06-12,Peace Day,['Observance'],Kosovo,XK
+Kosovo,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Kosovo,XK
+Kosovo,2023-06-28,Kurban Bayrami,['National holiday'],Kosovo,XK
+Kosovo,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Kosovo,XK
+Kosovo,2023-09-28,Day of Bosnians,['Observance'],Kosovo,XK
+Kosovo,2023-10-29T03:00:00+02:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Kosovo,XK
+Kosovo,2023-11-28,Day of Albanians,['Observance'],Kosovo,XK
+Kosovo,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Kosovo,XK
+Kosovo,2023-12-25,Christmas Day,['National holiday'],Kosovo,XK
+Kosovo,2023-12-31,New Year's Eve,['Observance'],Kosovo,XK
+Latvia,2023-01-01,New Year's Day,['National holiday'],Latvia,LV
+Latvia,2023-02-14,Valentine's Day,['Observance'],Latvia,LV
+Latvia,2023-03-20T23:24:20+02:00,March Equinox,['Season'],Latvia,LV
+Latvia,2023-03-26T03:00:00+02:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Latvia,LV
+Latvia,2023-04-07,Good Friday,['National holiday'],Latvia,LV
+Latvia,2023-04-08,Holy Saturday,['Observance'],Latvia,LV
+Latvia,2023-04-09,Easter Sunday,['National holiday'],Latvia,LV
+Latvia,2023-04-10,Easter Monday,['National holiday'],Latvia,LV
+Latvia,2023-05-01,Labour Day/May Day,['National holiday'],Latvia,LV
+Latvia,2023-05-01,Constituent Assembly Convocation Day,['National holiday'],Latvia,LV
+Latvia,2023-05-04,Independence Restoration Day,['National holiday'],Latvia,LV
+Latvia,2023-05-05,Public Holiday,['National holiday'],Latvia,LV
+Latvia,2023-05-14,Mothers' Day,['National holiday'],Latvia,LV
+Latvia,2023-05-20,Working Day,['Observance'],Latvia,LV
+Latvia,2023-05-28,Whitsunday,['National holiday'],Latvia,LV
+Latvia,2023-06-21T17:57:49+03:00,June Solstice,['Season'],Latvia,LV
+Latvia,2023-06-23,Midsummer Eve,['National holiday'],Latvia,LV
+Latvia,2023-06-24,Midsummer Day,['National holiday'],Latvia,LV
+Latvia,2023-07-09,Last Day of the Song and Dance Festival,['National holiday'],Latvia,LV
+Latvia,2023-09-10,Fathers' Day,['Observance'],Latvia,LV
+Latvia,2023-09-23T09:50:01+03:00,September Equinox,['Season'],Latvia,LV
+Latvia,2023-10-29T04:00:00+03:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Latvia,LV
+Latvia,2023-10-31,Halloween,['Observance'],Latvia,LV
+Latvia,2023-11-18,Republic of Latvia Proclamation Day,['National holiday'],Latvia,LV
+Latvia,2023-11-20,Republic of Latvia Proclamation Day observed,['National holiday'],Latvia,LV
+Latvia,2023-12-22T05:27:21+02:00,December Solstice,['Season'],Latvia,LV
+Latvia,2023-12-24,Christmas Eve,['National holiday'],Latvia,LV
+Latvia,2023-12-25,Christmas Day,['National holiday'],Latvia,LV
+Latvia,2023-12-26,Second Day of Christmas,['National holiday'],Latvia,LV
+Latvia,2023-12-31,New Year's Eve,['National holiday'],Latvia,LV
+Liechtenstein,2023-01-01,New Year's Day,['National holiday'],Liechtenstein,LI
+Liechtenstein,2023-01-02,Berchtold Day,['Common local holiday'],Liechtenstein,LI
+Liechtenstein,2023-01-06,Epiphany,['National holiday'],Liechtenstein,LI
+Liechtenstein,2023-02-02,Candlemas,['National holiday'],Liechtenstein,LI
+Liechtenstein,2023-02-21,Carnival/Shrove Tuesday,['Common local holiday'],Liechtenstein,LI
+Liechtenstein,2023-03-19,Father's Day,['Observance'],Liechtenstein,LI
+Liechtenstein,2023-03-19,St Joseph's Day,['National holiday'],Liechtenstein,LI
+Liechtenstein,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Liechtenstein,LI
+Liechtenstein,2023-03-26T02:00:00+01:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Liechtenstein,LI
+Liechtenstein,2023-04-07,Good Friday,['Common local holiday'],Liechtenstein,LI
+Liechtenstein,2023-04-09,Easter Sunday,['Observance'],Liechtenstein,LI
+Liechtenstein,2023-04-10,Easter Monday,['National holiday'],Liechtenstein,LI
+Liechtenstein,2023-05-01,Labour Day/May Day,['National holiday'],Liechtenstein,LI
+Liechtenstein,2023-05-14,Mother's Day,['Observance'],Liechtenstein,LI
+Liechtenstein,2023-05-18,Ascension Day,['National holiday'],Liechtenstein,LI
+Liechtenstein,2023-05-28,Whit Sunday,['Observance'],Liechtenstein,LI
+Liechtenstein,2023-05-29,Whit Monday,['National holiday'],Liechtenstein,LI
+Liechtenstein,2023-06-08,Corpus Christi,['National holiday'],Liechtenstein,LI
+Liechtenstein,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Liechtenstein,LI
+Liechtenstein,2023-08-15,Liechtenstein National Day,['National holiday'],Liechtenstein,LI
+Liechtenstein,2023-09-08,Nativity of Our Lady,['National holiday'],Liechtenstein,LI
+Liechtenstein,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Liechtenstein,LI
+Liechtenstein,2023-10-29T03:00:00+02:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Liechtenstein,LI
+Liechtenstein,2023-11-01,All Saints' Day,['National holiday'],Liechtenstein,LI
+Liechtenstein,2023-12-08,Feast of the Immaculate Conception,['National holiday'],Liechtenstein,LI
+Liechtenstein,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Liechtenstein,LI
+Liechtenstein,2023-12-24,Christmas Eve,['Common local holiday'],Liechtenstein,LI
+Liechtenstein,2023-12-25,Christmas Day,['National holiday'],Liechtenstein,LI
+Liechtenstein,2023-12-26,St Stephen's Day,['National holiday'],Liechtenstein,LI
+Liechtenstein,2023-12-31,New Year's Eve,['Common local holiday'],Liechtenstein,LI
+Lithuania,2023-01-01,New Year's Day,['National holiday'],Lithuania,LT
+Lithuania,2023-02-14,Valentine's Day,['Observance'],Lithuania,LT
+Lithuania,2023-02-16,Independence Restoration Day,['National holiday'],Lithuania,LT
+Lithuania,2023-02-21,Carnival,['Observance'],Lithuania,LT
+Lithuania,2023-03-11,Independence Day/National Day,['National holiday'],Lithuania,LT
+Lithuania,2023-03-20T23:24:20+02:00,March Equinox,['Season'],Lithuania,LT
+Lithuania,2023-03-26T03:00:00+02:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Lithuania,LT
+Lithuania,2023-04-07,Good Friday,['Observance'],Lithuania,LT
+Lithuania,2023-04-08,Holy Saturday,['Observance'],Lithuania,LT
+Lithuania,2023-04-09,Easter Sunday,['National holiday'],Lithuania,LT
+Lithuania,2023-04-10,Easter Monday,['National holiday'],Lithuania,LT
+Lithuania,2023-05-01,Labour Day,['National holiday'],Lithuania,LT
+Lithuania,2023-05-07,Mothers' Day,['National holiday'],Lithuania,LT
+Lithuania,2023-06-04,Fathers' Day,['National holiday'],Lithuania,LT
+Lithuania,2023-06-21T17:57:49+03:00,June Solstice,['Season'],Lithuania,LT
+Lithuania,2023-06-24,St John's Day/Day of Dew,['National holiday'],Lithuania,LT
+Lithuania,2023-07-06,King Mindaugas’ Coronation Day,['National holiday'],Lithuania,LT
+Lithuania,2023-08-15,Feast of the Assumption of Mary,['National holiday'],Lithuania,LT
+Lithuania,2023-09-23T09:50:01+03:00,September Equinox,['Season'],Lithuania,LT
+Lithuania,2023-10-29T04:00:00+03:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Lithuania,LT
+Lithuania,2023-10-31,Halloween,['Observance'],Lithuania,LT
+Lithuania,2023-11-01,All Saints' Day,['National holiday'],Lithuania,LT
+Lithuania,2023-11-02,All Souls' Day,['National holiday'],Lithuania,LT
+Lithuania,2023-12-22T05:27:21+02:00,December Solstice,['Season'],Lithuania,LT
+Lithuania,2023-12-24,Christmas Eve,['National holiday'],Lithuania,LT
+Lithuania,2023-12-25,Christmas Day,['National holiday'],Lithuania,LT
+Lithuania,2023-12-26,Second Day of Christmas,['National holiday'],Lithuania,LT
+Lithuania,2023-12-31,New Year's Eve,['Observance'],Lithuania,LT
+Luxembourg,2023-01-01,New Year's Day,['National holiday'],Luxembourg,LU
+Luxembourg,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Luxembourg,LU
+Luxembourg,2023-04-07,Good Friday,['Common local holiday'],Luxembourg,LU
+Luxembourg,2023-04-09,Easter Sunday,"['Observance', 'Christian']",Luxembourg,LU
+Luxembourg,2023-04-10,Easter Monday,['National holiday'],Luxembourg,LU
+Luxembourg,2023-05-01,Labor Day / May Day,['National holiday'],Luxembourg,LU
+Luxembourg,2023-05-09,Europe Day,['National holiday'],Luxembourg,LU
+Luxembourg,2023-05-18,Ascension Day,['National holiday'],Luxembourg,LU
+Luxembourg,2023-05-28,Whit Sunday,"['Observance', 'Christian']",Luxembourg,LU
+Luxembourg,2023-05-29,Whit Monday,['National holiday'],Luxembourg,LU
+Luxembourg,2023-06-11,Mother's Day,['Observance'],Luxembourg,LU
+Luxembourg,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Luxembourg,LU
+Luxembourg,2023-06-23,National Day,['National holiday'],Luxembourg,LU
+Luxembourg,2023-08-15,Assumption of Mary,['National holiday'],Luxembourg,LU
+Luxembourg,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Luxembourg,LU
+Luxembourg,2023-10-01,Father's Day,['Observance'],Luxembourg,LU
+Luxembourg,2023-11-01,All Saints' Day,['National holiday'],Luxembourg,LU
+Luxembourg,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Luxembourg,LU
+Luxembourg,2023-12-24,Christmas Eve,['Half-day holiday'],Luxembourg,LU
+Luxembourg,2023-12-25,Christmas Day,['National holiday'],Luxembourg,LU
+Luxembourg,2023-12-26,St Stephen's Day,['National holiday'],Luxembourg,LU
+Luxembourg,2023-12-31,New Year's Eve,['Observance'],Luxembourg,LU
+Malta,2023-01-01,New Year's Day,['National holiday'],Malta,MT
+Malta,2023-02-10,Feast of Saint Paul's Shipwreck,['National holiday'],Malta,MT
+Malta,2023-03-19,Feast of Saint Joseph,['National holiday'],Malta,MT
+Malta,2023-03-31,Freedom Day,['National holiday'],Malta,MT
+Malta,2023-04-07,Good Friday,['National holiday'],Malta,MT
+Malta,2023-04-09,Easter Sunday,['Observance'],Malta,MT
+Malta,2023-04-10,Easter Monday,['Observance'],Malta,MT
+Malta,2023-04-10,Bank Holiday,['Observance'],Malta,MT
+Malta,2023-05-01,Labour Day/May Day,['National holiday'],Malta,MT
+Malta,2023-05-14,Mother's Day,['Observance'],Malta,MT
+Malta,2023-06-07,Sette Giugno,['National holiday'],Malta,MT
+Malta,2023-06-18,Father's Day,['Observance'],Malta,MT
+Malta,2023-06-29,Feast of Saints Peter and Paul,['National holiday'],Malta,MT
+Malta,2023-08-15,The Feast of Mary's Assumption,['National holiday'],Malta,MT
+Malta,2023-09-08,The Feast of Our Lady of Victories,['National holiday'],Malta,MT
+Malta,2023-09-21,Independence Day,['National holiday'],Malta,MT
+Malta,2023-12-08,Feast of the Immaculate Conception,['National holiday'],Malta,MT
+Malta,2023-12-13,Republic Day,['National holiday'],Malta,MT
+Malta,2023-12-24,Christmas Eve,['Observance'],Malta,MT
+Malta,2023-12-25,Christmas Day,['National holiday'],Malta,MT
+Malta,2023-12-26,Boxing Day,['Observance'],Malta,MT
+Malta,2023-12-26,Bank Holiday,['Observance'],Malta,MT
+Malta,2023-12-31,New Year's Eve,['Observance'],Malta,MT
+Moldova,2023-01-01,New Year's Day,['National holiday'],Moldova,MD
+Moldova,2023-01-02,Public Holiday,['National holiday'],Moldova,MD
+Moldova,2023-01-07,Orthodox Christmas Day,"['National holiday', 'Orthodox']",Moldova,MD
+Moldova,2023-01-08,Orthodox Christmas Day holiday,"['National holiday', 'Orthodox']",Moldova,MD
+Moldova,2023-01-15,Mihai Eminescu Commemoration Day,['Observance'],Moldova,MD
+Moldova,2023-01-27,Holocaust Remembrance Day,['Observance'],Moldova,MD
+Moldova,2023-01-28,Special working day,['Observance'],Moldova,MD
+Moldova,2023-02-14,Valentine's Day,['Observance'],Moldova,MD
+Moldova,2023-02-15,Day of Commemoration of the Victims of the Afghanistan War,['Observance'],Moldova,MD
+Moldova,2023-03-01,Martisor (first day of spring),['Observance'],Moldova,MD
+Moldova,2023-03-02,Remembrance and Gratitude Day,['Observance'],Moldova,MD
+Moldova,2023-03-08,International Women's Day,['National holiday'],Moldova,MD
+Moldova,2023-03-20T23:24:20+02:00,March Equinox,['Season'],Moldova,MD
+Moldova,2023-03-26T02:00:00+02:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Moldova,MD
+Moldova,2023-04-07,Remembrance and Freedom Day,['Observance'],Moldova,MD
+Moldova,2023-04-14,Orthodox Good Friday,"['Observance', 'Orthodox']",Moldova,MD
+Moldova,2023-04-15,Orthodox Holy Saturday,"['Observance', 'Orthodox']",Moldova,MD
+Moldova,2023-04-15,Day of Victims of Organized Famine of 1946-1947,['Observance'],Moldova,MD
+Moldova,2023-04-16,Orthodox Easter Sunday,"['National holiday', 'Orthodox']",Moldova,MD
+Moldova,2023-04-17,Orthodox Easter Monday,"['National holiday', 'Orthodox']",Moldova,MD
+Moldova,2023-04-24,Memorial Day/Parents' Day,['National holiday'],Moldova,MD
+Moldova,2023-04-26,Day of Victims of Nuclear Accidents,['Observance'],Moldova,MD
+Moldova,2023-04-27,State Flag Day,['Observance'],Moldova,MD
+Moldova,2023-04-28,Occupational Health and Safety Day,['Observance'],Moldova,MD
+Moldova,2023-05-01,International Day of Solidarity of Workers,['National holiday'],Moldova,MD
+Moldova,2023-05-08,Public Holiday,['National holiday'],Moldova,MD
+Moldova,2023-05-09,Victory Day,['National holiday'],Moldova,MD
+Moldova,2023-05-09,Europe Day,['Observance'],Moldova,MD
+Moldova,2023-05-13,Special Working Day,['Observance'],Moldova,MD
+Moldova,2023-05-15,Family Day,['Observance'],Moldova,MD
+Moldova,2023-05-22,Bălți Day,['Local holiday'],Moldova,MD
+Moldova,2023-05-28,Dniester Day,['Observance'],Moldova,MD
+Moldova,2023-06-01,International Children's Day,['National holiday'],Moldova,MD
+Moldova,2023-06-05,World Environment Day,['Observance'],Moldova,MD
+Moldova,2023-06-21T17:57:49+03:00,June Solstice,['Season'],Moldova,MD
+Moldova,2023-06-22,Victims of Fascism Day,['Observance'],Moldova,MD
+Moldova,2023-06-23,Statehood Day,['Observance'],Moldova,MD
+Moldova,2023-06-25,Peoples Port Day,['Observance'],Moldova,MD
+Moldova,2023-06-26,Day Against Illicit Drug Consumption and Trafficking,['Observance'],Moldova,MD
+Moldova,2023-06-30,Competition Day,['Observance'],Moldova,MD
+Moldova,2023-07-02,Stephen the Great Day,['Observance'],Moldova,MD
+Moldova,2023-07-06,Victims of Stalinism Day,['Observance'],Moldova,MD
+Moldova,2023-07-29,Constitution Day,['Observance'],Moldova,MD
+Moldova,2023-08-27,Independence Day,['National holiday'],Moldova,MD
+Moldova,2023-08-31,Language Day,['National holiday'],Moldova,MD
+Moldova,2023-09-23T09:50:01+03:00,September Equinox,['Season'],Moldova,MD
+Moldova,2023-09-24,National Apple Festival,['Observance'],Moldova,MD
+Moldova,2023-09-30,National Apple Festival,['Observance'],Moldova,MD
+Moldova,2023-10-01,Wine Day,['Observance'],Moldova,MD
+Moldova,2023-10-07,Wine Day,['Observance'],Moldova,MD
+Moldova,2023-10-14,Chișinău Day,['Local holiday'],Moldova,MD
+Moldova,2023-10-16,National Food Day,['Observance'],Moldova,MD
+Moldova,2023-10-29T03:00:00+03:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Moldova,MD
+Moldova,2023-10-31,Halloween,['Observance'],Moldova,MD
+Moldova,2023-11-21,Cahul Day,['Local holiday'],Moldova,MD
+Moldova,2023-12-10,International Human Rights Day,['Observance'],Moldova,MD
+Moldova,2023-12-22T05:27:21+02:00,December Solstice,['Season'],Moldova,MD
+Moldova,2023-12-24,Christmas Eve,['Observance'],Moldova,MD
+Moldova,2023-12-25,Christmas Day,['National holiday'],Moldova,MD
+Moldova,2023-12-31,New Year's Eve,['Observance'],Moldova,MD
+Monaco,2023-01-01,New Year's Day,['National holiday'],Monaco,MC
+Monaco,2023-01-02,Day off for New Year's Day,['National holiday'],Monaco,MC
+Monaco,2023-01-27,Saint Dévote's Day,['National holiday'],Monaco,MC
+Monaco,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Monaco,MC
+Monaco,2023-03-26T02:00:00+01:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Monaco,MC
+Monaco,2023-04-07,Good Friday,['Observance'],Monaco,MC
+Monaco,2023-04-08,Holy Saturday,['Observance'],Monaco,MC
+Monaco,2023-04-09,Easter Sunday,['Observance'],Monaco,MC
+Monaco,2023-04-10,Easter Monday,['National holiday'],Monaco,MC
+Monaco,2023-05-01,Labour Day/May Day,['National holiday'],Monaco,MC
+Monaco,2023-05-18,Ascension Day,['National holiday'],Monaco,MC
+Monaco,2023-05-28,Whit Sunday,['Observance'],Monaco,MC
+Monaco,2023-05-29,Whit Monday,['National holiday'],Monaco,MC
+Monaco,2023-06-04,Mother's Day,['Observance'],Monaco,MC
+Monaco,2023-06-08,Corpus Christi,['National holiday'],Monaco,MC
+Monaco,2023-06-18,Father's Day,['Observance'],Monaco,MC
+Monaco,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Monaco,MC
+Monaco,2023-06-23,Saint John's Eve,['Observance'],Monaco,MC
+Monaco,2023-06-24,Saint John's Day,['Observance'],Monaco,MC
+Monaco,2023-08-08,Feast of Saint Roman Eve,['Observance'],Monaco,MC
+Monaco,2023-08-09,Feast of Saint Roman,['Observance'],Monaco,MC
+Monaco,2023-08-15,Assumption of Mary,['National holiday'],Monaco,MC
+Monaco,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Monaco,MC
+Monaco,2023-10-29T03:00:00+02:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Monaco,MC
+Monaco,2023-11-01,All Saints' Day,['National holiday'],Monaco,MC
+Monaco,2023-11-19,National Day,['National holiday'],Monaco,MC
+Monaco,2023-11-20,Day off for National Day,['National holiday'],Monaco,MC
+Monaco,2023-12-08,Feast of the Immaculate Conception,['National holiday'],Monaco,MC
+Monaco,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Monaco,MC
+Monaco,2023-12-24,Christmas Eve,['Observance'],Monaco,MC
+Monaco,2023-12-25,Christmas Day,['National holiday'],Monaco,MC
+Monaco,2023-12-31,New Year's Eve,['Observance'],Monaco,MC
+Montenegro,2023-01-01,New Year's Day,['National holiday'],Montenegro,ME
+Montenegro,2023-01-02,New Year's Day Holiday,['National holiday'],Montenegro,ME
+Montenegro,2023-01-03,New Year's Day observed,['National holiday'],Montenegro,ME
+Montenegro,2023-01-06,Orthodox Christmas Eve,['Optional holiday'],Montenegro,ME
+Montenegro,2023-01-07,Orthodox Christmas Day,['Optional holiday'],Montenegro,ME
+Montenegro,2023-01-08,Orthodox Christmas Day Holiday,['Optional holiday'],Montenegro,ME
+Montenegro,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Montenegro,ME
+Montenegro,2023-04-07,Good Friday,['Optional holiday'],Montenegro,ME
+Montenegro,2023-04-09,Easter Sunday,['Observance'],Montenegro,ME
+Montenegro,2023-04-10,Easter Monday,['Optional holiday'],Montenegro,ME
+Montenegro,2023-04-14,Orthodox Good Friday,['Optional holiday'],Montenegro,ME
+Montenegro,2023-04-16,Orthodox Easter Sunday,['Optional holiday'],Montenegro,ME
+Montenegro,2023-04-17,Orthodox Easter Monday,['Optional holiday'],Montenegro,ME
+Montenegro,2023-04-21,Ramdan Bayram,['Optional holiday'],Montenegro,ME
+Montenegro,2023-04-22,Ramdan Bayram Holiday,['Optional holiday'],Montenegro,ME
+Montenegro,2023-04-23,Ramdan Bayram Holiday,['Optional holiday'],Montenegro,ME
+Montenegro,2023-05-01,Labour Day/May Day,['National holiday'],Montenegro,ME
+Montenegro,2023-05-02,Labour Day/May Day Holiday,['National holiday'],Montenegro,ME
+Montenegro,2023-05-21,Independence Day,['National holiday'],Montenegro,ME
+Montenegro,2023-05-22,Independence Day Holiday,['National holiday'],Montenegro,ME
+Montenegro,2023-05-23,Independence Day observed,['National holiday'],Montenegro,ME
+Montenegro,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Montenegro,ME
+Montenegro,2023-06-28,Kurban Bayram,['Optional holiday'],Montenegro,ME
+Montenegro,2023-06-29,Kurban Bayram Holiday,['Optional holiday'],Montenegro,ME
+Montenegro,2023-06-30,Kurban Bayram Holiday,['Optional holiday'],Montenegro,ME
+Montenegro,2023-07-13,Statehood Day,['National holiday'],Montenegro,ME
+Montenegro,2023-07-14,Statehood Day Holiday,['National holiday'],Montenegro,ME
+Montenegro,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Montenegro,ME
+Montenegro,2023-09-25,Yom Kippur,['Optional holiday'],Montenegro,ME
+Montenegro,2023-09-26,Yom Kippur Holiday,['Optional holiday'],Montenegro,ME
+Montenegro,2023-11-01,All Saint's Day,['Optional holiday'],Montenegro,ME
+Montenegro,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Montenegro,ME
+Montenegro,2023-12-24,Mother's Day,['Observance'],Montenegro,ME
+Montenegro,2023-12-24,Christmas Eve,['Optional holiday'],Montenegro,ME
+Montenegro,2023-12-25,Christmas Day,['Optional holiday'],Montenegro,ME
+Montenegro,2023-12-26,Day After Christmas,['Optional holiday'],Montenegro,ME
+Montenegro,2023-12-31,New Year's Eve,['Observance'],Montenegro,ME
+Netherlands,2023-01-01,New Year's Day,['National holiday'],Netherlands,NL
+Netherlands,2023-02-14,Valentine's Day,['Observance'],Netherlands,NL
+Netherlands,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Netherlands,NL
+Netherlands,2023-04-07,Good Friday,['National holiday'],Netherlands,NL
+Netherlands,2023-04-09,Easter Sunday,['National holiday'],Netherlands,NL
+Netherlands,2023-04-10,Easter Monday,['National holiday'],Netherlands,NL
+Netherlands,2023-04-27,King's Birthday,['National holiday'],Netherlands,NL
+Netherlands,2023-05-04,Remembrance Day,['Observance'],Netherlands,NL
+Netherlands,2023-05-05,Liberation Day,['National holiday'],Netherlands,NL
+Netherlands,2023-05-14,Mother's Day,['Observance'],Netherlands,NL
+Netherlands,2023-05-18,Ascension Day,['National holiday'],Netherlands,NL
+Netherlands,2023-05-28,Whit Sunday,['National holiday'],Netherlands,NL
+Netherlands,2023-05-29,Whit Monday,['National holiday'],Netherlands,NL
+Netherlands,2023-06-18,Father's Day,['Observance'],Netherlands,NL
+Netherlands,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Netherlands,NL
+Netherlands,2023-07-01,Keti Koti,['Observance'],Netherlands,NL
+Netherlands,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Netherlands,NL
+Netherlands,2023-12-05,St Nicholas' Eve/Sinterklaas,['Observance'],Netherlands,NL
+Netherlands,2023-12-06,St Nicholas' Day,['Observance'],Netherlands,NL
+Netherlands,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Netherlands,NL
+Netherlands,2023-12-24,Christmas Eve,['Observance'],Netherlands,NL
+Netherlands,2023-12-25,Christmas Day,['National holiday'],Netherlands,NL
+Netherlands,2023-12-26,Second Day of Christmas,['National holiday'],Netherlands,NL
+Netherlands,2023-12-31,New Year's Eve,['Observance'],Netherlands,NL
+North Macedonia,2023-01-01,New Year's Day,['National holiday'],North Macedonia,MK
+North Macedonia,2023-01-02,Day off for New Year's Day,['National holiday'],North Macedonia,MK
+North Macedonia,2023-01-06,Orthodox Christmas Eve,"['Common local holiday', 'Orthodox']",North Macedonia,MK
+North Macedonia,2023-01-07,Orthodox Christmas Day,"['National holiday', 'Orthodox']",North Macedonia,MK
+North Macedonia,2023-01-19,Epiphany (Orthodox),"['Common local holiday', 'Orthodox']",North Macedonia,MK
+North Macedonia,2023-01-27,St Sava's Day,['Common local holiday'],North Macedonia,MK
+North Macedonia,2023-02-14,Valentine's Day,['Observance'],North Macedonia,MK
+North Macedonia,2023-03-08,Mothers' Day/International Women's Day,['Observance'],North Macedonia,MK
+North Macedonia,2023-03-20T22:24:20+01:00,March Equinox,['Season'],North Macedonia,MK
+North Macedonia,2023-03-23,Ramadan Start,['Observance'],North Macedonia,MK
+North Macedonia,2023-03-26T02:00:00+01:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],North Macedonia,MK
+North Macedonia,2023-04-07,Good Friday,['Observance'],North Macedonia,MK
+North Macedonia,2023-04-08,Easter Saturday,['Observance'],North Macedonia,MK
+North Macedonia,2023-04-08,International Romani Day (for Romani community),['Common local holiday'],North Macedonia,MK
+North Macedonia,2023-04-09,Easter Sunday,['Observance'],North Macedonia,MK
+North Macedonia,2023-04-10,Easter Monday,['Common local holiday'],North Macedonia,MK
+North Macedonia,2023-04-14,Good Friday (Orthodox),"['Common local holiday', 'Orthodox']",North Macedonia,MK
+North Macedonia,2023-04-15,Easter Saturday (Orthodox),"['Observance', 'Orthodox']",North Macedonia,MK
+North Macedonia,2023-04-16,Easter Sunday (Orthodox),"['Observance', 'Orthodox']",North Macedonia,MK
+North Macedonia,2023-04-17,Easter Monday (Orthodox),"['National holiday', 'Orthodox']",North Macedonia,MK
+North Macedonia,2023-04-21,Eid al-Fitr,['National holiday'],North Macedonia,MK
+North Macedonia,2023-05-01,Labor Day,['National holiday'],North Macedonia,MK
+North Macedonia,2023-05-23,Vlach’s National Day (for Vlach community),['Common local holiday'],North Macedonia,MK
+North Macedonia,2023-05-24,Saints Cyril and Methodius' Day,['National holiday'],North Macedonia,MK
+North Macedonia,2023-06-02,Friday before Pentecost,['Optional holiday'],North Macedonia,MK
+North Macedonia,2023-06-21T16:57:49+02:00,June Solstice,['Season'],North Macedonia,MK
+North Macedonia,2023-06-28,Eid al-Adha (Feast of Sacrifice),['Common local holiday'],North Macedonia,MK
+North Macedonia,2023-08-02,Republic Day,['National holiday'],North Macedonia,MK
+North Macedonia,2023-08-28,Feast of the Assumption of Mary (Orthodox),"['Common local holiday', 'Orthodox']",North Macedonia,MK
+North Macedonia,2023-09-08,Independence Day,['National holiday'],North Macedonia,MK
+North Macedonia,2023-09-10,Fathers' Day,['Observance'],North Macedonia,MK
+North Macedonia,2023-09-23T08:50:01+02:00,September Equinox,['Season'],North Macedonia,MK
+North Macedonia,2023-09-25,First day of Yom Kippur (Jewish community),['Common local holiday'],North Macedonia,MK
+North Macedonia,2023-09-28,International Bosniaks' Day (for Bosniak community),['Common local holiday'],North Macedonia,MK
+North Macedonia,2023-10-11,Day of People’s Uprising,['National holiday'],North Macedonia,MK
+North Macedonia,2023-10-23,Day of the Macedonian Revolutionary Struggle,['National holiday'],North Macedonia,MK
+North Macedonia,2023-10-29T03:00:00+02:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],North Macedonia,MK
+North Macedonia,2023-10-31,Halloween,['Observance'],North Macedonia,MK
+North Macedonia,2023-11-01,All Saints' Day,['Common local holiday'],North Macedonia,MK
+North Macedonia,2023-11-22,Albanian Alphabet Day (Albanian community),['Common local holiday'],North Macedonia,MK
+North Macedonia,2023-12-08,Saint Kliment Ohridski's Day,['National holiday'],North Macedonia,MK
+North Macedonia,2023-12-21,Turkish Language Day (Turkish community),['Common local holiday'],North Macedonia,MK
+North Macedonia,2023-12-22T04:27:21+01:00,December Solstice,['Season'],North Macedonia,MK
+North Macedonia,2023-12-24,Christmas Eve,['Observance'],North Macedonia,MK
+North Macedonia,2023-12-25,Christmas Day,['Common local holiday'],North Macedonia,MK
+North Macedonia,2023-12-31,New Year's Eve,['Observance'],North Macedonia,MK
+Norway,2023-01-01,New Year's Day,"['National holiday', 'Flag day']",Norway,NO
+Norway,2023-01-21,Princess Ingrid Alexandra's Day,['Flag day'],Norway,NO
+Norway,2023-02-06,Saami National Day,['Flag day'],Norway,NO
+Norway,2023-02-12,Mother's Day,['Observance'],Norway,NO
+Norway,2023-02-14,Valentine's Day,['Observance'],Norway,NO
+Norway,2023-02-19,Carnival,['Observance'],Norway,NO
+Norway,2023-02-21,King Harald V's Day,['Flag day'],Norway,NO
+Norway,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Norway,NO
+Norway,2023-03-26T02:00:00+01:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Norway,NO
+Norway,2023-04-02,Palm Sunday,['Observance'],Norway,NO
+Norway,2023-04-06,Maundy Thursday,['National holiday'],Norway,NO
+Norway,2023-04-07,Good Friday,['National holiday'],Norway,NO
+Norway,2023-04-08,Holy Saturday,['Observance'],Norway,NO
+Norway,2023-04-09,Easter Sunday,"['National holiday', 'Flag day']",Norway,NO
+Norway,2023-04-10,Easter Monday,['National holiday'],Norway,NO
+Norway,2023-05-01,Labor Day,"['National holiday', 'Flag day']",Norway,NO
+Norway,2023-05-08,Day of Liberation,"['Observance', 'Flag day']",Norway,NO
+Norway,2023-05-17,17 May Constitution Day (1814),"['National holiday', 'Flag day']",Norway,NO
+Norway,2023-05-18,Ascension Day,['National holiday'],Norway,NO
+Norway,2023-05-27,Whit Saturday,['Observance'],Norway,NO
+Norway,2023-05-28,Whit Sunday,"['National holiday', 'Flag day']",Norway,NO
+Norway,2023-05-29,Whit Monday,['National holiday'],Norway,NO
+Norway,2023-06-07,Dissolution of Union With Sweden (1905),['Flag day'],Norway,NO
+Norway,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Norway,NO
+Norway,2023-06-23,Midsummer Eve,['Observance'],Norway,NO
+Norway,2023-06-24,St. John's Day,['Observance'],Norway,NO
+Norway,2023-07-04,Queen Sonja's Day,['Flag day'],Norway,NO
+Norway,2023-07-20,Crown Prince Haakon's Day,['Flag day'],Norway,NO
+Norway,2023-07-29,St. Olaf's Day,['Flag day'],Norway,NO
+Norway,2023-08-19,Crown Princess Mette-Marit's Day,['Flag day'],Norway,NO
+Norway,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Norway,NO
+Norway,2023-10-24,United Nations Day,['Observance'],Norway,NO
+Norway,2023-10-29,Repentance Day,['Observance'],Norway,NO
+Norway,2023-10-29T03:00:00+02:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Norway,NO
+Norway,2023-10-31,Halloween,['Observance'],Norway,NO
+Norway,2023-11-05,All Saints' Day,['Observance'],Norway,NO
+Norway,2023-11-12,Father's Day,['Observance'],Norway,NO
+Norway,2023-12-03,First Advent Sunday,['Observance'],Norway,NO
+Norway,2023-12-10,Second Advent Sunday,['Observance'],Norway,NO
+Norway,2023-12-17,Third Advent Sunday,['Observance'],Norway,NO
+Norway,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Norway,NO
+Norway,2023-12-24,Fourth Advent Sunday,['Observance'],Norway,NO
+Norway,2023-12-24,Christmas Eve,['Observance'],Norway,NO
+Norway,2023-12-25,Christmas Day,"['National holiday', 'Flag day']",Norway,NO
+Norway,2023-12-26,Boxing Day,['National holiday'],Norway,NO
+Norway,2023-12-31,New Year's Eve,['Observance'],Norway,NO
+Poland,2023-01-01,New Year's Day,['National holiday'],Poland,PL
+Poland,2023-01-06,Epiphany,['National holiday'],Poland,PL
+Poland,2023-02-14,Valentine's Day,['Observance'],Poland,PL
+Poland,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Poland,PL
+Poland,2023-04-07,Good Friday,['Observance'],Poland,PL
+Poland,2023-04-08,Holy Saturday,['Observance'],Poland,PL
+Poland,2023-04-09,Easter Sunday,['National holiday'],Poland,PL
+Poland,2023-04-10,Easter Monday,['National holiday'],Poland,PL
+Poland,2023-05-01,Labor Day / May Day,['National holiday'],Poland,PL
+Poland,2023-05-02,Day of the Flag,['Observance'],Poland,PL
+Poland,2023-05-03,Constitution Day,['National holiday'],Poland,PL
+Poland,2023-05-26,Mother's Day,['Observance'],Poland,PL
+Poland,2023-05-28,Whit Sunday,['National holiday'],Poland,PL
+Poland,2023-06-01,Children's Day,['Observance'],Poland,PL
+Poland,2023-06-08,Corpus Christi,['National holiday'],Poland,PL
+Poland,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Poland,PL
+Poland,2023-06-23,Father's Day,['Observance'],Poland,PL
+Poland,2023-08-15,Assumption of Mary,['National holiday'],Poland,PL
+Poland,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Poland,PL
+Poland,2023-11-01,All Saints' Day,['National holiday'],Poland,PL
+Poland,2023-11-11,Independence Day,['National holiday'],Poland,PL
+Poland,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Poland,PL
+Poland,2023-12-24,Christmas Eve,['Observance'],Poland,PL
+Poland,2023-12-25,Christmas Day,['National holiday'],Poland,PL
+Poland,2023-12-26,Second Day of Christmas,['National holiday'],Poland,PL
+Poland,2023-12-27,National Day of the Victorious Greater Poland Uprising,['Observance'],Poland,PL
+Poland,2023-12-31,New Year's Eve,['Observance'],Poland,PL
+Portugal,2023-01-01,New Year's Day,['National holiday'],Portugal,PT
+Portugal,2023-02-14,Valentine's Day,['Observance'],Portugal,PT
+Portugal,2023-02-21,Carnival / Shrove Tuesday / Pancake Day,['Common local holiday'],Portugal,PT
+Portugal,2023-03-19,St. Joseph's Day,['Local holiday'],Portugal,PT
+Portugal,2023-03-19,Father's Day,['Observance'],Portugal,PT
+Portugal,2023-03-20T21:24:20+00:00,March Equinox,['Season'],Portugal,PT
+Portugal,2023-03-26T01:00:00+00:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Portugal,PT
+Portugal,2023-04-07,Good Friday,['National holiday'],Portugal,PT
+Portugal,2023-04-09,Easter Sunday,['National holiday'],Portugal,PT
+Portugal,2023-04-25,Liberty Day,['National holiday'],Portugal,PT
+Portugal,2023-04-25,Our Lady of Mércoles,['Local holiday'],Portugal,PT
+Portugal,2023-05-01,Labor Day / May Day,['National holiday'],Portugal,PT
+Portugal,2023-05-07,Mother's Day,['Observance'],Portugal,PT
+Portugal,2023-05-12,St. Joana's Day,['Local holiday'],Portugal,PT
+Portugal,2023-05-18,Ascension Day,['Local holiday'],Portugal,PT
+Portugal,2023-05-22,Leiria Day,['Local holiday'],Portugal,PT
+Portugal,2023-05-23,Portalegre Day,['Local holiday'],Portugal,PT
+Portugal,2023-05-29,Azores Day,['Local holiday'],Portugal,PT
+Portugal,2023-06-08,Corpus Christi,['National holiday'],Portugal,PT
+Portugal,2023-06-10,Portugal Day,['National holiday'],Portugal,PT
+Portugal,2023-06-13,St. Anthony's Day,['Local holiday'],Portugal,PT
+Portugal,2023-06-21T15:57:49+01:00,June Solstice,['Season'],Portugal,PT
+Portugal,2023-06-24,St. John's Day,['Local holiday'],Portugal,PT
+Portugal,2023-06-29,St. Peter's Day,['Local holiday'],Portugal,PT
+Portugal,2023-07-01,Madeira Day,['Local holiday'],Portugal,PT
+Portugal,2023-07-04,St. Elizabeth's Day,['Local holiday'],Portugal,PT
+Portugal,2023-08-15,Assumption of Mary,['National holiday'],Portugal,PT
+Portugal,2023-08-20,Our Lady of Sorrows,['Local holiday'],Portugal,PT
+Portugal,2023-08-22,Our Lady of Graces,['Local holiday'],Portugal,PT
+Portugal,2023-09-07,Faro Day,['Local holiday'],Portugal,PT
+Portugal,2023-09-15,Birth of Bocage,['Local holiday'],Portugal,PT
+Portugal,2023-09-21,St. Matthew's Day,['Local holiday'],Portugal,PT
+Portugal,2023-09-23T07:50:01+01:00,September Equinox,['Season'],Portugal,PT
+Portugal,2023-10-05,Republic Day,['National holiday'],Portugal,PT
+Portugal,2023-10-29T02:00:00+01:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Portugal,PT
+Portugal,2023-11-01,All Saints' Day,['National holiday'],Portugal,PT
+Portugal,2023-11-27,Foral of Sancho I,['Local holiday'],Portugal,PT
+Portugal,2023-12-01,Restoration of Independence,['National holiday'],Portugal,PT
+Portugal,2023-12-08,Feast of the Immaculate Conception,['National holiday'],Portugal,PT
+Portugal,2023-12-22T03:27:21+00:00,December Solstice,['Season'],Portugal,PT
+Portugal,2023-12-24,Christmas Eve,['Observance'],Portugal,PT
+Portugal,2023-12-25,Christmas Day,['National holiday'],Portugal,PT
+Portugal,2023-12-31,New Year's Eve,['Observance'],Portugal,PT
+Romania,2023-01-01,New Year's Day,['National holiday'],Romania,RO
+Romania,2023-01-02,Day after New Year's Day,['National holiday'],Romania,RO
+Romania,2023-01-06,Epiphany,"['Observance', 'Orthodox']",Romania,RO
+Romania,2023-01-07,Synaxis of St. John the Baptist,['Observance'],Romania,RO
+Romania,2023-01-24,Unification Day,['National holiday'],Romania,RO
+Romania,2023-02-19,Constantin Brancusi Day,['Observance'],Romania,RO
+Romania,2023-02-24,Dragobete,['Observance'],Romania,RO
+Romania,2023-03-01,Mărțișor,['Observance'],Romania,RO
+Romania,2023-03-08,International Women's Day,['Observance'],Romania,RO
+Romania,2023-03-20T23:24:20+02:00,March Equinox,['Season'],Romania,RO
+Romania,2023-04-14,Orthodox Good Friday,"['National holiday', 'Orthodox']",Romania,RO
+Romania,2023-04-16,Orthodox Easter Day,"['National holiday', 'Orthodox']",Romania,RO
+Romania,2023-04-17,Orthodox Easter Monday,"['National holiday', 'Orthodox']",Romania,RO
+Romania,2023-05-01,Labor Day / May Day,['National holiday'],Romania,RO
+Romania,2023-05-07,Mother's Day,['Observance'],Romania,RO
+Romania,2023-05-10,Monarchy Day,['Observance'],Romania,RO
+Romania,2023-05-10,National Independence Day,['Observance'],Romania,RO
+Romania,2023-05-14,Father's Day,['Observance'],Romania,RO
+Romania,2023-05-25,Orthodox Ascension Day,"['Observance', 'Orthodox']",Romania,RO
+Romania,2023-06-01,Children's Day,['National holiday'],Romania,RO
+Romania,2023-06-04,Orthodox Pentecost,"['National holiday', 'Orthodox']",Romania,RO
+Romania,2023-06-05,Orthodox Pentecost Monday,"['National holiday', 'Orthodox']",Romania,RO
+Romania,2023-06-21T17:57:49+03:00,June Solstice,['Season'],Romania,RO
+Romania,2023-06-26,Flag Day,['Observance'],Romania,RO
+Romania,2023-07-29,National Anthem Day,['Observance'],Romania,RO
+Romania,2023-08-15,St Mary's Day,['National holiday'],Romania,RO
+Romania,2023-09-23T09:50:01+03:00,September Equinox,['Season'],Romania,RO
+Romania,2023-10-31,Halloween,['Observance'],Romania,RO
+Romania,2023-11-30,St Andrew's Day,['National holiday'],Romania,RO
+Romania,2023-12-01,National Day,['National holiday'],Romania,RO
+Romania,2023-12-08,Constitution Day,['Observance'],Romania,RO
+Romania,2023-12-22T05:27:21+02:00,December Solstice,['Season'],Romania,RO
+Romania,2023-12-24,Christmas Eve,['Observance'],Romania,RO
+Romania,2023-12-25,Christmas Day,['National holiday'],Romania,RO
+Romania,2023-12-26,Second day of Christmas,['National holiday'],Romania,RO
+Romania,2023-12-31,New Year's Eve,['Observance'],Romania,RO
+Russia,2023-01-01,New Year,['National holiday'],Russia,RE
+Russia,2023-03-21T01:24:20+04:00,March Equinox,['Season'],Russia,RE
+Russia,2023-04-10,Easter Monday,['National holiday'],Russia,RE
+Russia,2023-05-01,Labour Day,['National holiday'],Russia,RE
+Russia,2023-05-08,WWII Victory Day,['National holiday'],Russia,RE
+Russia,2023-05-18,Ascension Day,['National holiday'],Russia,RE
+Russia,2023-05-29,Whit Monday,['National holiday'],Russia,RE
+Russia,2023-06-21T18:57:49+04:00,June Solstice,['Season'],Russia,RE
+Russia,2023-07-14,French National Day,['National holiday'],Russia,RE
+Russia,2023-08-15,Assumption of Mary,['National holiday'],Russia,RE
+Russia,2023-09-23T10:50:01+04:00,September Equinox,['Season'],Russia,RE
+Russia,2023-11-01,All Saints' Day,['National holiday'],Russia,RE
+Russia,2023-11-11,Armistice Day,['National holiday'],Russia,RE
+Russia,2023-12-20,Abolition of Slavery,['National holiday'],Russia,RE
+Russia,2023-12-22T07:27:21+04:00,December Solstice,['Season'],Russia,RE
+Russia,2023-12-25,Christmas Day,['National holiday'],Russia,RE
+San Marino,2023-01-01,New Year's Day,['National holiday'],San Marino,SM
+San Marino,2023-01-06,Epiphany,['National holiday'],San Marino,SM
+San Marino,2023-02-05,Feast of St Agatha,['National holiday'],San Marino,SM
+San Marino,2023-03-15,Mother's Day,['Observance'],San Marino,SM
+San Marino,2023-03-19,Father's Day,['Observance'],San Marino,SM
+San Marino,2023-03-20T22:24:20+01:00,March Equinox,['Season'],San Marino,SM
+San Marino,2023-03-25,Anniversary of the Arengo,['National holiday'],San Marino,SM
+San Marino,2023-03-26T02:00:00+01:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],San Marino,SM
+San Marino,2023-04-01,Investiture Ceremony of the Captains Regent 1,['National holiday'],San Marino,SM
+San Marino,2023-04-07,Good Friday,['Observance'],San Marino,SM
+San Marino,2023-04-08,Holy Saturday,['Observance'],San Marino,SM
+San Marino,2023-04-09,Easter Sunday,['National holiday'],San Marino,SM
+San Marino,2023-04-10,Easter Monday,['National holiday'],San Marino,SM
+San Marino,2023-05-01,Labour Day/May Day,['National holiday'],San Marino,SM
+San Marino,2023-06-08,Corpus Christi,['National holiday'],San Marino,SM
+San Marino,2023-06-21T16:57:49+02:00,June Solstice,['Season'],San Marino,SM
+San Marino,2023-07-28,Anniversary of the Fall of the Fascist Government,['National holiday'],San Marino,SM
+San Marino,2023-08-15,Assumption of Mary,['National holiday'],San Marino,SM
+San Marino,2023-09-03,The Feast of St Marinus and Republic Day,['National holiday'],San Marino,SM
+San Marino,2023-09-23T08:50:01+02:00,September Equinox,['Season'],San Marino,SM
+San Marino,2023-10-01,Investiture Ceremony of the Captains Regent 2,['National holiday'],San Marino,SM
+San Marino,2023-10-29T03:00:00+02:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],San Marino,SM
+San Marino,2023-11-01,All Saints' Day,['National holiday'],San Marino,SM
+San Marino,2023-11-02,All Souls' Day,['National holiday'],San Marino,SM
+San Marino,2023-12-08,Feast of the Immaculate Conception,['National holiday'],San Marino,SM
+San Marino,2023-12-22T04:27:21+01:00,December Solstice,['Season'],San Marino,SM
+San Marino,2023-12-24,Christmas Eve,['Observance'],San Marino,SM
+San Marino,2023-12-25,Christmas Day,['National holiday'],San Marino,SM
+San Marino,2023-12-26,Boxing Day,['National holiday'],San Marino,SM
+San Marino,2023-12-31,New Year's Eve,['Observance'],San Marino,SM
+Serbia,2023-01-01,Father's Day,"['Observance', 'Orthodox']",Serbia,RS
+Serbia,2023-01-01,Western New Year's Day,['National holiday'],Serbia,RS
+Serbia,2023-01-02,Second Day of Western New Year's Day,['National holiday'],Serbia,RS
+Serbia,2023-01-03,Day off for Western New Year's Day,['National holiday'],Serbia,RS
+Serbia,2023-01-06,First Day of Baptism,"['Orthodox', 'Optional holiday']",Serbia,RS
+Serbia,2023-01-07,Christmas Day,"['National holiday', 'Orthodox']",Serbia,RS
+Serbia,2023-01-14,New Year,"['Observance', 'Orthodox']",Serbia,RS
+Serbia,2023-01-27,Spirituality Day/St Sava's Day,['Observance'],Serbia,RS
+Serbia,2023-02-15,Statehood Day of the Republic of Serbia,['National holiday'],Serbia,RS
+Serbia,2023-02-16,Statehood Day of the Republic of Serbia (Day 2),['National holiday'],Serbia,RS
+Serbia,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Serbia,RS
+Serbia,2023-03-23,Ramadan Start,['Observance'],Serbia,RS
+Serbia,2023-04-07,Western Good Friday,"['Christian', 'Optional holiday']",Serbia,RS
+Serbia,2023-04-08,Western Easter Saturday,"['Christian', 'Optional holiday']",Serbia,RS
+Serbia,2023-04-09,Western Easter Sunday,"['Christian', 'Optional holiday']",Serbia,RS
+Serbia,2023-04-10,Western Easter Monday,"['Christian', 'Optional holiday']",Serbia,RS
+Serbia,2023-04-14,Good Friday,"['National holiday', 'Orthodox']",Serbia,RS
+Serbia,2023-04-15,Holy Saturday,"['National holiday', 'Orthodox']",Serbia,RS
+Serbia,2023-04-16,Easter Day,"['National holiday', 'Orthodox']",Serbia,RS
+Serbia,2023-04-17,Easter Monday,"['National holiday', 'Orthodox']",Serbia,RS
+Serbia,2023-04-21,Eid al-Fitr,"['Muslim', 'Optional holiday']",Serbia,RS
+Serbia,2023-04-22,Holocaust Remembrance Day,['Observance'],Serbia,RS
+Serbia,2023-05-01,Labor holiday,['National holiday'],Serbia,RS
+Serbia,2023-05-02,Labor Day Holiday,['National holiday'],Serbia,RS
+Serbia,2023-05-09,Victory Day,['Observance'],Serbia,RS
+Serbia,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Serbia,RS
+Serbia,2023-06-28,St Vitus' Day,['Observance'],Serbia,RS
+Serbia,2023-06-29,First Day of Eid al-Adha,"['Muslim', 'Optional holiday']",Serbia,RS
+Serbia,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Serbia,RS
+Serbia,2023-09-25,Yom Kippur,"['Hebrew', 'Optional holiday']",Serbia,RS
+Serbia,2023-10-21,World War II Victims Remembrance Day,['Observance'],Serbia,RS
+Serbia,2023-11-11,Armistice Day,['National holiday'],Serbia,RS
+Serbia,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Serbia,RS
+Serbia,2023-12-24,Mother's Day,"['Observance', 'Orthodox']",Serbia,RS
+Serbia,2023-12-25,First Day of Western Christmas,"['Christian', 'Optional holiday']",Serbia,RS
+Serbia,2023-12-31,Father's Day,"['Observance', 'Orthodox']",Serbia,RS
+Serbia,2023-12-31,Western New Year's Eve,['Observance'],Serbia,RS
+Slovakia,2023-01-01,Republic Day,['National holiday'],Slovakia,SK
+Slovakia,2023-01-06,Epiphany,['National holiday'],Slovakia,SK
+Slovakia,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Slovakia,SK
+Slovakia,2023-03-25,Struggle for Human Rights Day,['Observance'],Slovakia,SK
+Slovakia,2023-04-07,Good Friday,['National holiday'],Slovakia,SK
+Slovakia,2023-04-09,Easter Sunday,"['Observance', 'Christian']",Slovakia,SK
+Slovakia,2023-04-10,Easter Monday,['National holiday'],Slovakia,SK
+Slovakia,2023-04-13,Unfairly Prosecuted Persons Day,['Observance'],Slovakia,SK
+Slovakia,2023-05-01,Labor Day,['National holiday'],Slovakia,SK
+Slovakia,2023-05-01,Accession to the European Union Day,['Observance'],Slovakia,SK
+Slovakia,2023-05-04,Death Anniversary of M. R. Štefánik,['Observance'],Slovakia,SK
+Slovakia,2023-05-08,Day of Victory Over Fascism,['National holiday'],Slovakia,SK
+Slovakia,2023-05-14,Mother's Day,['Observance'],Slovakia,SK
+Slovakia,2023-06-07,Anniversary of the Memorandum of the Slovak Nation,['Observance'],Slovakia,SK
+Slovakia,2023-06-18,Father's Day,['Observance'],Slovakia,SK
+Slovakia,2023-06-21,Day of the Departure of the Soviet Army from Czechoslovakia,['Observance'],Slovakia,SK
+Slovakia,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Slovakia,SK
+Slovakia,2023-06-24,Remembrance Day for the Victims of the Communist Regime,['Observance'],Slovakia,SK
+Slovakia,2023-07-05,St. Cyril & St. Methodius Day,['National holiday'],Slovakia,SK
+Slovakia,2023-07-05,Foreign Slovaks Day,['Observance'],Slovakia,SK
+Slovakia,2023-07-17,Anniversary of the Declaration of Sovereignty of the Slovak Republic,['Observance'],Slovakia,SK
+Slovakia,2023-08-04,Matice Slovenska Day,['Observance'],Slovakia,SK
+Slovakia,2023-08-10,Day of the Victims of Mining Disasters,['Observance'],Slovakia,SK
+Slovakia,2023-08-21,Day of the Victims of the Occupation of Czechoslovakia,['Observance'],Slovakia,SK
+Slovakia,2023-08-29,National Uprising Day,['National holiday'],Slovakia,SK
+Slovakia,2023-09-01,Constitution Day,['National holiday'],Slovakia,SK
+Slovakia,2023-09-09,Day of the Victims of Holocaust and of racial violence,['Observance'],Slovakia,SK
+Slovakia,2023-09-15,Day of Our Lady of Sorrows,['National holiday'],Slovakia,SK
+Slovakia,2023-09-19,Foundation of the Slovak National Council Day,['Observance'],Slovakia,SK
+Slovakia,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Slovakia,SK
+Slovakia,2023-10-06,Day of the Heroes of the Carpathian-Duklian Operation,['Observance'],Slovakia,SK
+Slovakia,2023-10-12,Samizdat Day,['Observance'],Slovakia,SK
+Slovakia,2023-10-27,Černová Tragedy Day,['Observance'],Slovakia,SK
+Slovakia,2023-10-28,Establishment of the Independent Czecho-Slovak State,['Observance'],Slovakia,SK
+Slovakia,2023-10-29,Birth of Ľudovíta Štúr,['Observance'],Slovakia,SK
+Slovakia,2023-10-30,Anniversary of the Declaration of the Slovak Nation,['Observance'],Slovakia,SK
+Slovakia,2023-10-31,Reformation Day,['Observance'],Slovakia,SK
+Slovakia,2023-11-01,All Saints' Day,['National holiday'],Slovakia,SK
+Slovakia,2023-11-17,Fight for Freedom and Democracy Day,['National holiday'],Slovakia,SK
+Slovakia,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Slovakia,SK
+Slovakia,2023-12-24,Christmas Eve,['National holiday'],Slovakia,SK
+Slovakia,2023-12-25,Christmas Day,['National holiday'],Slovakia,SK
+Slovakia,2023-12-26,St. Stephen's Day,['National holiday'],Slovakia,SK
+Slovakia,2023-12-30,Day of the Declaration of Slovakia as an Independent Ecclesiastic Province,['Observance'],Slovakia,SK
+Slovenia,2023-01-01,New Year's Day,['National holiday'],Slovenia,SI
+Slovenia,2023-01-02,New Year holiday,['National holiday'],Slovenia,SI
+Slovenia,2023-02-08,Prešeren Day,['National holiday'],Slovenia,SI
+Slovenia,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Slovenia,SI
+Slovenia,2023-03-25,Mother's Day,['Observance'],Slovenia,SI
+Slovenia,2023-04-09,Easter Sunday,['National holiday'],Slovenia,SI
+Slovenia,2023-04-10,Easter Monday,['National holiday'],Slovenia,SI
+Slovenia,2023-04-27,Day of Uprising Against Occupation,['National holiday'],Slovenia,SI
+Slovenia,2023-05-01,Labor Day / May Day,['National holiday'],Slovenia,SI
+Slovenia,2023-05-02,Labour Day holiday,['National holiday'],Slovenia,SI
+Slovenia,2023-05-28,Whit Sunday,['National holiday'],Slovenia,SI
+Slovenia,2023-06-08,Primož Trubar Day,['Observance'],Slovenia,SI
+Slovenia,2023-06-18,Father's Day,['Observance'],Slovenia,SI
+Slovenia,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Slovenia,SI
+Slovenia,2023-06-25,Statehood Day,['National holiday'],Slovenia,SI
+Slovenia,2023-08-15,Assumption of Mary,['National holiday'],Slovenia,SI
+Slovenia,2023-08-17,Slovenians in Prekmurje Incorporated into the Mother Nation Day,['Observance'],Slovenia,SI
+Slovenia,2023-09-15,Restoration of Primorska to the Motherland Day,['Observance'],Slovenia,SI
+Slovenia,2023-09-23,Slovenian Sports Day,['Observance'],Slovenia,SI
+Slovenia,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Slovenia,SI
+Slovenia,2023-10-25,Sovereignty Day,['Observance'],Slovenia,SI
+Slovenia,2023-10-31,Reformation Day,['National holiday'],Slovenia,SI
+Slovenia,2023-11-01,Remembrance Day,['National holiday'],Slovenia,SI
+Slovenia,2023-11-23,Rudolf Maister Day,['Observance'],Slovenia,SI
+Slovenia,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Slovenia,SI
+Slovenia,2023-12-25,Christmas Day,['National holiday'],Slovenia,SI
+Slovenia,2023-12-26,Independence and Unity Day,['National holiday'],Slovenia,SI
+Spain,2023-01-01,New Year's Day,['Observance'],Spain,ES
+Spain,2023-01-02,New Year's Day Holiday,['Local holiday'],Spain,ES
+Spain,2023-01-06,Epiphany,['National holiday'],Spain,ES
+Spain,2023-01-23,Day of Saint Ildefonso,['Observance'],Spain,ES
+Spain,2023-02-14,Valentine's Day,['Observance'],Spain,ES
+Spain,2023-02-21,Carnival Tuesday,['Observance'],Spain,ES
+Spain,2023-02-21,Carnival Tuesday,['Local holiday'],Spain,ES
+Spain,2023-02-26,Ash Wednesday,['Observance'],Spain,ES
+Spain,2023-02-28,Day of Andalucía,['Local holiday'],Spain,ES
+Spain,2023-03-01,Day of the Balearic Islands,['Local holiday'],Spain,ES
+Spain,2023-03-19,Father's Day,['Observance'],Spain,ES
+Spain,2023-03-19,San Jose,['Observance'],Spain,ES
+Spain,2023-03-19,San Jose,['Local holiday'],Spain,ES
+Spain,2023-03-20,Day off for San Jose,['Local holiday'],Spain,ES
+Spain,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Spain,ES
+Spain,2023-03-26T02:00:00+01:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Spain,ES
+Spain,2023-04-02,Palm Sunday,['Observance'],Spain,ES
+Spain,2023-04-06,Maundy Thursday,['Local holiday'],Spain,ES
+Spain,2023-04-07,Good Friday,['National holiday'],Spain,ES
+Spain,2023-04-09,Easter Sunday,['Observance'],Spain,ES
+Spain,2023-04-10,Easter Monday,['Local holiday'],Spain,ES
+Spain,2023-04-14,Sermon of the Tortillas,['Observance'],Spain,ES
+Spain,2023-04-22,Eid al-Fitr,['Observance'],Spain,ES
+Spain,2023-04-22,Eid al-Fitr,['Local holiday'],Spain,ES
+Spain,2023-04-23,Santa Faz,['Observance'],Spain,ES
+Spain,2023-04-23,Day of Aragón,['Local holiday'],Spain,ES
+Spain,2023-04-23,St George's Day,['Local observance'],Spain,ES
+Spain,2023-04-23,Castile and León Day,['Local holiday'],Spain,ES
+Spain,2023-04-24,Day off for Day of Aragón,['Local holiday'],Spain,ES
+Spain,2023-04-28,San Prudencio,['Observance'],Spain,ES
+Spain,2023-05-01,Labor Day / May Day,['National holiday'],Spain,ES
+Spain,2023-05-02,Day of Madrid,['Local holiday'],Spain,ES
+Spain,2023-05-07,Mothers' Day,['Observance'],Spain,ES
+Spain,2023-05-17,Galicia Literature Day,['Local holiday'],Spain,ES
+Spain,2023-05-28,Whit Sunday/Pentecost,['Observance'],Spain,ES
+Spain,2023-05-30,Day of the Canary Islands,['Local holiday'],Spain,ES
+Spain,2023-05-31,Day of Castile-La Mancha,['Local holiday'],Spain,ES
+Spain,2023-06-08,Corpus Christi,['Local holiday'],Spain,ES
+Spain,2023-06-09,Day of Murcia,['Local holiday'],Spain,ES
+Spain,2023-06-09,Day of La Rioja,['Local holiday'],Spain,ES
+Spain,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Spain,ES
+Spain,2023-06-24,Saint John the Baptist Day,['Observance'],Spain,ES
+Spain,2023-06-24,Saint John the Baptist Day,['Local holiday'],Spain,ES
+Spain,2023-06-24,Saint John the Baptist Day,['Observance'],Spain,ES
+Spain,2023-06-29,Eid al-Adha,['Local holiday'],Spain,ES
+Spain,2023-07-13,Festival of the Vaquillas,['Observance'],Spain,ES
+Spain,2023-07-25,Feast of Saint James the Apostle,['Local holiday'],Spain,ES
+Spain,2023-07-25,Feast of Saint James the Apostle,['Observance'],Spain,ES
+Spain,2023-07-28,Day of the Institutions,['Local holiday'],Spain,ES
+Spain,2023-08-05,The Day of Our Lady of Africa,['Local holiday'],Spain,ES
+Spain,2023-08-13,The Day of Cantabria,['Local observance'],Spain,ES
+Spain,2023-08-15,Assumption of Mary,['National holiday'],Spain,ES
+Spain,2023-08-19,Feast of Saint Maginus,['Observance'],Spain,ES
+Spain,2023-09-02,Day of the Independent City of Ceuta,['Local holiday'],Spain,ES
+Spain,2023-09-08,Day of Asturias,['Local holiday'],Spain,ES
+Spain,2023-09-08,Day of Extremadura,['Local holiday'],Spain,ES
+Spain,2023-09-11,National Day of Catalonia,['Local holiday'],Spain,ES
+Spain,2023-09-15,Nuestra Señora de la Bien Aparecida,['Local holiday'],Spain,ES
+Spain,2023-09-23,Day of Saint Tecla,['Observance'],Spain,ES
+Spain,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Spain,ES
+Spain,2023-10-09,Day of the Valencian Community,['Local holiday'],Spain,ES
+Spain,2023-10-12,Hispanic Day,['National holiday'],Spain,ES
+Spain,2023-10-29T03:00:00+02:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Spain,ES
+Spain,2023-11-01,All Saints' Day,['National holiday'],Spain,ES
+Spain,2023-12-06,Constitution Day,['National holiday'],Spain,ES
+Spain,2023-12-08,Immaculate Conception,['National holiday'],Spain,ES
+Spain,2023-12-09,Day of Saint Leocadia,['Observance'],Spain,ES
+Spain,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Spain,ES
+Spain,2023-12-24,Christmas Eve,['Observance'],Spain,ES
+Spain,2023-12-25,Christmas Day,['National holiday'],Spain,ES
+Spain,2023-12-26,St Stephen's Day,['Observance'],Spain,ES
+Spain,2023-12-26,St Stephen's Day,['Local holiday'],Spain,ES
+Spain,2023-12-31,Feast of the Holy Family,['Observance'],Spain,ES
+Spain,2023-12-31,New Year's Eve,['Observance'],Spain,ES
+Sweden,2023-01-01,New Year's Day,['National holiday'],Sweden,SE
+Sweden,2023-01-05,Twelfth Night,['Half-day holiday'],Sweden,SE
+Sweden,2023-01-06,Epiphany,['National holiday'],Sweden,SE
+Sweden,2023-02-14,Valentine's Day,['Observance'],Sweden,SE
+Sweden,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Sweden,SE
+Sweden,2023-03-26T02:00:00+01:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Sweden,SE
+Sweden,2023-04-07,Good Friday,['National holiday'],Sweden,SE
+Sweden,2023-04-08,Holy Saturday,['De facto holiday'],Sweden,SE
+Sweden,2023-04-09,Easter Sunday,['National holiday'],Sweden,SE
+Sweden,2023-04-10,Easter Monday,['National holiday'],Sweden,SE
+Sweden,2023-04-30,Walpurgis Night,['Half-day holiday'],Sweden,SE
+Sweden,2023-05-01,May 1st,['National holiday'],Sweden,SE
+Sweden,2023-05-18,Ascension Day,['National holiday'],Sweden,SE
+Sweden,2023-05-27,Whit Saturday,['De facto holiday'],Sweden,SE
+Sweden,2023-05-28,Whit Sunday,['National holiday'],Sweden,SE
+Sweden,2023-05-28,Mother's Day,['Observance'],Sweden,SE
+Sweden,2023-06-06,National day,['National holiday'],Sweden,SE
+Sweden,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Sweden,SE
+Sweden,2023-06-23,Midsummer Eve,['De facto holiday'],Sweden,SE
+Sweden,2023-06-24,Midsummer Day,['National holiday'],Sweden,SE
+Sweden,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Sweden,SE
+Sweden,2023-10-29T03:00:00+02:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Sweden,SE
+Sweden,2023-11-03,All Saints' Eve,['Half-day holiday'],Sweden,SE
+Sweden,2023-11-04,All Saints' Day,['National holiday'],Sweden,SE
+Sweden,2023-11-12,Father's Day,['Observance'],Sweden,SE
+Sweden,2023-12-03,First Advent Sunday,"['Observance', 'Christian']",Sweden,SE
+Sweden,2023-12-10,Second Advent Sunday,"['Observance', 'Christian']",Sweden,SE
+Sweden,2023-12-17,Third Advent Sunday,"['Observance', 'Christian']",Sweden,SE
+Sweden,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Sweden,SE
+Sweden,2023-12-24,Christmas Eve,['De facto holiday'],Sweden,SE
+Sweden,2023-12-24,Fourth Advent Sunday,"['Observance', 'Christian']",Sweden,SE
+Sweden,2023-12-25,Christmas Day,['National holiday'],Sweden,SE
+Sweden,2023-12-26,Boxing Day,['National holiday'],Sweden,SE
+Sweden,2023-12-31,New Year's Eve,['De facto holiday'],Sweden,SE
+Switzerland,2023-01-01,New Year's Day,['Common local holiday'],Switzerland,CH
+Switzerland,2023-01-02,Berchtold Day,['Common local holiday'],Switzerland,CH
+Switzerland,2023-01-06,Epiphany,['Common local holiday'],Switzerland,CH
+Switzerland,2023-02-14,Valentine's Day,['Observance'],Switzerland,CH
+Switzerland,2023-03-01,Republic Day,['Common local holiday'],Switzerland,CH
+Switzerland,2023-03-19,Saint Joseph's Day,['Common local holiday'],Switzerland,CH
+Switzerland,2023-03-20T22:24:20+01:00,March Equinox,['Season'],Switzerland,CH
+Switzerland,2023-03-26T02:00:00+01:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Switzerland,CH
+Switzerland,2023-04-06,Näfels Procession,['Common local holiday'],Switzerland,CH
+Switzerland,2023-04-07,Good Friday,['Common local holiday'],Switzerland,CH
+Switzerland,2023-04-09,Easter Sunday,['Observance'],Switzerland,CH
+Switzerland,2023-04-10,Easter Monday,['Common local holiday'],Switzerland,CH
+Switzerland,2023-04-17,Sechseläuten,['Observance'],Switzerland,CH
+Switzerland,2023-05-01,May Day,['Common local holiday'],Switzerland,CH
+Switzerland,2023-05-01,May Day (Half-Day),['Common local holiday'],Switzerland,CH
+Switzerland,2023-05-01,May Day (Half-Day),['Observance'],Switzerland,CH
+Switzerland,2023-05-14,Mother's Day,['Observance'],Switzerland,CH
+Switzerland,2023-05-18,Ascension Day,['Common local holiday'],Switzerland,CH
+Switzerland,2023-05-28,Pentecost,['Observance'],Switzerland,CH
+Switzerland,2023-05-29,Pentecost Monday,['Common local holiday'],Switzerland,CH
+Switzerland,2023-06-04,Father's Day,['Observance'],Switzerland,CH
+Switzerland,2023-06-08,Corpus Christi,['Common local holiday'],Switzerland,CH
+Switzerland,2023-06-21T16:57:49+02:00,June Solstice,['Season'],Switzerland,CH
+Switzerland,2023-06-23,Jura Independence Day,['Common local holiday'],Switzerland,CH
+Switzerland,2023-06-29,St. Peter and St. Paul,['Observance'],Switzerland,CH
+Switzerland,2023-08-01,Swiss National Day,['National holiday'],Switzerland,CH
+Switzerland,2023-08-15,Assumption of Mary,['Common local holiday'],Switzerland,CH
+Switzerland,2023-09-07,Genevese Fast,['Common local holiday'],Switzerland,CH
+Switzerland,2023-09-09,Knabenschiessen,['Observance'],Switzerland,CH
+Switzerland,2023-09-10,Knabenschiessen,['Observance'],Switzerland,CH
+Switzerland,2023-09-11,Knabenschiessen,['Observance'],Switzerland,CH
+Switzerland,2023-09-17,Swiss Federal Fast,['Observance'],Switzerland,CH
+Switzerland,2023-09-18,Federal Fast Monday,['Common local holiday'],Switzerland,CH
+Switzerland,2023-09-22,Mauritius Day,['Common local holiday'],Switzerland,CH
+Switzerland,2023-09-23T08:50:01+02:00,September Equinox,['Season'],Switzerland,CH
+Switzerland,2023-09-25,St. Nicholas of Flüe,['Common local holiday'],Switzerland,CH
+Switzerland,2023-10-29T03:00:00+02:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Switzerland,CH
+Switzerland,2023-11-01,All Saints' Day,['Common local holiday'],Switzerland,CH
+Switzerland,2023-12-08,Immaculate Conception,['Common local holiday'],Switzerland,CH
+Switzerland,2023-12-22T04:27:21+01:00,December Solstice,['Season'],Switzerland,CH
+Switzerland,2023-12-24,Christmas Eve,['Observance'],Switzerland,CH
+Switzerland,2023-12-25,Christmas Day,['Common local holiday'],Switzerland,CH
+Switzerland,2023-12-26,St. Stephen's Day,['Common local holiday'],Switzerland,CH
+Switzerland,2023-12-31,New Year's Eve,['Observance'],Switzerland,CH
+Switzerland,2023-12-31,Restoration Day,['Common local holiday'],Switzerland,CH
+Turkey,2023-01-01,New Year's Day,['National holiday'],Turkey,TR
+Turkey,2023-03-21T00:24:20+03:00,March Equinox,['Season'],Turkey,TR
+Turkey,2023-04-20,Ramadan Feast Eve,['National holiday'],Turkey,TR
+Turkey,2023-04-21,Ramadan Feast,['National holiday'],Turkey,TR
+Turkey,2023-04-22,Ramadan Feast Holiday,['National holiday'],Turkey,TR
+Turkey,2023-04-23,National Sovereignty and Children's Day,['National holiday'],Turkey,TR
+Turkey,2023-04-23,Ramadan Feast Holiday,['National holiday'],Turkey,TR
+Turkey,2023-05-01,Labor and Solidarity Day,['National holiday'],Turkey,TR
+Turkey,2023-05-19,"Commemoration of Atatürk, Youth and Sports Day",['National holiday'],Turkey,TR
+Turkey,2023-06-21T17:57:49+03:00,June Solstice,['Season'],Turkey,TR
+Turkey,2023-06-26,Sacrifice Feast Holiday,['National holiday'],Turkey,TR
+Turkey,2023-06-27,Sacrifice Feast Eve,['National holiday'],Turkey,TR
+Turkey,2023-06-28,Sacrifice Feast,['National holiday'],Turkey,TR
+Turkey,2023-06-29,Sacrifice Feast Holiday,['National holiday'],Turkey,TR
+Turkey,2023-06-30,Sacrifice Feast Holiday,['National holiday'],Turkey,TR
+Turkey,2023-07-01,Sacrifice Feast Holiday,['National holiday'],Turkey,TR
+Turkey,2023-07-15,Democracy and National Unity Day,['National holiday'],Turkey,TR
+Turkey,2023-08-30,Victory Day,['National holiday'],Turkey,TR
+Turkey,2023-09-23T09:50:01+03:00,September Equinox,['Season'],Turkey,TR
+Turkey,2023-10-28,Republic Day Eve,['Observance'],Turkey,TR
+Turkey,2023-10-29,Republic Day,['National holiday'],Turkey,TR
+Turkey,2023-11-10,Ataturk Commemoration Day,['Observance'],Turkey,TR
+Turkey,2023-12-22T06:27:21+03:00,December Solstice,['Season'],Turkey,TR
+Turkey,2023-12-31,New Year's Eve,['Observance'],Turkey,TR
+Ukraine,2023-01-01,New Year's Day (Suspended),['Observance'],Ukraine,UA
+Ukraine,2023-01-07,Orthodox Christmas Day (Suspended),"['Observance', 'Orthodox']",Ukraine,UA
+Ukraine,2023-01-14,Orthodox New Year,"['Observance', 'Orthodox']",Ukraine,UA
+Ukraine,2023-01-19,Epiphany,['Observance'],Ukraine,UA
+Ukraine,2023-01-22,Ukrainian Unity Day,['Observance'],Ukraine,UA
+Ukraine,2023-02-14,Valentine's Day,['Observance'],Ukraine,UA
+Ukraine,2023-03-08,International Women's Day (Suspended),['Observance'],Ukraine,UA
+Ukraine,2023-03-20T23:24:20+02:00,March Equinox,['Season'],Ukraine,UA
+Ukraine,2023-03-26T03:00:00+02:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Ukraine,UA
+Ukraine,2023-04-01,April Fools,['Observance'],Ukraine,UA
+Ukraine,2023-04-16,Orthodox Easter Day (Suspended),"['Observance', 'Orthodox']",Ukraine,UA
+Ukraine,2023-04-22,Ramadan Bayram,['Muslim'],Ukraine,UA
+Ukraine,2023-05-01,Labor Day (Suspended),['Observance'],Ukraine,UA
+Ukraine,2023-05-09,Victory Day (Suspended),['Observance'],Ukraine,UA
+Ukraine,2023-05-14,Mother's Day,['Observance'],Ukraine,UA
+Ukraine,2023-05-20,Europe Day,['Observance'],Ukraine,UA
+Ukraine,2023-05-28,Kyiv Day,['Observance'],Ukraine,UA
+Ukraine,2023-06-01,Children's Day,['Observance'],Ukraine,UA
+Ukraine,2023-06-04,Orthodox Pentecost (Suspended),"['Observance', 'Orthodox']",Ukraine,UA
+Ukraine,2023-06-06,Journalists' Day,['Observance'],Ukraine,UA
+Ukraine,2023-06-18,Father's Day,['Observance'],Ukraine,UA
+Ukraine,2023-06-21T17:57:49+03:00,June Solstice,['Season'],Ukraine,UA
+Ukraine,2023-06-22,Day of Mourning and Commemoration of War Victims,['Observance'],Ukraine,UA
+Ukraine,2023-06-28,Constitution Day (Suspended),['Observance'],Ukraine,UA
+Ukraine,2023-06-29,Qurban Bayram,['Muslim'],Ukraine,UA
+Ukraine,2023-07-02,Navy Day,['Observance'],Ukraine,UA
+Ukraine,2023-07-06,Kupala Night,['Observance'],Ukraine,UA
+Ukraine,2023-07-08,Family Day,['Observance'],Ukraine,UA
+Ukraine,2023-07-28,Baptism of Kyivan Rus,['Observance'],Ukraine,UA
+Ukraine,2023-07-28,Ukrainian Statehood Day,['Observance'],Ukraine,UA
+Ukraine,2023-08-24,Independence Day (Suspended),['Observance'],Ukraine,UA
+Ukraine,2023-09-23T09:50:01+03:00,September Equinox,['Season'],Ukraine,UA
+Ukraine,2023-10-14,Day of Defenders and Defenders of Ukraine (Suspended),['Observance'],Ukraine,UA
+Ukraine,2023-10-28,Day of Liberation of Ukraine from Fascist Invaders,['Observance'],Ukraine,UA
+Ukraine,2023-10-29T04:00:00+03:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Ukraine,UA
+Ukraine,2023-11-09,Cultural Workers and Folk Artists Day,['Observance'],Ukraine,UA
+Ukraine,2023-11-21,Dignity and Freedom Day,['Observance'],Ukraine,UA
+Ukraine,2023-12-06,Army Day,['Observance'],Ukraine,UA
+Ukraine,2023-12-06,St. Nicholas Day,"['Observance', 'Orthodox']",Ukraine,UA
+Ukraine,2023-12-22T05:27:21+02:00,December Solstice,['Season'],Ukraine,UA
+Ukraine,2023-12-25,Christmas Day,['Observance'],Ukraine,UA
+United Kingdom,2023-01-01,New Year's Day,['National holiday'],United Kingdom,GB
+United Kingdom,2023-01-02,New Year's Day observed,['National holiday'],United Kingdom,GB
+United Kingdom,2023-01-03,2nd January (substitute day),['Local holiday'],United Kingdom,GB
+United Kingdom,2023-01-05,Twelfth Night,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-01-06,Epiphany,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-01-07,Orthodox Christmas Day,"['Observance', 'Orthodox']",United Kingdom,GB
+United Kingdom,2023-01-14,Orthodox New Year,"['Observance', 'Orthodox']",United Kingdom,GB
+United Kingdom,2023-01-22,Lunar New Year,['Observance'],United Kingdom,GB
+United Kingdom,2023-01-25,Burns Night,['Local observance'],United Kingdom,GB
+United Kingdom,2023-02-06,Tu B'Shevat (Arbor Day),"['Observance', 'Hebrew']",United Kingdom,GB
+United Kingdom,2023-02-14,Valentine's Day,['Observance'],United Kingdom,GB
+United Kingdom,2023-02-18,Maha Shivaratri,"['Observance', 'Hinduism']",United Kingdom,GB
+United Kingdom,2023-02-18,Isra and Mi'raj,"['Observance', 'Muslim']",United Kingdom,GB
+United Kingdom,2023-02-21,Carnival / Shrove Tuesday / Pancake Day,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-02-22,Carnival / Ash Wednesday,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-03-01,St. David's Day,"['Local observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-03-07,Purim,"['Observance', 'Hebrew']",United Kingdom,GB
+United Kingdom,2023-03-17,St Patrick's Day,"['Local holiday', 'Christian']",United Kingdom,GB
+United Kingdom,2023-03-19,Mother's Day,['Observance'],United Kingdom,GB
+United Kingdom,2023-03-20T21:24:20+00:00,March Equinox,['Season'],United Kingdom,GB
+United Kingdom,2023-03-23,Ramadan Start,"['Observance', 'Muslim']",United Kingdom,GB
+United Kingdom,2023-03-26T01:00:00+00:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],United Kingdom,GB
+United Kingdom,2023-04-02,Palm Sunday,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-04-06,Maundy Thursday,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-04-06,First day of Passover,"['Observance', 'Hebrew']",United Kingdom,GB
+United Kingdom,2023-04-07,Good Friday,"['National holiday', 'Christian']",United Kingdom,GB
+United Kingdom,2023-04-08,Holy Saturday,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-04-09,Easter Sunday,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-04-10,Easter Monday,['Local observance'],United Kingdom,GB
+United Kingdom,2023-04-10,Easter Monday,"['Christian', 'Common local holiday']",United Kingdom,GB
+United Kingdom,2023-04-13,Last day of Passover,"['Observance', 'Hebrew']",United Kingdom,GB
+United Kingdom,2023-04-14,Orthodox Good Friday,"['Observance', 'Orthodox']",United Kingdom,GB
+United Kingdom,2023-04-15,Orthodox Holy Saturday,"['Observance', 'Orthodox']",United Kingdom,GB
+United Kingdom,2023-04-16,Orthodox Easter,"['Observance', 'Orthodox']",United Kingdom,GB
+United Kingdom,2023-04-17,Laylatul Qadr (Night of Power),"['Observance', 'Muslim']",United Kingdom,GB
+United Kingdom,2023-04-17,Orthodox Easter Monday,"['Observance', 'Orthodox']",United Kingdom,GB
+United Kingdom,2023-04-18,Yom HaShoah,"['Observance', 'Hebrew']",United Kingdom,GB
+United Kingdom,2023-04-21,Eid ul Fitr,"['Observance', 'Muslim']",United Kingdom,GB
+United Kingdom,2023-04-22,Eid ul Fitr,"['Observance', 'Muslim']",United Kingdom,GB
+United Kingdom,2023-04-22,Stephen Lawrence Day,['Observance'],United Kingdom,GB
+United Kingdom,2023-04-23,St. George's Day,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-04-23,St. George's Day,['Observance'],United Kingdom,GB
+United Kingdom,2023-04-23,Shakespeare Day,['Observance'],United Kingdom,GB
+United Kingdom,2023-04-26,Yom HaAtzmaut,"['Observance', 'Hebrew']",United Kingdom,GB
+United Kingdom,2023-05-01,Early May Bank Holiday,['National holiday'],United Kingdom,GB
+United Kingdom,2023-05-06,The Coronation of King Charles III,['Observance'],United Kingdom,GB
+United Kingdom,2023-05-08,Bank Holiday for the Coronation of King Charles III,['National holiday'],United Kingdom,GB
+United Kingdom,2023-05-09,Lag B'Omer,"['Observance', 'Hebrew']",United Kingdom,GB
+United Kingdom,2023-05-18,Ascension Day,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-05-26,Shavuot,"['Observance', 'Hebrew']",United Kingdom,GB
+United Kingdom,2023-05-28,Pentecost,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-05-29,Whit Monday,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-05-29,Spring Bank Holiday,['National holiday'],United Kingdom,GB
+United Kingdom,2023-06-04,Trinity Sunday,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-06-08,Corpus Christi,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-06-17,King's Birthday,['Observance'],United Kingdom,GB
+United Kingdom,2023-06-18,Father's Day,['Observance'],United Kingdom,GB
+United Kingdom,2023-06-21T15:57:49+01:00,June Solstice,['Season'],United Kingdom,GB
+United Kingdom,2023-06-22,Windrush Day,['Observance'],United Kingdom,GB
+United Kingdom,2023-06-28,Eid al-Adha,"['Observance', 'Muslim']",United Kingdom,GB
+United Kingdom,2023-06-29,Eid al-Adha,"['Observance', 'Muslim']",United Kingdom,GB
+United Kingdom,2023-07-12,Battle of the Boyne,['Local holiday'],United Kingdom,GB
+United Kingdom,2023-07-19,Muharram/Islamic New Year,"['Observance', 'Muslim']",United Kingdom,GB
+United Kingdom,2023-07-27,Tisha B'Av,"['Observance', 'Hebrew']",United Kingdom,GB
+United Kingdom,2023-07-28,Ashura,"['Observance', 'Muslim']",United Kingdom,GB
+United Kingdom,2023-07-29,Ashura,"['Observance', 'Muslim']",United Kingdom,GB
+United Kingdom,2023-08-07,Summer Bank Holiday,['Common local holiday'],United Kingdom,GB
+United Kingdom,2023-08-15,Assumption of Mary,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-08-28,Summer Bank Holiday,['Common local holiday'],United Kingdom,GB
+United Kingdom,2023-09-06,Janmashtami (Smarta),"['Observance', 'Hinduism']",United Kingdom,GB
+United Kingdom,2023-09-07,Janmashtami,"['Observance', 'Hinduism']",United Kingdom,GB
+United Kingdom,2023-09-16,Rosh Hashana,"['Observance', 'Hebrew']",United Kingdom,GB
+United Kingdom,2023-09-18,Ganesh Chaturthi,"['Observance', 'Hinduism']",United Kingdom,GB
+United Kingdom,2023-09-23T07:50:01+01:00,September Equinox,['Season'],United Kingdom,GB
+United Kingdom,2023-09-25,Yom Kippur,"['Observance', 'Hebrew']",United Kingdom,GB
+United Kingdom,2023-09-27,Milad un Nabi (Mawlid),"['Observance', 'Muslim']",United Kingdom,GB
+United Kingdom,2023-09-30,First day of Sukkot,"['Observance', 'Hebrew']",United Kingdom,GB
+United Kingdom,2023-10-04,Feast of St Francis of Assisi,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-10-06,Hoshana Rabbah,"['Observance', 'Hebrew']",United Kingdom,GB
+United Kingdom,2023-10-07,Shemini Atzeret,"['Observance', 'Hebrew']",United Kingdom,GB
+United Kingdom,2023-10-08,Simchat Torah,"['Observance', 'Hebrew']",United Kingdom,GB
+United Kingdom,2023-10-29T02:00:00+01:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],United Kingdom,GB
+United Kingdom,2023-10-31,Halloween,['Observance'],United Kingdom,GB
+United Kingdom,2023-11-01,All Saints' Day,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-11-02,All Souls' Day,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-11-05,Guy Fawkes Day,['Observance'],United Kingdom,GB
+United Kingdom,2023-11-12,Diwali/Deepavali,"['Observance', 'Hinduism']",United Kingdom,GB
+United Kingdom,2023-11-12,Remembrance Sunday,['Observance'],United Kingdom,GB
+United Kingdom,2023-11-30,St Andrew's Day,"['Local holiday', 'Christian']",United Kingdom,GB
+United Kingdom,2023-12-03,First Sunday of Advent,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-12-08,Feast of the Immaculate Conception,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-12-08,First Day of Hanukkah,"['Observance', 'Hebrew']",United Kingdom,GB
+United Kingdom,2023-12-15,Last day of Hanukkah,"['Observance', 'Hebrew']",United Kingdom,GB
+United Kingdom,2023-12-22T03:27:21+00:00,December Solstice,['Season'],United Kingdom,GB
+United Kingdom,2023-12-24,Christmas Eve,"['Observance', 'Christian']",United Kingdom,GB
+United Kingdom,2023-12-25,Christmas Day,"['National holiday', 'Christian']",United Kingdom,GB
+United Kingdom,2023-12-26,Boxing Day,['National holiday'],United Kingdom,GB
+United Kingdom,2023-12-31,New Year's Eve,['Observance'],United Kingdom,GB
+Vatican City (Holy See),2023-01-01,New Year's Day,['National holiday'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-01-06,Epiphany,['National holiday'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-02-11,Anniversary of the foundation of Vatican City,['National holiday'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-03-13,Anniversary of the election of Pope Francis,['National holiday'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-03-19,Father's Day,['Observance'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-03-19,St Joseph's Day,['National holiday'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-03-20T22:24:20+01:00,March Equinox,['Season'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-03-26T02:00:00+01:00,Daylight Saving Time starts,['Clock change/Daylight Saving Time'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-04-07,Good Friday,['Observance'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-04-08,Holy Saturday,['Observance'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-04-09,Easter Sunday,['National holiday'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-04-10,Easter Monday,['National holiday'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-04-23,St George's Feast,['National holiday'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-05-01,Feast of St Joseph the Worker,['National holiday'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-05-07,Mother's Day,['Observance'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-05-18,Ascension Day,['National holiday'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-06-08,Corpus Domini,['National holiday'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-06-21T16:57:49+02:00,June Solstice,['Season'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-06-29,The Feasts of Saints Peter and Paul,['National holiday'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-08-15,Day of the Assumption of Mary,['National holiday'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-08-16,Assumption Day Holiday,['National holiday'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-09-23T08:50:01+02:00,September Equinox,['Season'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-10-29T03:00:00+02:00,Daylight Saving Time ends,['Clock change/Daylight Saving Time'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-11-01,All Saints' Day,['National holiday'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-11-02,All Souls' Day,['National holiday'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-12-08,Feast of the Immaculate Conception,['National holiday'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-12-22T04:27:21+01:00,December Solstice,['Season'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-12-24,Christmas Eve,['Observance'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-12-25,Christmas Day,['National holiday'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-12-26,St Stephen's Day,['National holiday'],Vatican City (Holy See),VA
+Vatican City (Holy See),2023-12-31,New Year's Eve,['Observance'],Vatican City (Holy See),VA
