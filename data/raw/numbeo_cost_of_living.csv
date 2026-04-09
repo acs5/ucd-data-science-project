@@ -1,0 +1,2431 @@
+country,item,price_eur,range_low_eur,range_high_eur
+Albania,Meal at an Inexpensive Restaurant,948.99,500.0,2000.0
+Albania,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",3917.84,2500.0,7671.36
+Albania,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),800.0,600.0,1000.0
+Albania,Domestic Draft Beer (0.5 Liter),220.0,150.0,400.0
+Albania,Imported Beer (0.33 Liter Bottle),350.0,200.0,479.46
+Albania,Cappuccino (Regular Size),167.5,80.0,287.68
+Albania,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",170.71,100.0,250.0
+Albania,Bottled Water (0.33 Liter),80.61,50.0,120.0
+Albania,"Milk (Regular, 1 Liter)",179.67,130.0,200.0
+Albania,Fresh White Bread (500 g Loaf),91.83,62.5,180.0
+Albania,White Rice (1 kg),187.69,120.0,250.0
+Albania,"Eggs (12, Large Size)",316.75,180.0,420.0
+Albania,Local Cheese (1 kg),1026.33,500.0,1650.0
+Albania,Chicken Fillets (1 kg),694.46,352.74,958.92
+Albania,Beef Round or Equivalent Back Leg Red Meat (1 kg),1215.87,853.19,1500.0
+Albania,Apples (1 kg),134.64,70.0,200.0
+Albania,Bananas (1 kg),207.09,160.0,335.62
+Albania,Oranges (1 kg),144.51,75.0,240.0
+Albania,Tomatoes (1 kg),135.26,70.0,250.0
+Albania,Potatoes (1 kg),93.07,50.0,160.0
+Albania,Onions (1 kg),95.32,60.0,160.0
+Albania,Lettuce (1 Head),109.03,50.0,200.0
+Albania,Bottled Water (1.5 Liter),65.66,50.0,100.0
+Albania,Bottle of Wine (Mid-Range),800.0,479.46,1500.0
+Albania,Domestic Beer (0.5 Liter Bottle),132.92,90.0,250.0
+Albania,"Cigarettes (Pack of 20, Marlboro)",370.0,330.0,450.0
+Albania,One-Way Ticket (Local Transport),40.0,40.0,60.0
+Albania,Monthly Public Transport Pass (Regular Price),1600.0,1500.0,2400.0
+Albania,Taxi Start (Standard Tariff),300.0,300.0,500.0
+Albania,Taxi 1 km (Standard Tariff),300.0,200.0,479.46
+Albania,Taxi 1 Hour Waiting (Standard Tariff),1500.0,1000.0,2000.0
+Albania,Gasoline (1 Liter),178.65,170.0,197.0
+Albania,Volkswagen Golf 1.5 (or Equivalent New Compact Car),2876760.48,1800000.0,3000000.0
+Albania,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),2595905.03,2397300.4,3100000.0
+Albania,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",8503.52,5666.67,15000.0
+Albania,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",1537.18,1100.0,2000.0
+Albania,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",1557.69,1100.0,2000.0
+Albania,Monthly Fitness Club Membership,4123.92,2500.0,6041.2
+Albania,"Tennis Court Rental (1 Hour, Weekend)",2055.91,1000.0,4000.0
+Albania,Cinema Ticket (International Release),700.0,600.0,1000.0
+Albania,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",23980.92,15000.0,36988.61
+Albania,"International Primary School, Annual Tuition per Child",464974.06,204000.0,1000000.0
+Albania,Jeans (Levi's 501 or Similar),5031.31,2500.0,9000.0
+Albania,Summer Dress in a Chain Store (e.g. Zara or H&M),3867.82,2000.0,5500.0
+Albania,Nike Running Shoes (Mid-Range),9077.28,6000.0,14383.8
+Albania,Men's Leather Business Shoes,10748.19,4500.0,16000.0
+Albania,1 Bedroom Apartment in City Centre,47380.21,25000.0,80000.0
+Albania,1 Bedroom Apartment Outside of City Centre,32704.35,15000.0,52740.61
+Albania,3 Bedroom Apartment in City Centre,82023.42,35000.0,160000.0
+Albania,3 Bedroom Apartment Outside of City Centre,55305.73,25000.0,100000.0
+Albania,Price per Square Meter to Buy Apartment in City Centre,229869.08,120000.0,431514.07
+Albania,Price per Square Meter to Buy Apartment Outside of Centre,136295.9,95892.02,239730.04
+Albania,Average Monthly Net Salary (After Tax),60581.16,,
+Albania,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",5.57,4.0,8.0
+Andorra,Meal at an Inexpensive Restaurant,14.5,12.0,20.0
+Andorra,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",44.5,30.0,100.0
+Andorra,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),11.0,10.0,14.0
+Andorra,Domestic Draft Beer (0.5 Liter),3.0,2.0,4.0
+Andorra,Imported Beer (0.33 Liter Bottle),3.75,3.0,5.0
+Andorra,Cappuccino (Regular Size),2.24,1.5,3.5
+Andorra,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",2.04,1.8,3.5
+Andorra,Bottled Water (0.33 Liter),1.57,1.2,2.0
+Andorra,"Milk (Regular, 1 Liter)",1.18,0.9,1.3
+Andorra,Fresh White Bread (500 g Loaf),1.21,1.0,1.5
+Andorra,White Rice (1 kg),1.79,1.35,2.5
+Andorra,"Eggs (12, Large Size)",2.39,1.5,5.4
+Andorra,Local Cheese (1 kg),12.26,7.0,20.0
+Andorra,Chicken Fillets (1 kg),8.86,7.65,10.0
+Andorra,Beef Round or Equivalent Back Leg Red Meat (1 kg),12.11,7.51,15.0
+Andorra,Apples (1 kg),2.94,1.35,3.5
+Andorra,Bananas (1 kg),2.48,1.5,3.0
+Andorra,Oranges (1 kg),1.87,1.1,2.5
+Andorra,Tomatoes (1 kg),3.08,2.43,4.0
+Andorra,Potatoes (1 kg),1.79,0.99,3.5
+Andorra,Onions (1 kg),1.81,1.29,2.5
+Andorra,Lettuce (1 Head),1.37,0.99,1.97
+Andorra,Bottled Water (1.5 Liter),0.85,0.41,1.5
+Andorra,Bottle of Wine (Mid-Range),5.5,3.0,8.0
+Andorra,Domestic Beer (0.5 Liter Bottle),1.44,0.59,2.0
+Andorra,"Cigarettes (Pack of 20, Marlboro)",4.95,3.5,6.0
+Andorra,One-Way Ticket (Local Transport),1.9,1.85,2.0
+Andorra,Monthly Public Transport Pass (Regular Price),30.0,0.0,50.0
+Andorra,Taxi Start (Standard Tariff),2.33,2.0,2.65
+Andorra,Taxi 1 km (Standard Tariff),3.0,1.87,4.0
+Andorra,Taxi 1 Hour Waiting (Standard Tariff),4.5,4.0,5.0
+Andorra,Gasoline (1 Liter),1.38,1.33,1.44
+Andorra,Volkswagen Golf 1.5 (or Equivalent New Compact Car),19000.0,,
+Andorra,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),30000.0,20000.0,40000.0
+Andorra,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",119.17,50.0,160.0
+Andorra,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",26.0,26.0,26.0
+Andorra,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",46.12,30.7,60.0
+Andorra,Monthly Fitness Club Membership,53.33,30.0,75.0
+Andorra,"Tennis Court Rental (1 Hour, Weekend)",15.67,10.0,25.0
+Andorra,Cinema Ticket (International Release),9.0,8.0,10.0
+Andorra,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",522.5,500.0,800.0
+Andorra,"International Primary School, Annual Tuition per Child",13950.0,13000.0,15600.0
+Andorra,Jeans (Levi's 501 or Similar),96.66,60.0,100.0
+Andorra,Summer Dress in a Chain Store (e.g. Zara or H&M),41.67,29.99,50.0
+Andorra,Nike Running Shoes (Mid-Range),110.0,49.99,150.0
+Andorra,Men's Leather Business Shoes,125.0,59.99,175.0
+Andorra,1 Bedroom Apartment in City Centre,1138.89,850.0,1500.0
+Andorra,1 Bedroom Apartment Outside of City Centre,866.67,750.0,1100.0
+Andorra,3 Bedroom Apartment in City Centre,2075.0,1600.0,3000.0
+Andorra,3 Bedroom Apartment Outside of City Centre,1809.09,1400.0,2500.0
+Andorra,Price per Square Meter to Buy Apartment in City Centre,4825.0,4500.0,8000.0
+Andorra,Price per Square Meter to Buy Apartment Outside of Centre,4340.0,3500.0,10000.0
+Andorra,Average Monthly Net Salary (After Tax),2564.92,,
+Andorra,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",3.6,1.75,4.5
+Austria,Meal at an Inexpensive Restaurant,16.0,10.0,25.0
+Austria,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",75.0,50.0,110.0
+Austria,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),11.2,10.0,13.0
+Austria,Domestic Draft Beer (0.5 Liter),5.0,3.5,6.0
+Austria,Imported Beer (0.33 Liter Bottle),4.5,3.8,6.0
+Austria,Cappuccino (Regular Size),4.11,2.5,5.9
+Austria,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",3.39,2.4,4.3
+Austria,Bottled Water (0.33 Liter),2.68,2.0,4.0
+Austria,"Milk (Regular, 1 Liter)",1.49,1.15,2.0
+Austria,Fresh White Bread (500 g Loaf),2.44,1.3,4.0
+Austria,White Rice (1 kg),2.15,1.19,4.0
+Austria,"Eggs (12, Large Size)",4.17,2.64,5.4
+Austria,Local Cheese (1 kg),17.42,8.99,30.0
+Austria,Chicken Fillets (1 kg),12.53,6.0,18.0
+Austria,Beef Round or Equivalent Back Leg Red Meat (1 kg),20.2,12.0,28.0
+Austria,Apples (1 kg),2.61,1.5,3.9
+Austria,Bananas (1 kg),2.09,1.6,3.0
+Austria,Oranges (1 kg),2.68,1.39,4.0
+Austria,Tomatoes (1 kg),3.82,1.5,7.0
+Austria,Potatoes (1 kg),1.98,1.0,3.0
+Austria,Onions (1 kg),1.89,1.0,3.0
+Austria,Lettuce (1 Head),1.72,1.19,2.0
+Austria,Bottled Water (1.5 Liter),0.81,0.35,1.5
+Austria,Bottle of Wine (Mid-Range),7.0,4.0,12.5
+Austria,Domestic Beer (0.5 Liter Bottle),1.27,0.9,2.0
+Austria,"Cigarettes (Pack of 20, Marlboro)",6.58,6.0,7.99
+Austria,One-Way Ticket (Local Transport),3.0,2.3,3.2
+Austria,Monthly Public Transport Pass (Regular Price),51.0,33.0,66.6
+Austria,Taxi Start (Standard Tariff),4.9,4.0,9.0
+Austria,Taxi 1 km (Standard Tariff),2.0,1.5,2.5
+Austria,Taxi 1 Hour Waiting (Standard Tariff),34.8,30.0,40.0
+Austria,Gasoline (1 Liter),1.54,1.48,1.7
+Austria,Volkswagen Golf 1.5 (or Equivalent New Compact Car),26490.0,26490.0,27000.0
+Austria,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),25614.3,24590.0,29000.0
+Austria,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",325.59,218.0,500.0
+Austria,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",14.15,9.9,30.0
+Austria,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",32.3,25.0,45.0
+Austria,Monthly Fitness Club Membership,38.42,29.9,60.0
+Austria,"Tennis Court Rental (1 Hour, Weekend)",22.29,15.0,28.9
+Austria,Cinema Ticket (International Release),12.5,10.0,17.8
+Austria,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",380.34,200.0,650.0
+Austria,"International Primary School, Annual Tuition per Child",15964.6,5500.0,29140.0
+Austria,Jeans (Levi's 501 or Similar),87.75,49.0,120.0
+Austria,Summer Dress in a Chain Store (e.g. Zara or H&M),37.69,21.99,70.0
+Austria,Nike Running Shoes (Mid-Range),91.86,50.0,130.0
+Austria,Men's Leather Business Shoes,120.43,55.0,200.0
+Austria,1 Bedroom Apartment in City Centre,874.3,610.0,1350.0
+Austria,1 Bedroom Apartment Outside of City Centre,709.51,500.0,1000.0
+Austria,3 Bedroom Apartment in City Centre,1568.46,1000.0,2500.0
+Austria,3 Bedroom Apartment Outside of City Centre,1250.76,900.0,1800.0
+Austria,Price per Square Meter to Buy Apartment in City Centre,6170.04,3590.0,12000.0
+Austria,Price per Square Meter to Buy Apartment Outside of Centre,4174.0,2720.0,6700.0
+Austria,Average Monthly Net Salary (After Tax),2604.37,,
+Austria,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",3.52,2.65,4.0
+Belarus,Meal at an Inexpensive Restaurant,30.0,15.0,50.0
+Belarus,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",120.0,70.0,200.0
+Belarus,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),20.0,16.0,23.82
+Belarus,Domestic Draft Beer (0.5 Liter),4.0,2.0,9.0
+Belarus,Imported Beer (0.33 Liter Bottle),7.0,4.5,12.0
+Belarus,Cappuccino (Regular Size),6.07,3.0,8.0
+Belarus,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",2.35,2.0,4.0
+Belarus,Bottled Water (0.33 Liter),1.32,1.0,3.0
+Belarus,"Milk (Regular, 1 Liter)",2.6,2.0,3.2
+Belarus,Fresh White Bread (500 g Loaf),1.93,1.3,3.0
+Belarus,White Rice (1 kg),3.77,3.0,5.0
+Belarus,"Eggs (12, Large Size)",4.65,3.6,5.04
+Belarus,Local Cheese (1 kg),22.7,17.0,39.9
+Belarus,Chicken Fillets (1 kg),13.86,8.0,18.0
+Belarus,Beef Round or Equivalent Back Leg Red Meat (1 kg),25.61,14.0,42.0
+Belarus,Apples (1 kg),4.83,3.0,6.0
+Belarus,Bananas (1 kg),5.6,5.0,7.1
+Belarus,Oranges (1 kg),6.62,3.79,11.45
+Belarus,Tomatoes (1 kg),7.22,4.0,12.0
+Belarus,Potatoes (1 kg),2.04,1.0,4.0
+Belarus,Onions (1 kg),2.2,1.49,3.0
+Belarus,Lettuce (1 Head),4.28,2.0,7.0
+Belarus,Bottled Water (1.5 Liter),1.88,1.0,3.0
+Belarus,Bottle of Wine (Mid-Range),23.34,10.0,30.0
+Belarus,Domestic Beer (0.5 Liter Bottle),3.32,2.33,5.0
+Belarus,"Cigarettes (Pack of 20, Marlboro)",7.0,6.0,8.5
+Belarus,One-Way Ticket (Local Transport),1.0,0.9,1.0
+Belarus,Monthly Public Transport Pass (Regular Price),51.5,35.0,60.0
+Belarus,Taxi Start (Standard Tariff),3.2,2.35,7.0
+Belarus,Taxi 1 km (Standard Tariff),1.67,1.0,2.0
+Belarus,Taxi 1 Hour Waiting (Standard Tariff),48.1,20.0,63.8
+Belarus,Gasoline (1 Liter),2.69,2.36,3.0
+Belarus,Volkswagen Golf 1.5 (or Equivalent New Compact Car),69950.0,57000.0,102093.11
+Belarus,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),70172.73,58338.92,81192.0
+Belarus,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",179.83,138.12,276.25
+Belarus,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",25.53,19.9,35.0
+Belarus,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",37.3,25.0,50.0
+Belarus,Monthly Fitness Club Membership,102.83,60.0,140.0
+Belarus,"Tennis Court Rental (1 Hour, Weekend)",51.88,20.0,115.0
+Belarus,Cinema Ticket (International Release),15.0,10.0,25.0
+Belarus,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",1042.14,600.0,1500.0
+Belarus,"International Primary School, Annual Tuition per Child",66302.79,36000.0,70881.79
+Belarus,Jeans (Levi's 501 or Similar),138.88,70.0,300.0
+Belarus,Summer Dress in a Chain Store (e.g. Zara or H&M),131.58,67.09,200.0
+Belarus,Nike Running Shoes (Mid-Range),321.76,150.0,500.0
+Belarus,Men's Leather Business Shoes,291.16,172.1,400.0
+Belarus,1 Bedroom Apartment in City Centre,1329.66,800.0,2100.0
+Belarus,1 Bedroom Apartment Outside of City Centre,815.72,500.0,1458.47
+Belarus,3 Bedroom Apartment in City Centre,2330.67,1300.0,4000.0
+Belarus,3 Bedroom Apartment Outside of City Centre,1576.53,875.08,2800.0
+Belarus,Price per Square Meter to Buy Apartment in City Centre,4860.34,3000.0,9000.0
+Belarus,Price per Square Meter to Buy Apartment Outside of Centre,3368.8,2187.71,5250.5
+Belarus,Average Monthly Net Salary (After Tax),2079.9,,
+Belarus,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",15.83,12.5,18.5
+Belgium,Meal at an Inexpensive Restaurant,20.0,12.0,30.0
+Belgium,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",80.0,60.0,130.0
+Belgium,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),12.0,10.0,14.0
+Belgium,Domestic Draft Beer (0.5 Liter),4.9,3.0,6.0
+Belgium,Imported Beer (0.33 Liter Bottle),4.75,3.5,6.0
+Belgium,Cappuccino (Regular Size),3.65,2.5,5.0
+Belgium,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",2.92,2.0,4.0
+Belgium,Bottled Water (0.33 Liter),2.6,2.0,4.0
+Belgium,"Milk (Regular, 1 Liter)",1.11,0.8,1.5
+Belgium,Fresh White Bread (500 g Loaf),2.24,1.24,4.0
+Belgium,White Rice (1 kg),2.06,1.0,3.9
+Belgium,"Eggs (12, Large Size)",3.59,2.1,5.4
+Belgium,Local Cheese (1 kg),13.52,7.0,25.0
+Belgium,Chicken Fillets (1 kg),10.73,7.0,13.0
+Belgium,Beef Round or Equivalent Back Leg Red Meat (1 kg),17.25,10.0,25.0
+Belgium,Apples (1 kg),2.4,1.25,3.0
+Belgium,Bananas (1 kg),2.1,1.39,3.0
+Belgium,Oranges (1 kg),2.3,1.3,3.5
+Belgium,Tomatoes (1 kg),2.81,1.49,5.0
+Belgium,Potatoes (1 kg),2.06,1.0,3.0
+Belgium,Onions (1 kg),1.59,0.99,2.45
+Belgium,Lettuce (1 Head),1.35,0.99,2.0
+Belgium,Bottled Water (1.5 Liter),0.94,0.4,1.8
+Belgium,Bottle of Wine (Mid-Range),7.96,5.0,12.0
+Belgium,Domestic Beer (0.5 Liter Bottle),1.69,1.0,3.03
+Belgium,"Cigarettes (Pack of 20, Marlboro)",11.5,9.5,13.0
+Belgium,One-Way Ticket (Local Transport),2.7,2.3,3.0
+Belgium,Monthly Public Transport Pass (Regular Price),50.0,35.0,56.0
+Belgium,Taxi Start (Standard Tariff),5.0,2.4,13.0
+Belgium,Taxi 1 km (Standard Tariff),2.4,1.9,3.0
+Belgium,Taxi 1 Hour Waiting (Standard Tariff),36.0,30.0,46.0
+Belgium,Gasoline (1 Liter),1.64,1.55,1.9
+Belgium,Volkswagen Golf 1.5 (or Equivalent New Compact Car),31670.0,30000.0,31670.0
+Belgium,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),29970.0,29970.0,29970.0
+Belgium,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",198.78,125.26,331.5
+Belgium,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",19.82,10.0,35.0
+Belgium,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",48.82,35.0,70.0
+Belgium,Monthly Fitness Club Membership,32.67,24.99,55.0
+Belgium,"Tennis Court Rental (1 Hour, Weekend)",18.47,10.0,25.0
+Belgium,Cinema Ticket (International Release),13.0,10.0,15.0
+Belgium,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",821.31,450.0,1675.0
+Belgium,"International Primary School, Annual Tuition per Child",23793.5,10403.0,43300.0
+Belgium,Jeans (Levi's 501 or Similar),90.18,50.0,120.0
+Belgium,Summer Dress in a Chain Store (e.g. Zara or H&M),41.53,25.0,70.0
+Belgium,Nike Running Shoes (Mid-Range),94.9,60.0,130.0
+Belgium,Men's Leather Business Shoes,129.74,80.0,200.0
+Belgium,1 Bedroom Apartment in City Centre,858.82,700.0,1200.0
+Belgium,1 Bedroom Apartment Outside of City Centre,773.59,600.0,1000.0
+Belgium,3 Bedroom Apartment in City Centre,1364.24,1000.0,2200.0
+Belgium,3 Bedroom Apartment Outside of City Centre,1128.78,850.0,1800.0
+Belgium,Price per Square Meter to Buy Apartment in City Centre,3800.0,2500.0,6000.0
+Belgium,Price per Square Meter to Buy Apartment Outside of Centre,2714.23,2000.0,3500.0
+Belgium,Average Monthly Net Salary (After Tax),2626.12,,
+Belgium,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",3.58,2.68,4.0
+Bosnia And Herzegovina,Meal at an Inexpensive Restaurant,12.0,8.0,20.0
+Bosnia And Herzegovina,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",60.0,40.0,100.0
+Bosnia And Herzegovina,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),13.0,10.0,15.0
+Bosnia And Herzegovina,Domestic Draft Beer (0.5 Liter),4.0,3.0,6.0
+Bosnia And Herzegovina,Imported Beer (0.33 Liter Bottle),4.0,3.0,6.0
+Bosnia And Herzegovina,Cappuccino (Regular Size),2.93,2.0,5.0
+Bosnia And Herzegovina,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",3.33,3.0,4.2
+Bosnia And Herzegovina,Bottled Water (0.33 Liter),2.24,1.8,3.0
+Bosnia And Herzegovina,"Milk (Regular, 1 Liter)",2.24,1.8,3.0
+Bosnia And Herzegovina,Fresh White Bread (500 g Loaf),1.93,1.5,3.0
+Bosnia And Herzegovina,White Rice (1 kg),3.29,2.0,5.0
+Bosnia And Herzegovina,"Eggs (12, Large Size)",4.74,3.6,6.0
+Bosnia And Herzegovina,Local Cheese (1 kg),15.67,8.0,25.0
+Bosnia And Herzegovina,Chicken Fillets (1 kg),13.23,9.0,17.0
+Bosnia And Herzegovina,Beef Round or Equivalent Back Leg Red Meat (1 kg),21.15,16.0,35.0
+Bosnia And Herzegovina,Apples (1 kg),2.41,1.5,3.0
+Bosnia And Herzegovina,Bananas (1 kg),3.0,2.2,4.0
+Bosnia And Herzegovina,Oranges (1 kg),2.91,1.95,5.0
+Bosnia And Herzegovina,Tomatoes (1 kg),3.19,1.8,5.0
+Bosnia And Herzegovina,Potatoes (1 kg),1.79,1.0,2.5
+Bosnia And Herzegovina,Onions (1 kg),2.11,1.0,3.0
+Bosnia And Herzegovina,Lettuce (1 Head),1.86,1.0,3.0
+Bosnia And Herzegovina,Bottled Water (1.5 Liter),1.27,0.9,2.0
+Bosnia And Herzegovina,Bottle of Wine (Mid-Range),13.0,7.0,18.0
+Bosnia And Herzegovina,Domestic Beer (0.5 Liter Bottle),1.6,1.0,2.5
+Bosnia And Herzegovina,"Cigarettes (Pack of 20, Marlboro)",6.5,6.0,7.0
+Bosnia And Herzegovina,One-Way Ticket (Local Transport),2.2,2.0,4.0
+Bosnia And Herzegovina,Monthly Public Transport Pass (Regular Price),60.0,50.0,90.0
+Bosnia And Herzegovina,Taxi Start (Standard Tariff),2.5,2.0,3.0
+Bosnia And Herzegovina,Taxi 1 km (Standard Tariff),1.5,1.0,2.0
+Bosnia And Herzegovina,Taxi 1 Hour Waiting (Standard Tariff),15.0,12.0,30.0
+Bosnia And Herzegovina,Gasoline (1 Liter),2.51,2.36,2.91
+Bosnia And Herzegovina,Volkswagen Golf 1.5 (or Equivalent New Compact Car),53300.0,50000.0,53300.0
+Bosnia And Herzegovina,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),42862.5,36000.0,50000.0
+Bosnia And Herzegovina,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",281.28,160.56,450.0
+Bosnia And Herzegovina,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",30.74,20.0,40.0
+Bosnia And Herzegovina,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",48.3,35.0,80.0
+Bosnia And Herzegovina,Monthly Fitness Club Membership,56.17,40.0,80.0
+Bosnia And Herzegovina,"Tennis Court Rental (1 Hour, Weekend)",24.81,15.0,35.0
+Bosnia And Herzegovina,Cinema Ticket (International Release),9.75,7.0,15.0
+Bosnia And Herzegovina,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",357.71,220.0,500.0
+Bosnia And Herzegovina,"International Primary School, Annual Tuition per Child",7360.0,3500.0,15000.0
+Bosnia And Herzegovina,Jeans (Levi's 501 or Similar),121.77,50.0,220.0
+Bosnia And Herzegovina,Summer Dress in a Chain Store (e.g. Zara or H&M),60.55,30.0,80.0
+Bosnia And Herzegovina,Nike Running Shoes (Mid-Range),164.04,120.0,220.0
+Bosnia And Herzegovina,Men's Leather Business Shoes,184.79,120.0,260.0
+Bosnia And Herzegovina,1 Bedroom Apartment in City Centre,590.96,320.0,900.0
+Bosnia And Herzegovina,1 Bedroom Apartment Outside of City Centre,417.57,250.0,624.0
+Bosnia And Herzegovina,3 Bedroom Apartment in City Centre,1013.28,500.0,2000.0
+Bosnia And Herzegovina,3 Bedroom Apartment Outside of City Centre,688.86,400.0,1200.0
+Bosnia And Herzegovina,Price per Square Meter to Buy Apartment in City Centre,4139.84,2500.0,6500.0
+Bosnia And Herzegovina,Price per Square Meter to Buy Apartment Outside of Centre,3028.02,2000.0,4540.0
+Bosnia And Herzegovina,Average Monthly Net Salary (After Tax),1425.82,,
+Bosnia And Herzegovina,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",4.5,3.55,6.0
+Bulgaria,Meal at an Inexpensive Restaurant,10.22,6.13,15.36
+Bulgaria,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",40.43,25.56,70.0
+Bulgaria,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),8.0,7.0,10.23
+Bulgaria,Domestic Draft Beer (0.5 Liter),2.3,1.02,3.58
+Bulgaria,Imported Beer (0.33 Liter Bottle),2.81,1.79,4.09
+Bulgaria,Cappuccino (Regular Size),2.1,1.02,3.58
+Bulgaria,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",1.41,1.02,2.05
+Bulgaria,Bottled Water (0.33 Liter),1.03,0.6,2.0
+Bulgaria,"Milk (Regular, 1 Liter)",1.6,1.23,1.94
+Bulgaria,Fresh White Bread (500 g Loaf),0.97,0.61,1.54
+Bulgaria,White Rice (1 kg),1.93,1.02,2.56
+Bulgaria,"Eggs (12, Large Size)",2.99,1.84,3.92
+Bulgaria,Local Cheese (1 kg),9.44,6.14,15.0
+Bulgaria,Chicken Fillets (1 kg),7.06,4.09,9.43
+Bulgaria,Beef Round or Equivalent Back Leg Red Meat (1 kg),11.29,6.14,15.93
+Bulgaria,Apples (1 kg),1.51,0.92,2.3
+Bulgaria,Bananas (1 kg),1.75,1.18,2.3
+Bulgaria,Oranges (1 kg),1.59,0.97,2.56
+Bulgaria,Tomatoes (1 kg),2.28,1.43,3.17
+Bulgaria,Potatoes (1 kg),0.95,0.51,1.54
+Bulgaria,Onions (1 kg),0.91,0.51,1.53
+Bulgaria,Lettuce (1 Head),0.89,0.51,1.28
+Bulgaria,Bottled Water (1.5 Liter),0.63,0.43,1.02
+Bulgaria,Bottle of Wine (Mid-Range),6.14,4.07,10.22
+Bulgaria,Domestic Beer (0.5 Liter Bottle),0.94,0.64,1.43
+Bulgaria,"Cigarettes (Pack of 20, Marlboro)",3.41,3.07,3.93
+Bulgaria,One-Way Ticket (Local Transport),0.77,0.51,1.02
+Bulgaria,Monthly Public Transport Pass (Regular Price),25.5,15.33,30.67
+Bulgaria,Taxi Start (Standard Tariff),1.28,1.0,1.55
+Bulgaria,Taxi 1 km (Standard Tariff),0.66,0.51,1.02
+Bulgaria,Taxi 1 Hour Waiting (Standard Tariff),10.74,9.2,15.29
+Bulgaria,Gasoline (1 Liter),1.29,1.22,1.43
+Bulgaria,Volkswagen Golf 1.5 (or Equivalent New Compact Car),26850.86,26836.75,27942.42
+Bulgaria,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),22061.59,19939.79,25559.82
+Bulgaria,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",110.54,65.19,202.81
+Bulgaria,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",15.63,10.23,21.0
+Bulgaria,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",12.25,8.69,20.43
+Bulgaria,Monthly Fitness Club Membership,30.04,17.87,51.1
+Bulgaria,"Tennis Court Rental (1 Hour, Weekend)",15.67,8.17,23.02
+Bulgaria,Cinema Ticket (International Release),7.66,5.11,10.22
+Bulgaria,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",479.69,303.1,715.47
+Bulgaria,"International Primary School, Annual Tuition per Child",8139.24,4087.54,13593.99
+Bulgaria,Jeans (Levi's 501 or Similar),50.53,25.0,102.28
+Bulgaria,Summer Dress in a Chain Store (e.g. Zara or H&M),30.08,15.33,51.11
+Bulgaria,Nike Running Shoes (Mid-Range),81.09,46.01,127.75
+Bulgaria,Men's Leather Business Shoes,80.57,40.92,127.8
+Bulgaria,1 Bedroom Apartment in City Centre,410.92,230.2,750.0
+Bulgaria,1 Bedroom Apartment Outside of City Centre,318.64,178.95,587.98
+Bulgaria,3 Bedroom Apartment in City Centre,687.93,357.7,1400.0
+Bulgaria,3 Bedroom Apartment Outside of City Centre,504.53,281.18,954.57
+Bulgaria,Price per Square Meter to Buy Apartment in City Centre,1966.84,1124.2,4088.38
+Bulgaria,Price per Square Meter to Buy Apartment Outside of Centre,1330.5,850.0,2558.74
+Bulgaria,Average Monthly Net Salary (After Tax),994.15,,
+Bulgaria,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",3.29,2.8,5.7
+Croatia,Meal at an Inexpensive Restaurant,12.0,7.0,20.0
+Croatia,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",60.0,45.0,120.0
+Croatia,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),8.0,7.0,11.0
+Croatia,Domestic Draft Beer (0.5 Liter),3.5,2.5,6.0
+Croatia,Imported Beer (0.33 Liter Bottle),4.0,3.0,6.0
+Croatia,Cappuccino (Regular Size),2.28,1.7,3.7
+Croatia,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",2.74,2.0,4.0
+Croatia,Bottled Water (0.33 Liter),2.25,1.7,3.0
+Croatia,"Milk (Regular, 1 Liter)",1.09,0.8,1.6
+Croatia,Fresh White Bread (500 g Loaf),1.41,0.9,2.4
+Croatia,White Rice (1 kg),2.67,1.5,4.0
+Croatia,"Eggs (12, Large Size)",3.35,2.4,4.2
+Croatia,Local Cheese (1 kg),10.56,6.49,23.0
+Croatia,Chicken Fillets (1 kg),8.51,4.5,12.0
+Croatia,Beef Round or Equivalent Back Leg Red Meat (1 kg),11.6,8.0,20.0
+Croatia,Apples (1 kg),1.64,1.0,3.0
+Croatia,Bananas (1 kg),1.52,1.2,2.0
+Croatia,Oranges (1 kg),1.73,1.0,3.0
+Croatia,Tomatoes (1 kg),2.28,1.0,3.0
+Croatia,Potatoes (1 kg),1.21,0.79,2.0
+Croatia,Onions (1 kg),1.1,0.8,2.0
+Croatia,Lettuce (1 Head),1.09,0.69,1.6
+Croatia,Bottled Water (1.5 Liter),1.11,0.7,1.95
+Croatia,Bottle of Wine (Mid-Range),7.0,4.0,12.0
+Croatia,Domestic Beer (0.5 Liter Bottle),1.4,1.0,2.0
+Croatia,"Cigarettes (Pack of 20, Marlboro)",5.0,4.8,6.0
+Croatia,One-Way Ticket (Local Transport),1.33,0.53,3.0
+Croatia,Monthly Public Transport Pass (Regular Price),45.0,30.0,55.0
+Croatia,Taxi Start (Standard Tariff),3.15,2.0,5.0
+Croatia,Taxi 1 km (Standard Tariff),1.3,1.0,2.0
+Croatia,Taxi 1 Hour Waiting (Standard Tariff),13.2,8.9,26.34
+Croatia,Gasoline (1 Liter),1.49,1.41,1.54
+Croatia,Volkswagen Golf 1.5 (or Equivalent New Compact Car),25000.0,23488.0,28000.0
+Croatia,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),22710.46,22098.0,24000.0
+Croatia,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",175.35,117.69,250.0
+Croatia,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",19.64,11.0,30.0
+Croatia,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",33.51,23.0,44.96
+Croatia,Monthly Fitness Club Membership,46.1,30.0,69.0
+Croatia,"Tennis Court Rental (1 Hour, Weekend)",13.21,8.0,19.0
+Croatia,Cinema Ticket (International Release),7.5,5.0,10.0
+Croatia,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",299.36,100.0,667.0
+Croatia,"International Primary School, Annual Tuition per Child",8574.44,4428.0,17000.0
+Croatia,Jeans (Levi's 501 or Similar),84.99,50.0,115.0
+Croatia,Summer Dress in a Chain Store (e.g. Zara or H&M),35.87,20.0,50.0
+Croatia,Nike Running Shoes (Mid-Range),86.89,55.0,110.0
+Croatia,Men's Leather Business Shoes,92.75,50.0,130.0
+Croatia,1 Bedroom Apartment in City Centre,656.09,500.0,936.0
+Croatia,1 Bedroom Apartment Outside of City Centre,502.3,364.0,700.0
+Croatia,3 Bedroom Apartment in City Centre,1116.9,750.0,2000.0
+Croatia,3 Bedroom Apartment Outside of City Centre,838.39,550.0,1208.62
+Croatia,Price per Square Meter to Buy Apartment in City Centre,3949.77,2254.22,6041.01
+Croatia,Price per Square Meter to Buy Apartment Outside of Centre,2999.93,1728.89,4187.12
+Croatia,Average Monthly Net Salary (After Tax),1354.0,,
+Croatia,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",3.71,2.9,4.7
+Cyprus,Meal at an Inexpensive Restaurant,15.0,10.0,30.0
+Cyprus,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",60.0,48.0,100.0
+Cyprus,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),8.0,7.0,10.0
+Cyprus,Domestic Draft Beer (0.5 Liter),4.0,2.0,5.0
+Cyprus,Imported Beer (0.33 Liter Bottle),5.0,3.0,7.0
+Cyprus,Cappuccino (Regular Size),3.35,2.0,4.91
+Cyprus,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",1.65,1.0,3.0
+Cyprus,Bottled Water (0.33 Liter),0.92,0.5,2.0
+Cyprus,"Milk (Regular, 1 Liter)",1.62,1.15,2.0
+Cyprus,Fresh White Bread (500 g Loaf),1.72,1.0,3.15
+Cyprus,White Rice (1 kg),2.47,1.36,3.4
+Cyprus,"Eggs (12, Large Size)",3.91,2.16,6.4
+Cyprus,Local Cheese (1 kg),11.69,7.0,17.48
+Cyprus,Chicken Fillets (1 kg),7.81,4.87,10.0
+Cyprus,Beef Round or Equivalent Back Leg Red Meat (1 kg),11.96,8.49,17.0
+Cyprus,Apples (1 kg),2.73,1.79,4.0
+Cyprus,Bananas (1 kg),1.83,1.15,3.0
+Cyprus,Oranges (1 kg),2.14,0.97,3.31
+Cyprus,Tomatoes (1 kg),2.88,1.5,4.0
+Cyprus,Potatoes (1 kg),1.46,0.68,2.9
+Cyprus,Onions (1 kg),1.29,0.5,2.0
+Cyprus,Lettuce (1 Head),0.81,0.4,1.5
+Cyprus,Bottled Water (1.5 Liter),0.95,0.45,2.0
+Cyprus,Bottle of Wine (Mid-Range),7.0,4.0,14.0
+Cyprus,Domestic Beer (0.5 Liter Bottle),1.53,0.96,2.7
+Cyprus,"Cigarettes (Pack of 20, Marlboro)",5.0,4.6,5.5
+Cyprus,One-Way Ticket (Local Transport),2.0,1.5,2.5
+Cyprus,Monthly Public Transport Pass (Regular Price),42.5,40.0,50.0
+Cyprus,Taxi Start (Standard Tariff),6.0,4.0,10.0
+Cyprus,Taxi 1 km (Standard Tariff),1.98,1.1,3.42
+Cyprus,Taxi 1 Hour Waiting (Standard Tariff),30.0,16.8,60.0
+Cyprus,Gasoline (1 Liter),1.42,1.34,1.55
+Cyprus,Volkswagen Golf 1.5 (or Equivalent New Compact Car),29400.0,26000.0,29400.0
+Cyprus,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),28509.52,28000.0,30000.0
+Cyprus,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",183.04,113.33,300.0
+Cyprus,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",19.1,10.0,30.0
+Cyprus,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",29.35,20.0,50.0
+Cyprus,Monthly Fitness Club Membership,67.61,40.0,90.0
+Cyprus,"Tennis Court Rental (1 Hour, Weekend)",24.24,12.0,40.0
+Cyprus,Cinema Ticket (International Release),10.0,9.0,15.0
+Cyprus,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",419.48,300.0,700.0
+Cyprus,"International Primary School, Annual Tuition per Child",7489.32,5000.0,12000.0
+Cyprus,Jeans (Levi's 501 or Similar),76.38,40.0,120.0
+Cyprus,Summer Dress in a Chain Store (e.g. Zara or H&M),43.55,20.0,65.0
+Cyprus,Nike Running Shoes (Mid-Range),89.08,50.0,120.0
+Cyprus,Men's Leather Business Shoes,96.2,60.0,130.0
+Cyprus,1 Bedroom Apartment in City Centre,836.06,600.0,1500.0
+Cyprus,1 Bedroom Apartment Outside of City Centre,695.94,500.0,1200.0
+Cyprus,3 Bedroom Apartment in City Centre,1694.47,1200.0,2700.0
+Cyprus,3 Bedroom Apartment Outside of City Centre,1380.22,900.0,2000.0
+Cyprus,Price per Square Meter to Buy Apartment in City Centre,3300.48,2440.0,4700.0
+Cyprus,Price per Square Meter to Buy Apartment Outside of Centre,2261.39,1600.0,4000.0
+Cyprus,Average Monthly Net Salary (After Tax),1687.26,,
+Cyprus,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",4.11,3.41,6.0
+Czech Republic,Meal at an Inexpensive Restaurant,200.0,150.0,300.0
+Czech Republic,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",1000.0,650.0,2000.0
+Czech Republic,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),200.0,170.0,250.0
+Czech Republic,Domestic Draft Beer (0.5 Liter),50.0,35.0,70.0
+Czech Republic,Imported Beer (0.33 Liter Bottle),60.0,40.0,90.0
+Czech Republic,Cappuccino (Regular Size),68.1,40.0,104.0
+Czech Republic,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",39.46,25.0,60.0
+Czech Republic,Bottled Water (0.33 Liter),32.46,20.0,70.0
+Czech Republic,"Milk (Regular, 1 Liter)",25.83,18.0,38.0
+Czech Republic,Fresh White Bread (500 g Loaf),35.43,21.0,83.64
+Czech Republic,White Rice (1 kg),54.56,30.0,90.26
+Czech Republic,"Eggs (12, Large Size)",72.43,42.0,108.0
+Czech Republic,Local Cheese (1 kg),273.7,180.0,450.0
+Czech Republic,Chicken Fillets (1 kg),199.66,100.0,250.0
+Czech Republic,Beef Round or Equivalent Back Leg Red Meat (1 kg),295.22,190.0,400.0
+Czech Republic,Apples (1 kg),36.68,19.0,50.0
+Czech Republic,Bananas (1 kg),38.34,25.0,55.0
+Czech Republic,Oranges (1 kg),47.44,30.0,92.2
+Czech Republic,Tomatoes (1 kg),75.1,30.0,130.0
+Czech Republic,Potatoes (1 kg),29.35,15.0,60.0
+Czech Republic,Onions (1 kg),23.56,14.95,35.0
+Czech Republic,Lettuce (1 Head),31.44,15.0,40.0
+Czech Republic,Bottled Water (1.5 Liter),18.22,10.0,40.0
+Czech Republic,Bottle of Wine (Mid-Range),150.0,99.0,268.34
+Czech Republic,Domestic Beer (0.5 Liter Bottle),20.94,12.0,35.0
+Czech Republic,"Cigarettes (Pack of 20, Marlboro)",160.0,150.0,200.0
+Czech Republic,One-Way Ticket (Local Transport),28.0,20.0,50.0
+Czech Republic,Monthly Public Transport Pass (Regular Price),550.0,380.0,1000.0
+Czech Republic,Taxi Start (Standard Tariff),50.0,30.0,100.0
+Czech Republic,Taxi 1 km (Standard Tariff),35.0,25.0,45.0
+Czech Republic,Taxi 1 Hour Waiting (Standard Tariff),360.0,300.0,600.0
+Czech Republic,Gasoline (1 Liter),35.92,33.0,40.0
+Czech Republic,Volkswagen Golf 1.5 (or Equivalent New Compact Car),677900.0,600000.0,677900.0
+Czech Republic,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),675692.79,636700.0,750000.0
+Czech Republic,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",6806.45,4721.75,11000.0
+Czech Republic,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",601.7,300.0,1000.0
+Czech Republic,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",463.48,300.0,900.0
+Czech Republic,Monthly Fitness Club Membership,1219.85,600.0,1800.0
+Czech Republic,"Tennis Court Rental (1 Hour, Weekend)",363.94,220.0,500.0
+Czech Republic,Cinema Ticket (International Release),230.0,180.0,300.0
+Czech Republic,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",13513.64,6000.0,24875.0
+Czech Republic,"International Primary School, Annual Tuition per Child",275890.11,180000.0,500000.0
+Czech Republic,Jeans (Levi's 501 or Similar),1798.13,800.0,3000.0
+Czech Republic,Summer Dress in a Chain Store (e.g. Zara or H&M),914.13,500.0,1500.0
+Czech Republic,Nike Running Shoes (Mid-Range),2122.15,1200.0,3399.0
+Czech Republic,Men's Leather Business Shoes,2599.94,1690.0,4500.0
+Czech Republic,1 Bedroom Apartment in City Centre,17501.98,12000.0,28000.0
+Czech Republic,1 Bedroom Apartment Outside of City Centre,14362.73,9500.0,23000.0
+Czech Republic,3 Bedroom Apartment in City Centre,30466.44,18000.0,60000.0
+Czech Republic,3 Bedroom Apartment Outside of City Centre,22783.64,15000.0,40000.0
+Czech Republic,Price per Square Meter to Buy Apartment in City Centre,112887.52,60258.0,212620.66
+Czech Republic,Price per Square Meter to Buy Apartment Outside of Centre,81745.55,46480.72,154934.85
+Czech Republic,Average Monthly Net Salary (After Tax),37594.69,,
+Czech Republic,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",5.13,4.0,7.0
+Denmark,Meal at an Inexpensive Restaurant,150.0,100.0,300.0
+Denmark,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",700.0,500.0,1200.0
+Denmark,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),92.5,80.0,110.0
+Denmark,Domestic Draft Beer (0.5 Liter),55.0,40.0,70.0
+Denmark,Imported Beer (0.33 Liter Bottle),50.0,40.0,69.0
+Denmark,Cappuccino (Regular Size),42.64,29.89,55.0
+Denmark,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",27.25,18.0,40.0
+Denmark,Bottled Water (0.33 Liter),20.68,15.0,30.0
+Denmark,"Milk (Regular, 1 Liter)",13.82,11.5,16.0
+Denmark,Fresh White Bread (500 g Loaf),23.58,10.0,40.0
+Denmark,White Rice (1 kg),16.25,10.0,25.0
+Denmark,"Eggs (12, Large Size)",32.69,21.6,40.0
+Denmark,Local Cheese (1 kg),97.63,49.95,200.0
+Denmark,Chicken Fillets (1 kg),80.7,40.0,110.0
+Denmark,Beef Round or Equivalent Back Leg Red Meat (1 kg),127.13,60.0,219.44
+Denmark,Apples (1 kg),21.43,12.0,30.0
+Denmark,Bananas (1 kg),21.47,12.0,40.0
+Denmark,Oranges (1 kg),24.44,14.0,40.0
+Denmark,Tomatoes (1 kg),31.87,18.0,50.0
+Denmark,Potatoes (1 kg),14.78,8.0,20.0
+Denmark,Onions (1 kg),13.31,9.0,20.0
+Denmark,Lettuce (1 Head),13.85,10.0,19.0
+Denmark,Bottled Water (1.5 Liter),9.52,5.0,15.0
+Denmark,Bottle of Wine (Mid-Range),67.6,45.0,100.0
+Denmark,Domestic Beer (0.5 Liter Bottle),12.7,7.58,20.0
+Denmark,"Cigarettes (Pack of 20, Marlboro)",63.0,60.0,75.0
+Denmark,One-Way Ticket (Local Transport),24.0,20.0,30.0
+Denmark,Monthly Public Transport Pass (Regular Price),600.0,420.0,1000.0
+Denmark,Taxi Start (Standard Tariff),50.0,39.0,77.0
+Denmark,Taxi 1 km (Standard Tariff),12.65,11.33,20.0
+Denmark,Taxi 1 Hour Waiting (Standard Tariff),414.0,400.2,695.0
+Denmark,Gasoline (1 Liter),14.35,13.69,15.0
+Denmark,Volkswagen Golf 1.5 (or Equivalent New Compact Car),334995.0,300000.0,349995.0
+Denmark,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),346630.91,330000.0,354990.0
+Denmark,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",1389.59,896.68,2223.08
+Denmark,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",119.23,50.0,199.0
+Denmark,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",269.48,199.0,350.0
+Denmark,Monthly Fitness Club Membership,298.39,190.0,450.0
+Denmark,"Tennis Court Rental (1 Hour, Weekend)",183.69,120.0,250.0
+Denmark,Cinema Ticket (International Release),125.0,100.0,150.0
+Denmark,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",3966.15,2600.0,6500.0
+Denmark,"International Primary School, Annual Tuition per Child",43148.97,27600.0,130000.0
+Denmark,Jeans (Levi's 501 or Similar),736.43,400.0,1000.0
+Denmark,Summer Dress in a Chain Store (e.g. Zara or H&M),324.05,200.0,500.0
+Denmark,Nike Running Shoes (Mid-Range),836.19,500.0,1200.0
+Denmark,Men's Leather Business Shoes,1131.06,700.0,1500.0
+Denmark,1 Bedroom Apartment in City Centre,7491.63,5000.0,13000.0
+Denmark,1 Bedroom Apartment Outside of City Centre,5819.73,3800.0,10000.0
+Denmark,3 Bedroom Apartment in City Centre,13066.76,9000.0,22658.82
+Denmark,3 Bedroom Apartment Outside of City Centre,10437.99,7000.0,16000.0
+Denmark,Price per Square Meter to Buy Apartment in City Centre,40594.56,20000.0,70000.0
+Denmark,Price per Square Meter to Buy Apartment Outside of Centre,29051.41,14000.0,50000.0
+Denmark,Average Monthly Net Salary (After Tax),27571.91,,
+Denmark,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",3.93,2.98,5.0
+Estonia,Meal at an Inexpensive Restaurant,15.0,8.0,20.0
+Estonia,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",70.0,50.0,100.0
+Estonia,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),9.9,8.0,10.5
+Estonia,Domestic Draft Beer (0.5 Liter),5.0,3.0,7.0
+Estonia,Imported Beer (0.33 Liter Bottle),5.5,4.0,7.5
+Estonia,Cappuccino (Regular Size),3.6,2.0,5.0
+Estonia,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",2.17,1.2,4.0
+Estonia,Bottled Water (0.33 Liter),2.23,1.4,3.5
+Estonia,"Milk (Regular, 1 Liter)",1.0,0.59,1.5
+Estonia,Fresh White Bread (500 g Loaf),1.27,0.79,2.0
+Estonia,White Rice (1 kg),2.41,1.3,3.24
+Estonia,"Eggs (12, Large Size)",2.51,1.44,3.6
+Estonia,Local Cheese (1 kg),10.48,6.5,15.0
+Estonia,Chicken Fillets (1 kg),7.87,5.0,11.0
+Estonia,Beef Round or Equivalent Back Leg Red Meat (1 kg),17.49,8.19,31.38
+Estonia,Apples (1 kg),1.82,0.49,2.8
+Estonia,Bananas (1 kg),1.33,1.0,1.6
+Estonia,Oranges (1 kg),2.2,1.1,3.4
+Estonia,Tomatoes (1 kg),2.41,1.0,5.0
+Estonia,Potatoes (1 kg),0.82,0.35,2.0
+Estonia,Onions (1 kg),0.8,0.49,1.3
+Estonia,Lettuce (1 Head),1.74,1.0,2.5
+Estonia,Bottled Water (1.5 Liter),0.9,0.4,1.5
+Estonia,Bottle of Wine (Mid-Range),9.0,6.0,14.0
+Estonia,Domestic Beer (0.5 Liter Bottle),1.67,1.29,2.0
+Estonia,"Cigarettes (Pack of 20, Marlboro)",6.0,5.5,6.5
+Estonia,One-Way Ticket (Local Transport),1.5,1.0,2.0
+Estonia,Monthly Public Transport Pass (Regular Price),30.0,18.5,31.0
+Estonia,Taxi Start (Standard Tariff),3.2,2.9,5.5
+Estonia,Taxi 1 km (Standard Tariff),1.0,0.7,1.3
+Estonia,Taxi 1 Hour Waiting (Standard Tariff),20.0,12.0,24.2
+Estonia,Gasoline (1 Liter),1.65,1.5,1.92
+Estonia,Volkswagen Golf 1.5 (or Equivalent New Compact Car),25000.0,24992.0,30000.0
+Estonia,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),28468.0,26350.0,30000.0
+Estonia,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",276.18,190.0,425.0
+Estonia,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",15.32,10.0,24.4
+Estonia,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",28.57,21.0,40.0
+Estonia,Monthly Fitness Club Membership,41.94,20.0,60.0
+Estonia,"Tennis Court Rental (1 Hour, Weekend)",30.7,20.0,39.0
+Estonia,Cinema Ticket (International Release),9.71,7.0,12.0
+Estonia,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",375.3,130.0,713.0
+Estonia,"International Primary School, Annual Tuition per Child",9422.23,7000.0,13300.0
+Estonia,Jeans (Levi's 501 or Similar),95.47,50.0,120.0
+Estonia,Summer Dress in a Chain Store (e.g. Zara or H&M),43.33,25.0,60.0
+Estonia,Nike Running Shoes (Mid-Range),91.48,60.0,125.0
+Estonia,Men's Leather Business Shoes,115.2,70.0,180.0
+Estonia,1 Bedroom Apartment in City Centre,561.14,350.0,800.0
+Estonia,1 Bedroom Apartment Outside of City Centre,409.46,300.0,600.0
+Estonia,3 Bedroom Apartment in City Centre,1076.34,550.0,1700.0
+Estonia,3 Bedroom Apartment Outside of City Centre,753.81,450.0,1050.0
+Estonia,Price per Square Meter to Buy Apartment in City Centre,3584.25,2000.0,5000.0
+Estonia,Price per Square Meter to Buy Apartment Outside of Centre,2651.52,1517.0,3500.0
+Estonia,Average Monthly Net Salary (After Tax),1619.13,,
+Estonia,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",3.7,2.0,5.0
+Finland,Meal at an Inexpensive Restaurant,14.0,12.0,20.0
+Finland,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",80.0,50.0,129.42
+Finland,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),11.0,10.0,13.0
+Finland,Domestic Draft Beer (0.5 Liter),7.0,5.0,9.0
+Finland,Imported Beer (0.33 Liter Bottle),8.0,6.0,10.0
+Finland,Cappuccino (Regular Size),4.42,2.5,6.0
+Finland,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",2.61,1.9,4.0
+Finland,Bottled Water (0.33 Liter),2.01,1.49,3.0
+Finland,"Milk (Regular, 1 Liter)",1.18,0.86,1.65
+Finland,Fresh White Bread (500 g Loaf),2.36,1.4,5.0
+Finland,White Rice (1 kg),2.43,1.0,3.7
+Finland,"Eggs (12, Large Size)",3.03,2.04,4.2
+Finland,Local Cheese (1 kg),7.79,5.95,15.0
+Finland,Chicken Fillets (1 kg),12.26,7.99,15.0
+Finland,Beef Round or Equivalent Back Leg Red Meat (1 kg),19.36,10.0,25.0
+Finland,Apples (1 kg),2.38,1.0,3.0
+Finland,Bananas (1 kg),1.87,1.45,3.0
+Finland,Oranges (1 kg),2.25,1.0,4.0
+Finland,Tomatoes (1 kg),3.81,2.0,5.79
+Finland,Potatoes (1 kg),1.13,0.79,1.8
+Finland,Onions (1 kg),1.58,1.0,2.49
+Finland,Lettuce (1 Head),1.94,1.0,3.28
+Finland,Bottled Water (1.5 Liter),1.63,0.99,3.0
+Finland,Bottle of Wine (Mid-Range),13.0,9.0,20.0
+Finland,Domestic Beer (0.5 Liter Bottle),3.13,1.82,4.0
+Finland,"Cigarettes (Pack of 20, Marlboro)",11.1,10.0,13.0
+Finland,One-Way Ticket (Local Transport),3.2,2.7,3.9
+Finland,Monthly Public Transport Pass (Regular Price),62.0,53.0,82.8
+Finland,Taxi Start (Standard Tariff),7.9,5.6,15.0
+Finland,Taxi 1 km (Standard Tariff),1.25,1.14,2.0
+Finland,Taxi 1 Hour Waiting (Standard Tariff),59.7,47.0,68.4
+Finland,Gasoline (1 Liter),1.77,1.67,2.02
+Finland,Volkswagen Golf 1.5 (or Equivalent New Compact Car),32706.0,32000.0,32706.0
+Finland,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),32353.16,29500.0,33610.82
+Finland,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",123.45,76.0,255.0
+Finland,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",25.64,20.0,30.0
+Finland,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",22.51,15.0,33.0
+Finland,Monthly Fitness Club Membership,39.84,25.0,60.0
+Finland,"Tennis Court Rental (1 Hour, Weekend)",26.66,19.0,35.0
+Finland,Cinema Ticket (International Release),15.9,13.0,20.0
+Finland,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",350.24,300.0,610.0
+Finland,"International Primary School, Annual Tuition per Child",9472.95,5200.0,17000.0
+Finland,Jeans (Levi's 501 or Similar),87.61,45.0,120.0
+Finland,Summer Dress in a Chain Store (e.g. Zara or H&M),37.61,20.0,60.0
+Finland,Nike Running Shoes (Mid-Range),90.19,55.0,120.0
+Finland,Men's Leather Business Shoes,130.25,80.0,200.0
+Finland,1 Bedroom Apartment in City Centre,759.16,600.0,1125.0
+Finland,1 Bedroom Apartment Outside of City Centre,614.51,500.0,819.0
+Finland,3 Bedroom Apartment in City Centre,1374.31,950.0,2020.0
+Finland,3 Bedroom Apartment Outside of City Centre,1055.08,750.0,1500.0
+Finland,Price per Square Meter to Buy Apartment in City Centre,4711.15,2700.0,9690.0
+Finland,Price per Square Meter to Buy Apartment Outside of Centre,2816.42,1500.0,5000.0
+Finland,Average Monthly Net Salary (After Tax),2650.05,,
+Finland,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",3.82,2.3,5.0
+France,Meal at an Inexpensive Restaurant,15.0,10.0,25.0
+France,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",60.0,41.49,100.0
+France,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),12.0,10.0,13.0
+France,Domestic Draft Beer (0.5 Liter),6.5,4.0,8.0
+France,Imported Beer (0.33 Liter Bottle),5.0,4.0,8.0
+France,Cappuccino (Regular Size),3.36,1.5,5.0
+France,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",2.91,2.0,4.0
+France,Bottled Water (0.33 Liter),1.94,1.0,3.0
+France,"Milk (Regular, 1 Liter)",1.18,0.92,2.0
+France,Fresh White Bread (500 g Loaf),1.8,1.0,4.0
+France,White Rice (1 kg),2.33,1.4,3.78
+France,"Eggs (12, Large Size)",3.77,2.0,6.0
+France,Local Cheese (1 kg),17.42,8.0,39.0
+France,Chicken Fillets (1 kg),12.29,7.0,18.0
+France,Beef Round or Equivalent Back Leg Red Meat (1 kg),18.91,10.0,30.0
+France,Apples (1 kg),2.78,1.5,4.0
+France,Bananas (1 kg),2.09,1.4,4.0
+France,Oranges (1 kg),2.64,1.5,5.0
+France,Tomatoes (1 kg),3.14,1.7,5.0
+France,Potatoes (1 kg),2.0,1.0,3.0
+France,Onions (1 kg),2.12,1.0,3.0
+France,Lettuce (1 Head),1.36,1.0,2.0
+France,Bottled Water (1.5 Liter),0.7,0.2,1.5
+France,Bottle of Wine (Mid-Range),7.0,4.0,12.0
+France,Domestic Beer (0.5 Liter Bottle),2.37,1.15,4.0
+France,"Cigarettes (Pack of 20, Marlboro)",12.5,11.0,14.0
+France,One-Way Ticket (Local Transport),1.9,1.5,2.5
+France,Monthly Public Transport Pass (Regular Price),60.0,35.0,90.0
+France,Taxi Start (Standard Tariff),4.8,2.8,8.0
+France,Taxi 1 km (Standard Tariff),1.9,1.29,2.96
+France,Taxi 1 Hour Waiting (Standard Tariff),33.7,25.0,45.0
+France,Gasoline (1 Liter),1.75,1.7,1.95
+France,Volkswagen Golf 1.5 (or Equivalent New Compact Car),30900.0,30900.0,31980.0
+France,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),31387.44,28900.0,33750.0
+France,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",188.39,120.0,318.75
+France,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",19.3,8.0,31.99
+France,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",30.01,20.0,42.0
+France,Monthly Fitness Club Membership,32.47,20.0,50.0
+France,"Tennis Court Rental (1 Hour, Weekend)",18.67,10.0,25.56
+France,Cinema Ticket (International Release),12.0,9.0,15.0
+France,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",739.25,475.0,1600.0
+France,"International Primary School, Annual Tuition per Child",10879.21,6000.0,21275.69
+France,Jeans (Levi's 501 or Similar),88.6,40.0,120.0
+France,Summer Dress in a Chain Store (e.g. Zara or H&M),39.86,20.0,60.0
+France,Nike Running Shoes (Mid-Range),92.44,60.0,130.0
+France,Men's Leather Business Shoes,121.89,70.0,200.0
+France,1 Bedroom Apartment in City Centre,769.58,550.0,1328.55
+France,1 Bedroom Apartment Outside of City Centre,602.21,400.0,1013.86
+France,3 Bedroom Apartment in City Centre,1395.15,900.0,3013.04
+France,3 Bedroom Apartment Outside of City Centre,1080.86,750.0,2047.37
+France,Price per Square Meter to Buy Apartment in City Centre,4938.28,3000.0,12341.21
+France,Price per Square Meter to Buy Apartment Outside of Centre,3321.44,2040.0,8299.05
+France,Average Monthly Net Salary (After Tax),2454.62,,
+France,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",3.76,3.0,3.95
+Germany,Meal at an Inexpensive Restaurant,15.0,8.5,25.0
+Germany,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",66.24,50.0,100.0
+Germany,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),10.89,10.0,12.0
+Germany,Domestic Draft Beer (0.5 Liter),4.5,3.0,6.0
+Germany,Imported Beer (0.33 Liter Bottle),4.0,3.0,5.9
+Germany,Cappuccino (Regular Size),3.57,2.0,5.0
+Germany,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",3.02,2.0,4.0
+Germany,Bottled Water (0.33 Liter),2.63,2.0,4.0
+Germany,"Milk (Regular, 1 Liter)",1.18,0.99,1.49
+Germany,Fresh White Bread (500 g Loaf),1.89,1.15,3.5
+Germany,White Rice (1 kg),3.11,1.6,4.58
+Germany,"Eggs (12, Large Size)",3.32,2.39,4.44
+Germany,Local Cheese (1 kg),12.84,8.0,25.0
+Germany,Chicken Fillets (1 kg),10.24,7.0,16.0
+Germany,Beef Round or Equivalent Back Leg Red Meat (1 kg),18.54,11.0,29.9
+Germany,Apples (1 kg),2.88,1.69,3.04
+Germany,Bananas (1 kg),1.82,1.29,3.0
+Germany,Oranges (1 kg),2.0,1.65,4.0
+Germany,Tomatoes (1 kg),3.75,1.6,4.99
+Germany,Potatoes (1 kg),1.32,0.75,2.6
+Germany,Onions (1 kg),1.29,0.95,2.45
+Germany,Lettuce (1 Head),1.46,1.0,1.99
+Germany,Bottled Water (1.5 Liter),0.96,0.3,1.5
+Germany,Bottle of Wine (Mid-Range),5.5,4.0,9.0
+Germany,Domestic Beer (0.5 Liter Bottle),0.98,0.7,1.3
+Germany,"Cigarettes (Pack of 20, Marlboro)",8.7,8.2,10.0
+Germany,One-Way Ticket (Local Transport),3.3,2.6,4.1
+Germany,Monthly Public Transport Pass (Regular Price),58.0,49.0,69.0
+Germany,Taxi Start (Standard Tariff),4.85,3.5,7.0
+Germany,Taxi 1 km (Standard Tariff),2.5,2.0,3.0
+Germany,Taxi 1 Hour Waiting (Standard Tariff),35.0,30.0,40.0
+Germany,Gasoline (1 Liter),1.71,1.66,1.9
+Germany,Volkswagen Golf 1.5 (or Equivalent New Compact Car),29395.0,28000.0,29395.0
+Germany,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),34151.6,33340.0,34540.0
+Germany,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",306.88,200.0,500.0
+Germany,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",23.8,9.99,39.95
+Germany,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",42.91,30.0,50.0
+Germany,Monthly Fitness Club Membership,36.01,20.0,61.63
+Germany,"Tennis Court Rental (1 Hour, Weekend)",24.46,17.0,31.0
+Germany,Cinema Ticket (International Release),13.0,10.0,16.0
+Germany,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",513.2,250.0,1149.17
+Germany,"International Primary School, Annual Tuition per Child",15377.32,8600.0,23750.0
+Germany,Jeans (Levi's 501 or Similar),78.78,40.0,110.0
+Germany,Summer Dress in a Chain Store (e.g. Zara or H&M),37.37,20.0,60.0
+Germany,Nike Running Shoes (Mid-Range),88.49,50.0,129.0
+Germany,Men's Leather Business Shoes,112.16,60.0,180.0
+Germany,1 Bedroom Apartment in City Centre,816.16,434.17,1418.0
+Germany,1 Bedroom Apartment Outside of City Centre,631.87,351.15,1185.96
+Germany,3 Bedroom Apartment in City Centre,1525.67,1000.0,2743.0
+Germany,3 Bedroom Apartment Outside of City Centre,1169.63,800.0,2124.48
+Germany,Price per Square Meter to Buy Apartment in City Centre,5408.72,3500.0,11010.88
+Germany,Price per Square Meter to Buy Apartment Outside of Centre,3609.89,2486.0,7513.75
+Germany,Average Monthly Net Salary (After Tax),2968.22,,
+Germany,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",3.95,3.25,4.0
+Greece,Meal at an Inexpensive Restaurant,15.0,8.0,25.0
+Greece,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",50.0,38.0,80.0
+Greece,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),9.0,7.0,11.0
+Greece,Domestic Draft Beer (0.5 Liter),5.0,3.0,6.0
+Greece,Imported Beer (0.33 Liter Bottle),5.0,3.5,7.0
+Greece,Cappuccino (Regular Size),3.43,2.0,5.0
+Greece,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",2.16,1.2,3.0
+Greece,Bottled Water (0.33 Liter),0.55,0.5,1.0
+Greece,"Milk (Regular, 1 Liter)",1.5,1.0,2.0
+Greece,Fresh White Bread (500 g Loaf),1.25,1.0,2.0
+Greece,White Rice (1 kg),2.36,1.0,4.3
+Greece,"Eggs (12, Large Size)",3.87,2.4,6.0
+Greece,Local Cheese (1 kg),12.1,8.0,17.0
+Greece,Chicken Fillets (1 kg),9.14,5.0,12.87
+Greece,Beef Round or Equivalent Back Leg Red Meat (1 kg),13.02,9.0,17.0
+Greece,Apples (1 kg),1.85,1.0,2.7
+Greece,Bananas (1 kg),1.82,1.3,3.0
+Greece,Oranges (1 kg),1.29,0.78,2.5
+Greece,Tomatoes (1 kg),1.89,1.0,2.7
+Greece,Potatoes (1 kg),1.07,0.68,1.9
+Greece,Onions (1 kg),1.02,0.7,1.5
+Greece,Lettuce (1 Head),0.92,0.55,1.5
+Greece,Bottled Water (1.5 Liter),0.77,0.3,1.2
+Greece,Bottle of Wine (Mid-Range),8.0,5.0,15.0
+Greece,Domestic Beer (0.5 Liter Bottle),1.69,1.0,3.0
+Greece,"Cigarettes (Pack of 20, Marlboro)",4.8,4.5,6.0
+Greece,One-Way Ticket (Local Transport),1.2,0.6,2.0
+Greece,Monthly Public Transport Pass (Regular Price),30.0,16.0,55.0
+Greece,Taxi Start (Standard Tariff),4.0,2.3,5.0
+Greece,Taxi 1 km (Standard Tariff),1.0,0.9,2.0
+Greece,Taxi 1 Hour Waiting (Standard Tariff),15.0,10.0,22.0
+Greece,Gasoline (1 Liter),1.82,1.72,2.0
+Greece,Volkswagen Golf 1.5 (or Equivalent New Compact Car),24980.0,24980.0,27000.0
+Greece,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),24233.66,21570.0,28000.0
+Greece,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",186.86,120.0,300.0
+Greece,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",21.45,15.0,30.0
+Greece,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",28.72,25.0,38.0
+Greece,Monthly Fitness Club Membership,42.54,25.0,60.0
+Greece,"Tennis Court Rental (1 Hour, Weekend)",21.03,12.0,30.0
+Greece,Cinema Ticket (International Release),8.0,7.0,10.0
+Greece,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",404.81,290.0,700.0
+Greece,"International Primary School, Annual Tuition per Child",8828.54,4500.0,15000.0
+Greece,Jeans (Levi's 501 or Similar),78.95,40.0,120.0
+Greece,Summer Dress in a Chain Store (e.g. Zara or H&M),34.39,20.0,55.0
+Greece,Nike Running Shoes (Mid-Range),83.15,50.0,120.0
+Greece,Men's Leather Business Shoes,103.26,60.0,150.0
+Greece,1 Bedroom Apartment in City Centre,485.05,350.0,700.0
+Greece,1 Bedroom Apartment Outside of City Centre,383.82,270.0,600.0
+Greece,3 Bedroom Apartment in City Centre,825.02,550.0,1300.0
+Greece,3 Bedroom Apartment Outside of City Centre,659.85,450.0,1100.0
+Greece,Price per Square Meter to Buy Apartment in City Centre,2719.24,1700.0,4500.0
+Greece,Price per Square Meter to Buy Apartment Outside of Centre,2133.78,1310.0,3500.0
+Greece,Average Monthly Net Salary (After Tax),1007.71,,
+Greece,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",4.57,4.0,6.0
+Hungary,Meal at an Inexpensive Restaurant,4000.0,2500.0,6000.0
+Hungary,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",18000.0,12000.0,30000.0
+Hungary,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),3000.0,2500.0,3500.0
+Hungary,Domestic Draft Beer (0.5 Liter),800.0,400.0,1450.0
+Hungary,Imported Beer (0.33 Liter Bottle),800.0,600.0,1500.0
+Hungary,Cappuccino (Regular Size),846.2,400.0,1450.0
+Hungary,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",533.52,350.0,800.0
+Hungary,Bottled Water (0.33 Liter),412.48,300.0,700.0
+Hungary,"Milk (Regular, 1 Liter)",392.0,300.0,450.0
+Hungary,Fresh White Bread (500 g Loaf),493.49,350.0,800.0
+Hungary,White Rice (1 kg),766.85,499.0,1000.0
+Hungary,"Eggs (12, Large Size)",1110.85,600.0,1320.0
+Hungary,Local Cheese (1 kg),3391.48,2199.0,6000.0
+Hungary,Chicken Fillets (1 kg),2178.16,1460.0,3000.0
+Hungary,Beef Round or Equivalent Back Leg Red Meat (1 kg),4708.01,2800.0,6000.0
+Hungary,Apples (1 kg),664.86,369.0,800.0
+Hungary,Bananas (1 kg),685.38,499.0,800.0
+Hungary,Oranges (1 kg),726.21,400.0,1100.0
+Hungary,Tomatoes (1 kg),1076.99,500.0,1500.0
+Hungary,Potatoes (1 kg),351.75,200.0,500.0
+Hungary,Onions (1 kg),411.03,240.0,600.0
+Hungary,Lettuce (1 Head),494.23,300.0,800.0
+Hungary,Bottled Water (1.5 Liter),180.29,116.78,280.0
+Hungary,Bottle of Wine (Mid-Range),1503.14,779.0,2500.0
+Hungary,Domestic Beer (0.5 Liter Bottle),404.63,298.0,480.0
+Hungary,"Cigarettes (Pack of 20, Marlboro)",2497.5,2200.0,3000.0
+Hungary,One-Way Ticket (Local Transport),450.0,350.0,600.0
+Hungary,Monthly Public Transport Pass (Regular Price),9000.0,7300.0,10000.0
+Hungary,Taxi Start (Standard Tariff),1100.0,900.0,1500.0
+Hungary,Taxi 1 km (Standard Tariff),440.0,400.0,550.0
+Hungary,Taxi 1 Hour Waiting (Standard Tariff),6600.0,5400.0,6600.0
+Hungary,Gasoline (1 Liter),599.32,558.0,639.0
+Hungary,Volkswagen Golf 1.5 (or Equivalent New Compact Car),9000000.0,8990000.0,10550000.0
+Hungary,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),11622957.75,9970000.0,12505000.0
+Hungary,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",50381.77,37000.0,78461.54
+Hungary,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",8764.55,5000.0,12000.0
+Hungary,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",7418.17,5890.0,11000.0
+Hungary,Monthly Fitness Club Membership,17313.08,10000.0,26000.0
+Hungary,"Tennis Court Rental (1 Hour, Weekend)",5271.11,3500.0,8000.0
+Hungary,Cinema Ticket (International Release),2800.0,2200.0,4000.0
+Hungary,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",134921.05,62000.0,300000.0
+Hungary,"International Primary School, Annual Tuition per Child",3901325.85,2000000.0,8000000.0
+Hungary,Jeans (Levi's 501 or Similar),29353.62,13000.0,45000.0
+Hungary,Summer Dress in a Chain Store (e.g. Zara or H&M),12168.31,6000.0,20000.0
+Hungary,Nike Running Shoes (Mid-Range),30360.05,20000.0,45000.0
+Hungary,Men's Leather Business Shoes,33107.92,20000.0,50000.0
+Hungary,1 Bedroom Apartment in City Centre,191398.84,140000.0,300000.0
+Hungary,1 Bedroom Apartment Outside of City Centre,151052.63,110000.0,220000.0
+Hungary,3 Bedroom Apartment in City Centre,327916.31,200000.0,560000.0
+Hungary,3 Bedroom Apartment Outside of City Centre,261058.82,175000.0,430000.0
+Hungary,Price per Square Meter to Buy Apartment in City Centre,1211297.93,745000.0,2000000.0
+Hungary,Price per Square Meter to Buy Apartment Outside of Centre,904286.86,550000.0,1500000.0
+Hungary,Average Monthly Net Salary (After Tax),419975.44,,
+Hungary,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",7.34,5.0,10.0
+Iceland,Meal at an Inexpensive Restaurant,3350.0,2103.0,5500.0
+Iceland,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",15000.0,10000.0,30000.0
+Iceland,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),2775.0,2500.0,3300.0
+Iceland,Domestic Draft Beer (0.5 Liter),1500.0,1000.0,1750.0
+Iceland,Imported Beer (0.33 Liter Bottle),1300.0,1000.0,1700.0
+Iceland,Cappuccino (Regular Size),741.74,462.0,950.0
+Iceland,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",403.02,299.0,550.0
+Iceland,Bottled Water (0.33 Liter),350.64,250.0,500.0
+Iceland,"Milk (Regular, 1 Liter)",241.38,205.0,375.0
+Iceland,Fresh White Bread (500 g Loaf),497.38,250.0,908.0
+Iceland,White Rice (1 kg),429.86,296.0,600.0
+Iceland,"Eggs (12, Large Size)",832.88,600.0,1200.0
+Iceland,Local Cheese (1 kg),2440.94,1980.0,3000.0
+Iceland,Chicken Fillets (1 kg),3110.61,1500.0,3939.0
+Iceland,Beef Round or Equivalent Back Leg Red Meat (1 kg),5251.14,3200.0,7000.0
+Iceland,Apples (1 kg),394.71,271.76,600.0
+Iceland,Bananas (1 kg),322.59,271.76,550.0
+Iceland,Oranges (1 kg),389.08,271.76,600.0
+Iceland,Tomatoes (1 kg),659.92,431.0,880.0
+Iceland,Potatoes (1 kg),436.13,271.76,560.0
+Iceland,Onions (1 kg),244.06,198.0,300.0
+Iceland,Lettuce (1 Head),389.38,225.0,570.0
+Iceland,Bottled Water (1.5 Liter),267.96,199.0,450.0
+Iceland,Bottle of Wine (Mid-Range),2700.0,1850.0,4500.0
+Iceland,Domestic Beer (0.5 Liter Bottle),475.79,390.91,642.86
+Iceland,"Cigarettes (Pack of 20, Marlboro)",1750.0,1500.0,1890.0
+Iceland,One-Way Ticket (Local Transport),670.0,550.0,690.0
+Iceland,Monthly Public Transport Pass (Regular Price),10800.0,10400.0,11200.0
+Iceland,Taxi Start (Standard Tariff),810.0,730.0,850.0
+Iceland,Taxi 1 km (Standard Tariff),345.0,300.0,440.0
+Iceland,Taxi 1 Hour Waiting (Standard Tariff),9000.0,9000.0,10620.0
+Iceland,Gasoline (1 Liter),308.64,245.0,321.9
+Iceland,Volkswagen Golf 1.5 (or Equivalent New Compact Car),6190000.0,5365987.0,6190000.0
+Iceland,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),6548750.0,6500000.0,6750000.0
+Iceland,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",11750.82,7563.0,20000.0
+Iceland,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",3760.59,2900.0,10000.0
+Iceland,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",10898.6,7510.0,15000.0
+Iceland,Monthly Fitness Club Membership,11087.72,8000.0,16000.0
+Iceland,"Tennis Court Rental (1 Hour, Weekend)",6177.08,5500.0,7500.0
+Iceland,Cinema Ticket (International Release),2260.0,2000.0,2800.0
+Iceland,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",75814.5,35000.0,270257.0
+Iceland,"International Primary School, Annual Tuition per Child",3744295.0,3744295.0,3744295.0
+Iceland,Jeans (Levi's 501 or Similar),17436.25,10000.0,23000.0
+Iceland,Summer Dress in a Chain Store (e.g. Zara or H&M),5923.75,4000.0,15000.0
+Iceland,Nike Running Shoes (Mid-Range),20812.5,13000.0,29000.0
+Iceland,Men's Leather Business Shoes,28666.67,15000.0,42000.0
+Iceland,1 Bedroom Apartment in City Centre,291909.09,250000.0,350000.0
+Iceland,1 Bedroom Apartment Outside of City Centre,247375.0,187000.0,300000.0
+Iceland,3 Bedroom Apartment in City Centre,408421.05,350000.0,500000.0
+Iceland,3 Bedroom Apartment Outside of City Centre,329909.09,300000.0,370000.0
+Iceland,Price per Square Meter to Buy Apartment in City Centre,934110.17,850000.0,1100000.0
+Iceland,Price per Square Meter to Buy Apartment Outside of Centre,773460.31,650000.0,900000.0
+Iceland,Average Monthly Net Salary (After Tax),566555.37,,
+Iceland,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",9.17,4.9,11.0
+Ireland,Meal at an Inexpensive Restaurant,18.47,12.0,35.0
+Ireland,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",80.0,60.0,120.0
+Ireland,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),10.0,9.0,12.5
+Ireland,Domestic Draft Beer (0.5 Liter),6.0,4.5,7.5
+Ireland,Imported Beer (0.33 Liter Bottle),6.0,4.5,7.0
+Ireland,Cappuccino (Regular Size),3.86,3.0,5.0
+Ireland,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",2.5,1.8,3.5
+Ireland,Bottled Water (0.33 Liter),1.93,1.5,3.0
+Ireland,"Milk (Regular, 1 Liter)",1.36,1.0,2.0
+Ireland,Fresh White Bread (500 g Loaf),1.89,1.0,3.0
+Ireland,White Rice (1 kg),1.73,1.0,3.0
+Ireland,"Eggs (12, Large Size)",3.76,2.27,5.0
+Ireland,Local Cheese (1 kg),9.77,3.5,30.0
+Ireland,Chicken Fillets (1 kg),9.95,5.0,13.0
+Ireland,Beef Round or Equivalent Back Leg Red Meat (1 kg),12.08,7.0,20.0
+Ireland,Apples (1 kg),2.72,1.09,5.0
+Ireland,Bananas (1 kg),1.91,1.25,4.0
+Ireland,Oranges (1 kg),2.72,1.0,6.0
+Ireland,Tomatoes (1 kg),4.03,1.76,7.0
+Ireland,Potatoes (1 kg),1.81,0.99,3.0
+Ireland,Onions (1 kg),1.33,0.8,2.99
+Ireland,Lettuce (1 Head),1.17,0.89,2.0
+Ireland,Bottled Water (1.5 Liter),1.75,0.8,2.9
+Ireland,Bottle of Wine (Mid-Range),12.0,9.0,17.0
+Ireland,Domestic Beer (0.5 Liter Bottle),3.04,2.0,5.0
+Ireland,"Cigarettes (Pack of 20, Marlboro)",18.0,15.45,20.0
+Ireland,One-Way Ticket (Local Transport),2.0,1.9,4.0
+Ireland,Monthly Public Transport Pass (Regular Price),90.0,50.0,155.0
+Ireland,Taxi Start (Standard Tariff),4.8,4.0,8.0
+Ireland,Taxi 1 km (Standard Tariff),1.48,1.3,3.0
+Ireland,Taxi 1 Hour Waiting (Standard Tariff),30.0,25.0,60.0
+Ireland,Gasoline (1 Liter),1.76,1.7,1.92
+Ireland,Volkswagen Golf 1.5 (or Equivalent New Compact Car),34830.0,33865.0,36675.0
+Ireland,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),34163.81,33565.0,37000.0
+Ireland,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",205.86,140.0,360.0
+Ireland,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",20.17,13.0,35.0
+Ireland,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",46.79,35.0,65.0
+Ireland,Monthly Fitness Club Membership,48.54,30.0,77.0
+Ireland,"Tennis Court Rental (1 Hour, Weekend)",18.43,10.0,30.0
+Ireland,Cinema Ticket (International Release),12.0,10.0,15.0
+Ireland,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",1013.82,800.0,1450.0
+Ireland,"International Primary School, Annual Tuition per Child",7765.86,4500.0,15924.0
+Ireland,Jeans (Levi's 501 or Similar),87.77,50.0,120.0
+Ireland,Summer Dress in a Chain Store (e.g. Zara or H&M),41.68,25.0,65.0
+Ireland,Nike Running Shoes (Mid-Range),90.33,60.0,125.0
+Ireland,Men's Leather Business Shoes,98.36,55.0,160.0
+Ireland,1 Bedroom Apartment in City Centre,1538.67,1000.0,2300.0
+Ireland,1 Bedroom Apartment Outside of City Centre,1310.86,800.0,2000.0
+Ireland,3 Bedroom Apartment in City Centre,2509.98,1600.0,4000.0
+Ireland,3 Bedroom Apartment Outside of City Centre,2089.41,1350.0,3100.0
+Ireland,Price per Square Meter to Buy Apartment in City Centre,4521.49,2900.0,8000.0
+Ireland,Price per Square Meter to Buy Apartment Outside of Centre,3530.52,2429.0,6000.0
+Ireland,Average Monthly Net Salary (After Tax),3054.98,,
+Ireland,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",4.17,3.5,4.8
+Italy,Meal at an Inexpensive Restaurant,16.0,10.0,25.0
+Italy,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",70.0,50.0,100.0
+Italy,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),10.0,9.0,12.0
+Italy,Domestic Draft Beer (0.5 Liter),5.0,3.0,7.0
+Italy,Imported Beer (0.33 Liter Bottle),5.0,3.5,7.0
+Italy,Cappuccino (Regular Size),1.75,1.2,2.8
+Italy,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",2.66,1.94,3.5
+Italy,Bottled Water (0.33 Liter),1.22,1.0,2.0
+Italy,"Milk (Regular, 1 Liter)",1.42,1.0,2.0
+Italy,Fresh White Bread (500 g Loaf),2.07,1.0,3.5
+Italy,White Rice (1 kg),2.6,1.5,4.0
+Italy,"Eggs (12, Large Size)",3.65,2.0,5.8
+Italy,Local Cheese (1 kg),15.0,9.0,30.0
+Italy,Chicken Fillets (1 kg),11.0,6.0,15.0
+Italy,Beef Round or Equivalent Back Leg Red Meat (1 kg),17.79,10.0,25.0
+Italy,Apples (1 kg),2.26,1.0,3.0
+Italy,Bananas (1 kg),1.9,1.19,3.0
+Italy,Oranges (1 kg),2.34,1.0,4.0
+Italy,Tomatoes (1 kg),2.9,1.0,5.0
+Italy,Potatoes (1 kg),1.75,1.0,2.6
+Italy,Onions (1 kg),1.66,1.0,2.8
+Italy,Lettuce (1 Head),1.35,0.83,2.0
+Italy,Bottled Water (1.5 Liter),0.46,0.25,1.0
+Italy,Bottle of Wine (Mid-Range),6.0,3.5,10.0
+Italy,Domestic Beer (0.5 Liter Bottle),1.56,1.0,2.5
+Italy,"Cigarettes (Pack of 20, Marlboro)",6.0,5.5,7.0
+Italy,One-Way Ticket (Local Transport),1.7,1.4,2.3
+Italy,Monthly Public Transport Pass (Regular Price),38.05,30.0,52.8
+Italy,Taxi Start (Standard Tariff),5.0,3.5,10.0
+Italy,Taxi 1 km (Standard Tariff),1.5,1.2,3.0
+Italy,Taxi 1 Hour Waiting (Standard Tariff),29.0,20.0,50.0
+Italy,Gasoline (1 Liter),1.77,1.67,1.9
+Italy,Volkswagen Golf 1.5 (or Equivalent New Compact Car),32434.0,26000.0,32434.0
+Italy,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),31434.03,28273.91,33150.0
+Italy,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",200.67,130.0,318.75
+Italy,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",10.68,6.0,15.0
+Italy,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",27.16,24.0,37.78
+Italy,Monthly Fitness Club Membership,48.12,26.0,76.67
+Italy,"Tennis Court Rental (1 Hour, Weekend)",22.19,14.0,32.23
+Italy,Cinema Ticket (International Release),9.6,8.0,12.0
+Italy,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",489.6,300.0,800.0
+Italy,"International Primary School, Annual Tuition per Child",10447.69,6000.0,20534.0
+Italy,Jeans (Levi's 501 or Similar),79.19,40.0,110.0
+Italy,Summer Dress in a Chain Store (e.g. Zara or H&M),35.05,20.0,60.0
+Italy,Nike Running Shoes (Mid-Range),89.36,59.0,120.0
+Italy,Men's Leather Business Shoes,115.48,65.0,200.0
+Italy,1 Bedroom Apartment in City Centre,732.29,500.0,1472.0
+Italy,1 Bedroom Apartment Outside of City Centre,572.56,400.0,1033.1
+Italy,3 Bedroom Apartment in City Centre,1277.98,800.0,2990.91
+Italy,3 Bedroom Apartment Outside of City Centre,945.5,620.0,1797.83
+Italy,Price per Square Meter to Buy Apartment in City Centre,3308.09,2000.0,9342.87
+Italy,Price per Square Meter to Buy Apartment Outside of Centre,2057.31,1066.17,4581.52
+Italy,Average Monthly Net Salary (After Tax),1678.1,,
+Italy,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",3.72,3.0,4.9
+Kosovo,Meal at an Inexpensive Restaurant,5.0,2.5,10.0
+Kosovo,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",23.0,16.0,40.0
+Kosovo,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),5.0,4.0,6.49
+Kosovo,Domestic Draft Beer (0.5 Liter),2.0,1.5,3.0
+Kosovo,Imported Beer (0.33 Liter Bottle),2.0,1.5,3.0
+Kosovo,Cappuccino (Regular Size),1.29,1.0,2.0
+Kosovo,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",1.19,0.7,1.5
+Kosovo,Bottled Water (0.33 Liter),0.89,0.75,1.0
+Kosovo,"Milk (Regular, 1 Liter)",1.16,0.8,1.4
+Kosovo,Fresh White Bread (500 g Loaf),0.55,0.4,1.0
+Kosovo,White Rice (1 kg),1.19,1.0,2.0
+Kosovo,"Eggs (12, Large Size)",1.52,0.8,2.4
+Kosovo,Local Cheese (1 kg),6.0,3.0,10.0
+Kosovo,Chicken Fillets (1 kg),5.33,3.0,9.0
+Kosovo,Beef Round or Equivalent Back Leg Red Meat (1 kg),10.06,7.0,16.0
+Kosovo,Apples (1 kg),1.14,0.5,1.68
+Kosovo,Bananas (1 kg),1.4,1.05,2.0
+Kosovo,Oranges (1 kg),1.3,1.0,2.0
+Kosovo,Tomatoes (1 kg),1.25,0.5,2.0
+Kosovo,Potatoes (1 kg),0.81,0.35,1.25
+Kosovo,Onions (1 kg),0.75,0.5,1.0
+Kosovo,Lettuce (1 Head),0.71,0.5,1.2
+Kosovo,Bottled Water (1.5 Liter),0.5,0.3,1.0
+Kosovo,Bottle of Wine (Mid-Range),5.0,4.0,7.0
+Kosovo,Domestic Beer (0.5 Liter Bottle),0.85,0.7,1.21
+Kosovo,"Cigarettes (Pack of 20, Marlboro)",3.0,3.0,4.0
+Kosovo,One-Way Ticket (Local Transport),0.5,0.5,1.0
+Kosovo,Monthly Public Transport Pass (Regular Price),14.0,12.0,20.0
+Kosovo,Taxi Start (Standard Tariff),2.0,2.0,2.5
+Kosovo,Taxi 1 km (Standard Tariff),0.78,0.5,1.15
+Kosovo,Taxi 1 Hour Waiting (Standard Tariff),5.0,3.0,8.0
+Kosovo,Gasoline (1 Liter),1.32,1.15,1.6
+Kosovo,Volkswagen Golf 1.5 (or Equivalent New Compact Car),20000.0,20000.0,26000.0
+Kosovo,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),22400.0,22000.0,22666.67
+Kosovo,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",85.68,50.0,125.3
+Kosovo,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",9.56,7.0,14.99
+Kosovo,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",19.3,12.0,30.0
+Kosovo,Monthly Fitness Club Membership,20.72,9.0,30.0
+Kosovo,"Tennis Court Rental (1 Hour, Weekend)",7.5,5.0,15.0
+Kosovo,Cinema Ticket (International Release),4.0,3.0,5.2
+Kosovo,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",160.0,130.0,250.0
+Kosovo,"International Primary School, Annual Tuition per Child",2558.18,2000.0,6500.0
+Kosovo,Jeans (Levi's 501 or Similar),36.25,20.0,79.9
+Kosovo,Summer Dress in a Chain Store (e.g. Zara or H&M),28.62,22.0,40.0
+Kosovo,Nike Running Shoes (Mid-Range),63.17,35.0,120.0
+Kosovo,Men's Leather Business Shoes,74.99,50.0,120.0
+Kosovo,1 Bedroom Apartment in City Centre,300.63,250.0,400.0
+Kosovo,1 Bedroom Apartment Outside of City Centre,224.0,200.0,300.0
+Kosovo,3 Bedroom Apartment in City Centre,495.71,400.0,800.0
+Kosovo,3 Bedroom Apartment Outside of City Centre,365.96,300.0,600.0
+Kosovo,Price per Square Meter to Buy Apartment in City Centre,1848.26,1200.0,2500.0
+Kosovo,Price per Square Meter to Buy Apartment Outside of Centre,1122.27,820.0,1500.0
+Kosovo,Average Monthly Net Salary (After Tax),531.97,,
+Kosovo,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",4.46,4.0,6.0
+Latvia,Meal at an Inexpensive Restaurant,10.0,6.0,15.0
+Latvia,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",50.0,35.0,100.0
+Latvia,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),7.0,6.0,9.0
+Latvia,Domestic Draft Beer (0.5 Liter),4.5,2.0,6.0
+Latvia,Imported Beer (0.33 Liter Bottle),4.0,2.0,5.1
+Latvia,Cappuccino (Regular Size),2.82,1.85,4.5
+Latvia,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",1.53,0.99,3.0
+Latvia,Bottled Water (0.33 Liter),1.19,0.8,2.5
+Latvia,"Milk (Regular, 1 Liter)",1.09,0.8,1.4
+Latvia,Fresh White Bread (500 g Loaf),1.36,0.8,2.0
+Latvia,White Rice (1 kg),2.53,1.0,4.0
+Latvia,"Eggs (12, Large Size)",2.88,1.67,3.84
+Latvia,Local Cheese (1 kg),9.16,7.0,14.0
+Latvia,Chicken Fillets (1 kg),6.95,4.0,9.0
+Latvia,Beef Round or Equivalent Back Leg Red Meat (1 kg),11.7,6.0,15.0
+Latvia,Apples (1 kg),1.44,0.59,3.0
+Latvia,Bananas (1 kg),1.61,1.2,3.0
+Latvia,Oranges (1 kg),2.24,1.5,4.0
+Latvia,Tomatoes (1 kg),2.98,1.5,5.56
+Latvia,Potatoes (1 kg),0.87,0.4,2.0
+Latvia,Onions (1 kg),0.91,0.5,2.0
+Latvia,Lettuce (1 Head),1.52,1.0,2.0
+Latvia,Bottled Water (1.5 Liter),0.78,0.39,1.5
+Latvia,Bottle of Wine (Mid-Range),7.0,5.0,13.0
+Latvia,Domestic Beer (0.5 Liter Bottle),1.56,1.0,2.0
+Latvia,"Cigarettes (Pack of 20, Marlboro)",5.0,4.5,6.0
+Latvia,One-Way Ticket (Local Transport),1.5,0.85,2.0
+Latvia,Monthly Public Transport Pass (Regular Price),30.0,30.0,50.0
+Latvia,Taxi Start (Standard Tariff),2.55,1.2,3.0
+Latvia,Taxi 1 km (Standard Tariff),0.71,0.5,1.0
+Latvia,Taxi 1 Hour Waiting (Standard Tariff),12.0,9.0,18.6
+Latvia,Gasoline (1 Liter),1.6,1.5,1.9
+Latvia,Volkswagen Golf 1.5 (or Equivalent New Compact Car),24388.0,23800.0,26000.0
+Latvia,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),26918.75,25000.0,28400.0
+Latvia,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",272.01,212.5,386.36
+Latvia,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",16.65,10.0,30.98
+Latvia,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",17.26,12.0,25.0
+Latvia,Monthly Fitness Club Membership,38.88,20.0,55.0
+Latvia,"Tennis Court Rental (1 Hour, Weekend)",27.33,16.0,38.0
+Latvia,Cinema Ticket (International Release),9.0,6.7,12.0
+Latvia,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",432.35,200.0,1000.0
+Latvia,"International Primary School, Annual Tuition per Child",14900.0,10000.0,22950.0
+Latvia,Jeans (Levi's 501 or Similar),69.54,30.0,120.0
+Latvia,Summer Dress in a Chain Store (e.g. Zara or H&M),40.69,20.0,70.0
+Latvia,Nike Running Shoes (Mid-Range),76.78,50.0,120.0
+Latvia,Men's Leather Business Shoes,118.15,80.0,250.0
+Latvia,1 Bedroom Apartment in City Centre,380.79,240.0,600.0
+Latvia,1 Bedroom Apartment Outside of City Centre,267.81,180.0,425.0
+Latvia,3 Bedroom Apartment in City Centre,810.93,400.0,1200.0
+Latvia,3 Bedroom Apartment Outside of City Centre,551.02,330.0,1000.0
+Latvia,Price per Square Meter to Buy Apartment in City Centre,2404.58,1300.0,3000.0
+Latvia,Price per Square Meter to Buy Apartment Outside of Centre,1518.34,853.0,2500.0
+Latvia,Average Monthly Net Salary (After Tax),1144.14,,
+Latvia,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",4.25,2.52,6.0
+Liechtenstein,Meal at an Inexpensive Restaurant,,15.0,40.0
+Liechtenstein,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",,60.0,140.0
+Liechtenstein,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),,15.0,18.0
+Liechtenstein,Domestic Draft Beer (0.5 Liter),,4.0,13.0
+Liechtenstein,Imported Beer (0.33 Liter Bottle),,4.5,11.0
+Liechtenstein,Cappuccino (Regular Size),,4.5,7.0
+Liechtenstein,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",,3.0,8.0
+Liechtenstein,Bottled Water (0.33 Liter),,4.0,5.0
+Liechtenstein,"Milk (Regular, 1 Liter)",,1.4,3.0
+Liechtenstein,Fresh White Bread (500 g Loaf),,2.0,4.5
+Liechtenstein,White Rice (1 kg),,2.3,2.5
+Liechtenstein,"Eggs (12, Large Size)",,4.8,12.0
+Liechtenstein,Local Cheese (1 kg),,20.0,25.0
+Liechtenstein,Chicken Fillets (1 kg),,15.0,25.0
+Liechtenstein,Beef Round or Equivalent Back Leg Red Meat (1 kg),,25.0,65.0
+Liechtenstein,Apples (1 kg),,2.8,3.0
+Liechtenstein,Bananas (1 kg),,1.99,5.0
+Liechtenstein,Oranges (1 kg),,3.0,4.0
+Liechtenstein,Tomatoes (1 kg),,2.0,7.0
+Liechtenstein,Potatoes (1 kg),,2.0,2.5
+Liechtenstein,Onions (1 kg),,1.0,2.5
+Liechtenstein,Lettuce (1 Head),,1.5,2.0
+Liechtenstein,Bottled Water (1.5 Liter),,1.2,2.0
+Liechtenstein,Bottle of Wine (Mid-Range),,10.0,35.0
+Liechtenstein,Domestic Beer (0.5 Liter Bottle),,1.64,2.31
+Liechtenstein,"Cigarettes (Pack of 20, Marlboro)",,10.0,11.0
+Liechtenstein,One-Way Ticket (Local Transport),,2.0,2.85
+Liechtenstein,Monthly Public Transport Pass (Regular Price),,68.0,100.0
+Liechtenstein,Taxi Start (Standard Tariff),,1.45,1.6
+Liechtenstein,Taxi 1 km (Standard Tariff),,5.0,5.0
+Liechtenstein,Taxi 1 Hour Waiting (Standard Tariff),,,
+Liechtenstein,Gasoline (1 Liter),,1.82,2.1
+Liechtenstein,Volkswagen Golf 1.5 (or Equivalent New Compact Car),,28455.0,30000.0
+Liechtenstein,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),,27010.0,33000.0
+Liechtenstein,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",,70.0,200.0
+Liechtenstein,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",,15.0,39.0
+Liechtenstein,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",,30.0,80.0
+Liechtenstein,Monthly Fitness Club Membership,,25.33,100.0
+Liechtenstein,"Tennis Court Rental (1 Hour, Weekend)",,15.0,20.0
+Liechtenstein,Cinema Ticket (International Release),,16.0,29.07
+Liechtenstein,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",,250.0,300.0
+Liechtenstein,"International Primary School, Annual Tuition per Child",,5000.0,23000.0
+Liechtenstein,Jeans (Levi's 501 or Similar),,50.0,180.0
+Liechtenstein,Summer Dress in a Chain Store (e.g. Zara or H&M),,40.0,42.5
+Liechtenstein,Nike Running Shoes (Mid-Range),,100.0,200.0
+Liechtenstein,Men's Leather Business Shoes,,70.0,400.0
+Liechtenstein,1 Bedroom Apartment in City Centre,,900.0,1500.0
+Liechtenstein,1 Bedroom Apartment Outside of City Centre,,1066.67,1300.0
+Liechtenstein,3 Bedroom Apartment in City Centre,,2000.0,3000.0
+Liechtenstein,3 Bedroom Apartment Outside of City Centre,,1800.0,2500.0
+Liechtenstein,Price per Square Meter to Buy Apartment in City Centre,,10000.0,20000.0
+Liechtenstein,Price per Square Meter to Buy Apartment Outside of Centre,,4250.0,8000.0
+Liechtenstein,Average Monthly Net Salary (After Tax),,,
+Liechtenstein,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",7.4,4.0,10.0
+Lithuania,Meal at an Inexpensive Restaurant,12.0,7.0,15.0
+Lithuania,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",60.0,40.0,80.5
+Lithuania,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),7.0,6.5,9.15
+Lithuania,Domestic Draft Beer (0.5 Liter),5.0,3.5,6.5
+Lithuania,Imported Beer (0.33 Liter Bottle),4.5,3.0,6.0
+Lithuania,Cappuccino (Regular Size),3.15,2.0,4.0
+Lithuania,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",2.23,1.1,3.0
+Lithuania,Bottled Water (0.33 Liter),2.11,1.0,4.0
+Lithuania,"Milk (Regular, 1 Liter)",1.3,0.9,2.0
+Lithuania,Fresh White Bread (500 g Loaf),1.41,0.99,2.09
+Lithuania,White Rice (1 kg),2.12,1.0,3.0
+Lithuania,"Eggs (12, Large Size)",2.79,1.67,3.6
+Lithuania,Local Cheese (1 kg),10.28,6.0,19.9
+Lithuania,Chicken Fillets (1 kg),6.71,3.0,10.0
+Lithuania,Beef Round or Equivalent Back Leg Red Meat (1 kg),10.61,7.0,14.0
+Lithuania,Apples (1 kg),1.48,0.8,2.5
+Lithuania,Bananas (1 kg),1.39,1.0,2.0
+Lithuania,Oranges (1 kg),1.82,1.0,2.99
+Lithuania,Tomatoes (1 kg),2.79,1.39,4.0
+Lithuania,Potatoes (1 kg),0.78,0.29,1.35
+Lithuania,Onions (1 kg),0.8,0.5,1.09
+Lithuania,Lettuce (1 Head),1.51,1.0,2.0
+Lithuania,Bottled Water (1.5 Liter),0.8,0.37,1.05
+Lithuania,Bottle of Wine (Mid-Range),8.0,6.0,12.0
+Lithuania,Domestic Beer (0.5 Liter Bottle),1.49,1.0,2.0
+Lithuania,"Cigarettes (Pack of 20, Marlboro)",5.2,5.0,6.0
+Lithuania,One-Way Ticket (Local Transport),1.0,0.9,1.5
+Lithuania,Monthly Public Transport Pass (Regular Price),35.0,28.0,39.0
+Lithuania,Taxi Start (Standard Tariff),2.62,1.0,4.0
+Lithuania,Taxi 1 km (Standard Tariff),1.0,0.79,1.5
+Lithuania,Taxi 1 Hour Waiting (Standard Tariff),12.6,10.0,14.28
+Lithuania,Gasoline (1 Liter),1.44,1.38,1.6
+Lithuania,Volkswagen Golf 1.5 (or Equivalent New Compact Car),24388.0,24388.0,28000.0
+Lithuania,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),25806.67,25700.0,25806.67
+Lithuania,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",202.35,141.67,394.92
+Lithuania,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",13.18,9.0,17.5
+Lithuania,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",14.09,10.0,25.0
+Lithuania,Monthly Fitness Club Membership,35.45,20.0,65.0
+Lithuania,"Tennis Court Rental (1 Hour, Weekend)",25.2,15.0,33.0
+Lithuania,Cinema Ticket (International Release),8.0,7.0,14.0
+Lithuania,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",546.67,400.0,810.0
+Lithuania,"International Primary School, Annual Tuition per Child",8686.0,6950.0,11700.0
+Lithuania,Jeans (Levi's 501 or Similar),74.8,30.0,120.0
+Lithuania,Summer Dress in a Chain Store (e.g. Zara or H&M),35.63,20.0,50.0
+Lithuania,Nike Running Shoes (Mid-Range),88.41,50.0,120.0
+Lithuania,Men's Leather Business Shoes,124.48,70.0,200.0
+Lithuania,1 Bedroom Apartment in City Centre,589.19,350.0,800.0
+Lithuania,1 Bedroom Apartment Outside of City Centre,388.29,250.0,650.0
+Lithuania,3 Bedroom Apartment in City Centre,1003.94,700.0,1500.0
+Lithuania,3 Bedroom Apartment Outside of City Centre,669.88,500.0,1000.0
+Lithuania,Price per Square Meter to Buy Apartment in City Centre,3301.08,1600.0,5610.0
+Lithuania,Price per Square Meter to Buy Apartment Outside of Centre,1872.61,1000.0,3500.0
+Lithuania,Average Monthly Net Salary (After Tax),1334.12,,
+Lithuania,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",4.04,2.5,5.0
+Luxembourg,Meal at an Inexpensive Restaurant,20.0,11.0,40.0
+Luxembourg,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",80.0,69.0,125.0
+Luxembourg,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),13.0,12.0,15.0
+Luxembourg,Domestic Draft Beer (0.5 Liter),5.0,3.5,8.0
+Luxembourg,Imported Beer (0.33 Liter Bottle),5.0,4.0,7.0
+Luxembourg,Cappuccino (Regular Size),3.71,2.0,5.0
+Luxembourg,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",3.0,2.0,5.0
+Luxembourg,Bottled Water (0.33 Liter),3.52,2.0,6.0
+Luxembourg,"Milk (Regular, 1 Liter)",1.55,1.0,2.0
+Luxembourg,Fresh White Bread (500 g Loaf),2.74,1.75,5.0
+Luxembourg,White Rice (1 kg),2.7,1.5,4.5
+Luxembourg,"Eggs (12, Large Size)",4.25,2.9,6.0
+Luxembourg,Local Cheese (1 kg),18.54,7.0,25.0
+Luxembourg,Chicken Fillets (1 kg),13.86,7.49,20.0
+Luxembourg,Beef Round or Equivalent Back Leg Red Meat (1 kg),23.14,14.0,40.0
+Luxembourg,Apples (1 kg),2.65,1.0,4.0
+Luxembourg,Bananas (1 kg),2.12,1.3,4.0
+Luxembourg,Oranges (1 kg),2.88,1.0,6.0
+Luxembourg,Tomatoes (1 kg),3.58,2.0,6.0
+Luxembourg,Potatoes (1 kg),2.44,1.2,4.0
+Luxembourg,Onions (1 kg),2.13,1.0,3.0
+Luxembourg,Lettuce (1 Head),1.82,1.0,2.0
+Luxembourg,Bottled Water (1.5 Liter),0.93,0.4,1.5
+Luxembourg,Bottle of Wine (Mid-Range),10.0,7.0,15.0
+Luxembourg,Domestic Beer (0.5 Liter Bottle),2.12,1.2,3.0
+Luxembourg,"Cigarettes (Pack of 20, Marlboro)",6.5,6.0,9.0
+Luxembourg,One-Way Ticket (Local Transport),0.0,0.0,0.0
+Luxembourg,Monthly Public Transport Pass (Regular Price),0.0,0.0,0.0
+Luxembourg,Taxi Start (Standard Tariff),4.2,4.0,10.0
+Luxembourg,Taxi 1 km (Standard Tariff),3.5,3.5,5.0
+Luxembourg,Taxi 1 Hour Waiting (Standard Tariff),50.0,40.0,60.0
+Luxembourg,Gasoline (1 Liter),1.56,1.41,1.83
+Luxembourg,Volkswagen Golf 1.5 (or Equivalent New Compact Car),27480.0,27480.0,30000.0
+Luxembourg,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),29608.75,28785.0,33000.0
+Luxembourg,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",255.19,170.0,400.0
+Luxembourg,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",25.31,15.0,45.0
+Luxembourg,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",49.6,40.0,68.0
+Luxembourg,Monthly Fitness Club Membership,53.1,25.0,90.0
+Luxembourg,"Tennis Court Rental (1 Hour, Weekend)",23.0,20.0,25.0
+Luxembourg,Cinema Ticket (International Release),15.0,13.0,20.0
+Luxembourg,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",1302.58,900.0,1600.0
+Luxembourg,"International Primary School, Annual Tuition per Child",14530.0,9000.0,21398.0
+Luxembourg,Jeans (Levi's 501 or Similar),87.67,44.5,120.0
+Luxembourg,Summer Dress in a Chain Store (e.g. Zara or H&M),43.55,19.5,60.0
+Luxembourg,Nike Running Shoes (Mid-Range),101.62,75.0,150.0
+Luxembourg,Men's Leather Business Shoes,127.14,80.0,160.0
+Luxembourg,1 Bedroom Apartment in City Centre,1709.26,1400.0,2103.0
+Luxembourg,1 Bedroom Apartment Outside of City Centre,1473.5,1200.0,2000.0
+Luxembourg,3 Bedroom Apartment in City Centre,3014.57,2200.0,4000.0
+Luxembourg,3 Bedroom Apartment Outside of City Centre,2395.71,1900.0,3300.0
+Luxembourg,Price per Square Meter to Buy Apartment in City Centre,9742.54,7500.0,14691.06
+Luxembourg,Price per Square Meter to Buy Apartment Outside of Centre,7427.25,6000.0,10000.0
+Luxembourg,Average Monthly Net Salary (After Tax),4714.41,,
+Luxembourg,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",3.33,1.85,4.5
+Malta,Meal at an Inexpensive Restaurant,15.0,10.0,25.0
+Malta,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",75.0,45.0,110.0
+Malta,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),10.0,9.1,12.0
+Malta,Domestic Draft Beer (0.5 Liter),4.0,2.0,5.0
+Malta,Imported Beer (0.33 Liter Bottle),4.0,2.8,5.9
+Malta,Cappuccino (Regular Size),2.46,1.5,4.09
+Malta,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",2.27,1.5,3.0
+Malta,Bottled Water (0.33 Liter),1.48,1.0,2.5
+Malta,"Milk (Regular, 1 Liter)",1.16,1.0,1.5
+Malta,Fresh White Bread (500 g Loaf),1.17,0.78,2.0
+Malta,White Rice (1 kg),3.2,2.0,5.0
+Malta,"Eggs (12, Large Size)",3.37,1.8,4.4
+Malta,Local Cheese (1 kg),9.28,4.41,16.0
+Malta,Chicken Fillets (1 kg),8.53,4.0,11.55
+Malta,Beef Round or Equivalent Back Leg Red Meat (1 kg),14.99,10.0,24.0
+Malta,Apples (1 kg),2.81,1.78,4.5
+Malta,Bananas (1 kg),1.87,1.3,3.0
+Malta,Oranges (1 kg),2.52,1.5,6.61
+Malta,Tomatoes (1 kg),2.84,1.2,5.0
+Malta,Potatoes (1 kg),1.75,0.8,4.0
+Malta,Onions (1 kg),1.87,1.0,3.0
+Malta,Lettuce (1 Head),1.69,1.0,3.0
+Malta,Bottled Water (1.5 Liter),0.83,0.5,1.5
+Malta,Bottle of Wine (Mid-Range),7.0,4.0,12.0
+Malta,Domestic Beer (0.5 Liter Bottle),1.53,1.0,2.5
+Malta,"Cigarettes (Pack of 20, Marlboro)",6.0,5.5,6.95
+Malta,One-Way Ticket (Local Transport),2.0,1.75,2.5
+Malta,Monthly Public Transport Pass (Regular Price),0.0,0.0,30.0
+Malta,Taxi Start (Standard Tariff),5.0,3.5,10.0
+Malta,Taxi 1 km (Standard Tariff),2.0,1.5,4.0
+Malta,Taxi 1 Hour Waiting (Standard Tariff),29.2,24.0,50.0
+Malta,Gasoline (1 Liter),1.34,1.34,1.38
+Malta,Volkswagen Golf 1.5 (or Equivalent New Compact Car),25000.0,22800.0,33800.0
+Malta,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),33699.93,32000.0,34895.0
+Malta,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",92.88,61.82,150.0
+Malta,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",23.5,13.0,35.0
+Malta,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",30.83,25.0,43.0
+Malta,Monthly Fitness Club Membership,60.37,30.42,83.33
+Malta,"Tennis Court Rental (1 Hour, Weekend)",18.7,10.0,30.0
+Malta,Cinema Ticket (International Release),9.25,8.0,13.0
+Malta,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",355.65,225.0,708.33
+Malta,"International Primary School, Annual Tuition per Child",9562.91,6000.0,13500.0
+Malta,Jeans (Levi's 501 or Similar),86.17,30.0,136.0
+Malta,Summer Dress in a Chain Store (e.g. Zara or H&M),40.48,20.0,70.0
+Malta,Nike Running Shoes (Mid-Range),90.15,65.0,125.0
+Malta,Men's Leather Business Shoes,96.3,55.0,150.0
+Malta,1 Bedroom Apartment in City Centre,1028.56,750.0,1560.0
+Malta,1 Bedroom Apartment Outside of City Centre,845.71,694.0,1100.0
+Malta,3 Bedroom Apartment in City Centre,1735.53,1200.0,2900.0
+Malta,3 Bedroom Apartment Outside of City Centre,1369.19,1000.0,2113.64
+Malta,Price per Square Meter to Buy Apartment in City Centre,3840.42,2500.0,5610.0
+Malta,Price per Square Meter to Buy Apartment Outside of Centre,2905.77,2100.0,3900.0
+Malta,Average Monthly Net Salary (After Tax),1591.2,,
+Malta,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",4.15,2.9,5.43
+Moldova,Meal at an Inexpensive Restaurant,150.0,120.0,300.0
+Moldova,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",600.0,400.0,1400.0
+Moldova,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),150.0,120.0,175.0
+Moldova,Domestic Draft Beer (0.5 Liter),30.0,18.0,60.0
+Moldova,Imported Beer (0.33 Liter Bottle),35.0,27.0,70.0
+Moldova,Cappuccino (Regular Size),31.31,17.0,45.0
+Moldova,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",17.08,13.0,30.0
+Moldova,Bottled Water (0.33 Liter),12.19,8.0,20.0
+Moldova,"Milk (Regular, 1 Liter)",22.23,17.0,30.0
+Moldova,Fresh White Bread (500 g Loaf),10.81,7.0,22.0
+Moldova,White Rice (1 kg),24.05,17.0,30.0
+Moldova,"Eggs (12, Large Size)",42.9,24.0,54.0
+Moldova,Local Cheese (1 kg),168.51,80.0,400.0
+Moldova,Chicken Fillets (1 kg),93.72,60.0,108.0
+Moldova,Beef Round or Equivalent Back Leg Red Meat (1 kg),149.0,110.0,200.95
+Moldova,Apples (1 kg),17.36,8.0,29.0
+Moldova,Bananas (1 kg),32.86,24.0,45.0
+Moldova,Oranges (1 kg),32.47,19.0,65.0
+Moldova,Tomatoes (1 kg),35.01,20.0,44.0
+Moldova,Potatoes (1 kg),13.06,9.0,19.0
+Moldova,Onions (1 kg),9.46,6.0,20.0
+Moldova,Lettuce (1 Head),23.77,8.0,40.0
+Moldova,Bottled Water (1.5 Liter),14.85,10.0,20.0
+Moldova,Bottle of Wine (Mid-Range),80.0,60.0,160.0
+Moldova,Domestic Beer (0.5 Liter Bottle),21.42,15.0,26.0
+Moldova,"Cigarettes (Pack of 20, Marlboro)",60.0,54.0,75.0
+Moldova,One-Way Ticket (Local Transport),6.0,6.0,6.0
+Moldova,Monthly Public Transport Pass (Regular Price),234.0,233.0,372.0
+Moldova,Taxi Start (Standard Tariff),35.0,30.0,50.0
+Moldova,Taxi 1 km (Standard Tariff),5.25,4.0,13.0
+Moldova,Taxi 1 Hour Waiting (Standard Tariff),90.0,60.0,323.0
+Moldova,Gasoline (1 Liter),23.73,22.0,27.0
+Moldova,Volkswagen Golf 1.5 (or Equivalent New Compact Car),526000.0,500000.0,600000.0
+Moldova,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),496044.13,370392.0,600000.0
+Moldova,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",3514.39,2223.08,6028.4
+Moldova,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",156.3,90.0,250.0
+Moldova,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",177.04,120.0,250.0
+Moldova,Monthly Fitness Club Membership,633.42,300.0,1080.0
+Moldova,"Tennis Court Rental (1 Hour, Weekend)",330.18,200.0,500.0
+Moldova,Cinema Ticket (International Release),150.0,100.0,190.0
+Moldova,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",6625.65,3100.0,9209.99
+Moldova,"International Primary School, Annual Tuition per Child",117446.95,50000.0,271277.99
+Moldova,Jeans (Levi's 501 or Similar),1133.47,600.0,2269.0
+Moldova,Summer Dress in a Chain Store (e.g. Zara or H&M),782.84,400.0,1500.0
+Moldova,Nike Running Shoes (Mid-Range),1903.87,1200.0,2500.0
+Moldova,Men's Leather Business Shoes,2026.38,1200.0,3000.0
+Moldova,1 Bedroom Apartment in City Centre,10586.43,7000.0,16000.0
+Moldova,1 Bedroom Apartment Outside of City Centre,7040.57,4000.0,10000.0
+Moldova,3 Bedroom Apartment in City Centre,20002.41,12000.0,40189.33
+Moldova,3 Bedroom Apartment Outside of City Centre,13341.52,9000.0,24000.0
+Moldova,Price per Square Meter to Buy Apartment in City Centre,43597.51,34160.93,56265.06
+Moldova,Price per Square Meter to Buy Apartment Outside of Centre,30456.61,20000.0,40000.0
+Moldova,Average Monthly Net Salary (After Tax),13009.52,,
+Moldova,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",8.55,7.19,10.5
+Monaco,Meal at an Inexpensive Restaurant,25.0,15.0,50.0
+Monaco,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",146.49,110.77,220.0
+Monaco,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),11.0,9.23,11.9
+Monaco,Domestic Draft Beer (0.5 Liter),9.0,4.5,11.08
+Monaco,Imported Beer (0.33 Liter Bottle),8.1,5.5,12.0
+Monaco,Cappuccino (Regular Size),3.81,2.2,8.0
+Monaco,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",6.06,4.77,8.31
+Monaco,Bottled Water (0.33 Liter),6.91,4.0,12.0
+Monaco,"Milk (Regular, 1 Liter)",1.69,1.14,2.0
+Monaco,Fresh White Bread (500 g Loaf),4.09,1.5,6.0
+Monaco,White Rice (1 kg),3.27,2.0,6.0
+Monaco,"Eggs (12, Large Size)",4.49,3.48,5.0
+Monaco,Local Cheese (1 kg),12.2,6.6,15.0
+Monaco,Chicken Fillets (1 kg),16.81,9.58,20.0
+Monaco,Beef Round or Equivalent Back Leg Red Meat (1 kg),19.86,9.0,20.0
+Monaco,Apples (1 kg),3.4,1.65,6.0
+Monaco,Bananas (1 kg),5.33,1.99,8.0
+Monaco,Oranges (1 kg),3.26,1.75,4.27
+Monaco,Tomatoes (1 kg),5.32,3.0,9.0
+Monaco,Potatoes (1 kg),4.11,2.0,5.0
+Monaco,Onions (1 kg),4.33,2.0,5.0
+Monaco,Lettuce (1 Head),3.2,1.19,6.0
+Monaco,Bottled Water (1.5 Liter),6.0,2.0,9.0
+Monaco,Bottle of Wine (Mid-Range),9.5,5.0,15.0
+Monaco,Domestic Beer (0.5 Liter Bottle),1.71,1.0,2.55
+Monaco,"Cigarettes (Pack of 20, Marlboro)",12.5,8.0,15.0
+Monaco,One-Way Ticket (Local Transport),1.85,1.5,2.0
+Monaco,Monthly Public Transport Pass (Regular Price),22.0,20.0,50.0
+Monaco,Taxi Start (Standard Tariff),5.0,,
+Monaco,Taxi 1 km (Standard Tariff),1.7,1.4,2.0
+Monaco,Taxi 1 Hour Waiting (Standard Tariff),90.0,80.0,100.0
+Monaco,Gasoline (1 Liter),2.09,1.66,2.13
+Monaco,Volkswagen Golf 1.5 (or Equivalent New Compact Car),48457.5,48355.0,48560.0
+Monaco,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),45188.67,38566.0,45188.67
+Monaco,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",348.67,187.0,510.0
+Monaco,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",47.0,30.0,56.0
+Monaco,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",58.6,49.0,100.0
+Monaco,Monthly Fitness Club Membership,295.83,100.0,500.0
+Monaco,"Tennis Court Rental (1 Hour, Weekend)",38.75,20.0,50.0
+Monaco,Cinema Ticket (International Release),12.0,10.0,16.0
+Monaco,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",2366.67,700.0,3200.0
+Monaco,"International Primary School, Annual Tuition per Child",30875.0,24000.0,60000.0
+Monaco,Jeans (Levi's 501 or Similar),176.0,75.0,200.0
+Monaco,Summer Dress in a Chain Store (e.g. Zara or H&M),73.0,49.0,100.0
+Monaco,Nike Running Shoes (Mid-Range),174.33,100.0,199.0
+Monaco,Men's Leather Business Shoes,516.33,250.0,800.0
+Monaco,1 Bedroom Apartment in City Centre,6750.0,2500.0,13000.0
+Monaco,1 Bedroom Apartment Outside of City Centre,5342.83,2000.0,10924.0
+Monaco,3 Bedroom Apartment in City Centre,9433.33,3800.0,14500.0
+Monaco,3 Bedroom Apartment Outside of City Centre,8333.33,6000.0,10000.0
+Monaco,Price per Square Meter to Buy Apartment in City Centre,59465.21,24791.25,90000.0
+Monaco,Price per Square Meter to Buy Apartment Outside of Centre,49500.0,42000.0,75000.0
+Monaco,Average Monthly Net Salary (After Tax),8213.28,,
+Monaco,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",2.83,2.0,4.0
+Montenegro,Meal at an Inexpensive Restaurant,10.0,6.0,15.0
+Montenegro,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",45.0,30.0,80.0
+Montenegro,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),9.0,7.0,10.0
+Montenegro,Domestic Draft Beer (0.5 Liter),2.5,1.45,4.0
+Montenegro,Imported Beer (0.33 Liter Bottle),3.0,2.2,4.0
+Montenegro,Cappuccino (Regular Size),2.19,1.3,4.0
+Montenegro,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",2.11,1.5,3.0
+Montenegro,Bottled Water (0.33 Liter),1.37,1.0,2.0
+Montenegro,"Milk (Regular, 1 Liter)",1.12,0.9,1.6
+Montenegro,Fresh White Bread (500 g Loaf),0.89,0.62,1.5
+Montenegro,White Rice (1 kg),1.95,1.14,3.0
+Montenegro,"Eggs (12, Large Size)",2.83,2.4,3.59
+Montenegro,Local Cheese (1 kg),8.0,6.0,14.0
+Montenegro,Chicken Fillets (1 kg),7.07,4.0,10.0
+Montenegro,Beef Round or Equivalent Back Leg Red Meat (1 kg),10.64,8.0,14.99
+Montenegro,Apples (1 kg),1.28,0.8,2.0
+Montenegro,Bananas (1 kg),1.55,1.0,2.25
+Montenegro,Oranges (1 kg),1.42,0.89,2.4
+Montenegro,Tomatoes (1 kg),2.23,1.3,3.0
+Montenegro,Potatoes (1 kg),0.86,0.6,1.0
+Montenegro,Onions (1 kg),0.97,0.5,1.5
+Montenegro,Lettuce (1 Head),1.44,0.8,2.3
+Montenegro,Bottled Water (1.5 Liter),0.74,0.5,1.0
+Montenegro,Bottle of Wine (Mid-Range),5.0,3.8,11.0
+Montenegro,Domestic Beer (0.5 Liter Bottle),0.97,0.69,1.52
+Montenegro,"Cigarettes (Pack of 20, Marlboro)",3.6,3.3,4.0
+Montenegro,One-Way Ticket (Local Transport),1.0,0.9,2.0
+Montenegro,Monthly Public Transport Pass (Regular Price),30.0,25.0,40.0
+Montenegro,Taxi Start (Standard Tariff),1.0,0.5,2.0
+Montenegro,Taxi 1 km (Standard Tariff),1.0,0.6,1.37
+Montenegro,Taxi 1 Hour Waiting (Standard Tariff),11.0,7.0,15.0
+Montenegro,Gasoline (1 Liter),1.46,1.4,1.6
+Montenegro,Volkswagen Golf 1.5 (or Equivalent New Compact Car),27254.0,27000.0,29000.0
+Montenegro,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),23732.5,20400.0,27000.0
+Montenegro,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",111.05,76.5,188.89
+Montenegro,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",14.28,10.0,22.0
+Montenegro,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",28.51,22.0,40.0
+Montenegro,Monthly Fitness Club Membership,40.15,20.0,60.0
+Montenegro,"Tennis Court Rental (1 Hour, Weekend)",11.9,9.0,15.0
+Montenegro,Cinema Ticket (International Release),5.0,4.0,7.0
+Montenegro,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",298.85,150.0,450.0
+Montenegro,"International Primary School, Annual Tuition per Child",7564.4,5000.0,15000.0
+Montenegro,Jeans (Levi's 501 or Similar),74.83,40.0,119.0
+Montenegro,Summer Dress in a Chain Store (e.g. Zara or H&M),35.96,20.0,50.0
+Montenegro,Nike Running Shoes (Mid-Range),83.6,60.0,110.0
+Montenegro,Men's Leather Business Shoes,103.8,80.0,150.0
+Montenegro,1 Bedroom Apartment in City Centre,577.62,430.0,765.0
+Montenegro,1 Bedroom Apartment Outside of City Centre,421.64,300.0,600.0
+Montenegro,3 Bedroom Apartment in City Centre,1037.7,650.0,1800.0
+Montenegro,3 Bedroom Apartment Outside of City Centre,792.2,500.0,1400.0
+Montenegro,Price per Square Meter to Buy Apartment in City Centre,2656.34,2000.0,5000.0
+Montenegro,Price per Square Meter to Buy Apartment Outside of Centre,1986.83,1500.0,2500.0
+Montenegro,Average Monthly Net Salary (After Tax),894.85,,
+Montenegro,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",5.48,5.0,6.5
+Netherlands,Meal at an Inexpensive Restaurant,20.0,12.0,30.0
+Netherlands,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",80.0,60.0,120.0
+Netherlands,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),12.0,10.0,15.0
+Netherlands,Domestic Draft Beer (0.5 Liter),6.0,4.0,8.0
+Netherlands,Imported Beer (0.33 Liter Bottle),5.0,4.0,7.0
+Netherlands,Cappuccino (Regular Size),3.67,2.5,5.26
+Netherlands,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",3.22,2.5,4.0
+Netherlands,Bottled Water (0.33 Liter),2.67,2.0,3.5
+Netherlands,"Milk (Regular, 1 Liter)",1.18,0.95,1.79
+Netherlands,Fresh White Bread (500 g Loaf),2.03,1.0,3.0
+Netherlands,White Rice (1 kg),2.56,1.6,3.23
+Netherlands,"Eggs (12, Large Size)",4.29,2.48,4.9
+Netherlands,Local Cheese (1 kg),12.36,8.5,19.2
+Netherlands,Chicken Fillets (1 kg),13.2,7.5,15.17
+Netherlands,Beef Round or Equivalent Back Leg Red Meat (1 kg),15.04,11.0,25.0
+Netherlands,Apples (1 kg),2.38,1.59,3.2
+Netherlands,Bananas (1 kg),2.19,1.5,3.0
+Netherlands,Oranges (1 kg),1.75,1.5,3.75
+Netherlands,Tomatoes (1 kg),3.87,1.99,5.95
+Netherlands,Potatoes (1 kg),1.7,1.0,2.1
+Netherlands,Onions (1 kg),1.78,1.0,2.78
+Netherlands,Lettuce (1 Head),1.12,1.0,1.5
+Netherlands,Bottled Water (1.5 Liter),0.83,0.5,1.8
+Netherlands,Bottle of Wine (Mid-Range),6.0,5.0,9.0
+Netherlands,Domestic Beer (0.5 Liter Bottle),1.33,0.95,2.0
+Netherlands,"Cigarettes (Pack of 20, Marlboro)",12.5,11.0,13.0
+Netherlands,One-Way Ticket (Local Transport),3.4,2.05,5.0
+Netherlands,Monthly Public Transport Pass (Regular Price),90.0,60.0,170.0
+Netherlands,Taxi Start (Standard Tariff),4.0,3.26,7.0
+Netherlands,Taxi 1 km (Standard Tariff),2.65,2.02,3.05
+Netherlands,Taxi 1 Hour Waiting (Standard Tariff),30.0,24.6,55.0
+Netherlands,Gasoline (1 Liter),1.96,1.89,2.1
+Netherlands,Volkswagen Golf 1.5 (or Equivalent New Compact Car),36990.0,36000.0,36990.0
+Netherlands,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),34824.12,34159.17,34995.0
+Netherlands,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",227.19,152.11,400.0
+Netherlands,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",21.03,10.0,30.0
+Netherlands,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",43.7,30.0,60.0
+Netherlands,Monthly Fitness Club Membership,37.69,20.0,64.0
+Netherlands,"Tennis Court Rental (1 Hour, Weekend)",23.26,15.0,32.69
+Netherlands,Cinema Ticket (International Release),14.0,12.0,17.0
+Netherlands,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",1974.77,1000.0,2952.95
+Netherlands,"International Primary School, Annual Tuition per Child",8045.97,4820.0,20650.0
+Netherlands,Jeans (Levi's 501 or Similar),84.65,40.0,120.0
+Netherlands,Summer Dress in a Chain Store (e.g. Zara or H&M),38.36,20.0,60.0
+Netherlands,Nike Running Shoes (Mid-Range),93.34,60.0,130.0
+Netherlands,Men's Leather Business Shoes,118.67,60.0,200.0
+Netherlands,1 Bedroom Apartment in City Centre,1448.28,1000.0,2196.15
+Netherlands,1 Bedroom Apartment Outside of City Centre,1157.37,729.07,1750.0
+Netherlands,3 Bedroom Apartment in City Centre,2354.24,1600.0,3500.0
+Netherlands,3 Bedroom Apartment Outside of City Centre,1809.41,1255.0,2750.0
+Netherlands,Price per Square Meter to Buy Apartment in City Centre,5980.22,4500.0,9360.56
+Netherlands,Price per Square Meter to Buy Apartment Outside of Centre,4358.29,3311.0,6323.92
+Netherlands,Average Monthly Net Salary (After Tax),3394.25,,
+Netherlands,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",4.0,2.95,4.6
+North Macedonia,Meal at an Inexpensive Restaurant,400.0,220.0,616.54
+North Macedonia,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",1500.0,1000.0,3000.0
+North Macedonia,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),325.0,300.0,400.0
+North Macedonia,Domestic Draft Beer (0.5 Liter),120.0,77.07,200.0
+North Macedonia,Imported Beer (0.33 Liter Bottle),150.0,110.0,246.62
+North Macedonia,Cappuccino (Regular Size),99.02,60.0,150.0
+North Macedonia,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",94.19,70.0,140.0
+North Macedonia,Bottled Water (0.33 Liter),66.6,50.0,100.0
+North Macedonia,"Milk (Regular, 1 Liter)",70.31,60.0,84.0
+North Macedonia,Fresh White Bread (500 g Loaf),39.35,30.0,61.65
+North Macedonia,White Rice (1 kg),90.31,60.0,122.0
+North Macedonia,"Eggs (12, Large Size)",120.66,88.0,156.0
+North Macedonia,Local Cheese (1 kg),471.35,350.0,690.0
+North Macedonia,Chicken Fillets (1 kg),374.13,200.0,500.0
+North Macedonia,Beef Round or Equivalent Back Leg Red Meat (1 kg),666.28,400.0,950.0
+North Macedonia,Apples (1 kg),60.63,30.0,100.0
+North Macedonia,Bananas (1 kg),77.35,61.65,100.0
+North Macedonia,Oranges (1 kg),74.95,45.0,110.23
+North Macedonia,Tomatoes (1 kg),109.44,60.0,150.0
+North Macedonia,Potatoes (1 kg),48.43,35.0,79.27
+North Macedonia,Onions (1 kg),53.37,30.0,80.0
+North Macedonia,Lettuce (1 Head),36.0,25.0,60.0
+North Macedonia,Bottled Water (1.5 Liter),30.01,20.0,40.0
+North Macedonia,Bottle of Wine (Mid-Range),350.0,200.0,600.0
+North Macedonia,Domestic Beer (0.5 Liter Bottle),57.56,50.0,80.0
+North Macedonia,"Cigarettes (Pack of 20, Marlboro)",180.0,158.55,200.0
+North Macedonia,One-Way Ticket (Local Transport),40.0,30.0,60.0
+North Macedonia,Monthly Public Transport Pass (Regular Price),1450.0,1000.0,1800.0
+North Macedonia,Taxi Start (Standard Tariff),60.0,50.0,100.0
+North Macedonia,Taxi 1 km (Standard Tariff),39.0,25.0,60.0
+North Macedonia,Taxi 1 Hour Waiting (Standard Tariff),400.0,300.0,600.0
+North Macedonia,Gasoline (1 Liter),77.45,75.0,85.0
+North Macedonia,Volkswagen Golf 1.5 (or Equivalent New Compact Car),1800000.0,1585466.34,2000000.0
+North Macedonia,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),1581038.84,1430000.0,1800000.0
+North Macedonia,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",8106.0,5000.0,12000.0
+North Macedonia,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",940.1,600.0,1200.0
+North Macedonia,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",974.66,700.0,1600.0
+North Macedonia,Monthly Fitness Club Membership,1641.31,1000.0,2500.0
+North Macedonia,"Tennis Court Rental (1 Hour, Weekend)",805.0,400.0,1000.0
+North Macedonia,Cinema Ticket (International Release),350.0,250.0,400.0
+North Macedonia,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",15702.64,10000.0,25000.0
+North Macedonia,"International Primary School, Annual Tuition per Child",243792.35,120000.0,369600.0
+North Macedonia,Jeans (Levi's 501 or Similar),3980.13,1500.0,7000.0
+North Macedonia,Summer Dress in a Chain Store (e.g. Zara or H&M),2175.57,1200.0,3000.0
+North Macedonia,Nike Running Shoes (Mid-Range),5025.98,3500.0,7000.0
+North Macedonia,Men's Leather Business Shoes,5714.22,3000.0,9000.0
+North Macedonia,1 Bedroom Apartment in City Centre,18063.46,12000.0,27744.39
+North Macedonia,1 Bedroom Apartment Outside of City Centre,14031.14,9000.0,20000.0
+North Macedonia,3 Bedroom Apartment in City Centre,30310.2,20000.0,49323.37
+North Macedonia,3 Bedroom Apartment Outside of City Centre,21488.76,15000.0,35000.0
+North Macedonia,Price per Square Meter to Buy Apartment in City Centre,106583.7,66000.0,154135.52
+North Macedonia,Price per Square Meter to Buy Apartment Outside of Centre,77065.48,55488.79,120000.0
+North Macedonia,Average Monthly Net Salary (After Tax),40823.51,,
+North Macedonia,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",4.67,3.5,6.9
+Norway,Meal at an Inexpensive Restaurant,229.0,150.0,359.5
+Norway,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",1000.0,700.0,1800.0
+Norway,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),150.0,130.0,175.0
+Norway,Domestic Draft Beer (0.5 Liter),110.0,89.0,140.0
+Norway,Imported Beer (0.33 Liter Bottle),105.0,80.0,150.0
+Norway,Cappuccino (Regular Size),51.79,30.0,75.0
+Norway,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",38.16,25.0,59.0
+Norway,Bottled Water (0.33 Liter),30.05,20.0,50.0
+Norway,"Milk (Regular, 1 Liter)",22.88,19.0,30.0
+Norway,Fresh White Bread (500 g Loaf),35.05,20.0,50.0
+Norway,White Rice (1 kg),33.88,20.0,54.0
+Norway,"Eggs (12, Large Size)",47.58,28.0,64.0
+Norway,Local Cheese (1 kg),124.98,89.0,215.0
+Norway,Chicken Fillets (1 kg),154.55,100.0,189.0
+Norway,Beef Round or Equivalent Back Leg Red Meat (1 kg),305.06,150.0,423.0
+Norway,Apples (1 kg),35.32,19.9,45.0
+Norway,Bananas (1 kg),26.16,20.0,40.0
+Norway,Oranges (1 kg),34.27,19.0,50.0
+Norway,Tomatoes (1 kg),48.95,24.0,70.0
+Norway,Potatoes (1 kg),24.6,10.0,38.0
+Norway,Onions (1 kg),27.87,15.0,40.0
+Norway,Lettuce (1 Head),27.78,18.0,35.0
+Norway,Bottled Water (1.5 Liter),22.22,10.0,35.0
+Norway,Bottle of Wine (Mid-Range),170.0,130.0,250.0
+Norway,Domestic Beer (0.5 Liter Bottle),33.84,28.0,40.0
+Norway,"Cigarettes (Pack of 20, Marlboro)",166.0,149.0,183.0
+Norway,One-Way Ticket (Local Transport),44.0,36.0,49.0
+Norway,Monthly Public Transport Pass (Regular Price),800.0,630.0,985.0
+Norway,Taxi Start (Standard Tariff),114.0,74.75,200.0
+Norway,Taxi 1 km (Standard Tariff),17.5,15.2,30.0
+Norway,Taxi 1 Hour Waiting (Standard Tariff),666.0,505.2,990.0
+Norway,Gasoline (1 Liter),21.68,20.0,25.0
+Norway,Volkswagen Golf 1.5 (or Equivalent New Compact Car),459900.0,370000.0,459900.0
+Norway,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),412229.69,400000.0,422600.0
+Norway,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",2566.42,1500.0,5000.0
+Norway,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",367.91,200.0,499.0
+Norway,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",654.37,400.0,899.0
+Norway,Monthly Fitness Club Membership,481.3,349.0,699.0
+Norway,"Tennis Court Rental (1 Hour, Weekend)",353.77,250.0,404.44
+Norway,Cinema Ticket (International Release),170.0,140.0,250.0
+Norway,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",2788.6,2000.0,3560.0
+Norway,"International Primary School, Annual Tuition per Child",71746.03,34650.0,251900.0
+Norway,Jeans (Levi's 501 or Similar),1022.67,600.0,1250.0
+Norway,Summer Dress in a Chain Store (e.g. Zara or H&M),527.36,280.0,850.0
+Norway,Nike Running Shoes (Mid-Range),1165.77,799.0,1800.0
+Norway,Men's Leather Business Shoes,1566.93,1000.0,2500.0
+Norway,1 Bedroom Apartment in City Centre,13092.98,9000.0,18431.25
+Norway,1 Bedroom Apartment Outside of City Centre,10393.7,7500.0,15000.0
+Norway,3 Bedroom Apartment in City Centre,20375.88,15000.0,30000.0
+Norway,3 Bedroom Apartment Outside of City Centre,16415.93,12000.0,23500.0
+Norway,Price per Square Meter to Buy Apartment in City Centre,70543.03,49517.0,110000.0
+Norway,Price per Square Meter to Buy Apartment Outside of Centre,49935.99,33502.49,80000.0
+Norway,Average Monthly Net Salary (After Tax),38807.8,,
+Norway,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",4.95,3.8,6.0
+Poland,Meal at an Inexpensive Restaurant,40.0,25.0,60.0
+Poland,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",180.0,120.0,300.0
+Poland,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),34.0,30.0,39.0
+Poland,Domestic Draft Beer (0.5 Liter),15.0,10.0,20.0
+Poland,Imported Beer (0.33 Liter Bottle),15.0,10.0,20.0
+Poland,Cappuccino (Regular Size),13.87,8.0,20.0
+Poland,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",8.01,4.99,12.0
+Poland,Bottled Water (0.33 Liter),7.13,5.0,10.27
+Poland,"Milk (Regular, 1 Liter)",3.93,3.0,5.0
+Poland,Fresh White Bread (500 g Loaf),4.95,3.0,9.0
+Poland,White Rice (1 kg),5.52,3.0,10.0
+Poland,"Eggs (12, Large Size)",13.19,8.4,16.8
+Poland,Local Cheese (1 kg),34.27,23.0,60.0
+Poland,Chicken Fillets (1 kg),25.08,14.0,35.0
+Poland,Beef Round or Equivalent Back Leg Red Meat (1 kg),47.38,30.0,70.0
+Poland,Apples (1 kg),4.45,2.99,6.0
+Poland,Bananas (1 kg),6.49,4.0,9.0
+Poland,Oranges (1 kg),6.81,4.0,10.0
+Poland,Tomatoes (1 kg),10.75,5.0,17.0
+Poland,Potatoes (1 kg),3.41,1.99,5.0
+Poland,Onions (1 kg),4.04,2.5,6.0
+Poland,Lettuce (1 Head),4.94,3.0,7.0
+Poland,Bottled Water (1.5 Liter),2.47,1.5,3.8
+Poland,Bottle of Wine (Mid-Range),26.0,20.0,40.0
+Poland,Domestic Beer (0.5 Liter Bottle),4.31,3.0,6.0
+Poland,"Cigarettes (Pack of 20, Marlboro)",20.5,18.5,25.0
+Poland,One-Way Ticket (Local Transport),4.4,3.5,6.0
+Poland,Monthly Public Transport Pass (Regular Price),117.0,90.0,178.0
+Poland,Taxi Start (Standard Tariff),9.0,6.5,12.0
+Poland,Taxi 1 km (Standard Tariff),4.0,2.8,5.0
+Poland,Taxi 1 Hour Waiting (Standard Tariff),50.0,39.0,60.0
+Poland,Gasoline (1 Liter),6.16,5.79,6.7
+Poland,Volkswagen Golf 1.5 (or Equivalent New Compact Car),120000.0,119590.0,121190.0
+Poland,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),108889.3,98900.0,120386.67
+Poland,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",1145.35,755.56,1700.0
+Poland,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",36.95,25.0,60.0
+Poland,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",67.41,50.0,90.0
+Poland,Monthly Fitness Club Membership,146.8,100.0,200.0
+Poland,"Tennis Court Rental (1 Hour, Weekend)",98.13,55.0,190.67
+Poland,Cinema Ticket (International Release),30.0,23.9,38.9
+Poland,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",1647.54,1000.0,2750.0
+Poland,"International Primary School, Annual Tuition per Child",36848.48,20400.0,60000.0
+Poland,Jeans (Levi's 501 or Similar),316.23,149.0,500.0
+Poland,Summer Dress in a Chain Store (e.g. Zara or H&M),154.2,99.0,240.0
+Poland,Nike Running Shoes (Mid-Range),339.51,220.0,480.0
+Poland,Men's Leather Business Shoes,382.46,230.0,600.0
+Poland,1 Bedroom Apartment in City Centre,2817.13,1950.0,4395.45
+Poland,1 Bedroom Apartment Outside of City Centre,2316.48,1600.0,3500.0
+Poland,3 Bedroom Apartment in City Centre,4556.36,3000.0,7536.84
+Poland,3 Bedroom Apartment Outside of City Centre,3562.26,2500.0,5500.0
+Poland,Price per Square Meter to Buy Apartment in City Centre,14127.26,8500.0,23000.0
+Poland,Price per Square Meter to Buy Apartment Outside of Centre,10098.96,7000.0,15000.0
+Poland,Average Monthly Net Salary (After Tax),6201.27,,
+Poland,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",6.94,5.7,8.0
+Portugal,Meal at an Inexpensive Restaurant,12.0,8.0,18.0
+Portugal,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",45.0,30.0,70.0
+Portugal,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),8.0,7.99,10.0
+Portugal,Domestic Draft Beer (0.5 Liter),2.5,1.2,4.0
+Portugal,Imported Beer (0.33 Liter Bottle),3.0,2.0,5.0
+Portugal,Cappuccino (Regular Size),1.79,0.8,3.5
+Portugal,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",1.73,1.15,2.5
+Portugal,Bottled Water (0.33 Liter),1.17,1.0,2.0
+Portugal,"Milk (Regular, 1 Liter)",0.95,0.8,1.2
+Portugal,Fresh White Bread (500 g Loaf),1.4,0.8,2.7
+Portugal,White Rice (1 kg),1.43,1.0,2.0
+Portugal,"Eggs (12, Large Size)",2.92,1.99,4.0
+Portugal,Local Cheese (1 kg),10.29,5.99,20.0
+Portugal,Chicken Fillets (1 kg),6.62,3.0,8.5
+Portugal,Beef Round or Equivalent Back Leg Red Meat (1 kg),12.88,7.34,19.9
+Portugal,Apples (1 kg),1.94,1.0,2.85
+Portugal,Bananas (1 kg),1.29,1.0,2.5
+Portugal,Oranges (1 kg),1.62,0.99,3.0
+Portugal,Tomatoes (1 kg),2.17,1.2,3.0
+Portugal,Potatoes (1 kg),1.49,0.89,2.3
+Portugal,Onions (1 kg),1.71,1.0,2.39
+Portugal,Lettuce (1 Head),1.38,0.8,2.3
+Portugal,Bottled Water (1.5 Liter),0.7,0.28,1.5
+Portugal,Bottle of Wine (Mid-Range),4.99,3.0,7.19
+Portugal,Domestic Beer (0.5 Liter Bottle),1.13,0.75,1.82
+Portugal,"Cigarettes (Pack of 20, Marlboro)",5.6,5.0,6.0
+Portugal,One-Way Ticket (Local Transport),2.0,1.4,2.95
+Portugal,Monthly Public Transport Pass (Regular Price),40.0,28.0,40.0
+Portugal,Taxi Start (Standard Tariff),3.5,3.0,5.0
+Portugal,Taxi 1 km (Standard Tariff),0.99,0.6,2.0
+Portugal,Taxi 1 Hour Waiting (Standard Tariff),15.0,12.0,19.0
+Portugal,Gasoline (1 Liter),1.73,1.63,1.85
+Portugal,Volkswagen Golf 1.5 (or Equivalent New Compact Car),30043.0,30000.0,30048.0
+Portugal,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),34016.33,34016.33,35005.04
+Portugal,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",116.2,80.0,185.45
+Portugal,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",18.37,10.0,30.0
+Portugal,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",36.58,25.0,59.0
+Portugal,Monthly Fitness Club Membership,38.06,25.0,50.0
+Portugal,"Tennis Court Rental (1 Hour, Weekend)",14.49,10.0,20.0
+Portugal,Cinema Ticket (International Release),8.0,7.0,10.0
+Portugal,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",449.2,300.0,700.0
+Portugal,"International Primary School, Annual Tuition per Child",10485.03,6000.0,18016.0
+Portugal,Jeans (Levi's 501 or Similar),80.74,30.0,120.0
+Portugal,Summer Dress in a Chain Store (e.g. Zara or H&M),35.92,20.0,60.0
+Portugal,Nike Running Shoes (Mid-Range),80.08,50.0,120.0
+Portugal,Men's Leather Business Shoes,90.8,45.95,150.0
+Portugal,1 Bedroom Apartment in City Centre,900.81,600.0,1500.0
+Portugal,1 Bedroom Apartment Outside of City Centre,717.14,500.0,1200.0
+Portugal,3 Bedroom Apartment in City Centre,1530.51,1000.0,2592.31
+Portugal,3 Bedroom Apartment Outside of City Centre,1157.9,800.0,1900.0
+Portugal,Price per Square Meter to Buy Apartment in City Centre,3477.04,2000.0,6661.72
+Portugal,Price per Square Meter to Buy Apartment Outside of Centre,2484.74,1450.0,4000.0
+Portugal,Average Monthly Net Salary (After Tax),1144.24,,
+Portugal,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",4.13,3.0,5.43
+Romania,Meal at an Inexpensive Restaurant,50.0,30.0,100.0
+Romania,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",200.0,150.0,350.0
+Romania,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),35.0,30.0,40.0
+Romania,Domestic Draft Beer (0.5 Liter),11.0,6.0,18.0
+Romania,Imported Beer (0.33 Liter Bottle),15.0,10.0,20.0
+Romania,Cappuccino (Regular Size),12.71,7.0,20.0
+Romania,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",9.14,6.0,15.0
+Romania,Bottled Water (0.33 Liter),7.84,5.0,12.0
+Romania,"Milk (Regular, 1 Liter)",7.05,5.0,10.0
+Romania,Fresh White Bread (500 g Loaf),5.53,3.75,8.0
+Romania,White Rice (1 kg),7.34,5.0,10.0
+Romania,"Eggs (12, Large Size)",14.94,9.6,19.2
+Romania,Local Cheese (1 kg),39.51,25.0,60.0
+Romania,Chicken Fillets (1 kg),29.85,19.0,40.0
+Romania,Beef Round or Equivalent Back Leg Red Meat (1 kg),48.48,30.0,75.0
+Romania,Apples (1 kg),5.53,3.0,8.0
+Romania,Bananas (1 kg),7.18,6.0,10.0
+Romania,Oranges (1 kg),7.1,5.0,12.0
+Romania,Tomatoes (1 kg),9.95,4.0,15.0
+Romania,Potatoes (1 kg),3.88,2.0,6.0
+Romania,Onions (1 kg),4.03,2.2,6.0
+Romania,Lettuce (1 Head),4.09,2.0,6.0
+Romania,Bottled Water (1.5 Liter),3.83,2.6,6.0
+Romania,Bottle of Wine (Mid-Range),30.0,20.0,50.0
+Romania,Domestic Beer (0.5 Liter Bottle),5.17,3.5,8.0
+Romania,"Cigarettes (Pack of 20, Marlboro)",28.0,25.0,31.0
+Romania,One-Way Ticket (Local Transport),3.5,3.0,5.0
+Romania,Monthly Public Transport Pass (Regular Price),110.0,80.0,180.0
+Romania,Taxi Start (Standard Tariff),3.79,3.0,5.0
+Romania,Taxi 1 km (Standard Tariff),3.75,3.0,5.0
+Romania,Taxi 1 Hour Waiting (Standard Tariff),33.0,28.2,50.0
+Romania,Gasoline (1 Liter),7.4,6.97,8.0
+Romania,Volkswagen Golf 1.5 (or Equivalent New Compact Car),129830.38,123619.35,129830.38
+Romania,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),118422.35,114691.16,132000.0
+Romania,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",733.95,500.0,1190.0
+Romania,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",36.72,20.0,60.0
+Romania,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",42.02,30.0,70.0
+Romania,Monthly Fitness Club Membership,192.42,120.0,300.0
+Romania,"Tennis Court Rental (1 Hour, Weekend)",86.63,50.0,125.0
+Romania,Cinema Ticket (International Release),35.0,25.0,50.0
+Romania,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",2253.14,1500.0,3413.77
+Romania,"International Primary School, Annual Tuition per Child",41430.01,25000.0,80000.0
+Romania,Jeans (Levi's 501 or Similar),315.18,120.0,500.0
+Romania,Summer Dress in a Chain Store (e.g. Zara or H&M),178.21,85.0,260.0
+Romania,Nike Running Shoes (Mid-Range),377.25,250.0,550.0
+Romania,Men's Leather Business Shoes,405.96,300.0,650.0
+Romania,1 Bedroom Apartment in City Centre,2245.12,1500.0,3500.0
+Romania,1 Bedroom Apartment Outside of City Centre,1691.02,1019.04,2547.59
+Romania,3 Bedroom Apartment in City Centre,3821.21,2500.0,6114.22
+Romania,3 Bedroom Apartment Outside of City Centre,2789.24,1783.31,4723.24
+Romania,Price per Square Meter to Buy Apartment in City Centre,11292.04,7275.92,20442.57
+Romania,Price per Square Meter to Buy Apartment Outside of Centre,8521.16,6000.0,14613.0
+Romania,Average Monthly Net Salary (After Tax),4788.51,,
+Romania,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",7.0,5.9,8.0
+Russia,Meal at an Inexpensive Restaurant,800.0,450.0,1500.0
+Russia,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",3000.0,2300.0,6000.0
+Russia,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),500.0,400.0,600.0
+Russia,Domestic Draft Beer (0.5 Liter),150.0,70.0,400.0
+Russia,Imported Beer (0.33 Liter Bottle),200.0,150.0,450.0
+Russia,Cappuccino (Regular Size),203.61,100.0,350.0
+Russia,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",92.01,70.0,150.0
+Russia,Bottled Water (0.33 Liter),42.88,30.0,100.0
+Russia,"Milk (Regular, 1 Liter)",94.26,70.0,125.0
+Russia,Fresh White Bread (500 g Loaf),58.02,38.0,100.0
+Russia,White Rice (1 kg),118.2,70.0,170.0
+Russia,"Eggs (12, Large Size)",135.26,78.0,194.28
+Russia,Local Cheese (1 kg),888.27,500.0,1500.0
+Russia,Chicken Fillets (1 kg),419.11,274.91,600.0
+Russia,Beef Round or Equivalent Back Leg Red Meat (1 kg),807.05,475.0,1200.0
+Russia,Apples (1 kg),145.02,75.0,240.0
+Russia,Bananas (1 kg),147.32,100.0,200.0
+Russia,Oranges (1 kg),158.94,90.0,300.0
+Russia,Tomatoes (1 kg),230.24,100.0,370.0
+Russia,Potatoes (1 kg),64.33,30.0,100.0
+Russia,Onions (1 kg),53.07,30.0,89.0
+Russia,Lettuce (1 Head),107.83,50.0,180.0
+Russia,Bottled Water (1.5 Liter),57.88,40.0,90.0
+Russia,Bottle of Wine (Mid-Range),600.0,400.0,1000.0
+Russia,Domestic Beer (0.5 Liter Bottle),83.17,60.0,129.0
+Russia,"Cigarettes (Pack of 20, Marlboro)",250.0,200.0,300.0
+Russia,One-Way Ticket (Local Transport),40.0,32.0,80.0
+Russia,Monthly Public Transport Pass (Regular Price),2236.96,1300.0,4215.0
+Russia,Taxi Start (Standard Tariff),184.5,100.0,300.0
+Russia,Taxi 1 km (Standard Tariff),35.0,17.0,89.0
+Russia,Taxi 1 Hour Waiting (Standard Tariff),500.0,300.0,800.0
+Russia,Gasoline (1 Liter),62.86,55.0,70.0
+Russia,Volkswagen Golf 1.5 (or Equivalent New Compact Car),3000000.0,2100000.0,3500000.0
+Russia,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),2776396.09,2400000.0,3500000.0
+Russia,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",9863.06,6500.0,16055.56
+Russia,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",522.1,300.0,800.0
+Russia,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",657.47,500.0,1000.0
+Russia,Monthly Fitness Club Membership,3175.91,1500.0,6000.0
+Russia,"Tennis Court Rental (1 Hour, Weekend)",1749.49,1000.0,3184.8
+Russia,Cinema Ticket (International Release),450.0,350.0,700.0
+Russia,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",28806.02,18000.0,60000.0
+Russia,"International Primary School, Annual Tuition per Child",831066.37,390000.0,2300000.0
+Russia,Jeans (Levi's 501 or Similar),5807.23,2500.0,11000.0
+Russia,Summer Dress in a Chain Store (e.g. Zara or H&M),3640.02,2000.0,7000.0
+Russia,Nike Running Shoes (Mid-Range),9160.39,4500.0,15000.0
+Russia,Men's Leather Business Shoes,8574.86,4000.0,15000.0
+Russia,1 Bedroom Apartment in City Centre,41114.62,27000.0,112812.5
+Russia,1 Bedroom Apartment Outside of City Centre,28448.32,20000.0,62236.84
+Russia,3 Bedroom Apartment in City Centre,73896.91,45000.0,241600.0
+Russia,3 Bedroom Apartment Outside of City Centre,51218.97,30000.0,122413.79
+Russia,Price per Square Meter to Buy Apartment in City Centre,196960.64,123000.0,903038.49
+Russia,Price per Square Meter to Buy Apartment Outside of Centre,139185.98,90000.0,368344.84
+Russia,Average Monthly Net Salary (After Tax),64853.43,,
+Russia,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",18.84,10.0,26.0
+Serbia,Meal at an Inexpensive Restaurant,1000.0,600.0,2000.0
+Serbia,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",4500.0,3000.0,7000.0
+Serbia,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),1100.0,1000.0,1300.0
+Serbia,Domestic Draft Beer (0.5 Liter),300.0,200.0,450.0
+Serbia,Imported Beer (0.33 Liter Bottle),350.0,250.0,500.0
+Serbia,Cappuccino (Regular Size),228.09,140.0,350.0
+Serbia,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",227.91,170.0,320.0
+Serbia,Bottled Water (0.33 Liter),173.75,140.0,250.0
+Serbia,"Milk (Regular, 1 Liter)",140.21,100.0,190.0
+Serbia,Fresh White Bread (500 g Loaf),87.58,60.0,162.5
+Serbia,White Rice (1 kg),246.97,120.0,400.0
+Serbia,"Eggs (12, Large Size)",263.45,168.0,336.0
+Serbia,Local Cheese (1 kg),1011.61,600.0,1700.0
+Serbia,Chicken Fillets (1 kg),713.28,430.0,900.0
+Serbia,Beef Round or Equivalent Back Leg Red Meat (1 kg),1325.31,900.0,1800.0
+Serbia,Apples (1 kg),140.36,70.0,200.0
+Serbia,Bananas (1 kg),195.17,150.0,240.0
+Serbia,Oranges (1 kg),179.13,120.0,270.0
+Serbia,Tomatoes (1 kg),222.72,110.0,300.0
+Serbia,Potatoes (1 kg),98.63,60.0,150.0
+Serbia,Onions (1 kg),79.9,45.0,130.0
+Serbia,Lettuce (1 Head),77.81,50.0,150.0
+Serbia,Bottled Water (1.5 Liter),68.26,50.0,90.0
+Serbia,Bottle of Wine (Mid-Range),700.0,400.0,1400.0
+Serbia,Domestic Beer (0.5 Liter Bottle),86.18,70.0,110.0
+Serbia,"Cigarettes (Pack of 20, Marlboro)",450.0,420.0,500.0
+Serbia,One-Way Ticket (Local Transport),80.0,0.0,120.0
+Serbia,Monthly Public Transport Pass (Regular Price),2449.5,0.0,3200.0
+Serbia,Taxi Start (Standard Tariff),200.0,150.0,320.0
+Serbia,Taxi 1 km (Standard Tariff),100.0,70.0,130.0
+Serbia,Taxi 1 Hour Waiting (Standard Tariff),1200.0,800.0,1800.0
+Serbia,Gasoline (1 Liter),185.15,176.0,200.0
+Serbia,Volkswagen Golf 1.5 (or Equivalent New Compact Car),3197892.57,3127150.0,3197892.57
+Serbia,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),2651902.21,2456260.0,2977232.0
+Serbia,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",20139.37,13600.0,34000.0
+Serbia,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",2160.43,1000.0,3500.0
+Serbia,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",3102.9,2000.0,5000.0
+Serbia,Monthly Fitness Club Membership,3635.33,2500.0,4700.0
+Serbia,"Tennis Court Rental (1 Hour, Weekend)",1540.03,1000.0,2645.0
+Serbia,Cinema Ticket (International Release),700.0,500.0,1000.0
+Serbia,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",36837.42,24000.0,55000.0
+Serbia,"International Primary School, Annual Tuition per Child",909117.24,510000.0,1518740.62
+Serbia,Jeans (Levi's 501 or Similar),10488.99,4000.0,15000.0
+Serbia,Summer Dress in a Chain Store (e.g. Zara or H&M),4455.49,2000.0,7000.0
+Serbia,Nike Running Shoes (Mid-Range),11420.8,7000.0,15000.0
+Serbia,Men's Leather Business Shoes,13262.29,7500.0,20000.0
+Serbia,1 Bedroom Apartment in City Centre,50682.98,30000.0,99736.14
+Serbia,1 Bedroom Apartment Outside of City Centre,38719.32,23467.33,60252.73
+Serbia,3 Bedroom Apartment in City Centre,97271.24,48000.0,180000.0
+Serbia,3 Bedroom Apartment Outside of City Centre,69779.35,37547.72,129070.3
+Serbia,Price per Square Meter to Buy Apartment in City Centre,319354.09,200000.0,539748.51
+Serbia,Price per Square Meter to Buy Apartment Outside of Centre,222500.5,150000.0,350000.0
+Serbia,Average Monthly Net Salary (After Tax),95483.55,,
+Serbia,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",5.15,4.3,7.0
+Slovakia,Meal at an Inexpensive Restaurant,8.0,6.0,15.0
+Slovakia,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",45.0,26.0,70.0
+Slovakia,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),8.0,7.1,10.0
+Slovakia,Domestic Draft Beer (0.5 Liter),2.0,1.4,3.0
+Slovakia,Imported Beer (0.33 Liter Bottle),2.5,2.0,4.0
+Slovakia,Cappuccino (Regular Size),2.54,1.5,3.9
+Slovakia,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",1.8,1.0,3.0
+Slovakia,Bottled Water (0.33 Liter),1.4,1.0,2.0
+Slovakia,"Milk (Regular, 1 Liter)",0.99,0.75,1.49
+Slovakia,Fresh White Bread (500 g Loaf),1.37,0.84,2.2
+Slovakia,White Rice (1 kg),1.74,1.0,2.2
+Slovakia,"Eggs (12, Large Size)",3.37,2.28,4.2
+Slovakia,Local Cheese (1 kg),12.38,8.0,22.0
+Slovakia,Chicken Fillets (1 kg),6.86,4.5,9.0
+Slovakia,Beef Round or Equivalent Back Leg Red Meat (1 kg),10.86,8.0,15.0
+Slovakia,Apples (1 kg),1.69,0.9,2.59
+Slovakia,Bananas (1 kg),1.73,1.29,2.3
+Slovakia,Oranges (1 kg),2.09,1.0,3.29
+Slovakia,Tomatoes (1 kg),3.91,1.5,6.0
+Slovakia,Potatoes (1 kg),1.39,0.6,2.2
+Slovakia,Onions (1 kg),1.45,0.8,2.2
+Slovakia,Lettuce (1 Head),1.31,1.0,1.89
+Slovakia,Bottled Water (1.5 Liter),0.78,0.5,1.0
+Slovakia,Bottle of Wine (Mid-Range),5.0,4.0,8.0
+Slovakia,Domestic Beer (0.5 Liter Bottle),0.95,0.69,1.43
+Slovakia,"Cigarettes (Pack of 20, Marlboro)",5.4,5.0,6.0
+Slovakia,One-Way Ticket (Local Transport),1.0,0.75,1.5
+Slovakia,Monthly Public Transport Pass (Regular Price),30.0,20.0,40.5
+Slovakia,Taxi Start (Standard Tariff),3.0,1.5,8.0
+Slovakia,Taxi 1 km (Standard Tariff),1.0,0.6,1.5
+Slovakia,Taxi 1 Hour Waiting (Standard Tariff),20.0,12.0,30.0
+Slovakia,Gasoline (1 Liter),1.55,1.5,1.7
+Slovakia,Volkswagen Golf 1.5 (or Equivalent New Compact Car),23290.0,23290.0,24000.0
+Slovakia,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),23611.82,19990.0,28000.0
+Slovakia,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",224.87,150.0,350.0
+Slovakia,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",22.78,13.0,33.0
+Slovakia,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",17.48,12.4,25.0
+Slovakia,Monthly Fitness Club Membership,40.14,25.0,60.0
+Slovakia,"Tennis Court Rental (1 Hour, Weekend)",16.82,10.0,24.0
+Slovakia,Cinema Ticket (International Release),8.35,7.0,12.0
+Slovakia,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",464.08,300.0,900.0
+Slovakia,"International Primary School, Annual Tuition per Child",11191.36,6000.0,20140.0
+Slovakia,Jeans (Levi's 501 or Similar),62.67,30.0,100.0
+Slovakia,Summer Dress in a Chain Store (e.g. Zara or H&M),33.11,20.0,50.0
+Slovakia,Nike Running Shoes (Mid-Range),72.83,50.0,109.0
+Slovakia,Men's Leather Business Shoes,82.89,60.0,120.0
+Slovakia,1 Bedroom Apartment in City Centre,655.37,450.0,1000.0
+Slovakia,1 Bedroom Apartment Outside of City Centre,512.16,380.0,750.0
+Slovakia,3 Bedroom Apartment in City Centre,1036.89,700.0,1990.0
+Slovakia,3 Bedroom Apartment Outside of City Centre,819.48,560.0,1250.0
+Slovakia,Price per Square Meter to Buy Apartment in City Centre,3361.34,2000.0,6000.0
+Slovakia,Price per Square Meter to Buy Apartment Outside of Centre,2557.37,1600.0,4000.0
+Slovakia,Average Monthly Net Salary (After Tax),1159.57,,
+Slovakia,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",4.04,3.05,4.89
+Slovenia,Meal at an Inexpensive Restaurant,12.0,7.3,20.0
+Slovenia,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",50.0,40.0,90.0
+Slovenia,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),8.0,7.0,10.0
+Slovenia,Domestic Draft Beer (0.5 Liter),3.0,2.3,4.0
+Slovenia,Imported Beer (0.33 Liter Bottle),4.0,3.0,5.0
+Slovenia,Cappuccino (Regular Size),2.16,1.5,3.0
+Slovenia,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",2.69,2.0,3.5
+Slovenia,Bottled Water (0.33 Liter),1.74,1.0,2.5
+Slovenia,"Milk (Regular, 1 Liter)",1.27,1.0,1.6
+Slovenia,Fresh White Bread (500 g Loaf),1.85,1.0,3.0
+Slovenia,White Rice (1 kg),2.54,1.0,4.0
+Slovenia,"Eggs (12, Large Size)",3.29,2.39,4.2
+Slovenia,Local Cheese (1 kg),12.95,8.0,24.19
+Slovenia,Chicken Fillets (1 kg),8.8,5.0,12.0
+Slovenia,Beef Round or Equivalent Back Leg Red Meat (1 kg),12.22,7.0,18.0
+Slovenia,Apples (1 kg),1.83,1.0,2.5
+Slovenia,Bananas (1 kg),1.56,1.0,2.19
+Slovenia,Oranges (1 kg),1.93,1.29,3.75
+Slovenia,Tomatoes (1 kg),2.91,1.5,4.0
+Slovenia,Potatoes (1 kg),1.1,0.6,1.5
+Slovenia,Onions (1 kg),1.45,0.89,2.0
+Slovenia,Lettuce (1 Head),1.38,1.0,2.0
+Slovenia,Bottled Water (1.5 Liter),0.8,0.49,1.1
+Slovenia,Bottle of Wine (Mid-Range),6.0,4.0,11.99
+Slovenia,Domestic Beer (0.5 Liter Bottle),1.25,1.0,2.0
+Slovenia,"Cigarettes (Pack of 20, Marlboro)",5.4,5.0,5.6
+Slovenia,One-Way Ticket (Local Transport),1.5,1.3,2.5
+Slovenia,Monthly Public Transport Pass (Regular Price),37.0,25.0,60.0
+Slovenia,Taxi Start (Standard Tariff),1.95,1.5,3.0
+Slovenia,Taxi 1 km (Standard Tariff),1.19,1.0,1.6
+Slovenia,Taxi 1 Hour Waiting (Standard Tariff),17.99,16.98,24.99
+Slovenia,Gasoline (1 Liter),1.48,1.38,1.6
+Slovenia,Volkswagen Golf 1.5 (or Equivalent New Compact Car),26148.0,25000.0,27485.0
+Slovenia,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),22161.74,21996.67,23000.0
+Slovenia,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",261.82,170.0,421.22
+Slovenia,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",14.55,7.99,30.0
+Slovenia,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",35.66,25.0,50.0
+Slovenia,Monthly Fitness Club Membership,46.23,30.0,65.0
+Slovenia,"Tennis Court Rental (1 Hour, Weekend)",15.33,10.0,22.0
+Slovenia,Cinema Ticket (International Release),8.0,6.4,10.0
+Slovenia,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",483.37,370.0,825.0
+Slovenia,"International Primary School, Annual Tuition per Child",11490.0,7500.0,13500.0
+Slovenia,Jeans (Levi's 501 or Similar),94.37,70.0,110.0
+Slovenia,Summer Dress in a Chain Store (e.g. Zara or H&M),35.95,20.0,53.0
+Slovenia,Nike Running Shoes (Mid-Range),94.65,60.0,140.0
+Slovenia,Men's Leather Business Shoes,117.76,60.0,160.0
+Slovenia,1 Bedroom Apartment in City Centre,701.36,480.0,1200.0
+Slovenia,1 Bedroom Apartment Outside of City Centre,590.92,350.0,875.0
+Slovenia,3 Bedroom Apartment in City Centre,1343.0,850.0,2300.0
+Slovenia,3 Bedroom Apartment Outside of City Centre,1023.07,700.0,1500.0
+Slovenia,Price per Square Meter to Buy Apartment in City Centre,4271.67,2500.0,6000.0
+Slovenia,Price per Square Meter to Buy Apartment Outside of Centre,3279.39,1920.0,4600.0
+Slovenia,Average Monthly Net Salary (After Tax),1498.94,,
+Slovenia,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",3.61,2.7,5.0
+Spain,Meal at an Inexpensive Restaurant,15.0,10.0,20.0
+Spain,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",50.0,35.0,80.0
+Spain,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),10.0,8.0,12.0
+Spain,Domestic Draft Beer (0.5 Liter),3.0,2.0,4.5
+Spain,Imported Beer (0.33 Liter Bottle),3.5,2.5,5.0
+Spain,Cappuccino (Regular Size),2.07,1.3,3.2
+Spain,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",2.21,1.5,3.0
+Spain,Bottled Water (0.33 Liter),1.6,1.0,2.5
+Spain,"Milk (Regular, 1 Liter)",1.05,0.87,1.4
+Spain,Fresh White Bread (500 g Loaf),1.32,0.75,2.7
+Spain,White Rice (1 kg),1.43,1.0,2.2
+Spain,"Eggs (12, Large Size)",2.88,1.8,4.2
+Spain,Local Cheese (1 kg),12.49,7.0,24.0
+Spain,Chicken Fillets (1 kg),7.36,4.5,10.0
+Spain,Beef Round or Equivalent Back Leg Red Meat (1 kg),14.24,8.0,20.0
+Spain,Apples (1 kg),2.2,1.3,3.0
+Spain,Bananas (1 kg),1.78,1.2,3.5
+Spain,Oranges (1 kg),1.83,1.0,3.23
+Spain,Tomatoes (1 kg),2.23,1.3,3.49
+Spain,Potatoes (1 kg),1.61,0.8,2.3
+Spain,Onions (1 kg),1.73,1.0,2.79
+Spain,Lettuce (1 Head),1.18,0.8,2.0
+Spain,Bottled Water (1.5 Liter),0.67,0.3,1.1
+Spain,Bottle of Wine (Mid-Range),5.0,3.0,9.0
+Spain,Domestic Beer (0.5 Liter Bottle),1.13,0.65,1.97
+Spain,"Cigarettes (Pack of 20, Marlboro)",5.82,5.0,7.0
+Spain,One-Way Ticket (Local Transport),1.5,1.1,2.65
+Spain,Monthly Public Transport Pass (Regular Price),30.0,20.0,50.0
+Spain,Taxi Start (Standard Tariff),3.85,2.4,6.0
+Spain,Taxi 1 km (Standard Tariff),1.3,1.0,2.1
+Spain,Taxi 1 Hour Waiting (Standard Tariff),23.0,16.0,31.0
+Spain,Gasoline (1 Liter),1.52,1.32,1.7
+Spain,Volkswagen Golf 1.5 (or Equivalent New Compact Car),31500.0,30000.0,33000.0
+Spain,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),26277.82,25944.44,28493.33
+Spain,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",133.58,85.0,220.0
+Spain,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",16.13,7.0,30.0
+Spain,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",28.74,20.0,45.0
+Spain,Monthly Fitness Club Membership,40.42,28.0,60.0
+Spain,"Tennis Court Rental (1 Hour, Weekend)",13.55,7.0,20.0
+Spain,Cinema Ticket (International Release),8.5,7.0,11.4
+Spain,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",482.57,300.0,818.0
+Spain,"International Primary School, Annual Tuition per Child",9278.2,6290.0,16000.0
+Spain,Jeans (Levi's 501 or Similar),76.47,30.0,110.0
+Spain,Summer Dress in a Chain Store (e.g. Zara or H&M),32.51,20.0,50.0
+Spain,Nike Running Shoes (Mid-Range),79.55,50.0,120.0
+Spain,Men's Leather Business Shoes,93.23,50.0,140.0
+Spain,1 Bedroom Apartment in City Centre,888.01,600.0,1437.85
+Spain,1 Bedroom Apartment Outside of City Centre,695.59,450.0,1096.26
+Spain,3 Bedroom Apartment in City Centre,1412.82,900.0,2500.0
+Spain,3 Bedroom Apartment Outside of City Centre,1066.64,735.0,1700.0
+Spain,Price per Square Meter to Buy Apartment in City Centre,3768.87,2400.0,7961.66
+Spain,Price per Square Meter to Buy Apartment Outside of Centre,2300.7,1411.23,4202.5
+Spain,Average Monthly Net Salary (After Tax),1766.6,,
+Spain,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",3.34,2.75,4.2
+Sweden,Meal at an Inexpensive Restaurant,140.0,110.0,200.0
+Sweden,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",800.0,600.0,1500.0
+Sweden,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),110.0,99.0,120.0
+Sweden,Domestic Draft Beer (0.5 Liter),79.0,55.0,95.0
+Sweden,Imported Beer (0.33 Liter Bottle),75.0,60.0,100.0
+Sweden,Cappuccino (Regular Size),46.25,30.0,69.0
+Sweden,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",27.35,17.0,40.0
+Sweden,Bottled Water (0.33 Liter),22.29,15.0,35.0
+Sweden,"Milk (Regular, 1 Liter)",16.21,12.0,22.0
+Sweden,Fresh White Bread (500 g Loaf),28.83,17.5,45.0
+Sweden,White Rice (1 kg),35.66,20.0,50.0
+Sweden,"Eggs (12, Large Size)",41.7,28.0,55.0
+Sweden,Local Cheese (1 kg),117.4,89.0,200.0
+Sweden,Chicken Fillets (1 kg),118.4,70.0,170.0
+Sweden,Beef Round or Equivalent Back Leg Red Meat (1 kg),190.39,110.0,300.0
+Sweden,Apples (1 kg),30.77,20.0,40.0
+Sweden,Bananas (1 kg),25.9,20.0,35.0
+Sweden,Oranges (1 kg),29.87,19.95,45.0
+Sweden,Tomatoes (1 kg),43.14,20.0,60.0
+Sweden,Potatoes (1 kg),17.2,10.0,25.0
+Sweden,Onions (1 kg),16.41,12.0,24.0
+Sweden,Lettuce (1 Head),23.6,15.0,40.0
+Sweden,Bottled Water (1.5 Liter),14.29,9.0,25.0
+Sweden,Bottle of Wine (Mid-Range),110.0,80.0,190.0
+Sweden,Domestic Beer (0.5 Liter Bottle),20.09,15.0,30.0
+Sweden,"Cigarettes (Pack of 20, Marlboro)",78.0,70.0,86.0
+Sweden,One-Way Ticket (Local Transport),37.0,30.0,43.0
+Sweden,Monthly Public Transport Pass (Regular Price),860.0,634.0,1060.0
+Sweden,Taxi Start (Standard Tariff),61.0,50.0,100.0
+Sweden,Taxi 1 km (Standard Tariff),19.0,14.9,29.0
+Sweden,Taxi 1 Hour Waiting (Standard Tariff),590.0,470.0,800.0
+Sweden,Gasoline (1 Liter),17.79,16.0,22.0
+Sweden,Volkswagen Golf 1.5 (or Equivalent New Compact Car),329900.0,309000.0,329900.0
+Sweden,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),331833.75,324900.0,338144.44
+Sweden,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",1236.13,700.0,2699.05
+Sweden,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",265.43,145.0,400.0
+Sweden,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",374.65,250.0,500.0
+Sweden,Monthly Fitness Club Membership,390.29,250.0,600.0
+Sweden,"Tennis Court Rental (1 Hour, Weekend)",270.97,200.0,354.38
+Sweden,Cinema Ticket (International Release),159.0,135.8,220.0
+Sweden,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",1506.05,1200.0,1800.0
+Sweden,"International Primary School, Annual Tuition per Child",38426.2,0.0,150000.0
+Sweden,Jeans (Levi's 501 or Similar),916.16,500.0,1225.0
+Sweden,Summer Dress in a Chain Store (e.g. Zara or H&M),407.82,200.0,700.0
+Sweden,Nike Running Shoes (Mid-Range),1004.07,600.0,1500.0
+Sweden,Men's Leather Business Shoes,1464.91,800.0,2200.0
+Sweden,1 Bedroom Apartment in City Centre,8771.79,6000.0,16659.71
+Sweden,1 Bedroom Apartment Outside of City Centre,6931.23,5000.0,10600.0
+Sweden,3 Bedroom Apartment in City Centre,14989.97,11000.0,26259.09
+Sweden,3 Bedroom Apartment Outside of City Centre,11617.47,8500.0,19000.0
+Sweden,Price per Square Meter to Buy Apartment in City Centre,57916.49,32130.0,111525.63
+Sweden,Price per Square Meter to Buy Apartment Outside of Centre,35675.39,23000.0,70000.0
+Sweden,Average Monthly Net Salary (After Tax),30420.36,,
+Sweden,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",3.87,2.8,4.8
+Switzerland,Meal at an Inexpensive Restaurant,,17.0,40.0
+Switzerland,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",,80.0,160.0
+Switzerland,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),,14.5,18.0
+Switzerland,Domestic Draft Beer (0.5 Liter),,5.0,9.0
+Switzerland,Imported Beer (0.33 Liter Bottle),,5.0,9.0
+Switzerland,Cappuccino (Regular Size),,3.0,6.5
+Switzerland,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",,3.0,5.5
+Switzerland,Bottled Water (0.33 Liter),,3.0,5.5
+Switzerland,"Milk (Regular, 1 Liter)",,1.39,2.0
+Switzerland,Fresh White Bread (500 g Loaf),,1.2,4.5
+Switzerland,White Rice (1 kg),,2.0,4.95
+Switzerland,"Eggs (12, Large Size)",,3.6,8.16
+Switzerland,Local Cheese (1 kg),,18.0,35.0
+Switzerland,Chicken Fillets (1 kg),,13.0,33.0
+Switzerland,Beef Round or Equivalent Back Leg Red Meat (1 kg),,29.0,60.0
+Switzerland,Apples (1 kg),,2.0,4.5
+Switzerland,Bananas (1 kg),,1.2,4.0
+Switzerland,Oranges (1 kg),,1.5,5.0
+Switzerland,Tomatoes (1 kg),,2.0,7.9
+Switzerland,Potatoes (1 kg),,1.0,3.2
+Switzerland,Onions (1 kg),,1.5,3.0
+Switzerland,Lettuce (1 Head),,1.3,2.9
+Switzerland,Bottled Water (1.5 Liter),,0.6,1.95
+Switzerland,Bottle of Wine (Mid-Range),,8.0,20.0
+Switzerland,Domestic Beer (0.5 Liter Bottle),,1.0,3.5
+Switzerland,"Cigarettes (Pack of 20, Marlboro)",,9.0,10.0
+Switzerland,One-Way Ticket (Local Transport),,2.8,5.0
+Switzerland,Monthly Public Transport Pass (Regular Price),,70.0,166.67
+Switzerland,Taxi Start (Standard Tariff),,6.0,10.0
+Switzerland,Taxi 1 km (Standard Tariff),,3.0,5.0
+Switzerland,Taxi 1 Hour Waiting (Standard Tariff),,52.5,90.0
+Switzerland,Gasoline (1 Liter),,1.71,2.0
+Switzerland,Volkswagen Golf 1.5 (or Equivalent New Compact Car),,29000.0,35500.0
+Switzerland,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),,32500.0,32850.0
+Switzerland,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",,130.0,350.0
+Switzerland,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",,19.0,69.0
+Switzerland,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",,39.0,70.0
+Switzerland,Monthly Fitness Club Membership,,49.0,120.0
+Switzerland,"Tennis Court Rental (1 Hour, Weekend)",,28.0,50.0
+Switzerland,Cinema Ticket (International Release),,17.0,25.0
+Switzerland,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",,1650.0,3200.0
+Switzerland,"International Primary School, Annual Tuition per Child",,21985.0,39215.0
+Switzerland,Jeans (Levi's 501 or Similar),,60.0,150.0
+Switzerland,Summer Dress in a Chain Store (e.g. Zara or H&M),,30.0,90.0
+Switzerland,Nike Running Shoes (Mid-Range),,75.0,180.0
+Switzerland,Men's Leather Business Shoes,,100.0,250.0
+Switzerland,1 Bedroom Apartment in City Centre,,1200.0,2500.0
+Switzerland,1 Bedroom Apartment Outside of City Centre,,990.0,1950.0
+Switzerland,3 Bedroom Apartment in City Centre,,1900.0,5000.0
+Switzerland,3 Bedroom Apartment Outside of City Centre,,1740.0,3500.0
+Switzerland,Price per Square Meter to Buy Apartment in City Centre,,9610.0,23000.0
+Switzerland,Price per Square Meter to Buy Apartment Outside of Centre,,7300.0,17000.0
+Switzerland,Average Monthly Net Salary (After Tax),,,
+Switzerland,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",2.12,1.8,3.0
+Turkey,Meal at an Inexpensive Restaurant,350.0,220.0,650.0
+Turkey,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",1800.0,1000.0,3250.0
+Turkey,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),375.0,300.0,450.0
+Turkey,Domestic Draft Beer (0.5 Liter),150.0,85.0,250.0
+Turkey,Imported Beer (0.33 Liter Bottle),200.0,120.0,300.0
+Turkey,Cappuccino (Regular Size),151.86,80.0,250.0
+Turkey,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",62.53,40.0,100.0
+Turkey,Bottled Water (0.33 Liter),23.39,12.22,50.0
+Turkey,"Milk (Regular, 1 Liter)",44.33,33.0,60.0
+Turkey,Fresh White Bread (500 g Loaf),43.42,15.0,75.0
+Turkey,White Rice (1 kg),100.75,50.0,122.0
+Turkey,"Eggs (12, Large Size)",93.0,54.0,150.0
+Turkey,Local Cheese (1 kg),423.56,250.0,675.0
+Turkey,Chicken Fillets (1 kg),214.5,139.9,350.0
+Turkey,Beef Round or Equivalent Back Leg Red Meat (1 kg),899.04,600.0,1100.0
+Turkey,Apples (1 kg),79.52,35.0,100.0
+Turkey,Bananas (1 kg),93.06,70.0,130.0
+Turkey,Oranges (1 kg),50.41,30.0,100.0
+Turkey,Tomatoes (1 kg),58.08,30.0,90.0
+Turkey,Potatoes (1 kg),25.05,15.0,40.0
+Turkey,Onions (1 kg),18.19,12.0,35.0
+Turkey,Lettuce (1 Head),42.27,25.0,65.0
+Turkey,Bottled Water (1.5 Liter),27.98,10.0,44.0
+Turkey,Bottle of Wine (Mid-Range),500.0,250.0,800.0
+Turkey,Domestic Beer (0.5 Liter Bottle),94.56,75.0,125.0
+Turkey,"Cigarettes (Pack of 20, Marlboro)",100.0,90.0,115.0
+Turkey,One-Way Ticket (Local Transport),35.0,25.0,49.0
+Turkey,Monthly Public Transport Pass (Regular Price),1850.0,400.0,3000.0
+Turkey,Taxi Start (Standard Tariff),55.0,40.0,200.0
+Turkey,Taxi 1 km (Standard Tariff),36.65,28.0,50.0
+Turkey,Taxi 1 Hour Waiting (Standard Tariff),350.0,210.0,500.0
+Turkey,Gasoline (1 Liter),54.73,47.0,62.0
+Turkey,Volkswagen Golf 1.5 (or Equivalent New Compact Car),2098000.0,2022000.0,2100000.0
+Turkey,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),1934854.52,1890000.0,2009000.0
+Turkey,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",3004.63,1983.33,5000.0
+Turkey,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",445.79,280.0,778.64
+Turkey,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",633.44,500.0,900.0
+Turkey,Monthly Fitness Club Membership,2272.67,1000.0,4000.0
+Turkey,"Tennis Court Rental (1 Hour, Weekend)",825.35,444.96,1200.0
+Turkey,Cinema Ticket (International Release),300.0,200.0,477.01
+Turkey,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",28174.62,16000.0,50000.0
+Turkey,"International Primary School, Annual Tuition per Child",594560.86,300000.0,1173411.0
+Turkey,Jeans (Levi's 501 or Similar),2382.36,1000.0,4000.0
+Turkey,Summer Dress in a Chain Store (e.g. Zara or H&M),1848.03,1000.0,3000.0
+Turkey,Nike Running Shoes (Mid-Range),4646.7,2500.0,7000.0
+Turkey,Men's Leather Business Shoes,3990.63,1999.0,6229.44
+Turkey,1 Bedroom Apartment in City Centre,25145.29,15000.0,47885.91
+Turkey,1 Bedroom Apartment Outside of City Centre,18606.07,12000.0,30000.0
+Turkey,3 Bedroom Apartment in City Centre,42393.7,25000.0,90000.0
+Turkey,3 Bedroom Apartment Outside of City Centre,29882.63,20000.0,55000.0
+Turkey,Price per Square Meter to Buy Apartment in City Centre,79407.02,50000.0,150000.0
+Turkey,Price per Square Meter to Buy Apartment Outside of Centre,48883.63,31145.77,97891.19
+Turkey,Average Monthly Net Salary (After Tax),47570.82,,
+Turkey,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",42.57,32.0,50.0
+Ukraine,Meal at an Inexpensive Restaurant,350.0,200.0,600.0
+Ukraine,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",1400.0,800.0,2500.0
+Ukraine,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),250.0,220.0,300.0
+Ukraine,Domestic Draft Beer (0.5 Liter),50.0,30.0,110.0
+Ukraine,Imported Beer (0.33 Liter Bottle),79.0,50.0,135.0
+Ukraine,Cappuccino (Regular Size),62.64,30.0,109.0
+Ukraine,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",33.0,22.0,70.0
+Ukraine,Bottled Water (0.33 Liter),21.95,15.0,60.0
+Ukraine,"Milk (Regular, 1 Liter)",50.35,40.0,65.0
+Ukraine,Fresh White Bread (500 g Loaf),30.4,20.0,50.0
+Ukraine,White Rice (1 kg),61.36,40.0,100.0
+Ukraine,"Eggs (12, Large Size)",79.23,42.0,102.0
+Ukraine,Local Cheese (1 kg),389.04,220.0,800.0
+Ukraine,Chicken Fillets (1 kg),202.53,120.0,260.0
+Ukraine,Beef Round or Equivalent Back Leg Red Meat (1 kg),315.6,200.0,430.0
+Ukraine,Apples (1 kg),47.28,25.0,80.0
+Ukraine,Bananas (1 kg),67.98,56.0,90.0
+Ukraine,Oranges (1 kg),74.67,50.0,120.0
+Ukraine,Tomatoes (1 kg),96.26,50.0,180.0
+Ukraine,Potatoes (1 kg),30.71,15.0,50.0
+Ukraine,Onions (1 kg),24.09,12.0,43.0
+Ukraine,Lettuce (1 Head),59.24,26.0,100.0
+Ukraine,Bottled Water (1.5 Liter),24.23,17.0,35.0
+Ukraine,Bottle of Wine (Mid-Range),200.0,130.0,370.0
+Ukraine,Domestic Beer (0.5 Liter Bottle),37.13,25.0,50.0
+Ukraine,"Cigarettes (Pack of 20, Marlboro)",124.8,110.0,150.0
+Ukraine,One-Way Ticket (Local Transport),15.0,8.0,25.0
+Ukraine,Monthly Public Transport Pass (Regular Price),505.0,300.0,900.0
+Ukraine,Taxi Start (Standard Tariff),80.0,60.0,120.0
+Ukraine,Taxi 1 km (Standard Tariff),20.0,10.0,30.0
+Ukraine,Taxi 1 Hour Waiting (Standard Tariff),180.0,120.0,400.0
+Ukraine,Gasoline (1 Liter),59.38,55.0,65.0
+Ukraine,Volkswagen Golf 1.5 (or Equivalent New Compact Car),1319559.0,1267000.0,1319559.0
+Ukraine,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),1030473.71,989828.0,1150000.0
+Ukraine,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",4005.41,2550.0,6675.33
+Ukraine,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",246.9,160.0,350.0
+Ukraine,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",275.59,200.0,400.0
+Ukraine,Monthly Fitness Club Membership,1139.64,590.0,2000.0
+Ukraine,"Tennis Court Rental (1 Hour, Weekend)",557.76,300.0,800.0
+Ukraine,Cinema Ticket (International Release),200.0,150.0,300.0
+Ukraine,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",12550.01,9500.0,20000.0
+Ukraine,"International Primary School, Annual Tuition per Child",252542.96,110000.0,649616.81
+Ukraine,Jeans (Levi's 501 or Similar),2550.66,1000.0,4000.0
+Ukraine,Summer Dress in a Chain Store (e.g. Zara or H&M),1625.62,800.0,2500.0
+Ukraine,Nike Running Shoes (Mid-Range),3602.86,2000.0,5000.0
+Ukraine,Men's Leather Business Shoes,4081.02,2000.0,6000.0
+Ukraine,1 Bedroom Apartment in City Centre,15599.87,10000.0,30000.0
+Ukraine,1 Bedroom Apartment Outside of City Centre,10637.93,5675.38,18000.0
+Ukraine,3 Bedroom Apartment in City Centre,26791.53,15800.0,55505.88
+Ukraine,3 Bedroom Apartment Outside of City Centre,17395.36,9198.33,30000.0
+Ukraine,Price per Square Meter to Buy Apartment in City Centre,63017.12,42831.4,118032.17
+Ukraine,Price per Square Meter to Buy Apartment Outside of Centre,39232.03,25643.54,55900.0
+Ukraine,Average Monthly Net Salary (After Tax),21296.87,,
+Ukraine,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",18.09,12.0,25.0
+United Kingdom,Meal at an Inexpensive Restaurant,15.0,10.0,30.0
+United Kingdom,"Meal for Two at a Mid-Range Restaurant (Three Courses, Without Drinks)",65.0,50.0,100.0
+United Kingdom,Combo Meal at McDonald's (or Equivalent Fast-Food Meal),8.0,6.8,9.0
+United Kingdom,Domestic Draft Beer (0.5 Liter),5.0,3.0,6.75
+United Kingdom,Imported Beer (0.33 Liter Bottle),5.0,3.5,6.6
+United Kingdom,Cappuccino (Regular Size),3.53,2.5,5.0
+United Kingdom,"Soft Drink (Coca-Cola or Pepsi, 0.33 Liter Bottle)",1.91,1.2,3.0
+United Kingdom,Bottled Water (0.33 Liter),1.36,1.0,2.5
+United Kingdom,"Milk (Regular, 1 Liter)",1.25,0.8,1.8
+United Kingdom,Fresh White Bread (500 g Loaf),1.25,0.74,2.2
+United Kingdom,White Rice (1 kg),1.63,1.0,3.0
+United Kingdom,"Eggs (12, Large Size)",3.0,1.68,4.32
+United Kingdom,Local Cheese (1 kg),7.19,3.5,15.0
+United Kingdom,Chicken Fillets (1 kg),6.69,3.5,10.0
+United Kingdom,Beef Round or Equivalent Back Leg Red Meat (1 kg),10.86,5.0,17.0
+United Kingdom,Apples (1 kg),2.22,1.0,3.85
+United Kingdom,Bananas (1 kg),1.23,0.8,2.5
+United Kingdom,Oranges (1 kg),2.1,1.0,4.0
+United Kingdom,Tomatoes (1 kg),2.53,1.0,4.44
+United Kingdom,Potatoes (1 kg),1.28,0.5,2.0
+United Kingdom,Onions (1 kg),1.17,0.8,2.0
+United Kingdom,Lettuce (1 Head),0.88,0.55,1.25
+United Kingdom,Bottled Water (1.5 Liter),1.19,0.6,2.0
+United Kingdom,Bottle of Wine (Mid-Range),8.0,6.0,12.0
+United Kingdom,Domestic Beer (0.5 Liter Bottle),2.23,1.2,3.33
+United Kingdom,"Cigarettes (Pack of 20, Marlboro)",17.5,14.0,18.0
+United Kingdom,One-Way Ticket (Local Transport),2.5,2.0,4.0
+United Kingdom,Monthly Public Transport Pass (Regular Price),75.0,50.0,200.0
+United Kingdom,Taxi Start (Standard Tariff),3.8,3.0,5.0
+United Kingdom,Taxi 1 km (Standard Tariff),1.74,1.12,3.0
+United Kingdom,Taxi 1 Hour Waiting (Standard Tariff),20.0,15.0,38.0
+United Kingdom,Gasoline (1 Liter),1.4,1.35,1.55
+United Kingdom,Volkswagen Golf 1.5 (or Equivalent New Compact Car),28895.0,28285.0,28895.0
+United Kingdom,Toyota Corolla Sedan 1.6 (or Equivalent New Mid-Size Car),30599.28,30505.0,30645.0
+United Kingdom,"Basic Utilities for 85 m2Apartment (Electricity, Heating, Cooling, Water, Garbage)",240.53,150.0,425.0
+United Kingdom,"Mobile Phone Plan (Monthly, with Calls and 10GB+ Data)",13.36,9.0,30.0
+United Kingdom,"Broadband Internet (Unlimited Data, 60 Mbps or Higher)",32.15,25.0,44.0
+United Kingdom,Monthly Fitness Club Membership,34.96,20.0,60.0
+United Kingdom,"Tennis Court Rental (1 Hour, Weekend)",13.4,7.0,22.34
+United Kingdom,Cinema Ticket (International Release),10.0,7.99,15.0
+United Kingdom,"Private Full-Day Preschool or Kindergarten, Monthly Fee per Child",1278.6,900.0,1872.78
+United Kingdom,"International Primary School, Annual Tuition per Child",16623.81,11650.0,26000.0
+United Kingdom,Jeans (Levi's 501 or Similar),67.96,30.0,100.0
+United Kingdom,Summer Dress in a Chain Store (e.g. Zara or H&M),33.93,20.0,50.0
+United Kingdom,Nike Running Shoes (Mid-Range),75.71,45.0,103.97
+United Kingdom,Men's Leather Business Shoes,75.87,45.0,120.0
+United Kingdom,1 Bedroom Apartment in City Centre,1017.73,648.46,2181.25
+United Kingdom,1 Bedroom Apartment Outside of City Centre,823.77,600.0,1717.31
+United Kingdom,3 Bedroom Apartment in City Centre,1677.04,1100.0,3761.9
+United Kingdom,3 Bedroom Apartment Outside of City Centre,1337.46,900.0,2868.46
+United Kingdom,Price per Square Meter to Buy Apartment in City Centre,4326.88,2798.62,14373.29
+United Kingdom,Price per Square Meter to Buy Apartment Outside of Centre,3388.38,1964.0,7697.18
+United Kingdom,Average Monthly Net Salary (After Tax),2464.96,,
+United Kingdom,"Annual Mortgage Interest Rate (20-Year Fixed, in %)",5.41,4.5,5.9
