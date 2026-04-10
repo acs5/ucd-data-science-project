@@ -1,0 +1,982 @@
+Country,Year_Month,Event_Name,Event_Type
+Albania,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Albania,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Albania,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Albania,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Albania,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Albania,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Albania,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Albania,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Albania,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Albania,2021-12,COVID-19 Omicron Wave,Crisis
+Albania,2022-01,COVID-19 Omicron Wave,Crisis
+Albania,2022-02,COVID-19 Omicron Wave,Crisis
+Andorra,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Andorra,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Andorra,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Andorra,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Andorra,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Andorra,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Andorra,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Andorra,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Andorra,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Andorra,2021-12,COVID-19 Omicron Wave,Crisis
+Andorra,2022-01,COVID-19 Omicron Wave,Crisis
+Andorra,2022-02,COVID-19 Omicron Wave,Crisis
+Austria,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Austria,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Austria,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Austria,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Austria,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Austria,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Austria,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Austria,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Austria,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Austria,2021-12,COVID-19 Omicron Wave,Crisis
+Austria,2022-01,COVID-19 Omicron Wave,Crisis
+Austria,2022-02,COVID-19 Omicron Wave,Crisis
+Austria,2022-11,Christmas Markets,Cultural Festival
+Austria,2022-12,Christmas Markets,Cultural Festival
+Austria,2023-11,Christmas Markets,Cultural Festival
+Austria,2023-12,Christmas Markets,Cultural Festival
+Austria,2024-11,Christmas Markets,Cultural Festival
+Austria,2024-12,Christmas Markets,Cultural Festival
+Austria,2025-11,Christmas Markets,Cultural Festival
+Austria,2025-12,Christmas Markets,Cultural Festival
+Belarus,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Belarus,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Belarus,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Belarus,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Belarus,2020-08,Belarus Political Crisis,Conflict
+Belarus,2020-09,Belarus Political Crisis,Conflict
+Belarus,2020-10,Belarus Political Crisis,Conflict
+Belarus,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Belarus,2020-11,Belarus Political Crisis,Conflict
+Belarus,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Belarus,2020-12,Belarus Political Crisis,Conflict
+Belarus,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Belarus,2021-01,Belarus Political Crisis,Conflict
+Belarus,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Belarus,2021-02,Belarus Political Crisis,Conflict
+Belarus,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Belarus,2021-03,Belarus Political Crisis,Conflict
+Belarus,2021-04,Belarus Political Crisis,Conflict
+Belarus,2021-05,Belarus Political Crisis,Conflict
+Belarus,2021-06,Belarus Political Crisis,Conflict
+Belarus,2021-07,Belarus Political Crisis,Conflict
+Belarus,2021-08,Belarus Political Crisis,Conflict
+Belarus,2021-09,Belarus Political Crisis,Conflict
+Belarus,2021-10,Belarus Political Crisis,Conflict
+Belarus,2021-11,Belarus Political Crisis,Conflict
+Belarus,2021-12,Belarus Political Crisis,Conflict
+Belarus,2021-12,COVID-19 Omicron Wave,Crisis
+Belarus,2022-01,Belarus Political Crisis,Conflict
+Belarus,2022-01,COVID-19 Omicron Wave,Crisis
+Belarus,2022-02,Belarus Political Crisis,Conflict
+Belarus,2022-02,COVID-19 Omicron Wave,Crisis
+Belarus,2022-03,Belarus Political Crisis,Conflict
+Belarus,2022-04,Belarus Political Crisis,Conflict
+Belarus,2022-05,Belarus Political Crisis,Conflict
+Belarus,2022-06,Belarus Political Crisis,Conflict
+Belarus,2022-07,Belarus Political Crisis,Conflict
+Belarus,2022-08,Belarus Political Crisis,Conflict
+Belarus,2022-09,Belarus Political Crisis,Conflict
+Belarus,2022-10,Belarus Political Crisis,Conflict
+Belarus,2022-11,Belarus Political Crisis,Conflict
+Belarus,2022-12,Belarus Political Crisis,Conflict
+Belarus,2023-01,Belarus Political Crisis,Conflict
+Belarus,2023-02,Belarus Political Crisis,Conflict
+Belarus,2023-03,Belarus Political Crisis,Conflict
+Belarus,2023-04,Belarus Political Crisis,Conflict
+Belarus,2023-05,Belarus Political Crisis,Conflict
+Belarus,2023-06,Belarus Political Crisis,Conflict
+Belarus,2023-07,Belarus Political Crisis,Conflict
+Belarus,2023-08,Belarus Political Crisis,Conflict
+Belarus,2023-09,Belarus Political Crisis,Conflict
+Belarus,2023-10,Belarus Political Crisis,Conflict
+Belarus,2023-11,Belarus Political Crisis,Conflict
+Belarus,2023-12,Belarus Political Crisis,Conflict
+Belgium,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Belgium,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Belgium,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Belgium,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Belgium,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Belgium,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Belgium,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Belgium,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Belgium,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Belgium,2021-12,COVID-19 Omicron Wave,Crisis
+Belgium,2022-01,COVID-19 Omicron Wave,Crisis
+Belgium,2022-02,COVID-19 Omicron Wave,Crisis
+Belgium,2022-07,Ghent Festival,Cultural Festival
+Belgium,2023-07,Ghent Festival,Cultural Festival
+Belgium,2024-07,Ghent Festival,Cultural Festival
+Belgium,2025-07,Ghent Festival,Cultural Festival
+Bosnia and Herzegovina,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Bosnia and Herzegovina,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Bosnia and Herzegovina,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Bosnia and Herzegovina,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Bosnia and Herzegovina,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Bosnia and Herzegovina,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Bosnia and Herzegovina,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Bosnia and Herzegovina,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Bosnia and Herzegovina,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Bosnia and Herzegovina,2021-12,COVID-19 Omicron Wave,Crisis
+Bosnia and Herzegovina,2022-01,COVID-19 Omicron Wave,Crisis
+Bosnia and Herzegovina,2022-02,COVID-19 Omicron Wave,Crisis
+Bulgaria,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Bulgaria,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Bulgaria,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Bulgaria,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Bulgaria,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Bulgaria,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Bulgaria,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Bulgaria,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Bulgaria,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Bulgaria,2021-12,COVID-19 Omicron Wave,Crisis
+Bulgaria,2022-01,COVID-19 Omicron Wave,Crisis
+Bulgaria,2022-02,COVID-19 Omicron Wave,Crisis
+Croatia,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Croatia,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Croatia,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Croatia,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Croatia,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Croatia,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Croatia,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Croatia,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Croatia,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Croatia,2021-12,COVID-19 Omicron Wave,Crisis
+Croatia,2022-01,COVID-19 Omicron Wave,Crisis
+Croatia,2022-02,COVID-19 Omicron Wave,Crisis
+Cyprus,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Cyprus,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Cyprus,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Cyprus,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Cyprus,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Cyprus,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Cyprus,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Cyprus,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Cyprus,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Cyprus,2021-12,COVID-19 Omicron Wave,Crisis
+Cyprus,2022-01,COVID-19 Omicron Wave,Crisis
+Cyprus,2022-02,COVID-19 Omicron Wave,Crisis
+Czechia,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Czechia,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Czechia,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Czechia,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Czechia,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Czechia,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Czechia,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Czechia,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Czechia,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Czechia,2021-05,Prague Spring Music Festival,Cultural Festival
+Czechia,2021-12,COVID-19 Omicron Wave,Crisis
+Czechia,2022-01,COVID-19 Omicron Wave,Crisis
+Czechia,2022-02,COVID-19 Omicron Wave,Crisis
+Czechia,2022-05,Prague Spring Music Festival,Cultural Festival
+Czechia,2023-05,Prague Spring Music Festival,Cultural Festival
+Czechia,2024-05,Prague Spring Music Festival,Cultural Festival
+Czechia,2025-05,Prague Spring Music Festival,Cultural Festival
+Denmark,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Denmark,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Denmark,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Denmark,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Denmark,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Denmark,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Denmark,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Denmark,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Denmark,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Denmark,2021-06,UEFA Euro 2020,Sporting Event
+Denmark,2021-07,UEFA Euro 2020,Sporting Event
+Denmark,2021-12,COVID-19 Omicron Wave,Crisis
+Denmark,2022-01,COVID-19 Omicron Wave,Crisis
+Denmark,2022-02,COVID-19 Omicron Wave,Crisis
+Estonia,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Estonia,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Estonia,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Estonia,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Estonia,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Estonia,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Estonia,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Estonia,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Estonia,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Estonia,2021-12,COVID-19 Omicron Wave,Crisis
+Estonia,2022-01,COVID-19 Omicron Wave,Crisis
+Estonia,2022-02,COVID-19 Omicron Wave,Crisis
+Finland,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Finland,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Finland,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Finland,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Finland,2020-06,Midsummer,National Holiday
+Finland,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Finland,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Finland,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Finland,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Finland,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Finland,2021-06,Midsummer,National Holiday
+Finland,2021-12,COVID-19 Omicron Wave,Crisis
+Finland,2022-01,COVID-19 Omicron Wave,Crisis
+Finland,2022-02,COVID-19 Omicron Wave,Crisis
+Finland,2022-06,Midsummer,National Holiday
+Finland,2023-06,Midsummer,National Holiday
+Finland,2024-06,Midsummer,National Holiday
+Finland,2025-06,Midsummer,National Holiday
+France,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+France,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+France,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+France,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+France,2020-07,Bastille Day,National Holiday
+France,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+France,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+France,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+France,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+France,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+France,2021-07,Bastille Day,National Holiday
+France,2021-12,COVID-19 Omicron Wave,Crisis
+France,2022-01,COVID-19 Omicron Wave,Crisis
+France,2022-02,COVID-19 Omicron Wave,Crisis
+France,2022-02,Nice Carnival,Cultural Festival
+France,2022-05,UEFA CL Final 2022,Sporting Event
+France,2022-07,Bastille Day,National Holiday
+France,2022-11,Christmas Markets,Cultural Festival
+France,2022-12,Christmas Markets,Cultural Festival
+France,2023-02,Nice Carnival,Cultural Festival
+France,2023-07,Bastille Day,National Holiday
+France,2023-09,Rugby World Cup 2023,Sporting Event
+France,2023-10,Rugby World Cup 2023,Sporting Event
+France,2023-11,Christmas Markets,Cultural Festival
+France,2023-11,Storm Ciaran,Natural Disaster
+France,2023-12,Christmas Markets,Cultural Festival
+France,2024-02,Nice Carnival,Cultural Festival
+France,2024-07,Bastille Day,National Holiday
+France,2024-07,Paris Olympics 2024,Sporting Event
+France,2024-08,Paris Olympics 2024,Sporting Event
+France,2024-09,Paris Olympics 2024,Sporting Event
+France,2024-11,Christmas Markets,Cultural Festival
+France,2024-12,Christmas Markets,Cultural Festival
+France,2025-02,Nice Carnival,Cultural Festival
+France,2025-07,Bastille Day,National Holiday
+France,2025-11,Christmas Markets,Cultural Festival
+France,2025-12,Christmas Markets,Cultural Festival
+Germany,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Germany,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Germany,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Germany,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Germany,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Germany,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Germany,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Germany,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Germany,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Germany,2021-06,UEFA Euro 2020,Sporting Event
+Germany,2021-07,UEFA Euro 2020,Sporting Event
+Germany,2021-12,COVID-19 Omicron Wave,Crisis
+Germany,2022-01,COVID-19 Omicron Wave,Crisis
+Germany,2022-02,COVID-19 Omicron Wave,Crisis
+Germany,2022-02,Cologne Carnival (Karneval),Cultural Festival
+Germany,2022-09,Oktoberfest,Cultural Festival
+Germany,2022-10,Oktoberfest,Cultural Festival
+Germany,2022-11,Christmas Markets,Cultural Festival
+Germany,2022-12,Christmas Markets,Cultural Festival
+Germany,2023-02,Cologne Carnival (Karneval),Cultural Festival
+Germany,2023-09,Oktoberfest,Cultural Festival
+Germany,2023-10,Oktoberfest,Cultural Festival
+Germany,2023-11,Christmas Markets,Cultural Festival
+Germany,2023-12,Christmas Markets,Cultural Festival
+Germany,2024-02,Cologne Carnival (Karneval),Cultural Festival
+Germany,2024-06,UEFA Euro 2024,Sporting Event
+Germany,2024-07,UEFA Euro 2024,Sporting Event
+Germany,2024-09,Oktoberfest,Cultural Festival
+Germany,2024-10,Oktoberfest,Cultural Festival
+Germany,2024-11,Christmas Markets,Cultural Festival
+Germany,2024-12,Christmas Markets,Cultural Festival
+Germany,2025-02,Cologne Carnival (Karneval),Cultural Festival
+Germany,2025-09,Oktoberfest,Cultural Festival
+Germany,2025-10,Oktoberfest,Cultural Festival
+Germany,2025-11,Christmas Markets,Cultural Festival
+Germany,2025-12,Christmas Markets,Cultural Festival
+Greece,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Greece,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Greece,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Greece,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Greece,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Greece,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Greece,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Greece,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Greece,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Greece,2021-12,COVID-19 Omicron Wave,Crisis
+Greece,2022-01,COVID-19 Omicron Wave,Crisis
+Greece,2022-02,COVID-19 Omicron Wave,Crisis
+Greece,2023-07,Greece Wildfires,Natural Disaster
+Greece,2023-08,Greece Wildfires,Natural Disaster
+Hungary,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Hungary,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Hungary,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Hungary,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Hungary,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Hungary,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Hungary,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Hungary,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Hungary,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Hungary,2021-06,UEFA Euro 2020,Sporting Event
+Hungary,2021-07,UEFA Euro 2020,Sporting Event
+Hungary,2021-12,COVID-19 Omicron Wave,Crisis
+Hungary,2022-01,COVID-19 Omicron Wave,Crisis
+Hungary,2022-02,COVID-19 Omicron Wave,Crisis
+Hungary,2022-08,Sziget Festival,Cultural Festival
+Hungary,2023-08,Sziget Festival,Cultural Festival
+Hungary,2024-08,Sziget Festival,Cultural Festival
+Hungary,2025-08,Sziget Festival,Cultural Festival
+Iceland,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Iceland,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Iceland,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Iceland,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Iceland,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Iceland,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Iceland,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Iceland,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Iceland,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Iceland,2021-12,COVID-19 Omicron Wave,Crisis
+Iceland,2022-01,COVID-19 Omicron Wave,Crisis
+Iceland,2022-02,COVID-19 Omicron Wave,Crisis
+Ireland,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Ireland,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Ireland,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Ireland,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Ireland,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Ireland,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Ireland,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Ireland,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Ireland,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Ireland,2021-03,St. Patrick's Day,National Holiday
+Ireland,2021-12,COVID-19 Omicron Wave,Crisis
+Ireland,2022-01,COVID-19 Omicron Wave,Crisis
+Ireland,2022-02,COVID-19 Omicron Wave,Crisis
+Ireland,2022-03,St. Patrick's Day,National Holiday
+Ireland,2023-03,St. Patrick's Day,National Holiday
+Ireland,2024-03,St. Patrick's Day,National Holiday
+Ireland,2025-03,St. Patrick's Day,National Holiday
+Ireland,2026-03,St. Patrick's Day,National Holiday
+Italy,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Italy,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Italy,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Italy,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Italy,2020-08,Venice Film Festival,Cultural Festival
+Italy,2020-09,Venice Film Festival,Cultural Festival
+Italy,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Italy,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Italy,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Italy,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Italy,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Italy,2021-06,UEFA Euro 2020,Sporting Event
+Italy,2021-07,UEFA Euro 2020,Sporting Event
+Italy,2021-08,Venice Film Festival,Cultural Festival
+Italy,2021-09,Venice Film Festival,Cultural Festival
+Italy,2021-12,COVID-19 Omicron Wave,Crisis
+Italy,2022-01,COVID-19 Omicron Wave,Crisis
+Italy,2022-02,COVID-19 Omicron Wave,Crisis
+Italy,2022-02,Venice Carnival,Cultural Festival
+Italy,2022-05,Eurovision 2022,Cultural Event
+Italy,2022-08,Venice Film Festival,Cultural Festival
+Italy,2022-09,Venice Film Festival,Cultural Festival
+Italy,2023-02,Venice Carnival,Cultural Festival
+Italy,2023-08,Venice Film Festival,Cultural Festival
+Italy,2023-09,Venice Film Festival,Cultural Festival
+Italy,2023-11,Storm Ciaran,Natural Disaster
+Italy,2024-02,Venice Carnival,Cultural Festival
+Italy,2024-08,Venice Film Festival,Cultural Festival
+Italy,2024-09,Venice Film Festival,Cultural Festival
+Italy,2025-02,Venice Carnival,Cultural Festival
+Italy,2025-08,Venice Film Festival,Cultural Festival
+Italy,2025-09,Venice Film Festival,Cultural Festival
+Kosovo,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Kosovo,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Kosovo,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Kosovo,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Kosovo,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Kosovo,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Kosovo,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Kosovo,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Kosovo,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Kosovo,2021-12,COVID-19 Omicron Wave,Crisis
+Kosovo,2022-01,COVID-19 Omicron Wave,Crisis
+Kosovo,2022-01,Kosovo-Serbia Tensions,Conflict
+Kosovo,2022-02,COVID-19 Omicron Wave,Crisis
+Kosovo,2022-02,Kosovo-Serbia Tensions,Conflict
+Kosovo,2022-03,Kosovo-Serbia Tensions,Conflict
+Kosovo,2022-04,Kosovo-Serbia Tensions,Conflict
+Kosovo,2022-05,Kosovo-Serbia Tensions,Conflict
+Kosovo,2022-06,Kosovo-Serbia Tensions,Conflict
+Kosovo,2022-07,Kosovo-Serbia Tensions,Conflict
+Kosovo,2022-08,Kosovo-Serbia Tensions,Conflict
+Kosovo,2022-09,Kosovo-Serbia Tensions,Conflict
+Kosovo,2022-10,Kosovo-Serbia Tensions,Conflict
+Kosovo,2022-11,Kosovo-Serbia Tensions,Conflict
+Kosovo,2022-12,Kosovo-Serbia Tensions,Conflict
+Kosovo,2023-01,Kosovo-Serbia Tensions,Conflict
+Kosovo,2023-02,Kosovo-Serbia Tensions,Conflict
+Kosovo,2023-03,Kosovo-Serbia Tensions,Conflict
+Kosovo,2023-04,Kosovo-Serbia Tensions,Conflict
+Kosovo,2023-05,Kosovo-Serbia Tensions,Conflict
+Kosovo,2023-06,Kosovo-Serbia Tensions,Conflict
+Kosovo,2023-07,Kosovo-Serbia Tensions,Conflict
+Kosovo,2023-08,Kosovo-Serbia Tensions,Conflict
+Kosovo,2023-09,Kosovo-Serbia Tensions,Conflict
+Kosovo,2023-10,Kosovo-Serbia Tensions,Conflict
+Kosovo,2023-11,Kosovo-Serbia Tensions,Conflict
+Kosovo,2023-12,Kosovo-Serbia Tensions,Conflict
+Latvia,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Latvia,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Latvia,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Latvia,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Latvia,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Latvia,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Latvia,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Latvia,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Latvia,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Latvia,2021-12,COVID-19 Omicron Wave,Crisis
+Latvia,2022-01,COVID-19 Omicron Wave,Crisis
+Latvia,2022-02,COVID-19 Omicron Wave,Crisis
+Liechtenstein,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Liechtenstein,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Liechtenstein,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Liechtenstein,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Liechtenstein,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Liechtenstein,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Liechtenstein,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Liechtenstein,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Liechtenstein,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Liechtenstein,2021-12,COVID-19 Omicron Wave,Crisis
+Liechtenstein,2022-01,COVID-19 Omicron Wave,Crisis
+Liechtenstein,2022-02,COVID-19 Omicron Wave,Crisis
+Lithuania,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Lithuania,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Lithuania,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Lithuania,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Lithuania,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Lithuania,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Lithuania,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Lithuania,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Lithuania,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Lithuania,2021-12,COVID-19 Omicron Wave,Crisis
+Lithuania,2022-01,COVID-19 Omicron Wave,Crisis
+Lithuania,2022-02,COVID-19 Omicron Wave,Crisis
+Luxembourg,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Luxembourg,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Luxembourg,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Luxembourg,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Luxembourg,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Luxembourg,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Luxembourg,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Luxembourg,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Luxembourg,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Luxembourg,2021-12,COVID-19 Omicron Wave,Crisis
+Luxembourg,2022-01,COVID-19 Omicron Wave,Crisis
+Luxembourg,2022-02,COVID-19 Omicron Wave,Crisis
+Malta,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Malta,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Malta,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Malta,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Malta,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Malta,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Malta,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Malta,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Malta,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Malta,2021-12,COVID-19 Omicron Wave,Crisis
+Malta,2022-01,COVID-19 Omicron Wave,Crisis
+Malta,2022-02,COVID-19 Omicron Wave,Crisis
+Moldova,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Moldova,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Moldova,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Moldova,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Moldova,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Moldova,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Moldova,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Moldova,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Moldova,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Moldova,2021-12,COVID-19 Omicron Wave,Crisis
+Moldova,2022-01,COVID-19 Omicron Wave,Crisis
+Moldova,2022-02,COVID-19 Omicron Wave,Crisis
+Monaco,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Monaco,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Monaco,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Monaco,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Monaco,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Monaco,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Monaco,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Monaco,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Monaco,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Monaco,2021-12,COVID-19 Omicron Wave,Crisis
+Monaco,2022-01,COVID-19 Omicron Wave,Crisis
+Monaco,2022-02,COVID-19 Omicron Wave,Crisis
+Montenegro,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Montenegro,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Montenegro,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Montenegro,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Montenegro,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Montenegro,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Montenegro,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Montenegro,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Montenegro,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Montenegro,2021-12,COVID-19 Omicron Wave,Crisis
+Montenegro,2022-01,COVID-19 Omicron Wave,Crisis
+Montenegro,2022-02,COVID-19 Omicron Wave,Crisis
+Netherlands,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Netherlands,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Netherlands,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Netherlands,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Netherlands,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Netherlands,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Netherlands,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Netherlands,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Netherlands,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Netherlands,2021-03,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2021-04,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2021-05,Eurovision 2021,Cultural Event
+Netherlands,2021-05,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2021-06,UEFA Euro 2020,Sporting Event
+Netherlands,2021-07,UEFA Euro 2020,Sporting Event
+Netherlands,2021-12,COVID-19 Omicron Wave,Crisis
+Netherlands,2022-01,COVID-19 Omicron Wave,Crisis
+Netherlands,2022-02,COVID-19 Omicron Wave,Crisis
+Netherlands,2022-03,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2022-04,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2022-04,King's Day,National Holiday
+Netherlands,2022-05,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2023-03,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2023-04,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2023-04,King's Day,National Holiday
+Netherlands,2023-05,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2024-03,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2024-04,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2024-04,King's Day,National Holiday
+Netherlands,2024-05,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2025-03,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2025-04,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2025-04,King's Day,National Holiday
+Netherlands,2025-05,Keukenhof Tulip Festival,Cultural Festival
+North Macedonia,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+North Macedonia,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+North Macedonia,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+North Macedonia,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+North Macedonia,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+North Macedonia,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+North Macedonia,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+North Macedonia,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+North Macedonia,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+North Macedonia,2021-12,COVID-19 Omicron Wave,Crisis
+North Macedonia,2022-01,COVID-19 Omicron Wave,Crisis
+North Macedonia,2022-02,COVID-19 Omicron Wave,Crisis
+Norway,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Norway,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Norway,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Norway,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Norway,2020-06,Midsummer,National Holiday
+Norway,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Norway,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Norway,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Norway,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Norway,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Norway,2021-06,Midsummer,National Holiday
+Norway,2021-12,COVID-19 Omicron Wave,Crisis
+Norway,2022-01,COVID-19 Omicron Wave,Crisis
+Norway,2022-02,COVID-19 Omicron Wave,Crisis
+Norway,2022-06,Midsummer,National Holiday
+Norway,2023-06,Midsummer,National Holiday
+Norway,2024-06,Midsummer,National Holiday
+Norway,2025-06,Midsummer,National Holiday
+Poland,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Poland,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Poland,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Poland,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Poland,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Poland,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Poland,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Poland,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Poland,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Poland,2021-12,COVID-19 Omicron Wave,Crisis
+Poland,2022-01,COVID-19 Omicron Wave,Crisis
+Poland,2022-02,COVID-19 Omicron Wave,Crisis
+Portugal,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Portugal,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Portugal,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Portugal,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Portugal,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Portugal,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Portugal,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Portugal,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Portugal,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Portugal,2021-06,Festa de Lisboa,National Holiday
+Portugal,2021-12,COVID-19 Omicron Wave,Crisis
+Portugal,2022-01,COVID-19 Omicron Wave,Crisis
+Portugal,2022-02,COVID-19 Omicron Wave,Crisis
+Portugal,2022-06,Festa de Lisboa,National Holiday
+Portugal,2023-06,Festa de Lisboa,National Holiday
+Portugal,2024-06,Festa de Lisboa,National Holiday
+Portugal,2025-06,Festa de Lisboa,National Holiday
+Romania,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Romania,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Romania,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Romania,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Romania,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Romania,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Romania,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Romania,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Romania,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Romania,2021-06,UEFA Euro 2020,Sporting Event
+Romania,2021-07,UEFA Euro 2020,Sporting Event
+Romania,2021-08,Untold Festival,Cultural Festival
+Romania,2021-12,COVID-19 Omicron Wave,Crisis
+Romania,2022-01,COVID-19 Omicron Wave,Crisis
+Romania,2022-02,COVID-19 Omicron Wave,Crisis
+Romania,2022-08,Untold Festival,Cultural Festival
+Romania,2023-08,Untold Festival,Cultural Festival
+Romania,2024-08,Untold Festival,Cultural Festival
+Romania,2025-08,Untold Festival,Cultural Festival
+Russia,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Russia,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Russia,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Russia,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Russia,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Russia,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Russia,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Russia,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Russia,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Russia,2021-06,UEFA Euro 2020,Sporting Event
+Russia,2021-07,UEFA Euro 2020,Sporting Event
+Russia,2021-12,COVID-19 Omicron Wave,Crisis
+Russia,2022-01,COVID-19 Omicron Wave,Crisis
+Russia,2022-02,COVID-19 Omicron Wave,Crisis
+Russia,2022-02,Russia-Ukraine War,Conflict
+Russia,2022-03,Russia-Ukraine War,Conflict
+Russia,2022-04,Russia-Ukraine War,Conflict
+Russia,2022-05,Russia-Ukraine War,Conflict
+Russia,2022-06,Russia-Ukraine War,Conflict
+Russia,2022-07,Russia-Ukraine War,Conflict
+Russia,2022-08,Russia-Ukraine War,Conflict
+Russia,2022-09,Russia-Ukraine War,Conflict
+Russia,2022-10,Russia-Ukraine War,Conflict
+Russia,2022-11,Russia-Ukraine War,Conflict
+Russia,2022-12,Russia-Ukraine War,Conflict
+Russia,2023-01,Russia-Ukraine War,Conflict
+Russia,2023-02,Russia-Ukraine War,Conflict
+Russia,2023-03,Russia-Ukraine War,Conflict
+Russia,2023-04,Russia-Ukraine War,Conflict
+Russia,2023-05,Russia-Ukraine War,Conflict
+Russia,2023-06,Russia-Ukraine War,Conflict
+Russia,2023-07,Russia-Ukraine War,Conflict
+Russia,2023-08,Russia-Ukraine War,Conflict
+Russia,2023-09,Russia-Ukraine War,Conflict
+Russia,2023-10,Russia-Ukraine War,Conflict
+Russia,2023-11,Russia-Ukraine War,Conflict
+Russia,2023-12,Russia-Ukraine War,Conflict
+Russia,2024-01,Russia-Ukraine War,Conflict
+Russia,2024-02,Russia-Ukraine War,Conflict
+Russia,2024-03,Russia-Ukraine War,Conflict
+Russia,2024-04,Russia-Ukraine War,Conflict
+Russia,2024-05,Russia-Ukraine War,Conflict
+Russia,2024-06,Russia-Ukraine War,Conflict
+Russia,2024-07,Russia-Ukraine War,Conflict
+Russia,2024-08,Russia-Ukraine War,Conflict
+Russia,2024-09,Russia-Ukraine War,Conflict
+Russia,2024-10,Russia-Ukraine War,Conflict
+Russia,2024-11,Russia-Ukraine War,Conflict
+Russia,2024-12,Russia-Ukraine War,Conflict
+Russia,2025-01,Russia-Ukraine War,Conflict
+Russia,2025-02,Russia-Ukraine War,Conflict
+Russia,2025-03,Russia-Ukraine War,Conflict
+Russia,2025-04,Russia-Ukraine War,Conflict
+Russia,2025-05,Russia-Ukraine War,Conflict
+Russia,2025-06,Russia-Ukraine War,Conflict
+Russia,2025-07,Russia-Ukraine War,Conflict
+Russia,2025-08,Russia-Ukraine War,Conflict
+Russia,2025-09,Russia-Ukraine War,Conflict
+Russia,2025-10,Russia-Ukraine War,Conflict
+Russia,2025-11,Russia-Ukraine War,Conflict
+Russia,2025-12,Russia-Ukraine War,Conflict
+Russia,2026-01,Russia-Ukraine War,Conflict
+Russia,2026-02,Russia-Ukraine War,Conflict
+Russia,2026-03,Russia-Ukraine War,Conflict
+San Marino,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+San Marino,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+San Marino,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+San Marino,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+San Marino,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+San Marino,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+San Marino,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+San Marino,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+San Marino,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+San Marino,2021-12,COVID-19 Omicron Wave,Crisis
+San Marino,2022-01,COVID-19 Omicron Wave,Crisis
+San Marino,2022-02,COVID-19 Omicron Wave,Crisis
+Serbia,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Serbia,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Serbia,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Serbia,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Serbia,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Serbia,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Serbia,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Serbia,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Serbia,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Serbia,2021-12,COVID-19 Omicron Wave,Crisis
+Serbia,2022-01,COVID-19 Omicron Wave,Crisis
+Serbia,2022-01,Kosovo-Serbia Tensions,Conflict
+Serbia,2022-02,COVID-19 Omicron Wave,Crisis
+Serbia,2022-02,Kosovo-Serbia Tensions,Conflict
+Serbia,2022-03,Kosovo-Serbia Tensions,Conflict
+Serbia,2022-04,Kosovo-Serbia Tensions,Conflict
+Serbia,2022-05,Kosovo-Serbia Tensions,Conflict
+Serbia,2022-06,Kosovo-Serbia Tensions,Conflict
+Serbia,2022-07,Kosovo-Serbia Tensions,Conflict
+Serbia,2022-08,Kosovo-Serbia Tensions,Conflict
+Serbia,2022-09,Kosovo-Serbia Tensions,Conflict
+Serbia,2022-10,Kosovo-Serbia Tensions,Conflict
+Serbia,2022-11,Kosovo-Serbia Tensions,Conflict
+Serbia,2022-12,Kosovo-Serbia Tensions,Conflict
+Serbia,2023-01,Kosovo-Serbia Tensions,Conflict
+Serbia,2023-02,Kosovo-Serbia Tensions,Conflict
+Serbia,2023-03,Kosovo-Serbia Tensions,Conflict
+Serbia,2023-04,Kosovo-Serbia Tensions,Conflict
+Serbia,2023-05,Kosovo-Serbia Tensions,Conflict
+Serbia,2023-06,Kosovo-Serbia Tensions,Conflict
+Serbia,2023-07,Kosovo-Serbia Tensions,Conflict
+Serbia,2023-08,Kosovo-Serbia Tensions,Conflict
+Serbia,2023-09,Kosovo-Serbia Tensions,Conflict
+Serbia,2023-10,Kosovo-Serbia Tensions,Conflict
+Serbia,2023-11,Kosovo-Serbia Tensions,Conflict
+Serbia,2023-12,Kosovo-Serbia Tensions,Conflict
+Slovakia,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Slovakia,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Slovakia,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Slovakia,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Slovakia,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Slovakia,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Slovakia,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Slovakia,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Slovakia,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Slovakia,2021-12,COVID-19 Omicron Wave,Crisis
+Slovakia,2022-01,COVID-19 Omicron Wave,Crisis
+Slovakia,2022-02,COVID-19 Omicron Wave,Crisis
+Slovenia,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Slovenia,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Slovenia,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Slovenia,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Slovenia,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Slovenia,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Slovenia,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Slovenia,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Slovenia,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Slovenia,2021-12,COVID-19 Omicron Wave,Crisis
+Slovenia,2022-01,COVID-19 Omicron Wave,Crisis
+Slovenia,2022-02,COVID-19 Omicron Wave,Crisis
+Spain,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Spain,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Spain,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Spain,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Spain,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Spain,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Spain,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Spain,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Spain,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Spain,2021-06,UEFA Euro 2020,Sporting Event
+Spain,2021-07,UEFA Euro 2020,Sporting Event
+Spain,2021-08,La Tomatina,Cultural Festival
+Spain,2021-12,COVID-19 Omicron Wave,Crisis
+Spain,2022-01,COVID-19 Omicron Wave,Crisis
+Spain,2022-02,COVID-19 Omicron Wave,Crisis
+Spain,2022-03,Las Fallas,Cultural Festival
+Spain,2022-04,Feria de Abril,Cultural Festival
+Spain,2022-07,San Fermin (Running of Bulls),Cultural Festival
+Spain,2022-08,La Tomatina,Cultural Festival
+Spain,2023-03,Las Fallas,Cultural Festival
+Spain,2023-04,Feria de Abril,Cultural Festival
+Spain,2023-07,San Fermin (Running of Bulls),Cultural Festival
+Spain,2023-08,La Tomatina,Cultural Festival
+Spain,2023-11,Storm Ciaran,Natural Disaster
+Spain,2024-03,Las Fallas,Cultural Festival
+Spain,2024-04,Feria de Abril,Cultural Festival
+Spain,2024-07,San Fermin (Running of Bulls),Cultural Festival
+Spain,2024-08,La Tomatina,Cultural Festival
+Spain,2025-03,Las Fallas,Cultural Festival
+Spain,2025-04,Feria de Abril,Cultural Festival
+Spain,2025-07,San Fermin (Running of Bulls),Cultural Festival
+Spain,2025-08,La Tomatina,Cultural Festival
+Spain,2026-03,Las Fallas,Cultural Festival
+Sweden,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Sweden,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Sweden,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Sweden,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Sweden,2020-06,Midsummer,National Holiday
+Sweden,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Sweden,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Sweden,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Sweden,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Sweden,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Sweden,2021-06,Midsummer,National Holiday
+Sweden,2021-12,COVID-19 Omicron Wave,Crisis
+Sweden,2022-01,COVID-19 Omicron Wave,Crisis
+Sweden,2022-02,COVID-19 Omicron Wave,Crisis
+Sweden,2022-06,Midsummer,National Holiday
+Sweden,2023-06,Midsummer,National Holiday
+Sweden,2024-05,Eurovision 2024,Cultural Event
+Sweden,2024-06,Midsummer,National Holiday
+Sweden,2025-06,Midsummer,National Holiday
+Switzerland,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Switzerland,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Switzerland,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Switzerland,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Switzerland,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Switzerland,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Switzerland,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Switzerland,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Switzerland,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Switzerland,2021-12,COVID-19 Omicron Wave,Crisis
+Switzerland,2022-01,COVID-19 Omicron Wave,Crisis
+Switzerland,2022-02,COVID-19 Omicron Wave,Crisis
+Switzerland,2022-11,Christmas Markets,Cultural Festival
+Switzerland,2022-12,Christmas Markets,Cultural Festival
+Switzerland,2023-11,Christmas Markets,Cultural Festival
+Switzerland,2023-12,Christmas Markets,Cultural Festival
+Switzerland,2024-11,Christmas Markets,Cultural Festival
+Switzerland,2024-12,Christmas Markets,Cultural Festival
+Switzerland,2025-05,Eurovision 2025,Cultural Event
+Switzerland,2025-11,Christmas Markets,Cultural Festival
+Switzerland,2025-12,Christmas Markets,Cultural Festival
+Turkey,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Turkey,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Turkey,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Turkey,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Turkey,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Turkey,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Turkey,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Turkey,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Turkey,2021-01,Turkey Hyperinflation,Political
+Turkey,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Turkey,2021-02,Turkey Hyperinflation,Political
+Turkey,2021-03,Turkey Hyperinflation,Political
+Turkey,2021-04,Turkey Hyperinflation,Political
+Turkey,2021-05,Turkey Hyperinflation,Political
+Turkey,2021-06,Turkey Hyperinflation,Political
+Turkey,2021-07,Turkey Hyperinflation,Political
+Turkey,2021-08,Turkey Hyperinflation,Political
+Turkey,2021-09,Turkey Hyperinflation,Political
+Turkey,2021-10,Turkey Hyperinflation,Political
+Turkey,2021-11,Turkey Hyperinflation,Political
+Turkey,2021-12,COVID-19 Omicron Wave,Crisis
+Turkey,2021-12,Turkey Hyperinflation,Political
+Turkey,2022-01,COVID-19 Omicron Wave,Crisis
+Turkey,2022-01,Turkey Hyperinflation,Political
+Turkey,2022-02,COVID-19 Omicron Wave,Crisis
+Turkey,2022-02,Turkey Hyperinflation,Political
+Turkey,2022-03,Turkey Hyperinflation,Political
+Turkey,2022-04,Turkey Hyperinflation,Political
+Turkey,2022-05,Turkey Hyperinflation,Political
+Turkey,2022-06,Turkey Hyperinflation,Political
+Turkey,2022-07,Turkey Hyperinflation,Political
+Turkey,2022-08,Turkey Hyperinflation,Political
+Turkey,2022-09,Turkey Hyperinflation,Political
+Turkey,2022-10,Turkey Hyperinflation,Political
+Turkey,2022-11,Turkey Hyperinflation,Political
+Turkey,2022-12,Turkey Hyperinflation,Political
+Turkey,2023-01,Turkey Hyperinflation,Political
+Turkey,2023-02,Turkey Hyperinflation,Political
+Turkey,2023-02,Turkey-Syria Earthquake,Natural Disaster
+Turkey,2023-03,Turkey Hyperinflation,Political
+Turkey,2023-04,Turkey Hyperinflation,Political
+Turkey,2023-05,Turkey Hyperinflation,Political
+Turkey,2023-06,Turkey Hyperinflation,Political
+Turkey,2023-06,UEFA CL Final 2023,Sporting Event
+Turkey,2023-07,Turkey Hyperinflation,Political
+Turkey,2023-08,Turkey Hyperinflation,Political
+Turkey,2023-09,Turkey Hyperinflation,Political
+Turkey,2023-10,Turkey Hyperinflation,Political
+Turkey,2023-11,Turkey Hyperinflation,Political
+Turkey,2023-12,Turkey Hyperinflation,Political
+Ukraine,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+Ukraine,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+Ukraine,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+Ukraine,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+Ukraine,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+Ukraine,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+Ukraine,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+Ukraine,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+Ukraine,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+Ukraine,2021-12,COVID-19 Omicron Wave,Crisis
+Ukraine,2022-01,COVID-19 Omicron Wave,Crisis
+Ukraine,2022-02,COVID-19 Omicron Wave,Crisis
+Ukraine,2022-02,Russia-Ukraine War,Conflict
+Ukraine,2022-03,Russia-Ukraine War,Conflict
+Ukraine,2022-04,Russia-Ukraine War,Conflict
+Ukraine,2022-05,Russia-Ukraine War,Conflict
+Ukraine,2022-06,Russia-Ukraine War,Conflict
+Ukraine,2022-07,Russia-Ukraine War,Conflict
+Ukraine,2022-08,Russia-Ukraine War,Conflict
+Ukraine,2022-09,Russia-Ukraine War,Conflict
+Ukraine,2022-10,Russia-Ukraine War,Conflict
+Ukraine,2022-11,Russia-Ukraine War,Conflict
+Ukraine,2022-12,Russia-Ukraine War,Conflict
+Ukraine,2023-01,Russia-Ukraine War,Conflict
+Ukraine,2023-02,Russia-Ukraine War,Conflict
+Ukraine,2023-03,Russia-Ukraine War,Conflict
+Ukraine,2023-04,Russia-Ukraine War,Conflict
+Ukraine,2023-05,Russia-Ukraine War,Conflict
+Ukraine,2023-06,Russia-Ukraine War,Conflict
+Ukraine,2023-07,Russia-Ukraine War,Conflict
+Ukraine,2023-08,Russia-Ukraine War,Conflict
+Ukraine,2023-09,Russia-Ukraine War,Conflict
+Ukraine,2023-10,Russia-Ukraine War,Conflict
+Ukraine,2023-11,Russia-Ukraine War,Conflict
+Ukraine,2023-12,Russia-Ukraine War,Conflict
+Ukraine,2024-01,Russia-Ukraine War,Conflict
+Ukraine,2024-02,Russia-Ukraine War,Conflict
+Ukraine,2024-03,Russia-Ukraine War,Conflict
+Ukraine,2024-04,Russia-Ukraine War,Conflict
+Ukraine,2024-05,Russia-Ukraine War,Conflict
+Ukraine,2024-06,Russia-Ukraine War,Conflict
+Ukraine,2024-07,Russia-Ukraine War,Conflict
+Ukraine,2024-08,Russia-Ukraine War,Conflict
+Ukraine,2024-09,Russia-Ukraine War,Conflict
+Ukraine,2024-10,Russia-Ukraine War,Conflict
+Ukraine,2024-11,Russia-Ukraine War,Conflict
+Ukraine,2024-12,Russia-Ukraine War,Conflict
+Ukraine,2025-01,Russia-Ukraine War,Conflict
+Ukraine,2025-02,Russia-Ukraine War,Conflict
+Ukraine,2025-03,Russia-Ukraine War,Conflict
+Ukraine,2025-04,Russia-Ukraine War,Conflict
+Ukraine,2025-05,Russia-Ukraine War,Conflict
+Ukraine,2025-06,Russia-Ukraine War,Conflict
+Ukraine,2025-07,Russia-Ukraine War,Conflict
+Ukraine,2025-08,Russia-Ukraine War,Conflict
+Ukraine,2025-09,Russia-Ukraine War,Conflict
+Ukraine,2025-10,Russia-Ukraine War,Conflict
+Ukraine,2025-11,Russia-Ukraine War,Conflict
+Ukraine,2025-12,Russia-Ukraine War,Conflict
+Ukraine,2026-01,Russia-Ukraine War,Conflict
+Ukraine,2026-02,Russia-Ukraine War,Conflict
+Ukraine,2026-03,Russia-Ukraine War,Conflict
+United Kingdom,2020-03,COVID-19 Wave 1 Lockdown,Crisis
+United Kingdom,2020-04,COVID-19 Wave 1 Lockdown,Crisis
+United Kingdom,2020-05,COVID-19 Wave 1 Lockdown,Crisis
+United Kingdom,2020-06,COVID-19 Wave 1 Lockdown,Crisis
+United Kingdom,2020-10,COVID-19 Wave 2 Lockdown,Crisis
+United Kingdom,2020-11,COVID-19 Wave 2 Lockdown,Crisis
+United Kingdom,2020-12,COVID-19 Wave 2 Lockdown,Crisis
+United Kingdom,2021-01,Brexit,Political
+United Kingdom,2021-01,COVID-19 Wave 2 Lockdown,Crisis
+United Kingdom,2021-02,COVID-19 Wave 2 Lockdown,Crisis
+United Kingdom,2021-06,UEFA Euro 2020,Sporting Event
+United Kingdom,2021-07,UEFA Euro 2020,Sporting Event
+United Kingdom,2021-12,COVID-19 Omicron Wave,Crisis
+United Kingdom,2022-01,COVID-19 Omicron Wave,Crisis
+United Kingdom,2022-02,COVID-19 Omicron Wave,Crisis
+United Kingdom,2022-06,Glastonbury Festival,Cultural Festival
+United Kingdom,2022-08,Edinburgh Fringe Festival,Cultural Festival
+United Kingdom,2022-09,Queen Elizabeth II Funeral,Cultural Event
+United Kingdom,2023-05,Eurovision 2023,Cultural Event
+United Kingdom,2023-05,King Charles III Coronation,Cultural Event
+United Kingdom,2023-06,Glastonbury Festival,Cultural Festival
+United Kingdom,2023-08,Edinburgh Fringe Festival,Cultural Festival
+United Kingdom,2024-06,Glastonbury Festival,Cultural Festival
+United Kingdom,2024-06,UEFA CL Final 2024,Sporting Event
+United Kingdom,2024-08,Edinburgh Fringe Festival,Cultural Festival
+United Kingdom,2025-06,Glastonbury Festival,Cultural Festival
+United Kingdom,2025-08,Edinburgh Fringe Festival,Cultural Festival
