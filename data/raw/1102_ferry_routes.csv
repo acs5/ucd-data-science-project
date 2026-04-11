@@ -1,0 +1,175 @@
+origin,origin_port,origin_lat,origin_lng,destination,destination_port,destination_lat,destination_lng,distance_km,operators,mode_of_transport
+"Aberdeen, United Kingdom",Aberdeen,57.14475,-2.09169,"Kirkwall, United Kingdom",Kirkwall,58.98646,-2.96037,211.1,Northlink Ferries,ferry
+"Ajaccio, France",Ajaccio,41.92373,8.738146,"Nice, France",Nice,43.695595,7.28365,230.0,Corsica Ferries,ferry
+"Ajaccio, France",Ajaccio,41.92373,8.738146,"Marseille, France",Marseille,43.30693,5.363345,316.1,"Corsica Linea, La Meridionale",ferry
+"Ajaccio, France",Ajaccio,41.92373,8.738146,"Genoa, Italy",Genoa,44.4084,8.911629,276.6,Moby Lines,ferry
+"Almeria, Spain",Almeria,36.83478,-2.4675,"Melilla, Spain",Melilla,35.29173,-2.92897,176.5,"Balearia, Naviera Armas",ferry
+"Ancona, Italy",Ancona,43.6124,13.49749,"Patras, Greece",Patras,38.22719,21.71907,913.4,"Anek Superfast, Minoan Lines",ferry
+"Ancona, Italy",Ancona,43.6124,13.49749,"Split, Croatia",Split,43.50296,16.4399,237.4,SNAV,ferry
+"Arrecife, Spain",Arrecife,28.97124,-13.5263,"Santa Cruz De La Palma, Spain",Santa Cruz de La Palma,28.67779,-17.7665,414.3,"Naviera Armas, Trasmediterranea",ferry
+"Barcelona, Spain",Barcelona,41.37214,2.177535,"Ibiza, Spain",Ibiza,38.91292,1.435279,280.6,"Balearia, Grandi Navi Veloci, Trasmed GLE, Trasmediterranea",ferry
+"Barcelona, Spain",Barcelona,41.37214,2.177535,"Genoa, Italy",Genoa,44.4084,8.911629,643.9,Grandi Navi Veloci,ferry
+"Bari, Italy",Bari,41.13251,16.86758,"Patras, Greece",Patras,38.22719,21.71907,525.9,Anek Superfast,ferry
+"Bari, Italy",Bari,41.13251,16.86758,"Zakynthos, Greece",Zakynthos,37.7795,20.90141,508.7,Ventouris Ferries,ferry
+"Bastia, France",Bastia,42.70155,9.453499,"Nice, France",Nice,43.695595,7.28365,207.7,Corsica Ferries,ferry
+"Bastia, France",Bastia,42.70155,9.453499,"Marseille, France",Marseille,43.30693,5.363345,339.3,Corsica Linea,ferry
+"Bastia, France",Bastia,42.70155,9.453499,"Genoa, Italy",Genoa,44.4084,8.911629,194.8,Moby Lines,ferry
+"Bergen, Norway",Bergen,60.39506,5.322322,"Stavanger, Norway",Stavanger,58.92099,5.582556,164.6,Fjord Line,ferry
+"Bergen, Norway",Bergen,60.39506,5.322322,"Kristiansand, Norway",Kristiansand,58.14413,7.985199,292.4,Fjord Line,ferry
+"Bergen, Norway",Bergen,60.39506,5.322322,"Sogndal, Norway",Sogndal,61.22977,7.10451,134.0,Norled,ferry
+"Bergen, Norway",Bergen,60.39506,5.322322,"Floro, Norway",Floro,61.60059,5.024483,135.0,Norled,ferry
+"Bergen, Norway",Bergen,60.39506,5.322322,"Kirkenes, Norway",Kirkenes,69.7271,30.0458,1536.1,"Hurtigruten, Havila Kystruten",ferry
+"Bergen, Norway",Bergen,60.39506,5.322322,"Sandane, Norway",Sandane,61.776,6.2201,161.0,Norled,ferry
+"Bratislava, Slovakia",Bratislava,48.13941,17.10676,"Vienna, Austria",Vienna,48.21206,16.37784,54.6,"Balearia Caribbean, Twin City Liner",ferry
+"Brindisi, Italy",Brindisi,40.6459,17.96248,"Patras, Greece",Patras,38.22719,21.71907,419.9,Grimaldi Lines,ferry
+"Cagliari, Italy",Cagliari,39.21295,9.112151,"Naples, Italy",Naples,40.8388,14.25622,473.8,Grimaldi Lines,ferry
+"Cagliari, Italy",Cagliari,39.21295,9.112151,"Palermo, Italy",Palermo,38.12814,13.36341,388.2,Grimaldi Lines,ferry
+"Catania, Italy",Catania,37.49912,15.09562,"Naples, Italy",Naples,40.8388,14.25622,378.3,TTT Lines,ferry
+"Chania, Greece",Chania,35.51873,24.01994,"Milos, Greece",Milos,36.72336,24.44494,139.3,SeaJets,ferry
+"Chios, Greece",Chios,38.36902,26.13828,"Mykonos, Greece",Mykonos,37.46433,25.32441,123.4,Hellenic Seaways,ferry
+"Chios, Greece",Chios,38.36902,26.13828,"Thessaloniki, Greece",Thessaloniki,40.63381,22.93479,372.7,Hellenic Seaways,ferry
+"Chios, Greece",Chios,38.36902,26.13828,"Kavala, Greece",Kavala,40.93214,24.41212,321.0,Hellenic Seaways,ferry
+"Chios, Greece",Chios,38.36902,26.13828,"Leros, Greece",Leros,37.13042,26.86005,151.6,Hellenic Seaways,ferry
+"Copenhagen, Denmark",Copenhagen,55.70115,12.59591,"Oslo, Norway",Oslo,59.90225,10.74076,479.8,"DFDS, DFDS",ferry
+"Dubrovnik, Croatia",Dubrovnik,42.65845,18.08562,"Split, Croatia",Split,43.50296,16.4399,163.3,"Krilo Kapetan Luka, TP Line",ferry
+"Floro, Norway",Floro,61.60059,5.024483,"Bergen, Norway",Bergen,60.39506,5.322322,135.0,Norled,ferry
+"Funchal, Portugal",Funchal,32.64118,-16.9158,"Porto Santo, Portugal",Porto Santo,33.06009,-16.3104,73.3,Porto Santo Line,ferry
+"Genoa, Italy",Genoa,44.4084,8.911629,"Olbia, Italy",Olbia,40.92369,9.522153,390.7,"Grandi Navi Veloci, Moby Lines, Tirrenia",ferry
+"Genoa, Italy",Genoa,44.4084,8.911629,"Barcelona, Spain",Barcelona,41.37214,2.177535,643.9,Grandi Navi Veloci,ferry
+"Genoa, Italy",Genoa,44.4084,8.911629,"Palermo, Italy",Palermo,38.12814,13.36341,791.0,Grandi Navi Veloci,ferry
+"Genoa, Italy",Genoa,44.4084,8.911629,"Bastia, France",Bastia,42.70155,9.453499,194.8,Moby Lines,ferry
+"Genoa, Italy",Genoa,44.4084,8.911629,"Ajaccio, France",Ajaccio,41.92373,8.738146,276.6,Moby Lines,ferry
+"Helsinki, Finland",Helsinki,60.16355,24.96326,"Stockholm, Sweden",Stockholm,59.34545,18.11768,393.9,"St Peter Line, Tallink Silja, Viking Line",ferry
+"Helsinki, Finland",Helsinki,60.16355,24.96326,"Mariehamn, Finland",Mariehamn,60.09293,19.9272,278.9,"Tallink Silja, Viking Line",ferry
+"Helsinki, Finland",Helsinki,60.16355,24.96326,"Riga, Latvia",Riga,56.96103,24.09353,359.7,Tallink Silja,ferry
+"Heraklion, Greece",Heraklion,35.34334,25.14306,"Karpathos, Greece",Karpathos,35.50971,27.21525,188.7,"Anek Lines, Blue Star Ferries",ferry
+"Heraklion, Greece",Heraklion,35.34334,25.14306,"Kasos, Greece",Kasos,35.41865,26.92166,161.5,"Anek Lines, Blue Star Ferries",ferry
+"Heraklion, Greece",Heraklion,35.34334,25.14306,"Milos, Greece",Milos,36.72336,24.44494,165.8,"Anek Lines, Minoan Lines, SeaJets",ferry
+"Heraklion, Greece",Heraklion,35.34334,25.14306,"Sitia, Greece",Sitia,35.21298,26.11106,89.1,"Anek Lines, Blue Star Ferries",ferry
+"Heraklion, Greece",Heraklion,35.34334,25.14306,"Mykonos, Greece",Mykonos,37.46433,25.32441,236.4,"Cyclades Fast Ferries, SeaJets",ferry
+"Heraklion, Greece",Heraklion,35.34334,25.14306,"Paros, Greece",Paros,37.0872,25.14859,193.9,"Cyclades Fast Ferries, SeaJets",ferry
+"Horta, Portugal",Horta,38.53776,-28.622,"Ponta Delgada, Portugal",Ponta Delgada,37.73987,-25.66626,273.3,"Atlanticoline, Atlanticoline Vehicle",ferry
+"Ibiza, Spain",Ibiza,38.91292,1.435279,"Valencia, Spain",Valencia,39.45336,-0.32354,163.1,"Balearia, Grandi Navi Veloci, Trasmed GLE, Trasmediterranea",ferry
+"Ibiza, Spain",Ibiza,38.91292,1.435279,"Barcelona, Spain",Barcelona,41.37214,2.177535,280.6,"Balearia, Grandi Navi Veloci, Trasmed GLE, Trasmediterranea",ferry
+"Kalymnos, Greece",Kalymnos,36.94701,26.98455,"Kastelorizo, Greece",Kastelorizo,36.15092,29.58836,248.9,Blue Star Ferries,ferry
+"Kalymnos, Greece",Kalymnos,36.94701,26.98455,"Kos, Greece",Kos,36.89802,27.28963,27.7,"Blue Star Ferries, Dodekanisos Seaways",ferry
+"Kalymnos, Greece",Kalymnos,36.94701,26.98455,"Leros, Greece",Leros,37.13042,26.86005,23.2,"Blue Star Ferries, Dodekanisos Seaways, SAOS Ferries",ferry
+"Kalymnos, Greece",Kalymnos,36.94701,26.98455,"Karpathos, Greece",Karpathos,35.50971,27.21525,161.2,Blue Star Ferries,ferry
+"Kalymnos, Greece",Kalymnos,36.94701,26.98455,"Kasos, Greece",Kasos,35.41865,26.92166,170.0,Blue Star Ferries,ferry
+"Karpathos, Greece",Karpathos,35.50971,27.21525,"Heraklion, Greece",Heraklion,35.34334,25.14306,188.7,"Anek Lines, Blue Star Ferries",ferry
+"Karpathos, Greece",Karpathos,35.50971,27.21525,"Kasos, Greece",Kasos,35.41865,26.92166,28.5,"Anek Lines, Blue Star Ferries, SeaJets",ferry
+"Karpathos, Greece",Karpathos,35.50971,27.21525,"Milos, Greece",Milos,36.72336,24.44494,283.1,Anek Lines,ferry
+"Karpathos, Greece",Karpathos,35.50971,27.21525,"Sitia, Greece",Sitia,35.21298,26.11106,105.4,"Anek Lines, Blue Star Ferries, SeaJets",ferry
+"Karpathos, Greece",Karpathos,35.50971,27.21525,"Kalymnos, Greece",Kalymnos,36.94701,26.98455,161.2,Blue Star Ferries,ferry
+"Karpathos, Greece",Karpathos,35.50971,27.21525,"Kos, Greece",Kos,36.89802,27.28963,154.5,Blue Star Ferries,ferry
+"Karpathos, Greece",Karpathos,35.50971,27.21525,"Leros, Greece",Leros,37.13042,26.86005,183.0,Blue Star Ferries,ferry
+"Kasos, Greece",Kasos,35.41865,26.92166,"Karpathos, Greece",Karpathos,35.50971,27.21525,28.5,"Anek Lines, Blue Star Ferries, SeaJets",ferry
+"Kasos, Greece",Kasos,35.41865,26.92166,"Heraklion, Greece",Heraklion,35.34334,25.14306,161.5,"Anek Lines, Blue Star Ferries",ferry
+"Kasos, Greece",Kasos,35.41865,26.92166,"Milos, Greece",Milos,36.72336,24.44494,265.7,Anek Lines,ferry
+"Kasos, Greece",Kasos,35.41865,26.92166,"Sitia, Greece",Sitia,35.21298,26.11106,77.0,"Anek Lines, Blue Star Ferries, SeaJets",ferry
+"Kasos, Greece",Kasos,35.41865,26.92166,"Kalymnos, Greece",Kalymnos,36.94701,26.98455,170.0,Blue Star Ferries,ferry
+"Kasos, Greece",Kasos,35.41865,26.92166,"Kos, Greece",Kos,36.89802,27.28963,167.8,Blue Star Ferries,ferry
+"Kasos, Greece",Kasos,35.41865,26.92166,"Leros, Greece",Leros,37.13042,26.86005,190.4,Blue Star Ferries,ferry
+"Kastelorizo, Greece",Kastelorizo,36.15092,29.58836,"Kos, Greece",Kos,36.89802,27.28963,221.6,Blue Star Ferries,ferry
+"Kastelorizo, Greece",Kastelorizo,36.15092,29.58836,"Kalymnos, Greece",Kalymnos,36.94701,26.98455,248.9,Blue Star Ferries,ferry
+"Kavala, Greece",Kavala,40.93214,24.41212,"Chios, Greece",Chios,38.36902,26.13828,321.0,Hellenic Seaways,ferry
+"Kavala, Greece",Kavala,40.93214,24.41212,"Mykonos, Greece",Mykonos,37.46433,25.32441,393.5,Hellenic Seaways,ferry
+"Kavala, Greece",Kavala,40.93214,24.41212,"Leros, Greece",Leros,37.13042,26.86005,472.6,Hellenic Seaways,ferry
+"Kirkenes, Norway",Kirkenes,69.7271,30.0458,"Bergen, Norway",Bergen,60.39506,5.322322,1536.1,"Hurtigruten, Havila Kystruten",ferry
+"Kirkwall, United Kingdom",Kirkwall,58.98646,-2.96037,"Aberdeen, United Kingdom",Aberdeen,57.14475,-2.09169,211.1,Northlink Ferries,ferry
+"Kos, Greece",Kos,36.89802,27.28963,"Leros, Greece",Leros,37.13042,26.86005,46.1,"Blue Star Ferries, Dodekanisos Seaways",ferry
+"Kos, Greece",Kos,36.89802,27.28963,"Paros, Greece",Paros,37.0872,25.14859,191.3,Blue Star Ferries,ferry
+"Kos, Greece",Kos,36.89802,27.28963,"Kalymnos, Greece",Kalymnos,36.94701,26.98455,27.7,"Blue Star Ferries, Dodekanisos Seaways",ferry
+"Kos, Greece",Kos,36.89802,27.28963,"Kastelorizo, Greece",Kastelorizo,36.15092,29.58836,221.6,Blue Star Ferries,ferry
+"Kos, Greece",Kos,36.89802,27.28963,"Karpathos, Greece",Karpathos,35.50971,27.21525,154.5,Blue Star Ferries,ferry
+"Kos, Greece",Kos,36.89802,27.28963,"Kasos, Greece",Kasos,35.41865,26.92166,167.8,Blue Star Ferries,ferry
+"Kristiansand, Norway",Kristiansand,58.14413,7.985199,"Bergen, Norway",Bergen,60.39506,5.322322,292.4,Fjord Line,ferry
+"Kristiansand, Norway",Kristiansand,58.14413,7.985199,"Stavanger, Norway",Stavanger,58.92099,5.582556,164.0,Fjord Line,ferry
+"Leros, Greece",Leros,37.13042,26.86005,"Kalymnos, Greece",Kalymnos,36.94701,26.98455,23.2,"Blue Star Ferries, Dodekanisos Seaways, SAOS Ferries",ferry
+"Leros, Greece",Leros,37.13042,26.86005,"Kos, Greece",Kos,36.89802,27.28963,46.1,"Blue Star Ferries, Dodekanisos Seaways",ferry
+"Leros, Greece",Leros,37.13042,26.86005,"Paros, Greece",Paros,37.0872,25.14859,151.8,Blue Star Ferries,ferry
+"Leros, Greece",Leros,37.13042,26.86005,"Karpathos, Greece",Karpathos,35.50971,27.21525,183.0,Blue Star Ferries,ferry
+"Leros, Greece",Leros,37.13042,26.86005,"Kasos, Greece",Kasos,35.41865,26.92166,190.4,Blue Star Ferries,ferry
+"Leros, Greece",Leros,37.13042,26.86005,"Chios, Greece",Chios,38.36902,26.13828,151.6,Hellenic Seaways,ferry
+"Leros, Greece",Leros,37.13042,26.86005,"Kavala, Greece",Kavala,40.93214,24.41212,472.6,Hellenic Seaways,ferry
+"Malaga, Spain",Malaga,36.71519,-4.41792,"Melilla, Spain",Melilla,35.29173,-2.92897,207.3,"Balearia, Naviera Armas, Trasmediterranea",ferry
+"Mariehamn, Finland",Mariehamn,60.09293,19.9272,"Helsinki, Finland",Helsinki,60.16355,24.96326,278.9,"Tallink Silja, Viking Line",ferry
+"Mariehamn, Finland",Mariehamn,60.09293,19.9272,"Stockholm, Sweden",Stockholm,59.34545,18.11768,131.1,"Tallink Silja, Viking Line",ferry
+"Mariehamn, Finland",Mariehamn,60.09293,19.9272,"Turku, Finland",Turku,60.43528,22.21736,131.9,"Tallink Silja, Viking Line",ferry
+"Marseille, France",Marseille,43.30693,5.363345,"Ajaccio, France",Ajaccio,41.92373,8.738146,316.1,"Corsica Linea, La Meridionale",ferry
+"Marseille, France",Marseille,43.30693,5.363345,"Bastia, France",Bastia,42.70155,9.453499,339.3,Corsica Linea,ferry
+"Melilla, Spain",Melilla,35.29173,-2.92897,"Almeria, Spain",Almeria,36.83478,-2.4675,176.5,"Balearia, Naviera Armas",ferry
+"Melilla, Spain",Melilla,35.29173,-2.92897,"Malaga, Spain",Malaga,36.71519,-4.41792,207.3,"Balearia, Naviera Armas, Trasmediterranea",ferry
+"Milos, Greece",Milos,36.72336,24.44494,"Heraklion, Greece",Heraklion,35.34334,25.14306,165.8,"Anek Lines, Minoan Lines, SeaJets",ferry
+"Milos, Greece",Milos,36.72336,24.44494,"Karpathos, Greece",Karpathos,35.50971,27.21525,283.1,Anek Lines,ferry
+"Milos, Greece",Milos,36.72336,24.44494,"Kasos, Greece",Kasos,35.41865,26.92166,265.7,Anek Lines,ferry
+"Milos, Greece",Milos,36.72336,24.44494,"Sitia, Greece",Sitia,35.21298,26.11106,225.1,Anek Lines,ferry
+"Milos, Greece",Milos,36.72336,24.44494,"Paros, Greece",Paros,37.0872,25.14859,74.5,"Hellenic Seaways, SeaJets",ferry
+"Milos, Greece",Milos,36.72336,24.44494,"Mykonos, Greece",Mykonos,37.46433,25.32441,113.5,SeaJets,ferry
+"Milos, Greece",Milos,36.72336,24.44494,"Chania, Greece",Chania,35.51873,24.01994,139.3,SeaJets,ferry
+"Mykonos, Greece",Mykonos,37.46433,25.32441,"Paros, Greece",Paros,37.0872,25.14859,44.7,"Cyclades Fast Ferries, Golden Star Ferries, SAOS Ferries, SeaJets",ferry
+"Mykonos, Greece",Mykonos,37.46433,25.32441,"Heraklion, Greece",Heraklion,35.34334,25.14306,236.4,"Cyclades Fast Ferries, SeaJets",ferry
+"Mykonos, Greece",Mykonos,37.46433,25.32441,"Chios, Greece",Chios,38.36902,26.13828,123.4,Hellenic Seaways,ferry
+"Mykonos, Greece",Mykonos,37.46433,25.32441,"Kavala, Greece",Kavala,40.93214,24.41212,393.5,Hellenic Seaways,ferry
+"Mykonos, Greece",Mykonos,37.46433,25.32441,"Thessaloniki, Greece",Thessaloniki,40.63381,22.93479,408.4,Hellenic Seaways,ferry
+"Mykonos, Greece",Mykonos,37.46433,25.32441,"Milos, Greece",Milos,36.72336,24.44494,113.5,SeaJets,ferry
+"Naples, Italy",Naples,40.8388,14.25622,"Palermo, Italy",Palermo,38.12814,13.36341,311.0,"Grandi Navi Veloci, Grimaldi Lines, Tirrenia",ferry
+"Naples, Italy",Naples,40.8388,14.25622,"Cagliari, Italy",Cagliari,39.21295,9.112151,473.8,Grimaldi Lines,ferry
+"Naples, Italy",Naples,40.8388,14.25622,"Trapani, Italy",Trapani,38.01405,12.50728,348.2,Liberty Lines Fast Ferries,ferry
+"Naples, Italy",Naples,40.8388,14.25622,"Catania, Italy",Catania,37.49912,15.09562,378.3,TTT Lines,ferry
+"Nice, France",Nice,43.695595,7.28365,"Ajaccio, France",Ajaccio,41.92373,8.738146,230.0,Corsica Ferries,ferry
+"Nice, France",Nice,43.695595,7.28365,"Bastia, France",Bastia,42.70155,9.453499,207.7,Corsica Ferries,ferry
+"Nice, France",Nice,43.695595,7.28365,"Trapani, Italy",Trapani,38.01405,12.50728,769.1,Corsica Ferries,ferry
+"Olbia, Italy",Olbia,40.92369,9.522153,"Genoa, Italy",Genoa,44.4084,8.911629,390.7,"Grandi Navi Veloci, Moby Lines, Tirrenia",ferry
+"Oslo, Norway",Oslo,59.90225,10.74076,"Copenhagen, Denmark",Copenhagen,55.70115,12.59591,479.8,"DFDS, DFDS",ferry
+"Palermo, Italy",Palermo,38.12814,13.36341,"Genoa, Italy",Genoa,44.4084,8.911629,791.0,Grandi Navi Veloci,ferry
+"Palermo, Italy",Palermo,38.12814,13.36341,"Naples, Italy",Naples,40.8388,14.25622,311.0,"Grandi Navi Veloci, Grimaldi Lines, Tirrenia",ferry
+"Palermo, Italy",Palermo,38.12814,13.36341,"Cagliari, Italy",Cagliari,39.21295,9.112151,388.2,Grimaldi Lines,ferry
+"Pantelleria, Italy",Pantelleria,36.8314,11.93931,"Trapani, Italy",Trapani,38.01405,12.50728,140.7,"Liberty Lines Fast Ferries, Siremar",ferry
+"Paros, Greece",Paros,37.0872,25.14859,"Leros, Greece",Leros,37.13042,26.86005,151.8,Blue Star Ferries,ferry
+"Paros, Greece",Paros,37.0872,25.14859,"Kos, Greece",Kos,36.89802,27.28963,191.3,Blue Star Ferries,ferry
+"Paros, Greece",Paros,37.0872,25.14859,"Mykonos, Greece",Mykonos,37.46433,25.32441,44.7,"Cyclades Fast Ferries, Golden Star Ferries, SAOS Ferries, SeaJets",ferry
+"Paros, Greece",Paros,37.0872,25.14859,"Heraklion, Greece",Heraklion,35.34334,25.14306,193.9,"Cyclades Fast Ferries, SeaJets",ferry
+"Paros, Greece",Paros,37.0872,25.14859,"Milos, Greece",Milos,36.72336,24.44494,74.5,"Hellenic Seaways, SeaJets",ferry
+"Patras, Greece",Patras,38.22719,21.71907,"Ancona, Italy",Ancona,43.6124,13.49749,913.4,"Anek Superfast, Minoan Lines",ferry
+"Patras, Greece",Patras,38.22719,21.71907,"Bari, Italy",Bari,41.13251,16.86758,525.9,Anek Superfast,ferry
+"Patras, Greece",Patras,38.22719,21.71907,"Venice, Italy",Venice,45.43401,12.30424,1116.8,Anek Superfast,ferry
+"Patras, Greece",Patras,38.22719,21.71907,"Brindisi, Italy",Brindisi,40.6459,17.96248,419.9,Grimaldi Lines,ferry
+"Ponta Delgada, Portugal",Ponta Delgada,37.73987,-25.66626,"Horta, Portugal",Horta,38.53776,-28.622,273.3,"Atlanticoline, Atlanticoline Vehicle",ferry
+"Porto Santo, Portugal",Porto Santo,33.06009,-16.3104,"Funchal, Portugal",Funchal,32.64118,-16.9158,73.3,Porto Santo Line,ferry
+"Pula, Croatia",Pula,44.87489,13.84404,"Venice, Italy",Venice,45.43401,12.30424,135.8,Kompas,ferry
+"Pula, Croatia",Pula,44.87489,13.84404,"Zadar, Croatia",Zadar,44.1168,15.22774,138.4,Krilo Kapetan Luka,ferry
+"Riga, Latvia",Riga,56.96103,24.09353,"Stockholm, Sweden",Stockholm,59.34545,18.11768,439.3,Tallink Silja,ferry
+"Riga, Latvia",Riga,56.96103,24.09353,"Helsinki, Finland",Helsinki,60.16355,24.96326,359.7,Tallink Silja,ferry
+"Sandane, Norway",Sandane,61.776,6.2201,"Bergen, Norway",Bergen,60.39506,5.322322,161.0,Norled,ferry
+"Santa Cruz De La Palma, Spain",Santa Cruz De La Palma,28.67779,-17.7665,"Arrecife, Spain",Arrecife,28.97124,-13.5263,414.3,"Naviera Armas, Trasmediterranea",ferry
+"Sitia, Greece",Sitia,35.21298,26.11106,"Heraklion, Greece",Heraklion,35.34334,25.14306,89.1,"Anek Lines, Blue Star Ferries",ferry
+"Sitia, Greece",Sitia,35.21298,26.11106,"Karpathos, Greece",Karpathos,35.50971,27.21525,105.4,"Anek Lines, Blue Star Ferries, SeaJets",ferry
+"Sitia, Greece",Sitia,35.21298,26.11106,"Kasos, Greece",Kasos,35.41865,26.92166,77.0,"Anek Lines, Blue Star Ferries, SeaJets",ferry
+"Sitia, Greece",Sitia,35.21298,26.11106,"Milos, Greece",Milos,36.72336,24.44494,225.1,Anek Lines,ferry
+"Skiathos, Greece",Skiathos,39.16215,23.49215,"Thessaloniki, Greece",Thessaloniki,40.63381,22.93479,170.4,SeaJets,ferry
+"Sogndal, Norway",Sogndal,61.22977,7.10451,"Bergen, Norway",Bergen,60.39506,5.322322,134.0,Norled,ferry
+"Split, Croatia",Split,43.50296,16.4399,"Dubrovnik, Croatia",Dubrovnik,42.65845,18.08562,163.3,"Krilo Kapetan Luka, TP Line",ferry
+"Split, Croatia",Split,43.50296,16.4399,"Ancona, Italy",Ancona,43.6124,13.49749,237.4,SNAV,ferry
+"Stavanger, Norway",Stavanger,58.92099,5.582556,"Bergen, Norway",Bergen,60.39506,5.322322,164.6,Fjord Line,ferry
+"Stavanger, Norway",Stavanger,58.92099,5.582556,"Kristiansand, Norway",Kristiansand,58.14413,7.985199,164.0,Fjord Line,ferry
+"Stockholm, Sweden",Stockholm,59.34545,18.11768,"Helsinki, Finland",Helsinki,60.16355,24.96326,393.9,"St Peter Line, Tallink Silja, Viking Line",ferry
+"Stockholm, Sweden",Stockholm,59.34545,18.11768,"Turku, Finland",Turku,60.43528,22.21736,258.7,"Tallink Silja, Viking Line",ferry
+"Stockholm, Sweden",Stockholm,59.34545,18.11768,"Mariehamn, Finland",Mariehamn,60.09293,19.9272,131.1,"Tallink Silja, Viking Line",ferry
+"Stockholm, Sweden",Stockholm,59.34545,18.11768,"Riga, Latvia",Riga,56.96103,24.09353,439.3,Tallink Silja,ferry
+"Thessaloniki, Greece",Thessaloniki,40.63381,22.93479,"Chios, Greece",Chios,38.36902,26.13828,372.7,Hellenic Seaways,ferry
+"Thessaloniki, Greece",Thessaloniki,40.63381,22.93479,"Mykonos, Greece",Mykonos,37.46433,25.32441,408.4,Hellenic Seaways,ferry
+"Thessaloniki, Greece",Thessaloniki,40.63381,22.93479,"Skiathos, Greece",Skiathos,39.16215,23.49215,170.4,SeaJets,ferry
+"Trapani, Italy",Trapani,38.01405,12.50728,"Nice, France",Nice,43.695595,7.28365,769.1,Corsica Ferries,ferry
+"Trapani, Italy",Trapani,38.01405,12.50728,"Naples, Italy",Naples,40.8388,14.25622,348.2,Liberty Lines Fast Ferries,ferry
+"Trapani, Italy",Trapani,38.01405,12.50728,"Pantelleria, Italy",Pantelleria,36.8314,11.93931,140.7,"Liberty Lines Fast Ferries, Siremar",ferry
+"Turku, Finland",Turku,60.43528,22.21736,"Stockholm, Sweden",Stockholm,59.34545,18.11768,258.7,"Tallink Silja, Viking Line",ferry
+"Turku, Finland",Turku,60.43528,22.21736,"Mariehamn, Finland",Mariehamn,60.09293,19.9272,131.9,"Tallink Silja, Viking Line",ferry
+"Umea, Sweden",Umea,63.68091,20.34205,"Vaasa, Finland",Vaasa,63.0882,21.55593,89.4,Wasaline,ferry
+"Vaasa, Finland",Vaasa,63.0882,21.55593,"Umea, Sweden",Umea,63.68091,20.34205,89.4,Wasaline,ferry
+"Valencia, Spain",Valencia,39.45336,-0.32354,"Ibiza, Spain",Ibiza,38.91292,1.435279,163.1,"Balearia, Grandi Navi Veloci, Trasmed GLE, Trasmediterranea",ferry
+"Venice, Italy",Venice,45.43401,12.30424,"Patras, Greece",Patras,38.22719,21.71907,1116.8,Anek Superfast,ferry
+"Venice, Italy",Venice,45.43401,12.30424,"Pula, Croatia",Pula,44.87489,13.84404,135.8,Kompas,ferry
+"Vienna, Austria",Vienna,48.21206,16.37784,"Bratislava, Slovakia",Bratislava,48.13941,17.10676,54.6,"Balearia Caribbean, Twin City Liner",ferry
+"Zadar, Croatia",Zadar,44.1168,15.22774,"Pula, Croatia",Pula,44.87489,13.84404,138.4,Krilo Kapetan Luka,ferry
+"Zakynthos, Greece",Zakynthos,37.7795,20.90141,"Bari, Italy",Bari,41.13251,16.86758,508.7,Ventouris Ferries,ferry
