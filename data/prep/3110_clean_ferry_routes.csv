@@ -1,0 +1,305 @@
+origin,destination,distance_km,transportation_company,mode_of_transport
+"Aberdeen, United Kingdom","Kirkwall, United Kingdom",211.1,Northlink Ferries,ferry
+"Abu Dhabi, United Arab Emirates","Dubai, United Arab Emirates",86.8,"ADSB Marine Services, Dubai Ferry",ferry
+"Ajaccio, France","Nice, France",230.0,Corsica Ferries,ferry
+"Ajaccio, France","Toulon, France",265.3,Corsica Ferries,ferry
+"Ajaccio, France","Marseille, France",316.1,"Corsica Linea, La Meridionale",ferry
+"Ajaccio, France","Genoa, Italy",276.6,Moby Lines,ferry
+"Aktau, Kazakhstan","Makhachkala, Russia",307.9,Caspian Maritime Services,ferry
+"Aktau, Kazakhstan","Baku, Azerbaijan",382.6,Caspian Sea Shipping Company,ferry
+"Algiers, Algeria","Barcelona, Spain",516.6,"Algerie Ferries, Balearia",ferry
+"Algiers, Algeria","Alicante, Spain",357.3,Algerie Ferries,ferry
+"Algiers, Algeria","Marseille, France",751.9,"Algerie Ferries, Corsica Linea",ferry
+"Algiers, Algeria","Valencia, Spain",419.9,Balearia,ferry
+"Alicante, Spain","Algiers, Algeria",357.3,Algerie Ferries,ferry
+"Alicante, Spain","Oran, Algeria",292.8,"Algerie Ferries, Balearia, Naviera Armas",ferry
+"Almeria, Spain","Nador, Morocco",178.9,"Balearia, Grandi Navi Veloci, Naviera Armas, Trasmediterranea",ferry
+"Almeria, Spain","Melilla, Spain",176.5,"Balearia, Naviera Armas",ferry
+"Almeria, Spain","Oran, Algeria",205.8,"Naviera Armas, Trasmediterranea",ferry
+"Ancona, Italy","Patras, Greece",913.4,"Anek Superfast, Minoan Lines",ferry
+"Ancona, Italy","Split, Croatia",237.4,SNAV,ferry
+"Annaba, Algeria","Marseille, France",740.7,Corsica Linea,ferry
+"Arrecife, Spain","Santa Cruz De La Palma, Spain",414.3,"Naviera Armas, Trasmediterranea",ferry
+"Astrakhan, Russia","Atyrau, Kazakhstan",304.0,Astrakhan River Shipping,ferry
+"Atyrau, Kazakhstan","Astrakhan, Russia",304.0,Astrakhan River Shipping,ferry
+"Baku, Azerbaijan","Aktau, Kazakhstan",382.6,Caspian Sea Shipping Company,ferry
+"Barcelona, Spain","Algiers, Algeria",516.6,"Algerie Ferries, Balearia",ferry
+"Barcelona, Spain","Oran, Algeria",675.8,Algerie Ferries,ferry
+"Barcelona, Spain","Ibiza, Spain",280.6,"Balearia, Grandi Navi Veloci, Trasmed GLE, Trasmediterranea",ferry
+"Barcelona, Spain","Genoa, Italy",643.9,Grandi Navi Veloci,ferry
+"Barcelona, Spain","Nador, Morocco",811.3,Grandi Navi Veloci,ferry
+"Bari, Italy","Patras, Greece",525.9,Anek Superfast,ferry
+"Bari, Italy","Vlora, Albania",232.5,Red Star Ferries,ferry
+"Bari, Italy","Zakynthos, Greece",508.7,Ventouris Ferries,ferry
+"Bastia, France","Nice, France",207.7,Corsica Ferries,ferry
+"Bastia, France","Toulon, France",290.3,Corsica Ferries,ferry
+"Bastia, France","Marseille, France",339.3,Corsica Linea,ferry
+"Bastia, France","Genoa, Italy",194.8,Moby Lines,ferry
+"Batumi, Georgia","Istanbul, Turkiye",1058.1,Black Sea Ferries,ferry
+"Batumi, Georgia","Burgas, Bulgaria",1171.0,PBM,ferry
+"Bejaia, Algeria","Marseille, France",729.3,"Algerie Ferries, Corsica Linea",ferry
+"Belem, Brazil","Manaus, Brazil",1293.4,Navegacao Prates,ferry
+"Bergen, Norway","Stavanger, Norway",164.6,Fjord Line,ferry
+"Bergen, Norway","Kristiansand, Norway",292.4,Fjord Line,ferry
+"Bergen, Norway","Sogndal, Norway",134.0,Norled,ferry
+"Bergen, Norway","Floro, Norway",135.0,Norled,ferry
+"Bergen, Norway","Kirkenes, Norway",1536.1,"Hurtigruten, Havila Kystruten",ferry
+"Bergen, Norway","Sandane, Norway",161.0,Norled,ferry
+"Bodrum, Turkiye","Kos, Greece",19.2,"Dentur Avrasya, Dentur Avrasya, Exas Shipping Services, Makri Travel, Sky Marine",ferry
+"Bodrum, Turkiye","Leros, Greece",51.5,Exas Shipping Services,ferry
+"Bol, Croatia","Split, Croatia",32.0,"Krilo Kapetan Luka, TP Line",ferry
+"Bol, Croatia","Dubrovnik, Croatia",134.3,Krilo Kapetan Luka,ferry
+"Bratislava, Slovakia","Vienna, Austria",54.6,"Balearia Caribbean, Twin City Liner",ferry
+"Brindisi, Italy","Vlora, Albania",129.9,"European Ferries, Starlines",ferry
+"Brindisi, Italy","Patras, Greece",419.9,Grimaldi Lines,ferry
+"Buenos Aires, Argentina","Montevideo, Uruguay",199.9,"Buquebus, Buquebus, Colonia Express",ferry
+"Burgas, Bulgaria","Varna, Bulgaria",87.0,Bulgarian Ferry Services,ferry
+"Burgas, Bulgaria","Batumi, Georgia",1171.0,PBM,ferry
+"Bursa, Turkiye","Istanbul, Turkiye",71.3,Istanbul Sea Bus,ferry
+"Busan, Republic of Korea","Osaka, Japan",584.2,Panstar Cruise,ferry
+"Cagliari, Italy","Naples, Italy",473.8,Grimaldi Lines,ferry
+"Cagliari, Italy","Palermo, Italy",388.2,Grimaldi Lines,ferry
+"Catania, Italy","Naples, Italy",378.3,TTT Lines,ferry
+"Catania, Italy","Salerno, Italy",354.6,TTT Lines,ferry
+"Chania, Greece","Milos, Greece",139.3,SeaJets,ferry
+"Chios, Greece","Mykonos, Greece",123.4,Hellenic Seaways,ferry
+"Chios, Greece","Thessaloniki, Greece",372.7,Hellenic Seaways,ferry
+"Chios, Greece","Mytilene, Greece",89.6,Hellenic Seaways,ferry
+"Chios, Greece","Kavala, Greece",321.0,Hellenic Seaways,ferry
+"Chios, Greece","Leros, Greece",151.6,Hellenic Seaways,ferry
+"Copenhagen, Denmark","Oslo, Norway",479.8,"DFDS, DFDS",ferry
+"Dar Es Salaam, United Republic of Tanzania","Zanzibar, United Republic of Tanzania",74.3,Azam Marine,ferry
+"Dubai, United Arab Emirates","Abu Dhabi, United Arab Emirates",86.8,"ADSB Marine Services, Dubai Ferry",ferry
+"Dubai, United Arab Emirates","Sharjah, United Arab Emirates",40.6,"Dubai Ferry, Dubai-Sharjah Marine Transport",ferry
+"Dubrovnik, Croatia","Split, Croatia",163.3,"Krilo Kapetan Luka, TP Line",ferry
+"Dubrovnik, Croatia","Bol, Croatia",134.3,Krilo Kapetan Luka,ferry
+"Floro, Norway","Bergen, Norway",135.0,Norled,ferry
+"Funchal, Portugal","Porto Santo, Portugal",73.3,Porto Santo Line,ferry
+"Genoa, Italy","Tunis, Tunisia",852.9,"CTN Ferries, Grandi Navi Veloci, Tirrenia",ferry
+"Genoa, Italy","Olbia, Italy",390.7,"Grandi Navi Veloci, Moby Lines, Tirrenia",ferry
+"Genoa, Italy","Barcelona, Spain",643.9,Grandi Navi Veloci,ferry
+"Genoa, Italy","Palermo, Italy",791.0,Grandi Navi Veloci,ferry
+"Genoa, Italy","Nador, Morocco",1430.5,Grandi Navi Veloci,ferry
+"Genoa, Italy","Bastia, France",194.8,Moby Lines,ferry
+"Genoa, Italy","Ajaccio, France",276.6,Moby Lines,ferry
+"Goa, India","Mumbai, India",395.0,Konkan Ferries,ferry
+"Guangzhou, China","Hong Kong, Hong Kong SAR",128.9,Chu Kong Passenger Transport,ferry
+"Haikou, China","Sanya, China",211.9,Hainan Coastal Passenger Service,ferry
+"Helsinki, Finland","Tallinn, Estonia",80.7,"Eckero Line, Tallink Silja, Viking Line",ferry
+"Helsinki, Finland","Stockholm, Sweden",393.9,"St Peter Line, Tallink Silja, Viking Line",ferry
+"Helsinki, Finland","Mariehamn, Finland",278.9,"Tallink Silja, Viking Line",ferry
+"Helsinki, Finland","Riga, Latvia",359.7,Tallink Silja,ferry
+"Heraklion, Greece","Karpathos, Greece",188.7,"Anek Lines, Blue Star Ferries",ferry
+"Heraklion, Greece","Kasos, Greece",161.5,"Anek Lines, Blue Star Ferries",ferry
+"Heraklion, Greece","Milos, Greece",165.8,"Anek Lines, Minoan Lines, SeaJets",ferry
+"Heraklion, Greece","Sitia, Greece",89.1,"Anek Lines, Blue Star Ferries",ferry
+"Heraklion, Greece","Mykonos, Greece",236.4,"Cyclades Fast Ferries, SeaJets",ferry
+"Heraklion, Greece","Paros, Greece",193.9,"Cyclades Fast Ferries, SeaJets",ferry
+"Hong Kong, Hong Kong SAR","Guangzhou, China",128.9,Chu Kong Passenger Transport,ferry
+"Hong Kong, Hong Kong SAR","Shenzhen, China",28.6,TurboJET,ferry
+"Horta, Portugal","Ponta Delgada, Portugal",273.3,"Atlanticoline, Atlanticoline Vehicle",ferry
+"Ibiza, Spain","Valencia, Spain",163.1,"Balearia, Grandi Navi Veloci, Trasmed GLE, Trasmediterranea",ferry
+"Ibiza, Spain","Barcelona, Spain",280.6,"Balearia, Grandi Navi Veloci, Trasmed GLE, Trasmediterranea",ferry
+"Istanbul, Turkiye","Batumi, Georgia",1058.1,Black Sea Ferries,ferry
+"Istanbul, Turkiye","Bursa, Turkiye",71.3,Istanbul Sea Bus,ferry
+"Izmir, Turkiye","Thessaloniki, Greece",435.4,Levante Ferries,ferry
+"Jeddah, Saudi Arabia","Port Sudan, Sudan",292.4,Red Sea Passenger Service,ferry
+"Kalymnos, Greece","Kastelorizo, Greece",248.9,Blue Star Ferries,ferry
+"Kalymnos, Greece","Kos, Greece",27.7,"Blue Star Ferries, Dodekanisos Seaways",ferry
+"Kalymnos, Greece","Leros, Greece",23.2,"Blue Star Ferries, Dodekanisos Seaways, SAOS Ferries",ferry
+"Kalymnos, Greece","Karpathos, Greece",161.2,Blue Star Ferries,ferry
+"Kalymnos, Greece","Kasos, Greece",170.0,Blue Star Ferries,ferry
+"Karpathos, Greece","Heraklion, Greece",188.7,"Anek Lines, Blue Star Ferries",ferry
+"Karpathos, Greece","Kasos, Greece",28.5,"Anek Lines, Blue Star Ferries, SeaJets",ferry
+"Karpathos, Greece","Milos, Greece",283.1,Anek Lines,ferry
+"Karpathos, Greece","Sitia, Greece",105.4,"Anek Lines, Blue Star Ferries, SeaJets",ferry
+"Karpathos, Greece","Kalymnos, Greece",161.2,Blue Star Ferries,ferry
+"Karpathos, Greece","Kos, Greece",154.5,Blue Star Ferries,ferry
+"Karpathos, Greece","Leros, Greece",183.0,Blue Star Ferries,ferry
+"Kasos, Greece","Karpathos, Greece",28.5,"Anek Lines, Blue Star Ferries, SeaJets",ferry
+"Kasos, Greece","Heraklion, Greece",161.5,"Anek Lines, Blue Star Ferries",ferry
+"Kasos, Greece","Milos, Greece",265.7,Anek Lines,ferry
+"Kasos, Greece","Sitia, Greece",77.0,"Anek Lines, Blue Star Ferries, SeaJets",ferry
+"Kasos, Greece","Kalymnos, Greece",170.0,Blue Star Ferries,ferry
+"Kasos, Greece","Kos, Greece",167.8,Blue Star Ferries,ferry
+"Kasos, Greece","Leros, Greece",190.4,Blue Star Ferries,ferry
+"Kastelorizo, Greece","Kos, Greece",221.6,Blue Star Ferries,ferry
+"Kastelorizo, Greece","Kalymnos, Greece",248.9,Blue Star Ferries,ferry
+"Kavala, Greece","Chios, Greece",321.0,Hellenic Seaways,ferry
+"Kavala, Greece","Mytilene, Greece",273.5,Hellenic Seaways,ferry
+"Kavala, Greece","Mykonos, Greece",393.5,Hellenic Seaways,ferry
+"Kavala, Greece","Leros, Greece",472.6,Hellenic Seaways,ferry
+"Kirkenes, Norway","Bergen, Norway",1536.1,"Hurtigruten, Havila Kystruten",ferry
+"Kirkwall, United Kingdom","Aberdeen, United Kingdom",211.1,Northlink Ferries,ferry
+"Kos, Greece","Leros, Greece",46.1,"Blue Star Ferries, Dodekanisos Seaways",ferry
+"Kos, Greece","Paros, Greece",191.3,Blue Star Ferries,ferry
+"Kos, Greece","Kalymnos, Greece",27.7,"Blue Star Ferries, Dodekanisos Seaways",ferry
+"Kos, Greece","Kastelorizo, Greece",221.6,Blue Star Ferries,ferry
+"Kos, Greece","Karpathos, Greece",154.5,Blue Star Ferries,ferry
+"Kos, Greece","Kasos, Greece",167.8,Blue Star Ferries,ferry
+"Kos, Greece","Bodrum, Turkiye",19.2,"Dentur Avrasya, Dentur Avrasya, Exas Shipping Services, Makri Travel, Sky Marine",ferry
+"Kristiansand, Norway","Bergen, Norway",292.4,Fjord Line,ferry
+"Kristiansand, Norway","Stavanger, Norway",164.0,Fjord Line,ferry
+"Leros, Greece","Kalymnos, Greece",23.2,"Blue Star Ferries, Dodekanisos Seaways, SAOS Ferries",ferry
+"Leros, Greece","Kos, Greece",46.1,"Blue Star Ferries, Dodekanisos Seaways",ferry
+"Leros, Greece","Paros, Greece",151.8,Blue Star Ferries,ferry
+"Leros, Greece","Karpathos, Greece",183.0,Blue Star Ferries,ferry
+"Leros, Greece","Kasos, Greece",190.4,Blue Star Ferries,ferry
+"Leros, Greece","Bodrum, Turkiye",51.5,Exas Shipping Services,ferry
+"Leros, Greece","Chios, Greece",151.6,Hellenic Seaways,ferry
+"Leros, Greece","Kavala, Greece",472.6,Hellenic Seaways,ferry
+"Leros, Greece","Mytilene, Greece",221.0,Hellenic Seaways,ferry
+"Makhachkala, Russia","Aktau, Kazakhstan",307.9,Caspian Maritime Services,ferry
+"Malaga, Spain","Melilla, Spain",207.3,"Balearia, Naviera Armas, Trasmediterranea",ferry
+"Manaus, Brazil","Belem, Brazil",1293.4,Navegacao Prates,ferry
+"Mariehamn, Finland","Tallinn, Estonia",280.1,"Tallink Silja, Viking Line",ferry
+"Mariehamn, Finland","Helsinki, Finland",278.9,"Tallink Silja, Viking Line",ferry
+"Mariehamn, Finland","Stockholm, Sweden",131.1,"Tallink Silja, Viking Line",ferry
+"Mariehamn, Finland","Turku, Finland",131.9,"Tallink Silja, Viking Line",ferry
+"Marseille, France","Bejaia, Algeria",729.3,"Algerie Ferries, Corsica Linea",ferry
+"Marseille, France","Oran, Algeria",989.0,Algerie Ferries,ferry
+"Marseille, France","Algiers, Algeria",751.9,"Algerie Ferries, Corsica Linea",ferry
+"Marseille, France","Ajaccio, France",316.1,"Corsica Linea, La Meridionale",ferry
+"Marseille, France","Bastia, France",339.3,Corsica Linea,ferry
+"Marseille, France","Tunis, Tunisia",835.4,"Corsica Linea, CTN Ferries, CTN Ferries",ferry
+"Marseille, France","Annaba, Algeria",740.7,Corsica Linea,ferry
+"Melilla, Spain","Almeria, Spain",176.5,"Balearia, Naviera Armas",ferry
+"Melilla, Spain","Malaga, Spain",207.3,"Balearia, Naviera Armas, Trasmediterranea",ferry
+"Milos, Greece","Heraklion, Greece",165.8,"Anek Lines, Minoan Lines, SeaJets",ferry
+"Milos, Greece","Karpathos, Greece",283.1,Anek Lines,ferry
+"Milos, Greece","Kasos, Greece",265.7,Anek Lines,ferry
+"Milos, Greece","Sitia, Greece",225.1,Anek Lines,ferry
+"Milos, Greece","Paros, Greece",74.5,"Hellenic Seaways, SeaJets",ferry
+"Milos, Greece","Mykonos, Greece",113.5,SeaJets,ferry
+"Milos, Greece","Chania, Greece",139.3,SeaJets,ferry
+"Mombasa, Kenya","Zanzibar, United Republic of Tanzania",239.5,Azam Marine,ferry
+"Montevideo, Uruguay","Buenos Aires, Argentina",199.9,"Buquebus, Buquebus, Colonia Express",ferry
+"Mumbai, India","Goa, India",395.0,Konkan Ferries,ferry
+"Muscat, Oman","Salalah, Oman",880.5,National Ferries Company,ferry
+"Mykonos, Greece","Paros, Greece",44.7,"Cyclades Fast Ferries, Golden Star Ferries, SAOS Ferries, SeaJets",ferry
+"Mykonos, Greece","Heraklion, Greece",236.4,"Cyclades Fast Ferries, SeaJets",ferry
+"Mykonos, Greece","Chios, Greece",123.4,Hellenic Seaways,ferry
+"Mykonos, Greece","Mytilene, Greece",211.9,Hellenic Seaways,ferry
+"Mykonos, Greece","Kavala, Greece",393.5,Hellenic Seaways,ferry
+"Mykonos, Greece","Thessaloniki, Greece",408.4,Hellenic Seaways,ferry
+"Mykonos, Greece","Milos, Greece",113.5,SeaJets,ferry
+"Mytilene, Greece","Chios, Greece",89.6,Hellenic Seaways,ferry
+"Mytilene, Greece","Thessaloniki, Greece",353.1,"Hellenic Seaways, SeaJets",ferry
+"Mytilene, Greece","Kavala, Greece",273.5,Hellenic Seaways,ferry
+"Mytilene, Greece","Mykonos, Greece",211.9,Hellenic Seaways,ferry
+"Mytilene, Greece","Leros, Greece",221.0,Hellenic Seaways,ferry
+"Nador, Morocco","Almeria, Spain",178.9,"Balearia, Grandi Navi Veloci, Naviera Armas, Trasmediterranea",ferry
+"Nador, Morocco","Barcelona, Spain",811.3,Grandi Navi Veloci,ferry
+"Nador, Morocco","Genoa, Italy",1430.5,Grandi Navi Veloci,ferry
+"Naples, Italy","Palermo, Italy",311.0,"Grandi Navi Veloci, Grimaldi Lines, Tirrenia",ferry
+"Naples, Italy","Cagliari, Italy",473.8,Grimaldi Lines,ferry
+"Naples, Italy","Trapani, Italy",348.2,Liberty Lines Fast Ferries,ferry
+"Naples, Italy","Salerno, Italy",45.0,NLG,ferry
+"Naples, Italy","Catania, Italy",378.3,TTT Lines,ferry
+"Nice, France","Ajaccio, France",230.0,Corsica Ferries,ferry
+"Nice, France","Bastia, France",207.7,Corsica Ferries,ferry
+"Nice, France","Trapani, Italy",769.1,Corsica Ferries,ferry
+"Olbia, Italy","Genoa, Italy",390.7,"Grandi Navi Veloci, Moby Lines, Tirrenia",ferry
+"Oran, Algeria","Marseille, France",989.0,Algerie Ferries,ferry
+"Oran, Algeria","Barcelona, Spain",675.8,Algerie Ferries,ferry
+"Oran, Algeria","Alicante, Spain",292.8,"Algerie Ferries, Balearia, Naviera Armas",ferry
+"Oran, Algeria","Valencia, Spain",417.3,Balearia,ferry
+"Oran, Algeria","Almeria, Spain",205.8,"Naviera Armas, Trasmediterranea",ferry
+"Osaka, Japan","Busan, Republic of Korea",584.2,Panstar Cruise,ferry
+"Osaka, Japan","Shanghai, China",1354.5,Shanghai Ferry Company,ferry
+"Oslo, Norway","Copenhagen, Denmark",479.8,"DFDS, DFDS",ferry
+"Palermo, Italy","Tunis, Tunisia",307.2,"Grandi Navi Veloci, Grimaldi Lines",ferry
+"Palermo, Italy","Genoa, Italy",791.0,Grandi Navi Veloci,ferry
+"Palermo, Italy","Naples, Italy",311.0,"Grandi Navi Veloci, Grimaldi Lines, Tirrenia",ferry
+"Palermo, Italy","Salerno, Italy",307.2,Grimaldi Lines,ferry
+"Palermo, Italy","Cagliari, Italy",388.2,Grimaldi Lines,ferry
+"Pantelleria, Italy","Trapani, Italy",140.7,"Liberty Lines Fast Ferries, Siremar",ferry
+"Paros, Greece","Leros, Greece",151.8,Blue Star Ferries,ferry
+"Paros, Greece","Kos, Greece",191.3,Blue Star Ferries,ferry
+"Paros, Greece","Mykonos, Greece",44.7,"Cyclades Fast Ferries, Golden Star Ferries, SAOS Ferries, SeaJets",ferry
+"Paros, Greece","Heraklion, Greece",193.9,"Cyclades Fast Ferries, SeaJets",ferry
+"Paros, Greece","Milos, Greece",74.5,"Hellenic Seaways, SeaJets",ferry
+"Patras, Greece","Ancona, Italy",913.4,"Anek Superfast, Minoan Lines",ferry
+"Patras, Greece","Bari, Italy",525.9,Anek Superfast,ferry
+"Patras, Greece","Venice, Italy",1116.8,Anek Superfast,ferry
+"Patras, Greece","Brindisi, Italy",419.9,Grimaldi Lines,ferry
+"Ponta Delgada, Portugal","Horta, Portugal",273.3,"Atlanticoline, Atlanticoline Vehicle",ferry
+"Port Sudan, Sudan","Jeddah, Saudi Arabia",292.4,Red Sea Passenger Service,ferry
+"Port Sudan, Sudan","Yanbu, Saudi Arabia",504.8,Saudi Ports Authority,ferry
+"Porto Santo, Portugal","Funchal, Portugal",73.3,Porto Santo Line,ferry
+"Pula, Croatia","Venice, Italy",135.8,Kompas,ferry
+"Pula, Croatia","Zadar, Croatia",138.4,Krilo Kapetan Luka,ferry
+"Qingdao, China","Shanghai, China",547.2,Qingdao Ferry Company,ferry
+"Riga, Latvia","Stockholm, Sweden",439.3,Tallink Silja,ferry
+"Riga, Latvia","Helsinki, Finland",359.7,Tallink Silja,ferry
+"Salalah, Oman","Muscat, Oman",880.5,National Ferries Company,ferry
+"Salerno, Italy","Palermo, Italy",307.2,Grimaldi Lines,ferry
+"Salerno, Italy","Tunis, Tunisia",577.0,Grimaldi Lines,ferry
+"Salerno, Italy","Naples, Italy",45.0,NLG,ferry
+"Salerno, Italy","Catania, Italy",354.6,TTT Lines,ferry
+"San Juan, Puerto Rico","Santo Domingo, Dominican Republic",397.4,Ferries del Caribe,ferry
+"San Sebastian de la Gomera, Spain","Santa Cruz De La Palma, Spain",91.9,"Fred Olsen Express, Naviera Armas",ferry
+"Sandane, Norway","Bergen, Norway",161.0,Norled,ferry
+"Santa Cruz De La Palma, Spain","San Sebastian de la Gomera, Spain",91.9,"Fred Olsen Express, Naviera Armas",ferry
+"Santa Cruz De La Palma, Spain","Arrecife, Spain",414.3,"Naviera Armas, Trasmediterranea",ferry
+"Santo Domingo, Dominican Republic","San Juan, Puerto Rico",397.4,Ferries del Caribe,ferry
+"Sanya, China","Haikou, China",211.9,Hainan Coastal Passenger Service,ferry
+"Shanghai, China","Qingdao, China",547.2,Qingdao Ferry Company,ferry
+"Shanghai, China","Osaka, Japan",1354.5,Shanghai Ferry Company,ferry
+"Sharjah, United Arab Emirates","Dubai, United Arab Emirates",40.6,"Dubai Ferry, Dubai-Sharjah Marine Transport",ferry
+"Shenzhen, China","Hong Kong, Hong Kong SAR",28.6,TurboJET,ferry
+"Sitia, Greece","Heraklion, Greece",89.1,"Anek Lines, Blue Star Ferries",ferry
+"Sitia, Greece","Karpathos, Greece",105.4,"Anek Lines, Blue Star Ferries, SeaJets",ferry
+"Sitia, Greece","Kasos, Greece",77.0,"Anek Lines, Blue Star Ferries, SeaJets",ferry
+"Sitia, Greece","Milos, Greece",225.1,Anek Lines,ferry
+"Skiathos, Greece","Thessaloniki, Greece",170.4,SeaJets,ferry
+"Sogndal, Norway","Bergen, Norway",134.0,Norled,ferry
+"Split, Croatia","Dubrovnik, Croatia",163.3,"Krilo Kapetan Luka, TP Line",ferry
+"Split, Croatia","Bol, Croatia",32.0,"Krilo Kapetan Luka, TP Line",ferry
+"Split, Croatia","Ancona, Italy",237.4,SNAV,ferry
+"Stavanger, Norway","Bergen, Norway",164.6,Fjord Line,ferry
+"Stavanger, Norway","Kristiansand, Norway",164.0,Fjord Line,ferry
+"Stockholm, Sweden","Tallinn, Estonia",376.2,"St Peter Line, Tallink Silja, Viking Line",ferry
+"Stockholm, Sweden","Helsinki, Finland",393.9,"St Peter Line, Tallink Silja, Viking Line",ferry
+"Stockholm, Sweden","Turku, Finland",258.7,"Tallink Silja, Viking Line",ferry
+"Stockholm, Sweden","Mariehamn, Finland",131.1,"Tallink Silja, Viking Line",ferry
+"Stockholm, Sweden","Riga, Latvia",439.3,Tallink Silja,ferry
+"Tallinn, Estonia","Helsinki, Finland",80.7,"Eckero Line, Tallink Silja, Viking Line",ferry
+"Tallinn, Estonia","Stockholm, Sweden",376.2,"St Peter Line, Tallink Silja, Viking Line",ferry
+"Tallinn, Estonia","Mariehamn, Finland",280.1,"Tallink Silja, Viking Line",ferry
+"Tallinn, Estonia","Turku, Finland",179.5,Tallink Silja,ferry
+"Thessaloniki, Greece","Chios, Greece",372.7,Hellenic Seaways,ferry
+"Thessaloniki, Greece","Mytilene, Greece",353.1,"Hellenic Seaways, SeaJets",ferry
+"Thessaloniki, Greece","Mykonos, Greece",408.4,Hellenic Seaways,ferry
+"Thessaloniki, Greece","Izmir, Turkiye",435.4,Levante Ferries,ferry
+"Thessaloniki, Greece","Skiathos, Greece",170.4,SeaJets,ferry
+"Toulon, France","Ajaccio, France",265.3,Corsica Ferries,ferry
+"Toulon, France","Bastia, France",290.3,Corsica Ferries,ferry
+"Toulon, France","Trapani, Italy",793.4,Corsica Ferries,ferry
+"Trapani, Italy","Toulon, France",793.4,Corsica Ferries,ferry
+"Trapani, Italy","Nice, France",769.1,Corsica Ferries,ferry
+"Trapani, Italy","Naples, Italy",348.2,Liberty Lines Fast Ferries,ferry
+"Trapani, Italy","Pantelleria, Italy",140.7,"Liberty Lines Fast Ferries, Siremar",ferry
+"Tunis, Tunisia","Marseille, France",835.4,"Corsica Linea, CTN Ferries, CTN Ferries",ferry
+"Tunis, Tunisia","Genoa, Italy",852.9,"CTN Ferries, Grandi Navi Veloci, Tirrenia",ferry
+"Tunis, Tunisia","Palermo, Italy",307.2,"Grandi Navi Veloci, Grimaldi Lines",ferry
+"Tunis, Tunisia","Salerno, Italy",577.0,Grimaldi Lines,ferry
+"Turku, Finland","Stockholm, Sweden",258.7,"Tallink Silja, Viking Line",ferry
+"Turku, Finland","Mariehamn, Finland",131.9,"Tallink Silja, Viking Line",ferry
+"Turku, Finland","Tallinn, Estonia",179.5,Tallink Silja,ferry
+"Umea, Sweden","Vaasa, Finland",89.4,Wasaline,ferry
+"Vaasa, Finland","Umea, Sweden",89.4,Wasaline,ferry
+"Valencia, Spain","Ibiza, Spain",163.1,"Balearia, Grandi Navi Veloci, Trasmed GLE, Trasmediterranea",ferry
+"Valencia, Spain","Algiers, Algeria",419.9,Balearia,ferry
+"Valencia, Spain","Oran, Algeria",417.3,Balearia,ferry
+"Varna, Bulgaria","Burgas, Bulgaria",87.0,Bulgarian Ferry Services,ferry
+"Venice, Italy","Patras, Greece",1116.8,Anek Superfast,ferry
+"Venice, Italy","Pula, Croatia",135.8,Kompas,ferry
+"Vienna, Austria","Bratislava, Slovakia",54.6,"Balearia Caribbean, Twin City Liner",ferry
+"Vlora, Albania","Brindisi, Italy",129.9,"European Ferries, Starlines",ferry
+"Vlora, Albania","Bari, Italy",232.5,Red Star Ferries,ferry
+"Yanbu, Saudi Arabia","Port Sudan, Sudan",504.8,Saudi Ports Authority,ferry
+"Zadar, Croatia","Pula, Croatia",138.4,Krilo Kapetan Luka,ferry
+"Zakynthos, Greece","Bari, Italy",508.7,Ventouris Ferries,ferry
+"Zanzibar, United Republic of Tanzania","Dar Es Salaam, United Republic of Tanzania",74.3,Azam Marine,ferry
+"Zanzibar, United Republic of Tanzania","Mombasa, Kenya",239.5,Azam Marine,ferry

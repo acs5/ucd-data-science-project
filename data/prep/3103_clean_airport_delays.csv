@@ -1,0 +1,354 @@
+country,airport_name,airport_ICAO,avg_departure_delay_min,avg_arrival_delay_min
+Iceland,Keflavik,BIKF,0.17,
+Belgium,Antwerp,EBAW,0.09,0.0
+Belgium,Brussels,EBBR,0.9,0.73
+Belgium,Brussels - Charleroi,EBCI,0.26,
+Belgium,Liège,EBLG,0.31,
+Belgium,Ostend-Bruges,EBOS,0.05,0.0
+Germany,Berlin - Brandenburg,EDDB,0.5,
+Germany,Dresden,EDDC,0.01,0.0
+Germany,Erfurt,EDDE,0.62,0.0
+Germany,Frankfurt,EDDF,0.67,0.93
+Germany,Muenster-Osnabrueck,EDDG,0.12,0.0
+Germany,Hamburg,EDDH,0.4,0.01
+Germany,Cologne-Bonn,EDDK,0.61,0.45
+Germany,Dusseldorf,EDDL,0.31,0.05
+Germany,Munich,EDDM,0.36,0.39
+Germany,Nuremberg,EDDN,0.17,0.0
+Germany,Leipzig-Halle,EDDP,0.2,0.15
+Germany,Saarbruecken,EDDR,0.0,0.0
+Germany,Stuttgart,EDDS,0.29,0.21
+Germany,Hanover,EDDV,0.39,0.0
+Germany,Bremen,EDDW,0.16,0.01
+Estonia,Tallinn,EETN,0.15,0.0
+Estonia,Tartu,EETU,0.0,0.0
+Finland,Helsinki - Vantaa,EFHK,0.15,
+United Kingdom,Belfast - Aldergrove,EGAA,0.41,
+United Kingdom,Belfast - City Airport,EGAC,0.39,
+United Kingdom,Londonderry - Eglinton,EGAE,0.34,
+United Kingdom,Birmingham,EGBB,0.63,0.28
+United Kingdom,Manchester,EGCC,1.15,1.2
+United Kingdom,Bristol,EGGD,0.53,0.06
+United Kingdom,London - Luton,EGGW,0.6,
+United Kingdom,Southampton,EGHI,0.28,0.0
+United Kingdom,London - Gatwick,EGKK,1.27,
+United Kingdom,London - City,EGLC,0.58,
+United Kingdom,Farnborough,EGLF,0.0,0.14
+United Kingdom,London - Heathrow,EGLL,1.95,
+United Kingdom,Newcastle,EGNT,0.31,0.56
+United Kingdom,East Midlands,EGNX,0.23,0.08
+United Kingdom,Aberdeen,EGPD,0.15,0.02
+United Kingdom,Glasgow,EGPF,0.42,0.0
+United Kingdom,Edinburgh,EGPH,0.76,0.61
+United Kingdom,London - Stansted,EGSS,0.84,
+Netherlands,Amsterdam - Schiphol,EHAM,2.38,
+Netherlands,Maastricht-Aachen,EHBK,0.28,0.01
+Netherlands,Groningen,EHGG,0.38,0.0
+Netherlands,Rotterdam,EHRD,1.83,0.0
+Ireland,Cork,EICK,0.21,0.01
+Ireland,Dublin,EIDW,1.03,0.34
+Ireland,Connaught,EIKN,0.45,0.0
+Ireland,Kerry - Farranfore,EIKY,0.22,
+Ireland,Shannon,EINN,0.19,0.0
+Denmark,Copenhagen - Kastrup,EKCH,0.26,
+Luxembourg,Luxembourg,ELLX,0.25,0.18
+Norway,Alesund,ENAL,0.01,
+Norway,Andenes,ENAN,0.75,
+Norway,Alta,ENAT,0.0,
+Norway,Bodø,ENBO,0.05,
+Norway,Bergen,ENBR,0.01,0.01
+Norway,Kristiansand Kjevik,ENCN,0.01,
+Norway,Bardufoss,ENDU,0.03,
+Norway,Harstad - Narvik Evenes,ENEV,0.11,
+Norway,Oslo - Gardermoen,ENGM,0.13,
+Norway,Haugesund,ENHD,0.01,0.0
+Norway,Kristiansund Kvernberget,ENKB,0.01,
+Norway,Kirkenes Høybuktmoen,ENKR,0.03,
+Norway,Molde Årø,ENML,0.01,
+Norway,Lakselv Banak,ENNA,0.02,
+Norway,Svalbard Longyear,ENSB,0.01,
+Norway,Tromsø,ENTC,0.07,
+Norway,Trondheim,ENVA,0.0,0.0
+Norway,Stavanger,ENZV,0.0,0.0
+Poland,Bydgoszcz,EPBY,0.07,0.0
+Poland,Gdansk,EPGD,0.12,0.0
+Poland,Krakow - Balice,EPKK,0.72,0.91
+Poland,Katowice - Pyrzowice,EPKT,0.12,0.17
+Poland,Lublin,EPLB,0.16,0.11
+Poland,Lodz - Lublinek,EPLL,0.12,0.0
+Poland,Warszawa - Modlin,EPMO,0.12,
+Poland,Poznan - Lawica,EPPO,0.13,0.0
+Poland,Radom,EPRA,0.08,0.0
+Poland,Rzeszow - Jasionka,EPRZ,0.3,0.17
+Poland,Szczecin - Goleniów,EPSC,0.03,
+Poland,Olsztyn-Mazury,EPSY,0.02,0.0
+Poland,Warszawa - Chopina,EPWA,1.01,
+Poland,Wroclaw - Strachowice,EPWR,0.47,
+Poland,Zielona Gora - Babimost,EPZG,0.12,0.0
+Sweden,Göteborg,ESGG,0.18,
+Sweden,Stockholm - Arlanda,ESSA,0.18,
+Latvia,Riga,EVRA,0.11,0.0
+Lithuania,Kaunas,EYKA,0.08,0.01
+Lithuania,Palanga,EYPA,0.12,0.0
+Lithuania,Siauliai,EYSA,0.0,
+Lithuania,Vilnius,EYVI,0.58,0.03
+Spain,Fuerteventura,GCFV,0.23,0.47
+Spain,La Gomera,GCGM,0.1,0.0
+Spain,Hierro,GCHI,0.21,0.0
+Spain,La Palma,GCLA,0.19,0.0
+Spain,Gran Canaria,GCLP,0.52,1.17
+Spain,Lanzarote,GCRR,0.35,0.89
+Spain,Tenerife Sur - Reina Sofia,GCTS,0.33,
+Spain,Tenerife North,GCXO,0.27,0.26
+Albania,Tirana,LATI,0.4,0.03
+Bulgaria,Sofia,LBSF,0.29,0.01
+Cyprus,Larnaca,LCLK,0.56,0.38
+Cyprus,Paphos,LCPH,0.56,0.1
+Croatia,Zagreb,LDZA,0.41,0.03
+Spain,Albacete,LEAB,0.0,0.0
+Spain,Alicante,LEAL,0.7,0.14
+Spain,Almeria,LEAM,0.29,0.0
+Spain,Asturias,LEAS,0.06,0.0
+Spain,Cordoba,LEBA,0.0,0.0
+Spain,Bilbao,LEBB,0.11,0.0
+Spain,Barcelona,LEBL,0.76,1.32
+Spain,Badajoz,LEBZ,0.0,0.0
+Spain,La Coruna,LECO,0.25,0.0
+Spain,Lleida - Alguaire,LEDA,0.23,
+Spain,Gerona,LEGE,0.15,0.0
+Spain,Granada,LEGR,0.03,0.0
+Spain,Ibiza,LEIB,0.25,0.19
+Spain,Jerez De La Frontera,LEJR,0.02,0.09
+Spain,Madrid - Barajas,LEMD,1.0,
+Spain,Málaga,LEMG,0.65,
+Spain,Mahon,LEMH,0.09,0.01
+Spain,Seville - Moron,LEMO,0.0,
+Spain,Palma de Mallorca,LEPA,0.66,1.49
+Spain,Noain Pamplona,LEPP,0.0,0.0
+Spain,Reus,LERS,0.48,0.82
+Spain,Rota,LERT,0.0,0.02
+Spain,Salamanca Matalan,LESA,0.0,0.0
+Spain,San Sebastian,LESO,0.22,0.0
+Spain,Santiago,LEST,0.18,0.0
+Spain,Madrid - Torrejon,LETO,0.0,
+Spain,Valencia,LEVC,0.26,0.0
+Spain,Valladolid,LEVD,0.0,0.0
+Spain,Vitoria,LEVT,0.23,0.01
+Spain,Vigo,LEVX,0.23,0.0
+Spain,Santander,LEXJ,0.07,0.0
+Spain,Zaragoza,LEZG,0.08,0.0
+Spain,Sevilla,LEZL,0.28,0.09
+France,Bordeaux-Mérignac,LFBD,0.21,
+France,Bergerac-Roumanière,LFBE,1.81,
+France,La Rochelle-Ile de Ré,LFBH,0.27,
+France,Poitiers-Biard,LFBI,0.2,0.01
+France,Limoges-Bellegarde,LFBL,0.29,0.04
+France,Toulouse-Blagnac,LFBO,0.38,0.7
+France,Pau-Pyrénées,LFBP,0.0,
+France,Tarbes-Lourdes Pyrénées,LFBT,0.18,
+France,Biarritz-Bayonne-Anglet,LFBZ,0.2,0.0
+France,Rodez-Marcillac,LFCR,0.5,0.0
+France,Dôle-Tavaux,LFGJ,0.1,
+France,Metz-Nancy-Lorraine,LFJL,0.0,0.17
+France,Bastia-Poretta,LFKB,0.08,0.01
+France,Calvi-Sainte-Catherine,LFKC,0.93,0.02
+France,Figari-Sud Corse,LFKF,0.67,0.15
+France,Ajaccio-Napoléon-Bonaparte,LFKJ,0.11,
+France,Chambéry-Aix-les-Bains,LFLB,0.21,
+France,Clermont-Ferrand-Auvergne,LFLC,0.31,0.0
+France,Lyon-Saint-Exupéry,LFLL,0.4,
+France,Grenoble-Isère,LFLS,0.26,
+France,Châteauroux-Déols,LFLX,0.19,
+France,Saint-Etienne-Bouthéon,LFMH,0.23,
+France,Carcassonne-Salvaza,LFMK,0.14,0.0
+France,Marseille-Provence,LFML,0.43,1.46
+France,Nice-Côte d’Azur,LFMN,0.74,
+France,Perpignan-Rivesaltes,LFMP,0.07,0.05
+France,Montpellier-Méditerranée,LFMT,0.08,
+France,Béziers-Vias,LFMU,0.33,
+France,Beauvais-Tillé,LFOB,0.72,
+France,Le Havre-Octeville,LFOH,0.0,0.06
+France,Châlons-Vatry,LFOK,0.43,
+France,Tours-Val de Loire,LFOT,0.26,0.17
+France,Paris - Le Bourget,LFPB,0.0,
+France,Paris - Charles-de-Gaulle,LFPG,0.97,
+France,Paris - Orly,LFPO,0.64,
+France,Lille-Lesquin,LFQQ,0.2,0.01
+France,Brest-Bretagne,LFRB,0.03,0.0
+France,Dinard-Pleurtuit-Saint-Malo,LFRD,0.0,0.0
+France,Deauville-Normandie,LFRG,0.23,0.1
+France,Lorient-Lann Bihoué,LFRH,0.0,
+France,Caen-Carpiquet,LFRK,0.02,0.06
+France,Rennes-Saint-Jacques,LFRN,0.19,0.0
+France,Nantes-Atlantique,LFRS,0.45,0.49
+France,Bâle-Mulhouse,LFSB,0.31,
+France,Brive-Souillac,LFSL,0.12,0.0
+France,Strasbourg-Entzheim,LFST,0.55,0.2
+France,Hyères-Le Palyvestre,LFTH,0.37,
+France,Nîmes-Garons,LFTW,0.32,
+Greece,Athens,LGAV,2.55,5.0
+Greece,Heraklion,LGIR,0.44,2.2
+Greece,Kefallinia,LGKF,0.22,2.57
+Greece,Kos,LGKO,0.38,0.77
+Greece,Corfu,LGKR,0.89,0.95
+Greece,Mikonos,LGMK,0.47,0.69
+Greece,Aktion,LGPZ,0.31,0.23
+Greece,Rodos,LGRP,0.6,0.33
+Greece,Khania - Souda,LGSA,0.78,
+Greece,Skiathos,LGSK,0.15,0.02
+Greece,Santorini,LGSR,0.15,0.1
+Greece,Thessaloniki,LGTS,0.51,0.12
+Greece,Zakinthos,LGZA,0.53,2.02
+Hungary,Budapest - Ferihegy,LHBP,0.26,
+Italy,Brindisi,LIBR,0.37,0.0
+Italy,Catania,LICC,1.29,0.23
+Italy,Palermo Falcone-Borsellino,LICJ,0.37,0.06
+Italy,Milan - Malpensa,LIMC,1.04,
+Italy,Bergamo,LIME,1.33,0.21
+Italy,Torino Caselle,LIMF,0.53,0.0
+Italy,Milan - Linate,LIML,0.74,
+Italy,Bologna,LIPE,0.54,0.05
+Italy,Treviso,LIPH,1.18,0.0
+Italy,Venice,LIPZ,0.84,0.09
+Italy,Rome - Ciampino,LIRA,0.74,
+Italy,Rome - Fiumicino,LIRF,1.49,
+Italy,Naples,LIRN,1.48,1.97
+Italy,Pisa San Giusto,LIRP,1.11,0.34
+Slovenia,Ljubljana,LJLJ,0.25,0.0
+Slovenia,Maribor,LJMB,0.0,0.0
+Czech Republic,Ostrava,LKMT,0.07,0.0
+Czech Republic,Prague,LKPR,0.49,0.55
+Czech Republic,Brno-Tuřany,LKTB,0.12,
+Malta,Malta,LMML,0.45,0.17
+Austria,Graz,LOWG,0.0,0.0
+Austria,Innsbruck,LOWI,0.18,0.12
+Austria,Klagenfurt,LOWK,0.09,0.0
+Austria,Linz,LOWL,0.04,0.0
+Austria,Salzburg,LOWS,0.35,0.01
+Austria,Vienna,LOWW,0.52,0.73
+Portugal,Faro,LPFR,0.43,0.07
+Portugal,Madeira,LPMA,0.72,0.27
+Portugal,Ponta Delgada,LPPD,0.7,0.0
+Portugal,Porto,LPPR,0.85,2.26
+Portugal,Porto Santo,LPPS,0.37,0.0
+Portugal,Lisbon,LPPT,5.77,2.87
+Bosnia and Herzegovina,Sarajevo,LQSA,0.7,0.04
+Romania,Bucharest - Băneasa,LRBS,0.06,
+Romania,Bucharest - Otopeni,LROP,0.36,
+Switzerland,Geneva,LSGG,0.6,0.96
+Switzerland,Sion,LSGS,0.0,0.67
+Switzerland,Zürich,LSZH,1.22,
+Moldova,Chișinău,LUKK,0.93,
+Serbia,Belgrade - Nikola Tesla,LYBE,0.48,
+Montenegro,Podgorica,LYPG,0.08,0.01
+Slovakia,Bratislava,LZIB,0.15,0.0
+Belgium,Charleroi,EBCI,,0.02
+Belgium,LiÃ¨ge,EBLG,,0.09
+Germany,Berlin/ Schoenefeld,EDDB,,0.09
+Finland,Helsinki/ Vantaa,EFHK,,0.17
+United Kingdom,Belfast/Aldergrove,EGAA,,0.0
+United Kingdom,Belfast/City Airport,EGAC,,0.0
+United Kingdom,Londonderry/Eglinton,EGAE,,0.0
+United Kingdom,London/ Luton,EGGW,,0.33
+United Kingdom,Biggin Hill,EGKB,,0.2
+United Kingdom,London/ Gatwick,EGKK,,1.23
+United Kingdom,London/ City,EGLC,,0.27
+United Kingdom,London/ Heathrow,EGLL,,1.53
+United Kingdom,London/ Stansted,EGSS,,0.25
+Netherlands,Amsterdam/ Schiphol,EHAM,,4.89
+Netherlands,Lelystad,EHLE,,0.0
+Ireland,Donegal,EIDL,,0.0
+Ireland,Kerry/Farranfore,EIKY,,0.0
+Ireland,Sligo,EISG,,0.0
+Ireland,Waterford,EIWF,,0.0
+Ireland,Weston,EIWT,,0.0
+Denmark,Copenhagen/ Kastrup,EKCH,,0.51
+Norway,Oslo/ Gardermoen,ENGM,,0.28
+Poland,Warszawa/ Modlin,EPMO,,0.01
+Poland,Szczecin - GoleniÃ³w,EPSC,,0.0
+Poland,Warszawa/ Chopina,EPWA,,0.59
+Poland,Wroclaw/ Strachowice,EPWR,,0.95
+Sweden,GÃ¶teborg,ESGG,,0.0
+Sweden,Stockholm/ Arlanda,ESSA,,0.01
+Sweden,Stockholm/ Bromma,ESSB,,0.01
+Latvia,Liepaja,EVLA,,0.0
+Latvia,Ventspils,EVVA,,0.0
+Lithuania,Å iauliai,EYSA,,0.0
+Spain,Tenerife Sur/Reina Sofia,GCTS,,0.13
+Spain,Melilla,GEML,,0.0
+Croatia,LuÄko,LDZL,,0.0
+Spain,Burgos,LEBG,,0.0
+Spain,Madrid/Cuatro Viento,LECU,,0.0
+Spain,Lleida/Alguaire,LEDA,,0.09
+Spain,Madrid/Getafe,LEGT,,0.0
+Spain,Abad,LEIZ,,0.0
+Spain,Murcia San Javier,LELC,,0.0
+Spain,Sabadell,LELL,,0.0
+Spain,Leon,LELN,,0.0
+Spain,Madrid/ Barajas,LEMD,,0.45
+Spain,MÃ¡laga,LEMG,,0.43
+Spain,Seville/Moron,LEMO,,0.0
+Spain,Valencia/Requena,LERE,,0.0
+Spain,Logrono,LERJ,,0.0
+Spain,Son Bonet,LESB,,0.0
+Spain,Palma/Son San Juan,LESJ,,0.0
+Spain,Madrid/Torrejon,LETO,,0.0
+France,Albert-Bray,LFAQ,,0.0
+France,Agen-La Garenne,LFBA,,0.0
+France,Bordeaux-MÃ©rignac,LFBD,,0.89
+France,Bergerac-RoumaniÃ¨re,LFBE,,0.0
+France,La Rochelle-Ile de RÃ©,LFBH,,0.0
+France,Pau-PyrÃ©nÃ©es,LFBP,,0.0
+France,Tarbes-Lourdes PyrÃ©nÃ©es,LFBT,,0.15
+France,DÃ´le-Tavaux,LFGJ,,0.0
+France,Angers-MarcÃ©,LFJR,,0.07
+France,Ajaccio-NapolÃ©on-Bonaparte,LFKJ,,0.02
+France,ChambÃ©ry-Aix-les-Bains,LFLB,,0.37
+France,Annemasse,LFLI,,0.0
+France,Lyon-Saint-ExupÃ©ry,LFLL,,0.01
+France,Annecy-Meythet,LFLP,,0.4
+France,Grenoble-IsÃ¨re,LFLS,,0.62
+France,ChÃ¢teauroux-DÃ©ols,LFLX,,0.0
+France,Lyon-Bron,LFLY,,0.0
+France,Cannes-Mandelieu,LFMD,,1.85
+France,Saint-Etienne-BouthÃ©on,LFMH,,0.0
+France,Istres-Le TubÃ©,LFMI,,0.0
+France,Nice-CÃ´te dâAzur,LFMN,,3.34
+France,Montpellier-MÃ©diterranÃ©e,LFMT,,0.02
+France,BÃ©ziers-Vias,LFMU,,0.0
+France,Avignon-Caumont,LFMV,,1.06
+France,Beauvais-TillÃ©,LFOB,,0.42
+France,ChÃ¢lons-Vatry,LFOK,,0.0
+France,Rouen,LFOP,,0.03
+France,Paris-Le Bourget,LFPB,,1.37
+France,Paris-Charles-de-Gaulle,LFPG,,0.95
+France,Toussus-le-Noble,LFPN,,2.76
+France,Paris-Orly,LFPO,,0.88
+France,Lorient-Lann BihouÃ©,LFRH,,0.0
+France,Le Mans,LFRM,,0.08
+France,Lannion,LFRO,,0.0
+France,Quimper-Pluguffan,LFRQ,,0.0
+France,Saint-Nazaire-Montoir,LFRZ,,0.0
+France,BÃ¢le-Mulhouse,LFSB,,0.03
+France,HyÃ¨res-Le Palyvestre,LFTH,,0.34
+France,NÃ®mes-Garons,LFTW,,0.24
+Greece,Khania/Souda,LGSA,,4.55
+Hungary,Budapest/ Ferihegy,LHBP,,0.04
+Italy,Milan/ Malpensa,LIMC,,0.32
+Italy,Milan/ Linate,LIML,,0.28
+Italy,Rome/Ciampino,LIRA,,0.16
+Italy,Rome/Fiumicino,LIRF,,0.04
+Slovenia,PortoroÅ¾,LJPZ,,0.0
+Czech Republic,Karlovy Vary,LKKV,,0.0
+Czech Republic,Brno-TuÅany,LKTB,,0.0
+Portugal,Santa Maria,LPAZ,,0.0
+Portugal,Cascais,LPCS,,0.0
+Portugal,Flores,LPFL,,0.0
+Portugal,Horta,LPHR,,0.0
+Portugal,Montijo AirBase,LPMT,,0.0
+Romania,Bucharest/ BÄneasa,LRBS,,0.0
+Romania,Bucharest/ Otopeni,LROP,,0.24
+Switzerland,ZÃ¼rich,LSZH,,2.36
+Moldova,ChiÈinÄu,LUKK,,0.0
+North Macedonia,Skopje,LWSK,,0.11
+Serbia,Belgrade/ Nikola Tesla,LYBE,,0.37

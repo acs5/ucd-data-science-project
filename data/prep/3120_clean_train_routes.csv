@@ -1,0 +1,464 @@
+top 150 intra-EU routes,top 250 European routes,Type of connection,Connected countries,N. of air passengers (2019),Origin,Destination,via,N. of transfers (2019),Duration of trips (2019),Distance,N. of weekly direct connections (2019),Shortest duration in 2021
+,x,extra-EU,NL-UK,4724508,Amsterdam,London,Bruxelles,1,5:42,585.0,0,4:42
+,x,domestic non-EU,UK,3374701,London,Edinburgh,-,0,7:33,641.0,:,7:33
+,x,domestic non-EU,UK,3374701,London,Edinburgh,-,0,4:22,641.0,:,4:22
+,x,extra-EU,ES-UK,3360488,London,Barcelona,"Paris, Portbou",2,19:08,1601.0,0,25:22
+,x,extra-EU,ES-UK,3360488,London,Barcelona,Paris,1,9:14,1601.0,0,10:32
+x,x,domestic,FR,3221467,Paris,Toulouse,-,0,7:53,713.0,7,7:40
+x,x,domestic,FR,3221467,Paris,Toulouse,Bordeaux,1,4:56,797.0,56,4:22
+x,x,domestic,FR,3191073,Paris,Nice,-,0,5:59,975.0,43,5:55
+,x,extra-EU,ES-UK,3142916,London,Madrid,"Paris, Portbou, Barcelona",3,22:09,2222.0,0,27:24
+,x,extra-EU,ES-UK,3142916,Madrid,London,"Barcelona, Paris",2,12:19,2222.0,0,14:39
+,x,extra-EU,IT-UK,3012732,Milano,London,Paris,1,13:20,1390.0,0,
+,x,extra-EU,IT-UK,3012732,Milano,London,Paris,1,10:47,1390.0,0,12:57
+x,x,international,ES-FR,2705785,Paris,Barcelona,Portbou,1,16:05,1139.0,0,18:33
+x,x,international,ES-FR,2705785,Paris,Barcelona,-,0,6:27,1109.0,14,6:41
+x,x,domestic,ES,2572844,Madrid,Barcelona,-,0,2:30,621.0,178,2:30
+x,x,international,ES-FR,2554563,Paris,Madrid,"Portbou, Barcelona",2,19:06,1760.0,0,22:35
+x,x,international,ES-FR,2554563,Paris,Madrid,Barcelona,1,9:38,1730.0,0,10:43
+,x,domestic non-EU,UK,2287012,London,Glasgow,-,0,7:32,643.0,:,7:32
+,x,domestic non-EU,UK,2287012,London,Glasgow,-,0,4:29,643.0,:,4:32
+x,x,domestic,DE,2248754,Frankfurt,Berlin,-,0,6:54,541.0,:,6:46
+x,x,domestic,DE,2248754,Frankfurt,Berlin,-,0,3:46,541.0,:,3:53
+x,x,international,FR-IT,2160528,Milano,Paris,-,0,10:27,898.0,7,
+x,x,international,FR-IT,2160528,Milano,Paris,-,0,7:26,886.0,21,7:16
+,x,extra-EU,FR-UK,2118570,Paris,London,-,0,2:31,492.0,108,2:26
+,x,domestic non-EU,NO,2106608,Oslo,Trondheim,-,0,7:34,553.0,:,7:38
+,x,domestic non-EU,NO,2106608,Oslo,Trondheim,-,0,6:29,553.0,:,6:32
+,x,extra-EU,DE-UK,2071623,Frankfurt,London,"Köln, Bruxelles",2,6:28,,0,7:33
+x,x,domestic,IT,2026011,Milano,Catania,Roma,1,14:17,1324.0,7,14:35
+x,x,domestic,IT,2026011,Milano,Catania,Roma,1,13:37,1324.0,0,13:37
+,x,extra-EU,DE-UK,2005194,Berlin,London,"Köln, Bruxelles",2,9:16,,0,10:53
+,x,domestic non-EU,NO,2004018,Oslo,Bergen,-,0,7:23,489.0,:,7:23
+,x,domestic non-EU,NO,2004018,Oslo,Bergen,-,0,6:32,489.0,:,6:30
+,x,extra-EU,HU-UK,1685166,Budapest,London,"München, Stuttgart, Paris",3,17:50,,0,21:20
+,x,domestic non-EU,NO,1681389,Oslo,Stavanger,-,0,8:55,587.0,:,8:55
+,x,domestic non-EU,NO,1681389,Oslo,Stavanger,-,0,7:40,587.0,:,7:40
+,x,extra-EU,SE-UK,1610929,London,Stockholm,"Bruxelles, Köln, Hannover, Hamburg, København, Malmö",6,24:19,,0,26:15
+,x,extra-EU,ES-UK,1581766,London,Alicante,"Paris, Portbou, Barcelona, Madrid",4,24:42,2708.0,0,29:18
+,x,extra-EU,ES-UK,1581766,Alicante,London,"Madrid, Barcelona, Paris",3,15:35,2708.0,0,26:29
+x,x,domestic,FR,1569716,Paris,Marseille,Aix en Provence,1,4:05,750.0,:,3:04
+x,x,international,FR-PT,1558282,Paris,Porto,"Hendaye, Coimbra",2,18:56,1714.0,0,34:02
+x,x,domestic,IT,1539626,Milano,Palermo,Roma,1,16:05,1461.0,7,15:46
+x,x,domestic,IT,1539626,Milano,Palermo,Roma,1,15:05,1461.0,0,15:05
+,x,extra-EU,FR-UK,1478509,Nice,London,Paris,1,9:42,1467.0,0,11:09
+x,x,international,ES-IT,1429578,Milano,Madrid,"Paris, Barcelona",2,20:40,2628.0,0,
+x,x,international,ES-IT,1429578,Milano,Madrid,"Chambery, Valence, Barcelona",3,15:17,1704.0,0,17:17
+x,x,domestic,DE,1426732,Frankfurt,Hamburg,-,0,6:59,645.0,:,7:01
+x,x,domestic,DE,1426732,Frankfurt,Hamburg,-,0,3:58,645.0,:,3:37
+,x,extra-EU,NO-SE,1408504,Stockholm,Oslo,-,0,5:59,,:,
+x,x,international,FI-SE,1393257,Helsinki,Stockholm,"Moscow, Warszawa, Berlin, Hamburg, København",5,60:11,4232.0,0,:
+x,x,international,FR-NL,1388051,Amsterdam,Paris,-,0,3:23,524.0,:,3:23
+x,x,international,ES-NL,1382746,Amsterdam,Barcelona,"Paris, Portbou",2,19:54,1663.0,0,23:38
+x,x,international,ES-NL,1382746,Amsterdam,Barcelona,"Paris, Lyon",2,12:15,1633.0,0,12:18
+,x,extra-EU,NO-UK,1378418,London,Oslo,"Bruxelles, Köln, Hannover, Hamburg, København, Malmö, Stockholm",7,30:53,,0,
+x,x,international,ES-IT,1324755,Milano,Barcelona,Paris,1,17:24,2007.0,0,
+x,x,international,ES-IT,1324755,Milano,Barcelona,"Chambery, Valence",2,11:49,1083.0,0,13:33
+x,x,international,DE-FR,1287118,Paris,Berlin,Frankfurt,1,12:48,1205.0,:,12:26
+x,x,international,DE-FR,1287118,Paris,Berlin,Frankfurt,1,8:09,1205.0,:,8:15
+x,x,domestic,DE,1235068,Berlin,Stuttgart,Mannheim,1,8:57,729.0,:,09:31
+x,x,domestic,DE,1235068,Berlin,Stuttgart,-,0,5:40,729.0,:,5:31
+x,x,domestic,FR,1219673,Paris,Bordeaux,-,0,2:09,537.0,:,2:04
+x,x,international,IT-NL,1208982,Milano,Amsterdam,Paris,1,14:34,1169.0,0,
+x,x,international,IT-NL,1208982,Milano,Amsterdam,Paris,1,11:59,1169.0,0,11:42
+x,x,domestic,IT,1159746,Milano,Bari,-,0,9:54,869.0,:,9:54
+x,x,domestic,IT,1159746,Milano,Bari,"Bologna, Ancona",2,8:22,869.0,:,7:17
+x,x,international,ES-NL,1140173,Amsterdam,Madrid,"Paris, Portbou, Barcelona",3,22:55,2284.0,0,27:40
+x,x,international,ES-NL,1140173,Amsterdam,Madrid,"Paris, Lyon, Barcelona",3,15:55,2254.0,0,16:02
+x,x,international,DE-ES,1080971,Madrid,Frankfurt,"Barcelona, Portbou, Paris",3,25:18,2394.0,0,15:08
+,x,extra-EU,NL-UK,1069549,Amsterdam,Manchester,"Bruxelles, London",2,7:13,881.0,:,7:12
+x,x,domestic,ES,1045029,Barcelona,Sevilla,Madrid,1,5:25,1091.0,:,5:16
+x,x,international,DE-FR,1042112,Paris,Frankfurt,-,0,3:39,664.0,:,3:50
+x,x,international,DE-ES,1037216,Barcelona,Frankfurt,"Portbou, Paris",2,21:32,1803.0,0,26:54
+x,x,international,DE-ES,1037216,Barcelona,Frankfurt,"Valence, Paris",2,12:33,1773.0,0,12:44
+x,x,international,DE-NL,1004745,Amsterdam,Berlin,-,0,6:22,647.0,:,6:00
+x,x,domestic,FR,989296,Paris,Montpellier,-,0,3:29,736.0,:,3:29
+,x,extra-EU,DE-UK,979896,London,Hamburg,"Bruxelles, Köln, Hannover",3,8:37,,:,9:18
+x,x,international,ES-PT,969125,Madrid,Porto,Coimbra,1,10:03,729.0,0,
+x,x,international,ES-PT,969125,Madrid,Porto,"Merida, Badajoz, Entroncamento",3,10:21,852.0,0,10:08
+x,x,domestic,FI,956641,Helsinki,Oulu,-,0,8:57,680.0,:,7:37
+x,x,domestic,FI,956641,Helsinki,Oulu,-,0,5:30,680.0,:,5:53
+x,x,international,DE-IT,941247,Milano,Frankfurt,München,1,15:28,1255.0,:,16:21
+x,x,international,DE-IT,941247,Milano,Frankfurt,Basel,1,7:45,705.0,:,7:09
+,x,extra-EU,PL-UK,886535,Krakow,London,"Wien, München, Paris",3,22:05,,:,22:07
+x,x,domestic,IT,885734,Milano,Brindisi,-,0,11:11,980.0,:,10:58
+x,x,domestic,IT,885734,Milano,Brindisi,Bologna,1,8:08,980.0,:,8:14
+x,x,international,DE-NL,882532,Amsterdam,Frankfurt,-,0,4:05,464.0,:,3:53
+x,x,international,NL-SE,863475,Amsterdam,Stockholm,"Osnabrück, Hamburg, København",3,20:55,1485.0,0,20:25
+x,x,international,NL-SE,863475,Amsterdam,Stockholm,"Osnabrück, Hamburg, København, Malmö",4,16:37,1485.0,0,16:37
+x,x,domestic,ES,848962,Barcelona,Malaga,Madrid,1,5:22,1186.0,:,5:14
+x,x,domestic,ES,835731,Madrid,Bilbao,-,0,5:04,565.0,:,5:04
+,x,extra-EU,PT-UK,823279,London,Porto,"Paris, Hendaye, Coimbra",3,22:49,,:,36:52
+x,x,international,ES-FR,798987,Paris,Malaga,"Portbou, Barcelona, Madrid",3,22:04,2273.0,0,
+x,x,international,ES-FR,798987,Paris,Malaga,"Barcelona, Madrid",2,13:33,2243.0,0,22:33
+,x,extra-EU,IT-UK,797486,Bologna,London,"Milano, Paris",2,14:52,,:,16:24
+,x,extra-EU,IT-UK,797486,Bologna,London,"Milano, Paris",2,12:11,,:,13:48
+,x,extra-EU,IT-UK,784363,Pisa,London,"Firenze, Milano, Paris",3,16:58,,:,22:30
+,x,domestic non-EU,UK,772034,London,Aberdeen,-,0,10:24,851.0,:,10:25
+,x,domestic non-EU,UK,772034,London,Aberdeen,Edinburgh,1,6:52,851.0,:,6:48
+x,x,domestic,DE,738375,Hamburg,Stuttgart,Mannheim,1,8:51,833.0,:,7:57
+x,x,domestic,DE,738375,Hamburg,Stuttgart,-,0,5:34,833.0,:,5:01
+x,x,international,DE-HU,725600,Frankfurt,Budapest,Wien,1,11:11,1001.0,0,11:02
+x,x,international,DE-HU,725600,Frankfurt,Budapest,Wien,1,10:00,1001.0,0,10:22
+,x,extra-EU,NL-NO,723482,Amsterdam,Oslo,"Osnabrück, Hamburg, København, Malmö, Göteborg",5,25:52,1544.0,0,
+x,x,domestic,ES,719692,Santiago,Madrid,Redondela,1,12:51,677.0,:,
+x,x,domestic,ES,719692,Madrid,Santiago,Ourense,1,5:35,677.0,:,4:40
+x,x,domestic,FR,715117,Paris,Lyon,-,0,2:03,427.0,:,1:58
+x,x,international,FI-NL,707614,Amsterdam,Helsinki,"Berlin, Warszawa, Minsk, St. Petersburg",4,54:57,3060.0,0,:
+,x,extra-EU,FR-UK,705069,London,Toulouse,Paris,1,7:08,,:,8:05
+,x,extra-EU,NL-UK,704510,Amsterdam,Birmingham,"Bruxelles, London",2,7:18,767.0,:,7:08
+x,x,international,DE-SE,698080,Stockholm,Frankfurt,"København, Hamburg",2,17:51,1637.0,:,14:40
+x,x,international,ES-PT,692248,Barcelona,Porto,"Madrid, Valladolid, Vigo",3,14:21,1350.0,:,21:20
+x,x,domestic,ES,683927,Vigo,Madrid,-,0,11:16,678.0,:,
+x,x,domestic,ES,683927,Madrid,Vigo,-,0,6:08,678.0,:,5:40
+,x,extra-EU,FR-UK,681050,Manchester,Paris,London,1,4:45,788.0,:,4:52
+,x,extra-EU,NL-UK,679190,Amsterdam,Edinburgh,"Paris, London",2,15:08,1226.0,:,16:04
+,x,extra-EU,NL-UK,679190,Amsterdam,Edinburgh,"Bruxelles, London, Preston",3,10:08,1226.0,:,10:01
+x,x,international,DE-ES,649358,Barcelona,Berlin,"Paris, Mannheim",2,22:29,2314.0,:,21:27
+,x,extra-EU,FR-UK,625547,London,Lyon,Paris,1,4:55,,:,5:55
+x,x,domestic,ES,622601,Barcelona,Bilbao,-,0,6:34,661.0,:,6:32
+x,x,international,DE-IT,621096,Milano,Berlin,München,1,16:49,1465.0,0,16:44
+x,x,international,DE-IT,621096,Milano,Berlin,"Verona, München",2,12:14,1265.0,0,11:27
+,x,extra-EU,FR-UK,611329,London,Marseille,Paris,1,6:11,,:,7:46
+,x,domestic non-EU,NO,604972,Oslo,Narvik,Stockholm,1,24:58,2111.0,:,
+,x,extra-EU,PL-UK,592309,London,Gdansk,"Bruxelles, Köln, Berlin, Poznan",4,21:54,,:,22:20
+x,x,domestic,FR,584312,Lyon,Bordeaux,Paris,1,4:52,815.0,:,5:05
+,x,domestic non-EU,NO,578172,Bergen,Stavanger,Oslo,1,16:06,1076.0,:,15:23
+,x,domestic non-EU,NO,578172,Bergen,Stavanger,Oslo,1,16:14,1076.0,:,15:19
+,x,extra-EU,ES-UK,573308,London,Valencia,"Paris, Perpignan, Barcelona",3,20:24,,:,27:24
+,x,extra-EU,ES-UK,573308,London,Valencia,"Paris, Lyon, Barcelona",3,14:50,,:,24:54
+x,x,international,ES-FR,572056,Paris,Valencia,"Portbou, Barcelona",2,20:36,1492.0,:,22:35
+x,x,international,ES-FR,572056,Paris,Valencia,Barcelona,1,10:35,1462.0,:,10:43
+x,x,international,DE-FI,569632,Helsinki,Berlin,"Moscow, Warszawa",2,41:32,2949.0,:,:
+x,x,domestic,FR,568942,Paris,Nantes,-,0,2:10,390.0,:,2:06
+x,x,domestic,FR,562382,Lyon,Nantes,Paris,1,5:03,817.0,:,4:51
+x,x,domestic,FR,562128,Paris,Brest,-,0,4:00,612.0,:,3:28
+,x,domestic non-EU,UK,552255,London,Manchester,-,0,2:07,296.0,:,2:06
+,x,domestic non-EU,UK,544517,London,Inverness,-,0,11:27,,:,11:27
+,x,domestic non-EU,UK,544517,London,Inverness,"Glasgow, Perth",2,7:52,,:,7:54
+x,x,domestic,FI,543716,Helsinki,Rovaniemi,-,0,11:52,900.0,:,10:26
+x,x,domestic,FI,543716,Helsinki,Rovaniemi,Oulu,1,7:53,900.0,:,8:22
+,x,extra-EU,DE-NO,539327,Oslo,Frankfurt,"Stockholm, Malmö, København, Hamburg, Köln",5,24:53,,:,
+,x,extra-EU,LU-UK,526094,London,Luxembourg,Paris,1,4:51,,:,6:51
+,x,extra-EU,FI-NO,518588,Helsinki,Oslo,"Moscow, Warszawa, Berlin, Hamburg, København, Stockholm",6,68:25,,:,
+x,x,international,DE-SE,516452,Stockholm,Berlin,"København, Hamburg",2,15:01,1283.0,:,15:35
+x,x,international,DE-SE,516452,Stockholm,Berlin,"Malmö, København, Hamburg",3,14:18,1283.0,:,13:34
+,x,extra-EU,FR-NO,513447,Paris,Oslo,"Dortmund, Hamburg, København, Göteborg",4,32:57,,:,
+,x,domestic non-EU,NO,510077,Oslo,Kristiansand,-,0,4:28,353.0,:,4:28
+,x,extra-EU,DE-UK,509892,Manchester,Frankfurt,"London, Brussels",2,8:07,,:,8:38
+,x,extra-EU,FR-UK,508852,London,Bordeaux,Paris,1,4:55,,:,5:36
+,x,extra-EU,ES-UK,502733,Barcelona,Manchester,"Paris, London",2,11:40,1897.0,:,13:50
+x,x,domestic,ES,489536,Barcelona,Granada,Madrid,1,6:30,1120.0,:,6:22
+,x,international,FR-HU,487029,Budapest,Paris,"München, Stuttgart",2,15:23,1572.0,:,15:53
+,x,international,FR-HU,487029,Budapest,Paris,"München, Karlsruhe",2,12:57,1572.0,:,13:07
+,x,domestic,ES,486437,Madrid,Sevilla,-,0,2:32,470.0,:,2:21
+,x,domestic,FR,479889,Paris,Pau,Toulouse,1,10:58,931.0,:,10:45
+,x,domestic,FR,479889,Paris,Pau,Dax,1,4:25,770.0,:,4:23
+,x,international,FR-NL,479882,Amsterdam,Nice,"Paris, Marseille",2,10:49,1499.0,:,10:57
+,x,international,DE-NL,477238,Amsterdam,Hamburg,Osnabrück,1,4:18,488.0,:,5:04
+,x,international,DE-PL,471179,Krakow,Frankfurt,Wien,1,17:02,1119.0,:,15:19
+,x,international,DE-PL,471179,Krakow,Frankfurt,"Wrocklaw, Wegliniec, Dresden",3,12:52,937.0,:,12:51
+,x,international,ES-FR,469298,Paris,Sevilla,"Portbou, Barcelona, Madrid",3,21:47,2230.0,:,
+,x,international,ES-FR,469298,Paris,Sevilla,"Barcelona, Madrid",2,13:08,2200.0,:,13:26
+,x,extra-EU,DE-UK,467331,London,Stuttgart,Paris,1,6:03,,:,6:43
+,x,international,DE-FR,465252,Paris,Hamburg,Köln,1,8:19,998.0,:,7:59
+,x,international,BG-DE,459689,Sofia,Frankfurt,"București, Budapest, München",3,50:08,2401.0,0,33:29
+,x,extra-EU,NL-UK,457727,Amsterdam,Bristol,"Bruxelles, London",2,6:53,,:,6:46
+,,international,HU-NL,454181,Budapest,Amsterdam,"München, Frankfurt",2,18:48,1465.0,:,17:18
+,,international,HU-NL,454181,Budapest,Amsterdam,"München, Frankfurt",2,15:48,1465.0,:,14:49
+,,domestic,ES,449095,Barcelona,Alicante,-,0,4:56,536.0,:,4:37
+,,domestic,FR,432052,Lyon,Toulouse,-,0,4:04,558.0,:,4:20
+,,domestic,FR,426814,Marseille,Bordeaux,-,0,5:56,689.0,:,5:58
+,,domestic,ES,423946,Barcelona,Santiago,"Madrid, Ourense",2,9:40,1298.0,:,8:43
+,,international,DK-NL,409878,Amsterdam,Billund,"Osnabrück, Hamburg",2,9:34,816.0,:,9:26
+,,international,FR-IT,407798,Paris,Bologna,Milano,1,12:04,1103.0,:,15:28
+,,international,FR-IT,407798,Paris,Bologna,Milano,1,8:38,1092.0,:,8:40
+,,domestic,IT,400428,Bologna,Catania,Roma,1,13:22,1109.0,:,12:40
+,,domestic,IT,400428,Bologna,Catania,Roma,1,12:42,1109.0,:,12:10
+,,international,ES-NL,375055,Amsterdam,Valencia,"Paris, Portbou, Barcelona",3,24:25,2016.0,:,27:40
+,,international,ES-NL,375055,Amsterdam,Valencia,"Paris, Lyon, Barcelona",3,16:30,1986.0,:,15:40
+,,domestic,FR,362188,Nantes,Marseille,Paris,1,6:55,1140.0,:,6:03
+,,domestic,DE,357246,Frankfurt,Hannover,-,0,2:36,345.0,:,2:19
+,,domestic,ES,357229,Madrid,Malaga,-,0,2:45,565.0,:,2:24
+,,international,DE-NL,345419,Amsterdam,Stuttgart,Mannheim,1,5:00,652.0,:,4:44
+,,domestic,IT,338852,Verona,Catania,Roma,1,14:25,1223.0,:,14:41
+,,domestic,IT,338852,Verona,Catania,Roma,1,13:45,1223.0,:,13:44
+,,domestic,ES,338181,Valencia,Madrid,-,0,1:41,391.0,:,1:40
+,,domestic,DE,331928,Frankfurt,Dresden,-,0,4:23,500.0,:,4:17
+,,domestic,FR,329043,Nantes,Toulouse,Paris,1,10:22,1103.0,:,11:50
+,,domestic,FR,329043,Nantes,Toulouse,"Paris, Bordeaux",2,7:37,1187.0,:,6:46
+,,domestic,DE,325219,Frankfurt,Stuttgart,-,0,1:18,188.0,:,1:18
+,,international,FR-NL,323987,Amsterdam,Lyon,Paris,1,5:41,951.0,:,6:41
+,,domestic,FR,312040,Lille,Nice,Paris,1,7:25,1202.0,:,7:58
+,,domestic,ES,304260,Madrid,Jerez,Sevilla,1,3:47,577.0,:,3:44
+,,domestic,DE,303435,Frankfurt,Bremen,Hannover,1,3:52,467.0,:,3:38
+,,domestic,IT,302279,Catania,Torino,"Napoli, Milano",2,14:34,1472.0,:,16:08
+,,domestic,IT,302279,Catania,Torino,Roma,1,14:21,1472.0,:,14:29
+,,international,FR-NL,300078,Amsterdam,Bordeaux,Paris,1,5:41,849.0,:,6:41
+,,domestic,ES,299447,Madrid,Alicante,-,0,2:35,486.0,:,2:16
+,,domestic,ES,298960,Bilbao,Sevilla,Madrid,1,8:01,1035.0,:,9:12
+,,international,FR-NL,298167,Amsterdam,Marseille,Paris,1,7:46,1274.0,:,7:56
+,,international,HU-NL,295990,Budapest,Eindhoven,"München, Frankfurt, Utrecht",3,19:24,1506.0,:,17:24
+,,international,HU-NL,295990,Budapest,Eindhoven,"München, Frankfurt, Utrecht",3,16:18,1506.0,:,15:18
+,,domestic,IT,281392,Palermo,Pisa,Roma,1,18:11,1229.0,:,14:56
+,,domestic,IT,281392,Palermo,Pisa,Roma,1,15:50,1229.0,:,14:30
+,,domestic,IT,278938,Palermo,Bologna,Napoli,1,14:10,1246.0,:,14:38
+,,domestic,IT,278938,Palermo,Bologna,Roma,1,13:42,1246.0,:,13:03
+,,domestic,IT,278529,Palermo,Torino,"Napoli, Milano",2,16:33,1609.0,:,18:11
+,,domestic,IT,278529,Palermo,Torino,Roma,1,16:02,1609.0,:,16:20
+,,domestic,FR,277628,Nantes,Nice,Paris,1,9:00,1365.0,:,9:01
+,,domestic,ES,271703,Madrid,Santander,-,0,4:05,451.0,:,4:05
+,,domestic,FR,270332,Nice,Bordeaux,"Marseille, Paris",2,9:43,1512.0,:,9:03
+,,international,DE-NL,257004,Amsterdam,Duesseldorf,-,0,2:14,219.0,:,2:58
+,,international,FR-NL,256708,Amsterdam,Toulouse,Paris,1,11:46,1237.0,:,12:45
+,,international,FR-NL,256708,Amsterdam,Toulouse,Paris,1,8:48,1321.0,:,8:51
+,,domestic,ES,255675,Bilbao,Malaga,Madrid,1,9:00,1130.0,:,10:05
+,,domestic,IT,246475,Milano,Pescara,"Bologna, Ancona",2,5:42,569.0,:,4:34
+,,domestic,IT,240939,Catania,Pisa,Roma,1,16:33,1092.0,:,12:53
+,,domestic,IT,240939,Catania,Pisa,Roma,1,14:09,1092.0,:,12:39
+,,domestic,FR,239141,Paris,Perpignan,-,0,10:41,926.0,:,10:28
+,,domestic,FR,239141,Paris,Perpignan,-,0,5:16,896.0,:,5:39
+,,international,AU-DE,237987,Frankfurt,Graz,"München, Salzburg, Bischofshofen",3,10:20,855.0,:,9:36
+,,domestic,FR,233962,Lille,Toulouse,Paris,1,10:26,940.0,:,9:48
+,,domestic,FR,233962,Lille,Toulouse,Paris,1,6:01,1024.0,:,6:29
+,,domestic,FR,227950,Lille,Bordeaux,Paris,1,3:43,764.0,:,4:14
+,,international,AU-DE,227406,Frankfurt,Salzburg,München,1,5:04,562.0,:,5:39
+,,domestic,FR,220303,Lille,Marseille,Paris,1,4:46,977.0,:,4:59
+,,domestic,FR,218439,Nice,Lyon,Marseille,1,5:11,548.0,:,4:35
+,,domestic,ES,213013,Valencia,Sevilla,Madrid,1,4:28,861.0,:,4:48
+,,domestic,ES,210688,Madrid,Almeria,-,0,6:17,565.0,:,6:08
+,,domestic,ES,199065,Madrid,Granada,-,0,4:10,499.0,:,3:45
+,,domestic,ES,198456,Madrid,San Sebastian,-,0,5:24,624.0,:,5:24
+,,domestic,ES,197452,Barcelona,Santander,Madrid,1,7:15,1072.0,:,9:15
+,,domestic,ES,196182,Barcelona,Vigo,"Madrid, Ourense",2,12:04,1299.0,:,12:26
+,,domestic,ES,186035,Barcelona,Jerez,"Madrid, Sevilla",2,6:53,1198.0,:,6:07
+,,domestic,ES,180676,Bilbao,Alicante,Madrid,1,8:00,1051.0,:,9:02
+,,domestic,FR,180465,Lyon,Rennes,Paris,1,4:21,791.0,:,4:02
+,,international,AU-DE,177638,Linz,Frankfurt,-,0,7:07,558.0,:,6:32
+,,international,AU-DE,177638,Linz,Frankfurt,München,1,6:18,687.0,:,5:33
+,,domestic,DE,169716,Stuttgart,Bremen,"Mannheim, Hannover",2,8:34,655.0,:,7:34
+,,domestic,DE,169716,Stuttgart,Bremen,Hannover,1,5:20,655.0,:,5:19
+,,domestic,FR,169469,Nantes,Montpellier,Paris,1,6:30,1126.0,:,6:33
+,,domestic,FR,167416,Lyon,Brest,Paris,1,6:21,1039.0,:,7:15
+,,domestic,FR,162627,Nice,Toulouse,"Marseille, Nimes",2,8:01,657.0,:,6:51
+,,domestic,DE,159737,Hannover,Stuttgart,Mannheim,1,4:29,533.0,:,3:46
+,,domestic,FR,148846,Paris,Rennes,-,0,2:01,364.0,:,1:25
+,,domestic,ES,148010,Santiago,Alicante,Madrid,1,9:32,1163.0,:,8:30
+,,domestic,DE,145666,Friedrichshafen,Frankfurt,"Basel, Mannheim",2,5:07,514.0,:,3:37
+,,domestic,IT,138761,Pisa,Bari,Roma,1,10:42,839.0,:,10:37
+,,domestic,IT,138761,Pisa,Bari,Roma,1,7:58,839.0,:,8:04
+,,domestic,FR,137347,Strasbourg,Toulouse,Paris,1,11:06,1152.0,:,11:05
+,,domestic,FR,137347,Strasbourg,Toulouse,"Paris, Bordeaux",2,7:30,1236.0,:,7:25
+,,domestic,ES,136613,Santiago,Malaga,Madrid,1,9:30,1242.0,:,8:51
+,,domestic,FR,129392,Strasbourg,Bordeaux,Paris,1,4:43,976.0,:,5:10
+,,domestic,FR,125235,Brest,Marseille,Paris,1,7:43,1362.0,:,8:00
+,,domestic,FR,125222,Strasbourg,Nice,Paris,1,8:47,1055.0,:,9:32
+,,domestic,FR,124931,Nantes,Strasbourg,Paris,1,5:35,829.0,:,5:13
+,,domestic,ES,123438,San Sebastian,Barcelona,-,0,5:52,635.0,:,5:31
+,,domestic,IT,123064,Milano,Trapani,"Roma, Palermo",2,21:23,1657.0,:,20:57
+,,domestic,ES,118135,Almeria,Barcelona,Madrid,1,8:55,1186.0,:,9:49
+,,domestic,IT,117044,Milano,Reggio Calabria,-,0,16:21,1235.0,:,16:02
+,,domestic,IT,117044,Milano,Reggio Calabria,Roma,1,9:47,1235.0,:,9:00
+,,domestic,IT,116137,Pisa,Brindisi,Roma,1,11:56,950.0,:,11:19
+,,domestic,IT,116137,Pisa,Brindisi,Roma,1,9:03,950.0,:,9:15
+,,domestic,FR,111668,Lyon,Caen,Paris,1,4:56,666.0,:,4:55
+,,domestic,ES,111200,Bilbao,Valencia,Madrid,1,8:00,956.0,:,8:02
+,,domestic,FR,110773,Strasbourg,Lyon,-,0,3:57,507.0,:,3:55
+,,domestic,ES,95236,Santiago,Valencia,Madrid,1,8:16,1068.0,:,7:24
+,,domestic,DE,89813,Stuttgart,Dresden,Frankfurt,1,6:15,688.0,:,5:46
+,,domestic,ES,85272,Santiago,Sevilla,Madrid,1,8:17,1147.0,:,7:56
+,,domestic,ES,85247,Valencia,Barcelona,-,0,3:15,353.0,:,2:40
+,x,extra-EU,NL-UK,4724508,London,Amsterdam,Bruxelles,1,5:42,585.0,0,4:42
+,x,domestic non-EU,UK,3374701,Edinburgh,London,-,0,7:33,641.0,:,7:33
+,x,extra-EU,ES-UK,3360488,Barcelona,London,"Paris, Portbou",2,19:08,1601.0,0,25:22
+x,x,domestic,FR,3221467,Toulouse,Paris,-,0,7:53,713.0,7,7:40
+x,x,domestic,FR,3191073,Nice,Paris,-,0,5:59,975.0,43,5:55
+,x,extra-EU,IT-UK,3012732,London,Milano,Paris,1,13:20,1390.0,0,
+x,x,international,ES-FR,2705785,Barcelona,Paris,Portbou,1,16:05,1139.0,0,18:33
+x,x,domestic,ES,2572844,Barcelona,Madrid,-,0,2:30,621.0,178,2:30
+x,x,international,ES-FR,2554563,Madrid,Paris,"Portbou, Barcelona",2,19:06,1760.0,0,22:35
+,x,domestic non-EU,UK,2287012,Glasgow,London,-,0,7:32,643.0,:,7:32
+x,x,domestic,DE,2248754,Berlin,Frankfurt,-,0,6:54,541.0,:,6:46
+x,x,international,FR-IT,2160528,Paris,Milano,-,0,10:27,898.0,7,
+,x,extra-EU,FR-UK,2118570,London,Paris,-,0,2:31,492.0,108,2:26
+,x,domestic non-EU,NO,2106608,Trondheim,Oslo,-,0,7:34,553.0,:,7:38
+,x,extra-EU,DE-UK,2071623,London,Frankfurt,"Köln, Bruxelles",2,6:28,,0,7:33
+x,x,domestic,IT,2026011,Catania,Milano,Roma,1,14:17,1324.0,7,14:35
+,x,extra-EU,DE-UK,2005194,London,Berlin,"Köln, Bruxelles",2,9:16,,0,10:53
+,x,domestic non-EU,NO,2004018,Bergen,Oslo,-,0,7:23,489.0,:,7:23
+,x,extra-EU,HU-UK,1685166,London,Budapest,"München, Stuttgart, Paris",3,17:50,,0,21:20
+,x,domestic non-EU,NO,1681389,Stavanger,Oslo,-,0,8:55,587.0,:,8:55
+,x,extra-EU,SE-UK,1610929,Stockholm,London,"Bruxelles, Köln, Hannover, Hamburg, København, Malmö",6,24:19,,0,26:15
+x,x,domestic,FR,1569716,Marseille,Paris,Aix en Provence,1,4:05,750.0,:,3:04
+x,x,international,FR-PT,1558282,Porto,Paris,"Hendaye, Coimbra",2,18:56,1714.0,0,34:02
+x,x,domestic,IT,1539626,Palermo,Milano,Roma,1,16:05,1461.0,7,15:46
+,x,extra-EU,FR-UK,1478509,London,Nice,Paris,1,9:42,1467.0,0,11:09
+x,x,international,ES-IT,1429578,Madrid,Milano,"Paris, Barcelona",2,20:40,2628.0,0,
+x,x,domestic,DE,1426732,Hamburg,Frankfurt,-,0,6:59,645.0,:,7:01
+,x,extra-EU,NO-SE,1408504,Oslo,Stockholm,-,0,5:59,,:,
+x,x,international,FI-SE,1393257,Stockholm,Helsinki,"Moscow, Warszawa, Berlin, Hamburg, København",5,60:11,4232.0,0,:
+x,x,international,FR-NL,1388051,Paris,Amsterdam,-,0,3:23,524.0,:,3:23
+x,x,international,ES-NL,1382746,Barcelona,Amsterdam,"Paris, Portbou",2,19:54,1663.0,0,23:38
+,x,extra-EU,NO-UK,1378418,Oslo,London,"Bruxelles, Köln, Hannover, Hamburg, København, Malmö, Stockholm",7,30:53,,0,
+x,x,international,ES-IT,1324755,Barcelona,Milano,Paris,1,17:24,2007.0,0,
+x,x,international,DE-FR,1287118,Berlin,Paris,Frankfurt,1,12:48,1205.0,:,12:26
+x,x,domestic,DE,1235068,Stuttgart,Berlin,Mannheim,1,8:57,729.0,:,09:31
+x,x,domestic,FR,1219673,Bordeaux,Paris,-,0,2:09,537.0,:,2:04
+x,x,international,IT-NL,1208982,Amsterdam,Milano,Paris,1,14:34,1169.0,0,
+x,x,domestic,IT,1159746,Bari,Milano,-,0,9:54,869.0,:,9:54
+x,x,international,ES-NL,1140173,Madrid,Amsterdam,"Paris, Portbou, Barcelona",3,22:55,2284.0,0,27:40
+x,x,international,DE-ES,1080971,Frankfurt,Madrid,"Barcelona, Portbou, Paris",3,25:18,2394.0,0,15:08
+,x,extra-EU,NL-UK,1069549,Manchester,Amsterdam,"Bruxelles, London",2,7:13,881.0,:,7:12
+x,x,domestic,ES,1045029,Sevilla,Barcelona,Madrid,1,5:25,1091.0,:,5:16
+x,x,international,DE-FR,1042112,Frankfurt,Paris,-,0,3:39,664.0,:,3:50
+x,x,international,DE-ES,1037216,Frankfurt,Barcelona,"Portbou, Paris",2,21:32,1803.0,0,26:54
+x,x,international,DE-NL,1004745,Berlin,Amsterdam,-,0,6:22,647.0,:,6:00
+x,x,domestic,FR,989296,Montpellier,Paris,-,0,3:29,736.0,:,3:29
+,x,extra-EU,DE-UK,979896,Hamburg,London,"Bruxelles, Köln, Hannover",3,8:37,,:,9:18
+x,x,international,ES-PT,969125,Porto,Madrid,Coimbra,1,10:03,729.0,0,
+x,x,domestic,FI,956641,Oulu,Helsinki,-,0,8:57,680.0,:,7:37
+x,x,international,DE-IT,941247,Frankfurt,Milano,München,1,15:28,1255.0,:,16:21
+,x,extra-EU,PL-UK,886535,London,Krakow,"Wien, München, Paris",3,22:05,,:,22:07
+x,x,domestic,IT,885734,Brindisi,Milano,-,0,11:11,980.0,:,10:58
+x,x,international,DE-NL,882532,Frankfurt,Amsterdam,-,0,4:05,464.0,:,3:53
+x,x,international,NL-SE,863475,Stockholm,Amsterdam,"Osnabrück, Hamburg, København",3,20:55,1485.0,0,20:25
+x,x,domestic,ES,848962,Malaga,Barcelona,Madrid,1,5:22,1186.0,:,5:14
+x,x,domestic,ES,835731,Bilbao,Madrid,-,0,5:04,565.0,:,5:04
+,x,extra-EU,PT-UK,823279,Porto,London,"Paris, Hendaye, Coimbra",3,22:49,,:,36:52
+x,x,international,ES-FR,798987,Malaga,Paris,"Portbou, Barcelona, Madrid",3,22:04,2273.0,0,
+,x,extra-EU,IT-UK,797486,London,Bologna,"Milano, Paris",2,14:52,,:,16:24
+,x,extra-EU,IT-UK,784363,London,Pisa,"Firenze, Milano, Paris",3,16:58,,:,22:30
+,x,domestic non-EU,UK,772034,Aberdeen,London,-,0,10:24,851.0,:,10:25
+x,x,domestic,DE,738375,Stuttgart,Hamburg,Mannheim,1,8:51,833.0,:,7:57
+x,x,international,DE-HU,725600,Budapest,Frankfurt,Wien,1,11:11,1001.0,0,11:02
+,x,extra-EU,NL-NO,723482,Oslo,Amsterdam,"Osnabrück, Hamburg, København, Malmö, Göteborg",5,25:52,1544.0,0,
+x,x,domestic,FR,715117,Lyon,Paris,-,0,2:03,427.0,:,1:58
+x,x,international,FI-NL,707614,Helsinki,Amsterdam,"Berlin, Warszawa, Minsk, St. Petersburg",4,54:57,3060.0,0,:
+,x,extra-EU,FR-UK,705069,Toulouse,London,Paris,1,7:08,,:,8:05
+,x,extra-EU,NL-UK,704510,Birmingham,Amsterdam,"Bruxelles, London",2,7:18,767.0,:,7:08
+x,x,international,DE-SE,698080,Frankfurt,Stockholm,"København, Hamburg",2,17:51,1637.0,:,14:40
+x,x,international,ES-PT,692248,Porto,Barcelona,"Madrid, Valladolid, Vigo",3,14:21,1350.0,:,21:20
+,x,extra-EU,FR-UK,681050,Paris,Manchester,London,1,4:45,788.0,:,4:52
+,x,extra-EU,NL-UK,679190,Edinburgh,Amsterdam,"Paris, London",2,15:08,1226.0,:,16:04
+x,x,international,DE-ES,649358,Berlin,Barcelona,"Paris, Mannheim",2,22:29,2314.0,:,21:27
+,x,extra-EU,FR-UK,625547,Lyon,London,Paris,1,4:55,,:,5:55
+x,x,domestic,ES,622601,Bilbao,Barcelona,-,0,6:34,661.0,:,6:32
+x,x,international,DE-IT,621096,Berlin,Milano,München,1,16:49,1465.0,0,16:44
+,x,extra-EU,FR-UK,611329,Marseille,London,Paris,1,6:11,,:,7:46
+,x,domestic non-EU,NO,604972,Narvik,Oslo,Stockholm,1,24:58,2111.0,:,
+,x,extra-EU,PL-UK,592309,Gdansk,London,"Bruxelles, Köln, Berlin, Poznan",4,21:54,,:,22:20
+x,x,domestic,FR,584312,Bordeaux,Lyon,Paris,1,4:52,815.0,:,5:05
+,x,domestic non-EU,NO,578172,Stavanger,Bergen,Oslo,1,16:06,1076.0,:,15:23
+,x,extra-EU,ES-UK,573308,Valencia,London,"Paris, Perpignan, Barcelona",3,20:24,,:,27:24
+x,x,international,ES-FR,572056,Valencia,Paris,"Portbou, Barcelona",2,20:36,1492.0,:,22:35
+x,x,international,DE-FI,569632,Berlin,Helsinki,"Moscow, Warszawa",2,41:32,2949.0,:,:
+x,x,domestic,FR,568942,Nantes,Paris,-,0,2:10,390.0,:,2:06
+x,x,domestic,FR,562382,Nantes,Lyon,Paris,1,5:03,817.0,:,4:51
+x,x,domestic,FR,562128,Brest,Paris,-,0,4:00,612.0,:,3:28
+,x,domestic non-EU,UK,552255,Manchester,London,-,0,2:07,296.0,:,2:06
+,x,domestic non-EU,UK,544517,Inverness,London,-,0,11:27,,:,11:27
+x,x,domestic,FI,543716,Rovaniemi,Helsinki,-,0,11:52,900.0,:,10:26
+,x,extra-EU,DE-NO,539327,Frankfurt,Oslo,"Stockholm, Malmö, København, Hamburg, Köln",5,24:53,,:,
+,x,extra-EU,LU-UK,526094,Luxembourg,London,Paris,1,4:51,,:,6:51
+,x,extra-EU,FI-NO,518588,Oslo,Helsinki,"Moscow, Warszawa, Berlin, Hamburg, København, Stockholm",6,68:25,,:,
+x,x,international,DE-SE,516452,Berlin,Stockholm,"København, Hamburg",2,15:01,1283.0,:,15:35
+,x,extra-EU,FR-NO,513447,Oslo,Paris,"Dortmund, Hamburg, København, Göteborg",4,32:57,,:,
+,x,domestic non-EU,NO,510077,Kristiansand,Oslo,-,0,4:28,353.0,:,4:28
+,x,extra-EU,DE-UK,509892,Frankfurt,Manchester,"London, Brussels",2,8:07,,:,8:38
+,x,extra-EU,FR-UK,508852,Bordeaux,London,Paris,1,4:55,,:,5:36
+,x,extra-EU,ES-UK,502733,Manchester,Barcelona,"Paris, London",2,11:40,1897.0,:,13:50
+x,x,domestic,ES,489536,Granada,Barcelona,Madrid,1,6:30,1120.0,:,6:22
+,x,international,FR-HU,487029,Paris,Budapest,"München, Stuttgart",2,15:23,1572.0,:,15:53
+,x,domestic,ES,486437,Sevilla,Madrid,-,0,2:32,470.0,:,2:21
+,x,domestic,FR,479889,Pau,Paris,Toulouse,1,10:58,931.0,:,10:45
+,x,international,FR-NL,479882,Nice,Amsterdam,"Paris, Marseille",2,10:49,1499.0,:,10:57
+,x,international,DE-NL,477238,Hamburg,Amsterdam,Osnabrück,1,4:18,488.0,:,5:04
+,x,international,DE-PL,471179,Frankfurt,Krakow,Wien,1,17:02,1119.0,:,15:19
+,x,international,ES-FR,469298,Sevilla,Paris,"Portbou, Barcelona, Madrid",3,21:47,2230.0,:,
+,x,extra-EU,DE-UK,467331,Stuttgart,London,Paris,1,6:03,,:,6:43
+,x,international,DE-FR,465252,Hamburg,Paris,Köln,1,8:19,998.0,:,7:59
+,x,international,BG-DE,459689,Frankfurt,Sofia,"București, Budapest, München",3,50:08,2401.0,0,33:29
+,x,extra-EU,NL-UK,457727,Bristol,Amsterdam,"Bruxelles, London",2,6:53,,:,6:46
+,,international,HU-NL,454181,Amsterdam,Budapest,"München, Frankfurt",2,18:48,1465.0,:,17:18
+,,domestic,ES,449095,Alicante,Barcelona,-,0,4:56,536.0,:,4:37
+,,domestic,FR,432052,Toulouse,Lyon,-,0,4:04,558.0,:,4:20
+,,domestic,FR,426814,Bordeaux,Marseille,-,0,5:56,689.0,:,5:58
+,,domestic,ES,423946,Santiago,Barcelona,"Madrid, Ourense",2,9:40,1298.0,:,8:43
+,,international,DK-NL,409878,Billund,Amsterdam,"Osnabrück, Hamburg",2,9:34,816.0,:,9:26
+,,international,FR-IT,407798,Bologna,Paris,Milano,1,12:04,1103.0,:,15:28
+,,domestic,IT,400428,Catania,Bologna,Roma,1,13:22,1109.0,:,12:40
+,,international,ES-NL,375055,Valencia,Amsterdam,"Paris, Portbou, Barcelona",3,24:25,2016.0,:,27:40
+,,domestic,FR,362188,Marseille,Nantes,Paris,1,6:55,1140.0,:,6:03
+,,domestic,DE,357246,Hannover,Frankfurt,-,0,2:36,345.0,:,2:19
+,,domestic,ES,357229,Malaga,Madrid,-,0,2:45,565.0,:,2:24
+,,international,DE-NL,345419,Stuttgart,Amsterdam,Mannheim,1,5:00,652.0,:,4:44
+,,domestic,IT,338852,Catania,Verona,Roma,1,14:25,1223.0,:,14:41
+,,domestic,ES,338181,Madrid,Valencia,-,0,1:41,391.0,:,1:40
+,,domestic,DE,331928,Dresden,Frankfurt,-,0,4:23,500.0,:,4:17
+,,domestic,FR,329043,Toulouse,Nantes,Paris,1,10:22,1103.0,:,11:50
+,,domestic,DE,325219,Stuttgart,Frankfurt,-,0,1:18,188.0,:,1:18
+,,international,FR-NL,323987,Lyon,Amsterdam,Paris,1,5:41,951.0,:,6:41
+,,domestic,FR,312040,Nice,Lille,Paris,1,7:25,1202.0,:,7:58
+,,domestic,ES,304260,Jerez,Madrid,Sevilla,1,3:47,577.0,:,3:44
+,,domestic,DE,303435,Bremen,Frankfurt,Hannover,1,3:52,467.0,:,3:38
+,,domestic,IT,302279,Torino,Catania,"Napoli, Milano",2,14:34,1472.0,:,16:08
+,,international,FR-NL,300078,Bordeaux,Amsterdam,Paris,1,5:41,849.0,:,6:41
+,,domestic,ES,299447,Alicante,Madrid,-,0,2:35,486.0,:,2:16
+,,domestic,ES,298960,Sevilla,Bilbao,Madrid,1,8:01,1035.0,:,9:12
+,,international,FR-NL,298167,Marseille,Amsterdam,Paris,1,7:46,1274.0,:,7:56
+,,international,HU-NL,295990,Eindhoven,Budapest,"München, Frankfurt, Utrecht",3,19:24,1506.0,:,17:24
+,,domestic,IT,281392,Pisa,Palermo,Roma,1,18:11,1229.0,:,14:56
+,,domestic,IT,278938,Bologna,Palermo,Napoli,1,14:10,1246.0,:,14:38
+,,domestic,IT,278529,Torino,Palermo,"Napoli, Milano",2,16:33,1609.0,:,18:11
+,,domestic,FR,277628,Nice,Nantes,Paris,1,9:00,1365.0,:,9:01
+,,domestic,ES,271703,Santander,Madrid,-,0,4:05,451.0,:,4:05
+,,domestic,FR,270332,Bordeaux,Nice,"Marseille, Paris",2,9:43,1512.0,:,9:03
+,,international,DE-NL,257004,Duesseldorf,Amsterdam,-,0,2:14,219.0,:,2:58
+,,international,FR-NL,256708,Toulouse,Amsterdam,Paris,1,11:46,1237.0,:,12:45
+,,domestic,ES,255675,Malaga,Bilbao,Madrid,1,9:00,1130.0,:,10:05
+,,domestic,IT,246475,Pescara,Milano,"Bologna, Ancona",2,5:42,569.0,:,4:34
+,,domestic,IT,240939,Pisa,Catania,Roma,1,16:33,1092.0,:,12:53
+,,domestic,FR,239141,Perpignan,Paris,-,0,10:41,926.0,:,10:28
+,,international,AU-DE,237987,Graz,Frankfurt,"München, Salzburg, Bischofshofen",3,10:20,855.0,:,9:36
+,,domestic,FR,233962,Toulouse,Lille,Paris,1,10:26,940.0,:,9:48
+,,domestic,FR,227950,Bordeaux,Lille,Paris,1,3:43,764.0,:,4:14
+,,international,AU-DE,227406,Salzburg,Frankfurt,München,1,5:04,562.0,:,5:39
+,,domestic,FR,220303,Marseille,Lille,Paris,1,4:46,977.0,:,4:59
+,,domestic,FR,218439,Lyon,Nice,Marseille,1,5:11,548.0,:,4:35
+,,domestic,ES,213013,Sevilla,Valencia,Madrid,1,4:28,861.0,:,4:48
+,,domestic,ES,210688,Almeria,Madrid,-,0,6:17,565.0,:,6:08
+,,domestic,ES,199065,Granada,Madrid,-,0,4:10,499.0,:,3:45
+,,domestic,ES,198456,San Sebastian,Madrid,-,0,5:24,624.0,:,5:24
+,,domestic,ES,197452,Santander,Barcelona,Madrid,1,7:15,1072.0,:,9:15
+,,domestic,ES,196182,Vigo,Barcelona,"Madrid, Ourense",2,12:04,1299.0,:,12:26
+,,domestic,ES,186035,Jerez,Barcelona,"Madrid, Sevilla",2,6:53,1198.0,:,6:07
+,,domestic,ES,180676,Alicante,Bilbao,Madrid,1,8:00,1051.0,:,9:02
+,,domestic,FR,180465,Rennes,Lyon,Paris,1,4:21,791.0,:,4:02
+,,international,AU-DE,177638,Frankfurt,Linz,-,0,7:07,558.0,:,6:32
+,,domestic,DE,169716,Bremen,Stuttgart,"Mannheim, Hannover",2,8:34,655.0,:,7:34
+,,domestic,FR,169469,Montpellier,Nantes,Paris,1,6:30,1126.0,:,6:33
+,,domestic,FR,167416,Brest,Lyon,Paris,1,6:21,1039.0,:,7:15
+,,domestic,FR,162627,Toulouse,Nice,"Marseille, Nimes",2,8:01,657.0,:,6:51
+,,domestic,DE,159737,Stuttgart,Hannover,Mannheim,1,4:29,533.0,:,3:46
+,,domestic,FR,148846,Rennes,Paris,-,0,2:01,364.0,:,1:25
+,,domestic,ES,148010,Alicante,Santiago,Madrid,1,9:32,1163.0,:,8:30
+,,domestic,DE,145666,Frankfurt,Friedrichshafen,"Basel, Mannheim",2,5:07,514.0,:,3:37
+,,domestic,IT,138761,Bari,Pisa,Roma,1,10:42,839.0,:,10:37
+,,domestic,FR,137347,Toulouse,Strasbourg,Paris,1,11:06,1152.0,:,11:05
+,,domestic,ES,136613,Malaga,Santiago,Madrid,1,9:30,1242.0,:,8:51
+,,domestic,FR,129392,Bordeaux,Strasbourg,Paris,1,4:43,976.0,:,5:10
+,,domestic,FR,125235,Marseille,Brest,Paris,1,7:43,1362.0,:,8:00
+,,domestic,FR,125222,Nice,Strasbourg,Paris,1,8:47,1055.0,:,9:32
+,,domestic,FR,124931,Strasbourg,Nantes,Paris,1,5:35,829.0,:,5:13
+,,domestic,ES,123438,Barcelona,San Sebastian,-,0,5:52,635.0,:,5:31
+,,domestic,IT,123064,Trapani,Milano,"Roma, Palermo",2,21:23,1657.0,:,20:57
+,,domestic,ES,118135,Barcelona,Almeria,Madrid,1,8:55,1186.0,:,9:49
+,,domestic,IT,117044,Reggio Calabria,Milano,-,0,16:21,1235.0,:,16:02
+,,domestic,IT,116137,Brindisi,Pisa,Roma,1,11:56,950.0,:,11:19
+,,domestic,FR,111668,Caen,Lyon,Paris,1,4:56,666.0,:,4:55
+,,domestic,ES,111200,Valencia,Bilbao,Madrid,1,8:00,956.0,:,8:02
+,,domestic,FR,110773,Lyon,Strasbourg,-,0,3:57,507.0,:,3:55
+,,domestic,ES,95236,Valencia,Santiago,Madrid,1,8:16,1068.0,:,7:24
+,,domestic,DE,89813,Dresden,Stuttgart,Frankfurt,1,6:15,688.0,:,5:46
+,,domestic,ES,85272,Sevilla,Santiago,Madrid,1,8:17,1147.0,:,7:56
+,,domestic,ES,85247,Barcelona,Valencia,-,0,3:15,353.0,:,2:40

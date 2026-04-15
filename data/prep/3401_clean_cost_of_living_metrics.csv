@@ -1,0 +1,2208 @@
+location,year,Cost of Living Index,Groceries Index,Restaurant Price Index
+"Zurich, Switzerland",2016,131.0,131.7,131.8
+"Basel, Switzerland",2016,129.9,132.8,126.9
+"Geneva, Switzerland",2016,129.1,124.1,130.7
+"Zug, Switzerland",2016,123.4,122.6,118.0
+"Bern, Switzerland",2016,121.6,122.6,118.3
+"Lausanne, Switzerland",2016,119.1,122.6,118.1
+"Lugano, Switzerland",2016,116.6,111.8,117.2
+"Tromso, Norway",2016,113.8,102.1,131.3
+"Trondheim, Norway",2016,108.0,103.1,111.3
+"Stavanger, Norway",2016,107.0,101.0,118.4
+"Bergen, Norway",2016,102.6,96.7,106.1
+"Reykjavik, Iceland",2016,97.0,93.5,95.5
+"Aberdeen, United Kingdom",2016,96.3,76.4,114.0
+"Oslo, Norway",2016,96.0,86.0,112.0
+"London, United Kingdom",2016,94.8,73.4,101.3
+"Brighton, United Kingdom",2016,93.6,84.9,90.9
+"Copenhagen, Denmark",2016,89.3,74.8,102.2
+"Liverpool, United Kingdom",2016,86.4,81.1,75.7
+"Exeter, United Kingdom",2016,85.9,72.6,83.8
+"Cambridge, United Kingdom",2016,85.5,71.1,98.9
+"Oxford, United Kingdom",2016,85.3,76.1,87.8
+"Manchester, United Kingdom",2016,84.8,80.8,82.8
+"Luxembourg, Luxembourg",2016,84.4,73.4,89.9
+"Southampton, United Kingdom",2016,84.4,74.4,86.0
+"Odense, Denmark",2016,84.3,72.0,98.9
+"Stockholm, Sweden",2016,83.5,74.5,88.4
+"Bristol, United Kingdom",2016,83.1,75.0,90.0
+"Milton Keynes, United Kingdom",2016,82.2,73.3,84.9
+"Paris, France",2016,81.6,77.3,80.3
+"Reading, United Kingdom",2016,81.1,62.0,92.1
+"Leicester, United Kingdom",2016,80.4,67.1,86.3
+"Dublin, Ireland",2016,80.3,66.6,84.6
+"Aarhus, Denmark",2016,80.2,61.9,95.1
+"Bordeaux, France",2016,80.0,79.3,74.6
+"Gent, Belgium",2016,79.7,78.2,77.9
+"Helsinki, Finland",2016,79.6,70.3,86.4
+"Leeds, United Kingdom",2016,79.2,70.8,82.6
+"Brussels, Belgium",2016,79.1,73.9,83.5
+"Lyon, France",2016,78.7,78.5,65.6
+"Aalborg, Denmark",2016,78.6,66.3,88.7
+"Nice, France",2016,78.2,66.0,85.0
+"Glasgow, United Kingdom",2016,78.0,66.1,84.7
+"Turku, Finland",2016,77.7,65.8,80.1
+"Cardiff, United Kingdom",2016,77.0,64.1,82.9
+"Coventry, United Kingdom",2016,76.3,62.9,78.8
+"Amsterdam, Netherlands",2016,76.3,59.2,84.8
+"Antwerp, Belgium",2016,76.2,68.6,90.1
+"Espoo, Finland",2016,75.8,63.6,82.6
+"Birmingham, United Kingdom",2016,75.5,64.5,82.8
+"Edinburgh, United Kingdom",2016,74.9,61.1,82.7
+"Uppsala, Sweden",2016,74.8,64.6,76.7
+"Plymouth, United Kingdom",2016,74.8,63.1,72.6
+"Nottingham, United Kingdom",2016,74.8,68.0,70.9
+"Utrecht, Netherlands",2016,74.8,61.6,82.2
+"Newcastle upon Tyne, United Kingdom",2016,74.5,63.6,84.9
+"Cork, Ireland",2016,74.1,66.1,76.9
+"Venice, Italy",2016,74.0,63.0,82.2
+"Cologne, Germany",2016,73.9,59.0,70.1
+"Milan, Italy",2016,73.9,67.1,81.5
+"Northampton, United Kingdom",2016,73.8,65.7,80.0
+"Leiden, Netherlands",2016,73.4,65.1,80.3
+"Cagliari, Italy",2016,73.3,64.2,72.6
+"The Hague (Den Haag), Netherlands",2016,73.0,57.5,83.7
+"Jyvaskyla, Finland",2016,72.9,62.8,74.3
+"Frankfurt, Germany",2016,72.8,60.9,67.3
+"Pisa, Italy",2016,72.6,68.0,77.5
+"Toulouse, France",2016,72.4,69.2,75.6
+"Hamburg, Germany",2016,72.2,60.2,64.4
+"Galway, Ireland",2016,71.9,62.4,72.9
+"Mannheim, Germany",2016,71.2,53.7,68.0
+"Munich, Germany",2016,71.2,58.7,67.7
+"Gothenburg, Sweden",2016,71.1,64.2,73.4
+"Tampere, Finland",2016,71.0,63.3,69.6
+"Heidelberg, Germany",2016,70.8,61.2,61.5
+"Bergamo, Italy",2016,70.7,57.6,77.8
+"Lille, France",2016,70.5,60.0,73.1
+"Oulu, Finland",2016,70.5,60.2,74.7
+"Belfast, United Kingdom",2016,70.1,62.7,78.7
+"Linz, Austria",2016,70.0,67.0,68.5
+"Rome, Italy",2016,70.0,60.9,75.0
+"Treviso, Italy",2016,69.7,56.9,78.8
+"Florence, Italy",2016,69.3,54.1,78.3
+"Dusseldorf, Germany",2016,69.0,58.2,60.6
+"Malmo, Sweden",2016,68.7,64.8,64.8
+"Nantes, France",2016,68.7,60.6,71.0
+"Rotterdam, Netherlands",2016,68.6,47.8,77.8
+"Stuttgart, Germany",2016,68.4,57.8,61.0
+"Naples, Italy",2016,68.4,62.6,69.2
+"Padova, Italy",2016,68.1,57.0,70.7
+"Turin, Italy",2016,68.1,59.3,75.5
+"Trieste, Italy",2016,67.7,57.9,79.4
+"Berlin, Germany",2016,66.3,56.7,55.5
+"Bologna, Italy",2016,66.1,57.8,74.1
+"Vienna, Austria",2016,65.9,61.6,61.0
+"Nuremberg, Germany",2016,65.5,51.7,64.4
+"Sliema, Malta",2016,65.5,58.8,71.2
+"Marseille, France",2016,63.7,58.6,66.3
+"Graz, Austria",2016,63.2,52.8,60.7
+"Barcelona, Spain",2016,62.9,54.0,60.2
+"Leipzig, Germany",2016,62.7,51.1,60.2
+"Palermo, Italy",2016,62.5,53.4,58.1
+"Bilbao, Spain",2016,62.3,56.1,65.4
+"Aachen, Germany",2016,61.9,50.9,56.6
+"Madrid, Spain",2016,60.8,50.4,58.7
+"Catania, Italy",2016,60.5,50.7,55.3
+"Dresden, Germany",2016,59.5,46.1,50.4
+"Bremen, Germany",2016,58.7,42.6,63.7
+"Alicante, Spain",2016,57.2,42.1,49.3
+"Palma de Mallorca, Spain",2016,56.9,49.5,56.8
+"Athens, Greece",2016,56.0,45.7,58.1
+"Heraklion, Greece",2016,54.0,46.9,52.7
+"Ljubljana, Slovenia",2016,53.0,42.5,44.6
+"Seville (Sevilla), Spain",2016,52.8,44.7,51.5
+"Valencia, Spain",2016,52.6,42.9,53.2
+"Maribor, Slovenia",2016,52.3,42.8,37.4
+"Thessaloniki, Greece",2016,52.0,42.7,55.7
+"Malaga, Spain",2016,51.9,43.6,47.2
+"Santa Cruz de Tenerife, Spain",2016,51.7,43.8,44.9
+"Patras, Greece",2016,51.2,40.9,53.9
+"Rijeka, Croatia",2016,51.0,43.4,40.4
+"Lisbon, Portugal",2016,50.9,42.7,43.1
+"Tallinn, Estonia",2016,50.5,39.5,48.1
+"Bratislava, Slovakia",2016,49.8,45.6,38.2
+"Porto, Portugal",2016,49.3,40.7,38.6
+"Corfu, Greece",2016,49.1,38.8,53.0
+"Zagreb, Croatia",2016,49.0,41.4,38.0
+"Split, Croatia",2016,48.6,40.9,39.3
+"Aveiro, Portugal",2016,48.4,42.2,36.1
+"Coimbra, Portugal",2016,48.4,36.2,39.5
+"Riga, Latvia",2016,47.8,35.8,41.0
+"Tartu, Estonia",2016,47.5,39.2,42.8
+"Kosice, Slovakia",2016,47.4,42.8,31.9
+"Vilnius, Lithuania",2016,46.7,38.2,37.9
+"Braga, Portugal",2016,45.5,36.6,36.1
+"Las Palmas de Gran Canaria, Spain",2016,45.5,39.2,48.4
+"Osijek, Croatia",2016,44.5,38.2,28.5
+"Moscow, Russia",2016,44.3,35.4,50.6
+"Prague, Czech Republic",2016,43.1,37.3,31.6
+"Ostrava, Czech Republic",2016,42.9,37.3,26.4
+"Budapest, Hungary",2016,42.6,33.8,32.7
+"Saint Petersburg, Russia",2016,42.3,35.1,47.6
+"Bydgoszcz, Poland",2016,42.2,33.5,39.0
+"Debrecen, Hungary",2016,42.0,34.6,27.6
+"Brno, Czech Republic",2016,41.7,36.7,27.4
+"Warsaw, Poland",2016,40.8,32.5,34.0
+"Minsk, Belarus",2016,40.5,33.0,49.6
+"Poznan, Poland",2016,39.7,33.3,32.3
+"Olomouc, Czech Republic",2016,39.7,35.4,26.1
+"Constanta, Romania",2016,39.6,36.0,31.5
+"Gdansk, Poland",2016,39.3,30.1,32.0
+"Podgorica, Montenegro",2016,39.0,31.1,35.2
+"Wroclaw, Poland",2016,38.8,31.2,31.5
+"Szczecin, Poland",2016,38.7,31.1,30.8
+"Yekaterinburg, Russia",2016,38.6,31.2,41.7
+"Krakow (Cracow), Poland",2016,38.5,30.6,31.5
+"Gdynia, Poland",2016,38.5,29.4,32.0
+"Sofia, Bulgaria",2016,37.6,32.4,30.2
+"Bucharest, Romania",2016,37.4,30.2,34.0
+"Lublin, Poland",2016,37.2,30.1,22.3
+"Belgrade, Serbia",2016,36.5,27.5,30.9
+"Lodz, Poland",2016,36.2,28.5,30.2
+"Brasov, Romania",2016,36.1,30.2,30.4
+"Sarajevo, Bosnia And Herzegovina",2016,36.0,30.2,27.3
+"Sibiu, Romania",2016,35.8,31.6,28.4
+"Varna, Bulgaria",2016,35.8,31.6,24.9
+"Novosibirsk, Russia",2016,35.7,33.1,33.0
+"Tirana, Albania",2016,35.6,28.0,30.2
+"Katowice, Poland",2016,35.4,28.8,30.0
+"Iasi, Romania",2016,35.0,28.4,27.7
+"Skopje, North Macedonia",2016,34.8,28.7,26.5
+"Cluj-Napoca, Romania",2016,34.7,29.5,26.0
+"Banja Luka, Bosnia And Herzegovina",2016,34.6,27.5,25.7
+"Arad, Romania",2016,33.5,29.1,24.3
+"Novi Sad, Serbia",2016,33.2,26.8,23.2
+"Timisoara, Romania",2016,33.2,26.6,24.9
+"Oradea, Romania",2016,33.1,29.7,21.0
+"Plovdiv, Bulgaria",2016,33.0,28.6,24.6
+"Craiova, Romania",2016,32.3,25.9,24.3
+"Odessa (Odesa), Ukraine",2016,30.3,23.8,27.3
+"Kiev (Kyiv), Ukraine",2016,29.8,23.3,23.8
+"Nis, Serbia",2016,29.1,22.4,23.5
+"Dnipro, Ukraine",2016,28.8,22.7,22.0
+"Kharkiv, Ukraine",2016,28.4,22.3,21.2
+"Bitola, North Macedonia",2016,28.0,24.6,17.0
+"Pristina, Kosovo (Disputed Territory)",2016,27.4,24.2,20.5
+"Chisinau, Moldova",2016,25.9,20.6,17.7
+"Lviv, Ukraine",2016,25.9,21.7,16.7
+"Geneva, Switzerland",2017,132.8,129.8,131.7
+"Basel, Switzerland",2017,130.6,135.7,120.5
+"Zurich, Switzerland",2017,130.0,131.7,131.7
+"Zug, Switzerland",2017,123.8,126.2,118.4
+"Lausanne, Switzerland",2017,117.8,115.0,119.3
+"Bern, Switzerland",2017,117.4,116.8,113.6
+"Lugano, Switzerland",2017,115.0,105.0,121.2
+"Stavanger, Norway",2017,112.3,102.3,134.7
+"Trondheim, Norway",2017,111.7,102.1,118.6
+"Reykjavik, Iceland",2017,111.6,104.2,120.4
+"Venice, Italy",2017,109.8,84.4,131.2
+"Oslo, Norway",2017,106.9,98.1,119.4
+"Bergen, Norway",2017,104.4,96.7,107.1
+"Florence, Italy",2017,89.4,80.9,80.5
+"Copenhagen, Denmark",2017,88.0,68.0,104.6
+"Dusseldorf, Germany",2017,87.5,74.4,85.9
+"Limerick, Ireland",2017,86.5,83.9,78.5
+"Modena, Italy",2017,85.3,72.4,74.1
+"Padova, Italy",2017,84.6,71.8,75.4
+"Leuven, Belgium",2017,83.9,90.6,71.0
+"Stockholm, Sweden",2017,83.4,77.3,84.5
+"Paris, France",2017,83.2,79.6,80.9
+"Aalborg, Denmark",2017,82.0,64.4,95.8
+"Aarhus, Denmark",2017,81.9,59.8,101.0
+"London, United Kingdom",2017,81.6,59.5,88.8
+"Trieste, Italy",2017,81.1,70.3,81.7
+"Parma, Italy",2017,81.0,71.1,86.6
+"Bolzano-Bozen, Italy",2017,80.3,78.5,76.9
+"Luxembourg, Luxembourg",2017,79.8,64.8,94.2
+"Dublin, Ireland",2017,79.7,63.1,84.1
+"Antwerp, Belgium",2017,79.3,71.7,86.4
+"Gent, Belgium",2017,78.5,71.6,82.9
+"Helsinki, Finland",2017,78.3,66.8,85.4
+"Amsterdam, Netherlands",2017,78.0,62.3,84.0
+"The Hague (Den Haag), Netherlands",2017,77.4,61.1,83.0
+"Genoa, Italy",2017,77.3,70.4,71.1
+"Turku, Finland",2017,77.2,66.7,81.5
+"Maastricht, Netherlands",2017,77.2,72.1,74.4
+"Milan, Italy",2017,76.8,68.1,81.1
+"Lyon, France",2017,76.7,73.5,69.6
+"Cagliari, Italy",2017,76.2,65.4,73.9
+"Gothenburg, Sweden",2017,76.0,69.2,79.2
+"Brussels, Belgium",2017,75.9,66.4,82.9
+"Hamburg, Germany",2017,75.8,60.9,66.0
+"Frankfurt, Germany",2017,75.2,64.4,66.4
+"Brighton, United Kingdom",2017,74.9,63.8,84.2
+"Tampere, Finland",2017,74.8,62.2,84.6
+"Aberdeen, United Kingdom",2017,74.8,61.0,83.4
+"Bergamo, Italy",2017,74.7,61.0,85.0
+"Cork, Ireland",2017,74.2,61.3,76.5
+"Rome, Italy",2017,74.1,64.5,74.3
+"Toulouse, France",2017,73.7,67.1,76.9
+"Bournemouth, United Kingdom",2017,73.7,67.5,74.7
+"Utrecht, Netherlands",2017,73.4,60.1,82.7
+"Cambridge, United Kingdom",2017,73.4,59.5,84.9
+"Milton Keynes, United Kingdom",2017,73.1,64.4,73.8
+"Edinburgh, United Kingdom",2017,72.0,62.3,75.1
+"Rotterdam, Netherlands",2017,71.9,53.1,83.2
+"Munich, Germany",2017,71.8,56.5,71.2
+"Oxford, United Kingdom",2017,71.6,59.3,75.8
+"Reading, United Kingdom",2017,71.6,52.4,85.6
+"Lille, France",2017,71.6,61.5,69.1
+"Bologna, Italy",2017,71.2,62.6,71.1
+"Trento, Italy",2017,71.2,64.3,67.7
+"Malmo, Sweden",2017,70.9,66.5,73.8
+"Galway, Ireland",2017,70.7,60.0,71.0
+"Bristol, United Kingdom",2017,70.5,61.4,77.8
+"Eindhoven, Netherlands",2017,70.3,54.1,81.6
+"Uppsala, Sweden",2017,70.1,57.8,75.2
+"Leiden, Netherlands",2017,69.3,54.5,80.6
+"Groningen, Netherlands",2017,69.2,57.5,76.8
+"Manchester, United Kingdom",2017,69.1,56.4,79.6
+"Norwich, United Kingdom",2017,69.1,54.1,74.6
+"Glasgow, United Kingdom",2017,68.9,58.1,77.1
+"Exeter, United Kingdom",2017,68.9,56.1,77.5
+"Sliema, Malta",2017,68.7,61.5,75.6
+"Southampton, United Kingdom",2017,68.7,59.6,68.2
+"Vienna, Austria",2017,68.6,62.2,66.6
+"York, United Kingdom",2017,68.5,56.5,77.8
+"Heidelberg, Germany",2017,68.2,53.6,63.9
+"Liverpool, United Kingdom",2017,67.9,56.3,74.9
+"Karlsruhe, Germany",2017,66.9,47.9,71.5
+"Leicester, United Kingdom",2017,66.6,56.1,75.6
+"Cologne, Germany",2017,66.5,50.4,64.4
+"Nantes, France",2017,66.4,57.3,66.7
+"Stuttgart, Germany",2017,66.3,49.8,65.8
+"Bonn, Germany",2017,66.1,43.5,61.4
+"Naples, Italy",2017,66.1,63.3,57.0
+"Leeds, United Kingdom",2017,65.5,56.2,68.9
+"Sheffield, United Kingdom",2017,65.2,55.0,77.3
+"Turin, Italy",2017,65.0,53.5,68.0
+"Nottingham, United Kingdom",2017,64.9,57.8,61.4
+"Birmingham, United Kingdom",2017,64.4,51.5,70.3
+"Coventry, United Kingdom",2017,64.4,51.0,65.7
+"Bilbao, Spain",2017,64.2,54.9,66.8
+"Berlin, Germany",2017,64.2,50.7,54.8
+"Cardiff, United Kingdom",2017,63.8,55.3,68.1
+"Nuremberg, Germany",2017,63.7,47.9,65.7
+"Graz, Austria",2017,63.7,53.8,59.1
+"Newcastle upon Tyne, United Kingdom",2017,63.7,49.6,71.0
+"Marseille, France",2017,63.2,59.2,55.9
+"Leipzig, Germany",2017,62.0,45.9,56.9
+"Zaragoza (Saragossa), Spain",2017,61.6,51.1,53.5
+"Bari, Italy",2017,61.6,50.7,61.3
+"Palermo, Italy",2017,61.6,53.1,57.4
+"Barcelona, Spain",2017,61.1,50.4,57.2
+"Madrid, Spain",2017,60.5,49.7,60.3
+"Dresden, Germany",2017,60.3,46.1,49.4
+"Belfast, United Kingdom",2017,60.0,54.6,66.3
+"Bremen, Germany",2017,59.9,41.3,62.2
+"Palma de Mallorca, Spain",2017,59.7,48.5,59.5
+"Aachen, Germany",2017,59.0,46.6,57.1
+"Ljubljana, Slovenia",2017,58.7,48.2,48.7
+"Athens, Greece",2017,58.6,46.9,60.7
+"Thessaloniki, Greece",2017,55.9,43.4,54.8
+"Heraklion, Greece",2017,54.8,47.0,49.3
+"Granada, Spain",2017,53.3,44.8,49.5
+"Alicante, Spain",2017,53.2,43.3,48.3
+"Valencia, Spain",2017,52.8,44.2,48.8
+"Patras, Greece",2017,52.2,41.1,54.1
+"Tallinn, Estonia",2017,51.4,37.6,53.1
+"Rijeka, Croatia",2017,51.2,43.0,39.2
+"Split, Croatia",2017,50.7,42.8,46.5
+"Lisbon, Portugal",2017,50.5,40.2,44.2
+"Malaga, Spain",2017,49.7,41.2,45.1
+"Seville (Sevilla), Spain",2017,49.6,41.4,46.2
+"Riga, Latvia",2017,49.2,36.6,45.6
+"Porto, Portugal",2017,48.7,39.3,38.7
+"Zagreb, Croatia",2017,48.6,41.2,37.8
+"Tartu, Estonia",2017,48.2,37.1,48.4
+"Moscow, Russia",2017,47.8,36.9,52.6
+"Bratislava, Slovakia",2017,47.6,42.3,35.6
+"Coimbra, Portugal",2017,47.5,38.4,38.1
+"Vilnius, Lithuania",2017,47.2,36.3,40.4
+"Braga, Portugal",2017,46.3,37.3,33.0
+"Kaunas, Lithuania",2017,46.2,36.0,40.5
+"Kosice, Slovakia",2017,45.1,40.8,27.7
+"Saint Petersburg, Russia",2017,44.4,35.1,44.9
+"Budapest, Hungary",2017,43.9,34.4,33.1
+"Prague, Czech Republic",2017,43.6,37.8,31.4
+"Osijek, Croatia",2017,42.8,36.6,28.7
+"Brno, Czech Republic",2017,41.2,36.2,27.2
+"Warsaw, Poland",2017,40.8,31.5,35.1
+"Gdansk, Poland",2017,39.1,28.7,32.1
+"Podgorica, Montenegro",2017,39.0,30.9,32.5
+"Yekaterinburg, Russia",2017,38.7,32.8,35.4
+"Krakow (Cracow), Poland",2017,38.6,30.3,31.6
+"Bucharest, Romania",2017,38.5,31.0,35.1
+"Olomouc, Czech Republic",2017,38.5,36.5,26.3
+"Gdynia, Poland",2017,38.5,30.3,30.5
+"Wroclaw, Poland",2017,38.4,31.0,31.6
+"Ostrava, Czech Republic",2017,38.1,33.8,27.4
+"Kazan, Russia",2017,37.8,30.8,42.9
+"Poznan, Poland",2017,37.8,31.2,31.6
+"Sofia, Bulgaria",2017,37.7,31.9,29.8
+"Sarajevo, Bosnia And Herzegovina",2017,37.6,31.1,27.6
+"Szczecin, Poland",2017,37.3,29.5,28.6
+"Lodz, Poland",2017,36.9,28.9,30.7
+"Cluj-Napoca, Romania",2017,36.8,31.6,28.8
+"Belgrade, Serbia",2017,36.3,26.4,32.6
+"Plovdiv, Bulgaria",2017,36.0,30.3,31.0
+"Lublin, Poland",2017,35.9,27.9,27.0
+"Varna, Bulgaria",2017,35.7,31.0,29.7
+"Novosibirsk, Russia",2017,35.6,32.1,30.2
+"Timisoara, Romania",2017,35.4,29.8,27.0
+"Katowice, Poland",2017,35.3,28.6,27.3
+"Sibiu, Romania",2017,35.1,29.2,28.0
+"Minsk, Belarus",2017,34.7,28.2,37.9
+"Banja Luka, Bosnia And Herzegovina",2017,34.7,28.5,24.1
+"Skopje, North Macedonia",2017,34.5,27.8,26.1
+"Novi Sad, Serbia",2017,34.3,25.7,26.9
+"Brasov, Romania",2017,34.0,27.5,29.6
+"Iasi, Romania",2017,33.9,27.6,27.2
+"Tirana, Albania",2017,33.5,26.7,25.4
+"Chisinau, Moldova",2017,28.9,22.6,20.5
+"Odessa (Odesa), Ukraine",2017,28.4,19.2,26.3
+"Kiev (Kyiv), Ukraine",2017,27.7,20.9,22.2
+"Kharkiv, Ukraine",2017,26.0,18.6,19.5
+"Dnipro, Ukraine",2017,25.3,19.1,20.6
+"Sumy, Ukraine",2017,24.8,20.5,15.5
+"Lviv, Ukraine",2017,24.3,20.0,15.2
+"Zurich, Switzerland",2018,141.3,149.9,135.8
+"Geneva, Switzerland",2018,134.8,139.0,129.7
+"Basel, Switzerland",2018,130.7,127.5,127.2
+"Bern, Switzerland",2018,128.0,132.7,119.5
+"Lausanne, Switzerland",2018,127.5,126.6,132.1
+"Reykjavik, Iceland",2018,123.8,118.2,133.2
+"Stavanger, Norway",2018,118.6,106.1,143.5
+"Lugano, Switzerland",2018,118.2,117.7,122.3
+"Oslo, Norway",2018,117.2,112.4,124.1
+"Trondheim, Norway",2018,114.2,103.5,134.8
+"Bergen, Norway",2018,112.3,101.8,119.6
+"Copenhagen, Denmark",2018,97.6,77.5,121.2
+"Luxembourg, Luxembourg",2018,95.4,82.7,109.6
+"Paris, France",2018,92.9,87.3,91.8
+"Limerick, Ireland",2018,92.7,87.1,82.9
+"Aarhus, Denmark",2018,91.9,71.5,102.8
+"Aalborg, Denmark",2018,91.2,73.8,101.1
+"Stockholm, Sweden",2018,90.8,84.1,93.7
+"Montpellier, France",2018,90.6,86.9,75.1
+"Dublin, Ireland",2018,89.9,73.6,95.6
+"Linz, Austria",2018,89.3,84.0,88.0
+"Amsterdam, Netherlands",2018,89.1,70.1,95.2
+"London, United Kingdom",2018,88.7,67.4,96.4
+"Antwerp, Belgium",2018,88.2,79.1,101.7
+"Helsinki, Finland",2018,87.8,73.8,96.5
+"Grenoble, France",2018,87.7,88.7,79.0
+"Tampere, Finland",2018,87.2,73.9,96.8
+"Florence, Italy",2018,86.9,76.3,87.7
+"Nice, France",2018,86.7,78.8,98.8
+"Milton Keynes, United Kingdom",2018,86.3,85.3,81.7
+"Bath, United Kingdom",2018,85.8,78.5,83.5
+"Reading, United Kingdom",2018,85.6,71.3,95.4
+"Leuven, Belgium",2018,85.3,79.8,86.9
+"Gent, Belgium",2018,85.2,72.2,94.0
+"Milan, Italy",2018,85.1,75.6,92.3
+"Genoa, Italy",2018,85.0,74.0,83.9
+"The Hague (Den Haag), Netherlands",2018,85.0,70.2,89.1
+"Munich, Germany",2018,84.8,73.0,82.5
+"Lyon, France",2018,84.5,77.7,79.1
+"Gothenburg, Sweden",2018,84.4,77.5,91.1
+"Brussels, Belgium",2018,83.6,72.5,96.1
+"Utrecht, Netherlands",2018,83.3,68.4,97.9
+"Aberdeen, United Kingdom",2018,83.2,67.2,99.3
+"Cambridge, United Kingdom",2018,83.0,67.2,95.7
+"Cork, Ireland",2018,82.9,67.3,91.9
+"Toulouse, France",2018,82.9,77.9,82.4
+"Rotterdam, Netherlands",2018,82.6,63.0,94.8
+"Dusseldorf, Germany",2018,82.5,65.7,75.0
+"Turku, Finland",2018,82.2,69.8,88.9
+"Padova, Italy",2018,81.8,67.5,78.9
+"Frankfurt, Germany",2018,81.7,66.9,81.2
+"Hamburg, Germany",2018,80.7,64.8,77.2
+"Parma, Italy",2018,80.7,72.0,87.4
+"Maastricht, Netherlands",2018,80.7,70.1,81.7
+"Graz, Austria",2018,80.6,78.2,65.2
+"Galway, Ireland",2018,80.2,70.9,81.7
+"Portsmouth, United Kingdom",2018,80.0,62.2,89.2
+"Malmo, Sweden",2018,79.8,73.6,87.6
+"Uppsala, Sweden",2018,79.7,70.4,87.6
+"Lund, Sweden",2018,79.4,75.3,80.1
+"Oxford, United Kingdom",2018,79.4,62.2,81.9
+"Edinburgh, United Kingdom",2018,79.2,69.3,89.3
+"Bologna, Italy",2018,79.0,70.1,85.2
+"Sliema, Malta",2018,78.9,69.3,89.2
+"Rome, Italy",2018,78.8,68.3,85.3
+"Eindhoven, Netherlands",2018,78.7,63.1,88.5
+"Vienna, Austria",2018,78.6,73.8,73.4
+"Lille, France",2018,78.3,65.8,74.4
+"York, United Kingdom",2018,78.0,68.5,85.1
+"Trieste, Italy",2018,78.0,72.7,81.0
+"Bristol, United Kingdom",2018,77.8,63.1,92.6
+"Bergamo, Italy",2018,77.7,64.4,91.8
+"Heidelberg, Germany",2018,77.3,61.0,75.3
+"Manchester, United Kingdom",2018,77.1,63.1,85.9
+"Mannheim, Germany",2018,77.0,61.1,73.5
+"Groningen, Netherlands",2018,76.6,67.0,87.8
+"Brighton, United Kingdom",2018,76.4,58.6,86.7
+"Nottingham, United Kingdom",2018,76.0,65.9,75.3
+"Karlsruhe, Germany",2018,75.8,57.3,80.6
+"Coventry, United Kingdom",2018,75.7,64.0,71.3
+"Norwich, United Kingdom",2018,75.4,58.5,81.1
+"Turin, Italy",2018,74.9,61.6,76.3
+"Leeds, United Kingdom",2018,74.9,61.7,92.0
+"Stuttgart, Germany",2018,74.5,55.6,72.1
+"Berlin, Germany",2018,74.3,60.7,65.6
+"Sheffield, United Kingdom",2018,74.3,56.9,84.5
+"Glasgow, United Kingdom",2018,74.3,61.8,79.5
+"Palma de Mallorca, Spain",2018,74.1,62.9,71.6
+"Cologne, Germany",2018,74.0,56.0,74.0
+"Bonn, Germany",2018,73.6,55.0,70.7
+"Bremen, Germany",2018,73.4,59.1,70.3
+"Bilbao, Spain",2018,73.3,65.3,75.3
+"Exeter, United Kingdom",2018,73.2,58.3,82.8
+"Nuremberg, Germany",2018,72.6,55.8,71.6
+"Leipzig, Germany",2018,72.4,54.5,64.8
+"Aachen, Germany",2018,71.8,57.8,64.7
+"Birmingham, United Kingdom",2018,71.6,57.1,79.8
+"Cardiff, United Kingdom",2018,71.5,65.7,72.7
+"Southampton, United Kingdom",2018,71.5,59.0,76.0
+"Dresden, Germany",2018,71.2,56.1,59.8
+"Naples, Italy",2018,71.1,66.5,63.1
+"Darmstadt, Germany",2018,70.2,53.9,66.6
+"Newcastle upon Tyne, United Kingdom",2018,69.9,54.1,78.5
+"Barcelona, Spain",2018,69.7,59.3,65.1
+"Marseille, France",2018,69.7,61.9,69.6
+"Liverpool, United Kingdom",2018,69.5,52.2,78.6
+"Hanover, Germany",2018,69.5,58.9,64.0
+"Belfast, United Kingdom",2018,68.8,61.1,79.2
+"Derby, United Kingdom",2018,68.7,58.5,71.5
+"Madrid, Spain",2018,67.6,56.6,70.4
+"Ljubljana, Slovenia",2018,65.5,54.8,57.7
+"Zaragoza (Saragossa), Spain",2018,65.4,54.8,60.7
+"Thessaloniki, Greece",2018,64.9,52.3,61.8
+"Athens, Greece",2018,64.7,51.3,64.8
+"Martin, Slovakia",2018,61.0,56.7,51.9
+"Tallinn, Estonia",2018,60.5,45.3,61.0
+"Valencia, Spain",2018,60.3,50.9,56.8
+"Seville (Sevilla), Spain",2018,60.2,52.1,58.1
+"Split, Croatia",2018,59.0,50.5,55.2
+"Rijeka, Croatia",2018,58.5,49.6,46.7
+"Zagreb, Croatia",2018,58.0,49.5,46.7
+"Lisbon, Portugal",2018,57.7,47.0,50.1
+"Patras, Greece",2018,57.4,46.4,53.5
+"Malaga, Spain",2018,57.2,48.9,55.3
+"Funchal, Portugal",2018,57.0,47.0,44.3
+"Tartu, Estonia",2018,55.5,42.4,55.7
+"Porto, Portugal",2018,54.9,45.8,44.1
+"Riga, Latvia",2018,54.9,42.6,51.1
+"Coimbra, Portugal",2018,54.5,46.4,42.4
+"Granada, Spain",2018,54.5,44.6,51.0
+"Vilnius, Lithuania",2018,54.3,42.6,50.0
+"Prague, Czech Republic",2018,53.8,47.0,40.3
+"Bratislava, Slovakia",2018,53.6,46.5,44.4
+"Santa Cruz de Tenerife, Spain",2018,53.3,44.6,53.9
+"Las Palmas de Gran Canaria, Spain",2018,52.7,44.9,51.1
+"Kaunas, Lithuania",2018,52.6,41.1,45.8
+"Klaipeda, Lithuania",2018,52.1,43.5,46.6
+"Moscow, Russia",2018,51.8,40.9,56.0
+"Braga, Portugal",2018,51.4,42.7,36.9
+"Kosice, Slovakia",2018,51.4,45.0,33.4
+"Budapest, Hungary",2018,51.0,40.7,40.4
+"Brno, Czech Republic",2018,50.3,44.8,35.0
+"Osijek, Croatia",2018,49.0,40.8,36.4
+"Gdansk, Poland",2018,49.0,36.9,41.0
+"Warsaw, Poland",2018,48.3,38.5,42.2
+"Gdynia, Poland",2018,47.9,38.2,43.9
+"Saint Petersburg, Russia",2018,46.4,38.1,47.7
+"Wroclaw, Poland",2018,46.3,38.1,39.1
+"Olomouc, Czech Republic",2018,46.0,43.3,31.6
+"Krakow (Cracow), Poland",2018,45.8,36.7,38.3
+"Poznan, Poland",2018,45.3,37.6,37.5
+"Debrecen, Hungary",2018,44.9,37.8,33.0
+"Bydgoszcz, Poland",2018,44.9,35.2,37.7
+"Ostrava, Czech Republic",2018,44.8,38.9,32.5
+"Podgorica, Montenegro",2018,44.7,35.6,37.8
+"Szczecin, Poland",2018,44.6,35.9,34.7
+"Bucharest, Romania",2018,44.4,36.6,40.6
+"Belgrade, Serbia",2018,44.0,32.3,38.3
+"Lodz, Poland",2018,43.7,34.0,36.7
+"Sofia, Bulgaria",2018,43.1,37.1,34.4
+"Sarajevo, Bosnia And Herzegovina",2018,42.5,35.4,31.5
+"Lublin, Poland",2018,42.3,34.5,34.1
+"Katowice, Poland",2018,42.3,34.2,32.6
+"Varna, Bulgaria",2018,42.3,37.7,34.8
+"Yekaterinburg, Russia",2018,42.0,37.9,36.1
+"Timisoara, Romania",2018,41.6,34.3,37.0
+"Burgas, Bulgaria",2018,40.8,35.8,33.6
+"Cluj-Napoca, Romania",2018,40.5,34.7,33.1
+"Plovdiv, Bulgaria",2018,40.3,35.5,33.1
+"Novosibirsk, Russia",2018,39.9,35.8,34.9
+"Banja Luka, Bosnia And Herzegovina",2018,39.8,32.7,29.0
+"Nizhny Novgorod, Russia",2018,39.8,35.1,37.8
+"Iasi, Romania",2018,39.8,33.5,34.6
+"Kazan, Russia",2018,39.5,33.8,43.8
+"Sibiu, Romania",2018,39.5,32.8,33.4
+"Tirana, Albania",2018,39.3,31.8,32.1
+"Rostov-on-Don (Rostov-na-donu), Russia",2018,39.1,31.6,41.7
+"Oradea, Romania",2018,38.9,32.9,25.9
+"Novi Sad, Serbia",2018,38.9,31.2,28.9
+"Skopje, North Macedonia",2018,38.5,30.7,29.1
+"Brasov, Romania",2018,38.4,31.4,33.8
+"Nis, Serbia",2018,37.3,29.7,30.8
+"Arad, Romania",2018,36.5,30.5,28.5
+"Minsk, Belarus",2018,35.3,28.6,38.1
+"Craiova, Romania",2018,34.3,28.6,25.4
+"Chisinau, Moldova",2018,34.1,27.6,25.5
+"Odessa (Odesa), Ukraine",2018,29.8,22.3,24.0
+"Pristina, Kosovo (Disputed Territory)",2018,29.2,26.0,22.8
+"Kiev (Kyiv), Ukraine",2018,27.5,22.0,22.0
+"Dnipro, Ukraine",2018,26.4,20.5,22.7
+"Lviv, Ukraine",2018,25.3,20.5,17.9
+"Kharkiv, Ukraine",2018,24.9,19.3,18.4
+"Basel, Switzerland",2019,131.4,127.4,128.4
+"Zurich, Switzerland",2019,126.9,128.5,126.1
+"Lausanne, Switzerland",2019,123.4,128.2,120.1
+"Bern, Switzerland",2019,123.2,122.1,114.5
+"Geneva, Switzerland",2019,118.9,116.0,123.0
+"Lugano, Switzerland",2019,118.0,117.7,118.3
+"Stavanger, Norway",2019,103.9,92.3,123.6
+"Reykjavik, Iceland",2019,102.2,89.9,119.0
+"Oslo, Norway",2019,101.9,93.0,109.3
+"Bergen, Norway",2019,99.7,87.8,113.2
+"Trondheim, Norway",2019,98.7,89.9,111.9
+"Luxembourg, Luxembourg",2019,89.6,80.4,96.3
+"Copenhagen, Denmark",2019,84.6,65.3,102.5
+"Paris, France",2019,84.3,76.7,86.5
+"Odense, Denmark",2019,82.8,64.6,113.1
+"London, United Kingdom",2019,81.4,60.8,86.0
+"Aalborg, Denmark",2019,81.4,67.3,90.6
+"Amsterdam, Netherlands",2019,80.9,63.6,87.1
+"Aarhus, Denmark",2019,79.7,59.8,91.8
+"Stockholm, Sweden",2019,78.8,68.9,85.6
+"Helsinki, Finland",2019,78.3,62.6,87.3
+"Lyon, France",2019,77.9,71.2,70.8
+"Dublin, Ireland",2019,77.4,60.0,85.6
+"Linz, Austria",2019,76.7,69.0,80.4
+"Florence, Italy",2019,76.5,65.5,82.4
+"The Hague (Den Haag), Netherlands",2019,76.4,60.8,84.8
+"Tampere, Finland",2019,76.4,67.1,76.7
+"Utrecht, Netherlands",2019,75.9,59.8,86.3
+"Brussels, Belgium",2019,75.4,64.8,86.5
+"Leiden, Netherlands",2019,75.4,57.7,82.5
+"Strasbourg, France",2019,74.8,66.8,73.5
+"Reading, United Kingdom",2019,74.6,69.4,70.0
+"Genoa, Italy",2019,74.1,65.4,75.6
+"Gent, Belgium",2019,73.7,59.4,83.6
+"Toulouse, France",2019,73.7,68.0,71.9
+"Maastricht, Netherlands",2019,73.6,60.9,73.7
+"Munich, Germany",2019,73.4,58.1,78.2
+"Graz, Austria",2019,73.3,69.6,60.4
+"Delft, Netherlands",2019,73.0,57.7,66.3
+"Hamburg, Germany",2019,72.8,57.2,67.9
+"Milan, Italy",2019,72.6,60.1,82.1
+"Cork, Ireland",2019,72.4,58.4,75.9
+"Antwerp, Belgium",2019,72.2,57.3,83.6
+"Galway, Ireland",2019,71.9,62.4,73.0
+"Eindhoven, Netherlands",2019,71.8,57.6,79.4
+"Aberdeen, United Kingdom",2019,71.7,56.7,87.1
+"Gothenburg, Sweden",2019,71.5,64.8,75.9
+"Groningen, Netherlands",2019,71.3,59.8,77.5
+"Cambridge, United Kingdom",2019,70.9,54.3,85.0
+"Frankfurt, Germany",2019,70.8,54.8,67.9
+"Rotterdam, Netherlands",2019,70.6,53.9,75.9
+"Uppsala, Sweden",2019,70.4,61.1,76.2
+"Limerick, Ireland",2019,70.3,63.0,69.1
+"Malmo, Sweden",2019,70.2,63.0,76.2
+"Rome, Italy",2019,69.8,58.6,78.1
+"Oxford, United Kingdom",2019,69.8,51.9,74.1
+"Brighton, United Kingdom",2019,69.6,51.1,84.1
+"Edinburgh, United Kingdom",2019,69.5,58.8,83.4
+"Lund, Sweden",2019,69.3,63.1,70.5
+"Leuven, Belgium",2019,69.2,55.7,77.0
+"Vienna, Austria",2019,69.1,63.8,67.2
+"Bristol, United Kingdom",2019,69.1,53.2,83.9
+"Bonn, Germany",2019,69.0,54.3,64.6
+"Nuremberg, Germany",2019,68.9,55.5,64.9
+"Turin, Italy",2019,68.6,57.1,75.3
+"Berlin, Germany",2019,68.6,55.4,59.1
+"Dusseldorf, Germany",2019,68.5,53.2,62.8
+"Bremen, Germany",2019,68.4,55.2,63.5
+"Newcastle upon Tyne, United Kingdom",2019,68.4,58.7,68.2
+"Bologna, Italy",2019,68.1,56.6,76.2
+"Lille, France",2019,67.9,54.8,64.7
+"Mannheim, Germany",2019,67.8,54.1,64.4
+"Manchester, United Kingdom",2019,67.7,50.7,83.2
+"Karlsruhe, Germany",2019,67.7,56.1,63.8
+"Cologne, Germany",2019,67.2,53.0,66.2
+"Aachen, Germany",2019,66.6,54.8,57.2
+"Stuttgart, Germany",2019,66.6,50.1,62.4
+"Dresden, Germany",2019,66.2,52.8,57.5
+"Leipzig, Germany",2019,66.1,52.4,56.3
+"Sliema, Malta",2019,65.9,49.8,80.6
+"Coventry, United Kingdom",2019,65.9,55.4,66.1
+"Portsmouth, United Kingdom",2019,65.5,49.5,82.1
+"Leicester, United Kingdom",2019,65.3,51.4,70.4
+"Leeds, United Kingdom",2019,65.1,51.3,79.7
+"Bilbao, Spain",2019,64.7,55.9,65.5
+"Hanover, Germany",2019,64.5,54.3,61.8
+"Glasgow, United Kingdom",2019,64.3,51.5,74.7
+"Nottingham, United Kingdom",2019,63.7,52.0,63.8
+"Derby, United Kingdom",2019,63.3,52.3,62.9
+"Birmingham, United Kingdom",2019,63.1,49.1,77.2
+"Southampton, United Kingdom",2019,62.8,50.7,69.2
+"Palma de Mallorca, Spain",2019,62.8,49.6,64.2
+"Naples, Italy",2019,61.8,54.5,55.9
+"Sheffield, United Kingdom",2019,60.9,50.9,66.5
+"Cardiff, United Kingdom",2019,60.7,53.3,64.5
+"Madrid, Spain",2019,60.5,48.1,60.4
+"Belfast, United Kingdom",2019,60.5,51.9,71.4
+"Barcelona, Spain",2019,60.2,47.4,59.3
+"Liverpool, United Kingdom",2019,59.8,44.4,64.3
+"Athens, Greece",2019,58.3,45.2,60.0
+"Kingston upon Hull, United Kingdom",2019,58.0,44.8,64.5
+"Thessaloniki, Greece",2019,56.5,43.7,54.9
+"Granada, Spain",2019,56.2,44.5,53.9
+"Ljubljana, Slovenia",2019,54.9,45.6,46.5
+"Valencia, Spain",2019,54.1,43.4,50.7
+"Patras, Greece",2019,53.8,40.2,47.1
+"Lisbon, Portugal",2019,53.7,43.2,47.7
+"Heraklion, Greece",2019,53.5,42.7,48.4
+"Alicante, Spain",2019,53.2,44.7,53.8
+"Seville (Sevilla), Spain",2019,53.1,42.9,50.2
+"Tallinn, Estonia",2019,52.8,37.3,55.4
+"Split, Croatia",2019,51.4,41.6,50.6
+"Zagreb, Croatia",2019,51.1,42.7,43.0
+"Porto, Portugal",2019,51.0,41.6,43.0
+"Aveiro, Portugal",2019,50.5,40.0,40.5
+"Riga, Latvia",2019,50.4,37.1,48.9
+"Rijeka, Croatia",2019,50.3,41.4,41.4
+"Tartu, Estonia",2019,50.3,39.2,46.8
+"Malaga, Spain",2019,50.1,42.1,49.1
+"Coimbra, Portugal",2019,50.1,40.4,38.7
+"Las Palmas de Gran Canaria, Spain",2019,48.9,44.6,46.1
+"Bratislava, Slovakia",2019,48.4,41.0,41.2
+"Prague, Czech Republic",2019,48.4,40.6,39.2
+"Maribor, Slovenia",2019,48.3,38.4,39.4
+"Vilnius, Lithuania",2019,48.3,36.6,50.0
+"Santa Cruz de Tenerife, Spain",2019,47.7,39.2,47.9
+"Brno, Czech Republic",2019,46.0,39.0,36.6
+"Budapest, Hungary",2019,45.6,35.9,37.8
+"Kosice, Slovakia",2019,45.4,37.8,33.6
+"Klaipeda, Lithuania",2019,45.3,36.1,40.0
+"Kaunas, Lithuania",2019,45.0,35.8,39.6
+"Osijek, Croatia",2019,44.8,36.5,33.8
+"Olomouc, Czech Republic",2019,43.8,39.1,30.2
+"Warsaw, Poland",2019,42.6,32.7,39.9
+"Ostrava, Czech Republic",2019,41.9,36.5,30.4
+"Gdansk, Poland",2019,41.6,31.9,34.4
+"Moscow, Russia",2019,41.5,31.9,44.6
+"Wroclaw, Poland",2019,41.0,33.0,36.6
+"Gdynia, Poland",2019,40.9,31.5,37.7
+"Krakow (Cracow), Poland",2019,40.4,32.0,33.5
+"Sofia, Bulgaria",2019,40.2,34.1,32.7
+"Bydgoszcz, Poland",2019,40.1,34.1,31.7
+"Podgorica, Montenegro",2019,39.7,31.9,32.0
+"Bucharest, Romania",2019,39.6,31.5,39.0
+"Poznan, Poland",2019,39.6,31.5,32.7
+"Constanta, Romania",2019,39.3,29.8,39.4
+"Belgrade, Serbia",2019,39.3,29.1,34.3
+"Sarajevo, Bosnia And Herzegovina",2019,39.1,31.1,28.0
+"Debrecen, Hungary",2019,38.8,30.3,32.2
+"Varna, Bulgaria",2019,38.5,33.1,32.8
+"Szczecin, Poland",2019,38.0,27.9,31.2
+"Katowice, Poland",2019,37.9,29.5,31.8
+"Cluj-Napoca, Romania",2019,37.8,31.7,33.0
+"Lodz, Poland",2019,37.7,29.4,31.3
+"Tirana, Albania",2019,37.6,29.7,29.5
+"Brasov, Romania",2019,37.4,30.5,32.6
+"Timisoara, Romania",2019,37.3,31.4,33.1
+"Saint Petersburg, Russia",2019,37.2,30.6,37.8
+"Arad, Romania",2019,36.9,33.1,24.5
+"Lublin, Poland",2019,36.8,30.0,29.1
+"Banja Luka, Bosnia And Herzegovina",2019,36.3,29.1,24.4
+"Plovdiv, Bulgaria",2019,36.2,30.7,29.1
+"Iasi, Romania",2019,36.1,29.9,32.0
+"Burgas, Bulgaria",2019,35.8,30.6,30.1
+"Oradea, Romania",2019,34.9,30.6,27.1
+"Sibiu, Romania",2019,34.9,29.7,28.4
+"Novi Sad, Serbia",2019,34.8,26.8,27.4
+"Skopje, North Macedonia",2019,34.4,26.9,27.9
+"Yekaterinburg, Russia",2019,34.3,28.0,32.4
+"Nis, Serbia",2019,33.9,26.3,28.5
+"Minsk, Belarus",2019,33.4,27.9,36.1
+"Chisinau, Moldova",2019,33.2,25.6,29.8
+"Craiova, Romania",2019,33.0,28.5,25.4
+"Novosibirsk, Russia",2019,32.1,29.5,28.6
+"Krasnodar, Russia",2019,31.4,26.4,31.5
+"Kiev (Kyiv), Ukraine",2019,30.3,24.0,26.1
+"Odessa (Odesa), Ukraine",2019,29.2,22.8,24.3
+"Dnipro, Ukraine",2019,28.7,22.7,24.3
+"Kharkiv, Ukraine",2019,27.3,20.8,21.6
+"Lviv, Ukraine",2019,26.9,22.1,20.2
+"Pristina, Kosovo (Disputed Territory)",2019,25.8,22.8,20.0
+"Zurich, Switzerland",2020,128.3,128.0,124.7
+"Basel, Switzerland",2020,125.5,125.0,123.1
+"Lausanne, Switzerland",2020,124.0,127.3,123.6
+"Geneva, Switzerland",2020,119.0,112.9,119.6
+"Bern, Switzerland",2020,116.0,107.6,115.6
+"Stavanger, Norway",2020,102.3,91.0,112.4
+"Oslo, Norway",2020,101.7,89.3,112.0
+"Trondheim, Norway",2020,101.6,95.5,102.7
+"Reykjavik, Iceland",2020,100.8,84.9,120.6
+"Bergen, Norway",2020,100.2,88.4,111.6
+"Aalborg, Denmark",2020,88.4,75.3,103.0
+"Copenhagen, Denmark",2020,86.2,62.8,104.6
+"Paris, France",2020,85.2,79.0,81.3
+"Luxembourg, Luxembourg",2020,83.7,69.5,92.4
+"London, United Kingdom",2020,81.3,57.3,89.0
+"Aarhus, Denmark",2020,81.1,62.4,88.7
+"Dublin, Ireland",2020,79.2,60.5,82.5
+"Amsterdam, Netherlands",2020,78.9,59.0,81.9
+"Cork, Ireland",2020,76.9,62.5,81.7
+"Milan, Italy",2020,76.8,63.8,78.4
+"Utrecht, Netherlands",2020,76.7,57.8,84.2
+"Stockholm, Sweden",2020,76.1,64.6,80.1
+"Odense, Denmark",2020,75.9,57.2,96.3
+"Linz, Austria",2020,75.7,65.5,79.8
+"Uppsala, Sweden",2020,75.6,67.2,79.5
+"Brighton, United Kingdom",2020,75.5,56.3,87.1
+"Innsbruck, Austria",2020,75.3,65.2,73.7
+"Galway, Ireland",2020,75.2,61.1,80.4
+"Haarlem, Netherlands",2020,75.1,55.6,80.5
+"Graz, Austria",2020,74.4,67.8,62.6
+"Eindhoven, Netherlands",2020,73.8,56.8,78.6
+"Lyon, France",2020,73.5,67.0,70.1
+"Bristol, United Kingdom",2020,73.2,56.8,84.0
+"Leiden, Netherlands",2020,73.1,55.3,74.0
+"Reading, United Kingdom",2020,72.9,63.0,68.7
+"Gent, Belgium",2020,72.7,58.4,79.5
+"Marseille, France",2020,72.5,68.8,69.3
+"The Hague (Den Haag), Netherlands",2020,72.4,54.9,80.5
+"Helsinki, Finland",2020,72.4,60.0,82.0
+"Brussels, Belgium",2020,72.3,60.7,81.4
+"Florence, Italy",2020,72.3,61.0,76.9
+"Cambridge, United Kingdom",2020,72.2,53.2,82.5
+"Groningen, Netherlands",2020,72.2,56.3,74.7
+"Munich, Germany",2020,72.2,54.0,74.7
+"Montpellier, France",2020,72.1,67.3,71.1
+"Toulouse, France",2020,72.0,65.6,70.8
+"Genoa, Italy",2020,71.5,63.1,72.0
+"Hamburg, Germany",2020,71.2,53.5,67.4
+"Gothenburg, Sweden",2020,71.2,61.7,81.8
+"Antwerp, Belgium",2020,71.0,56.0,79.2
+"Oxford, United Kingdom",2020,70.9,52.5,72.5
+"Tampere, Finland",2020,70.7,56.8,76.7
+"Rome, Italy",2020,70.4,57.0,74.4
+"York, United Kingdom",2020,70.2,54.1,76.8
+"Bologna, Italy",2020,70.0,60.3,72.7
+"Aberdeen, United Kingdom",2020,70.0,54.5,77.7
+"Edinburgh, United Kingdom",2020,69.9,53.1,86.5
+"Heidelberg, Germany",2020,69.9,50.5,70.0
+"Malmo, Sweden",2020,69.8,61.3,71.8
+"Frankfurt, Germany",2020,69.8,48.4,64.7
+"Limerick, Ireland",2020,69.8,57.4,67.4
+"Rotterdam, Netherlands",2020,69.7,52.8,70.2
+"Leicester, United Kingdom",2020,69.3,54.6,69.8
+"Sliema, Malta",2020,69.1,56.9,77.2
+"Espoo, Finland",2020,68.6,53.8,79.3
+"Manchester, United Kingdom",2020,68.2,52.8,76.6
+"Dundee, United Kingdom",2020,68.0,55.3,79.8
+"Bonn, Germany",2020,68.0,49.2,68.4
+"Stuttgart, Germany",2020,67.7,50.6,68.9
+"Birmingham, United Kingdom",2020,67.4,52.1,75.8
+"Dusseldorf, Germany",2020,67.0,49.9,63.4
+"Lille, France",2020,66.9,57.9,64.1
+"Nuremberg, Germany",2020,66.7,51.7,63.5
+"Turin, Italy",2020,66.7,54.3,70.7
+"Nottingham, United Kingdom",2020,66.6,53.7,66.6
+"Derby, United Kingdom",2020,66.2,50.9,73.6
+"Southampton, United Kingdom",2020,66.2,51.5,66.7
+"Mannheim, Germany",2020,66.1,48.6,63.2
+"Newcastle upon Tyne, United Kingdom",2020,66.1,51.6,70.1
+"Glasgow, United Kingdom",2020,65.9,51.8,76.0
+"Vienna, Austria",2020,65.6,56.5,63.3
+"Cologne, Germany",2020,65.1,48.1,59.5
+"Cardiff, United Kingdom",2020,65.1,53.6,64.9
+"Leeds, United Kingdom",2020,64.8,51.7,69.8
+"Berlin, Germany",2020,64.8,50.1,55.1
+"Essen, Germany",2020,64.5,46.7,67.2
+"Liverpool, United Kingdom",2020,64.0,46.3,71.8
+"Bremen, Germany",2020,63.7,49.1,61.0
+"Leipzig, Germany",2020,62.8,47.9,54.0
+"Sheffield, United Kingdom",2020,62.7,53.3,64.2
+"Hanover, Germany",2020,62.4,49.1,60.7
+"Dresden, Germany",2020,61.9,48.7,53.6
+"Belfast, United Kingdom",2020,61.8,51.9,71.8
+"Naples, Italy",2020,61.4,52.5,52.8
+"Karlsruhe, Germany",2020,61.3,47.7,52.0
+"Aachen, Germany",2020,61.2,49.0,48.1
+"Palma de Mallorca, Spain",2020,59.3,46.1,62.8
+"Barcelona, Spain",2020,58.7,44.7,56.9
+"Kingston upon Hull, United Kingdom",2020,58.5,43.0,64.6
+"Catania, Italy",2020,58.3,41.4,64.6
+"Madrid, Spain",2020,58.2,45.5,60.2
+"Granada, Spain",2020,57.7,46.4,51.5
+"Athens, Greece",2020,57.2,43.7,57.7
+"Thessaloniki, Greece",2020,56.3,40.9,55.8
+"Palermo, Italy",2020,55.6,42.2,53.0
+"Ljubljana, Slovenia",2020,54.8,44.8,47.1
+"Patras, Greece",2020,54.3,38.5,45.5
+"Heraklion, Greece",2020,53.8,40.1,46.2
+"Tallinn, Estonia",2020,52.5,37.4,56.1
+"Alicante, Spain",2020,52.3,40.8,57.1
+"Las Palmas de Gran Canaria, Spain",2020,52.2,45.8,53.0
+"Valencia, Spain",2020,52.0,41.0,47.9
+"Braga, Portugal",2020,51.9,45.0,37.3
+"Lisbon, Portugal",2020,51.9,39.3,46.7
+"Seville (Sevilla), Spain",2020,50.9,41.5,46.6
+"Malaga, Spain",2020,50.2,40.0,49.1
+"Zagreb, Croatia",2020,50.1,40.4,42.6
+"Split, Croatia",2020,50.1,40.4,46.6
+"Tartu, Estonia",2020,50.0,37.9,47.4
+"Porto, Portugal",2020,49.8,39.6,41.6
+"Maribor, Slovenia",2020,49.7,39.0,42.0
+"Riga, Latvia",2020,49.3,35.1,47.0
+"Santa Cruz de Tenerife, Spain",2020,49.2,40.4,50.6
+"Prague, Czech Republic",2020,49.0,39.6,39.1
+"Coimbra, Portugal",2020,48.8,39.7,40.0
+"Rijeka, Croatia",2020,48.7,40.5,38.7
+"Bratislava, Slovakia",2020,48.3,39.9,40.4
+"Moscow, Russia",2020,47.7,35.7,48.8
+"Brno, Czech Republic",2020,46.0,38.5,35.4
+"Osijek, Croatia",2020,45.2,36.9,33.9
+"Kaunas, Lithuania",2020,44.6,35.7,40.5
+"Kosice, Slovakia",2020,44.5,35.5,33.4
+"Vilnius, Lithuania",2020,44.5,33.6,45.4
+"Olomouc, Czech Republic",2020,44.4,38.9,29.7
+"Warsaw, Poland",2020,44.1,34.5,38.9
+"Budapest, Hungary",2020,43.4,33.0,36.8
+"Vladivostok, Russia",2020,43.4,37.2,40.9
+"Ostrava, Czech Republic",2020,43.0,37.2,30.0
+"Gdynia, Poland",2020,42.3,32.7,34.6
+"Saint Petersburg, Russia",2020,41.7,32.9,40.6
+"Gdansk, Poland",2020,41.4,30.8,35.7
+"Krakow (Cracow), Poland",2020,41.3,31.5,35.9
+"Wroclaw, Poland",2020,41.2,32.0,36.7
+"Poznan, Poland",2020,40.3,29.8,35.5
+"Sofia, Bulgaria",2020,40.0,32.4,34.4
+"Bydgoszcz, Poland",2020,39.8,32.1,29.6
+"Podgorica, Montenegro",2020,39.7,31.0,31.9
+"Lodz, Poland",2020,39.3,29.6,31.5
+"Bucharest, Romania",2020,39.2,31.8,37.6
+"Debrecen, Hungary",2020,39.2,29.7,36.1
+"Nizhny Novgorod, Russia",2020,39.1,30.8,38.8
+"Constanta, Romania",2020,39.0,30.1,43.8
+"Belgrade, Serbia",2020,39.0,27.5,33.9
+"Szeged, Hungary",2020,38.8,32.8,29.2
+"Tirana, Albania",2020,38.7,30.2,29.7
+"Sarajevo, Bosnia And Herzegovina",2020,38.6,29.8,27.4
+"Volgograd, Russia",2020,38.6,27.9,53.2
+"Yekaterinburg, Russia",2020,38.5,28.8,36.6
+"Szczecin, Poland",2020,38.3,29.0,31.2
+"Krasnoyarsk, Russia",2020,38.2,34.1,36.5
+"Samara, Russia",2020,38.0,29.9,39.5
+"Rostov-on-Don (Rostov-na-donu), Russia",2020,37.7,29.7,39.3
+"Kaliningrad, Russia",2020,37.2,31.0,32.2
+"Novosibirsk, Russia",2020,37.1,31.4,32.2
+"Katowice, Poland",2020,37.1,26.9,32.0
+"Varna, Bulgaria",2020,36.8,30.5,31.0
+"Banja Luka, Bosnia And Herzegovina",2020,36.7,28.6,26.0
+"Irkutsk, Russia",2020,36.6,30.8,33.7
+"Lublin, Poland",2020,36.5,27.9,28.4
+"Plovdiv, Bulgaria",2020,36.5,29.6,29.6
+"Kazan, Russia",2020,36.5,30.3,36.1
+"Cluj-Napoca, Romania",2020,36.4,30.0,32.4
+"Perm, Russia",2020,36.4,30.1,33.6
+"Ufa, Russia",2020,36.3,29.8,38.9
+"Brasov, Romania",2020,36.3,29.6,32.8
+"Minsk, Belarus",2020,36.2,28.8,42.6
+"Voronezh, Russia",2020,36.2,31.0,32.0
+"Kiev (Kyiv), Ukraine",2020,36.2,28.1,30.6
+"Iasi, Romania",2020,36.1,29.1,30.7
+"Krasnodar, Russia",2020,35.8,28.9,34.8
+"Chelyabinsk, Russia",2020,35.8,30.0,28.2
+"Saratov, Russia",2020,35.7,28.2,32.6
+"Sibiu, Romania",2020,35.6,30.9,30.5
+"Timisoara, Romania",2020,35.5,29.5,30.3
+"Novi Sad, Serbia",2020,35.5,26.1,28.0
+"Tomsk, Russia",2020,35.5,30.1,30.9
+"Burgas, Bulgaria",2020,35.4,29.7,29.0
+"Oradea, Romania",2020,35.4,31.5,25.9
+"Odessa (Odesa), Ukraine",2020,35.1,27.3,29.0
+"Arad, Romania",2020,34.7,31.2,23.8
+"Izhevsk, Russia",2020,34.7,29.3,31.3
+"Skopje, North Macedonia",2020,34.5,27.0,27.2
+"Chisinau, Moldova",2020,34.4,26.8,27.8
+"Kharkiv, Ukraine",2020,33.3,24.5,25.3
+"Nis, Serbia",2020,33.2,24.2,27.3
+"Mykolaiv, Ukraine",2020,32.8,25.0,31.8
+"Craiova, Romania",2020,32.7,27.8,25.6
+"Dnipro, Ukraine",2020,32.7,25.0,26.7
+"Vinnytsia, Ukraine",2020,32.6,26.7,25.3
+"Lviv, Ukraine",2020,32.6,26.5,24.5
+"Ternopil, Ukraine",2020,31.1,26.2,20.3
+"Zaporizhzhya, Ukraine",2020,30.6,25.5,19.8
+"Pristina, Kosovo (Disputed Territory)",2020,29.1,27.2,23.2
+"Basel, Switzerland",2021,136.7,137.0,133.8
+"Zurich, Switzerland",2021,135.5,135.1,132.5
+"Lausanne, Switzerland",2021,132.9,135.6,130.8
+"Geneva, Switzerland",2021,131.7,133.2,128.0
+"Lugano, Switzerland",2021,128.4,127.7,122.7
+"Bern, Switzerland",2021,126.2,121.1,120.7
+"Tromso, Norway",2021,113.1,109.8,115.5
+"Stavanger, Norway",2021,107.9,99.8,113.6
+"Trondheim, Norway",2021,107.1,101.9,105.9
+"Oslo, Norway",2021,106.1,100.8,111.0
+"Bergen, Norway",2021,104.1,95.7,106.4
+"Reykjavik, Iceland",2021,98.8,89.3,111.0
+"Copenhagen, Denmark",2021,97.5,77.3,109.2
+"Aarhus, Denmark",2021,95.0,75.6,104.4
+"Paris, France",2021,94.2,91.6,87.6
+"Aalborg, Denmark",2021,93.2,81.0,104.2
+"Luxembourg, Luxembourg",2021,89.6,82.0,95.0
+"Stockholm, Sweden",2021,87.5,77.8,89.6
+"Valletta, Malta",2021,86.9,74.1,91.1
+"Amsterdam, Netherlands",2021,86.8,65.8,94.0
+"London, United Kingdom",2021,86.7,64.4,89.7
+"Dublin, Ireland",2021,86.0,71.2,84.5
+"Cork, Ireland",2021,85.9,72.4,87.1
+"Antibes, France",2021,85.0,75.9,80.5
+"Odense, Denmark",2021,85.0,67.2,98.7
+"Uppsala, Sweden",2021,84.9,77.9,81.1
+"Dubrovnik, Croatia",2021,84.3,79.4,82.9
+"Utrecht, Netherlands",2021,84.3,64.4,90.4
+"Galway, Ireland",2021,84.2,70.3,81.9
+"Milan, Italy",2021,83.6,72.2,84.3
+"Breda, Netherlands",2021,82.8,61.8,91.9
+"Eindhoven, Netherlands",2021,82.6,64.4,84.4
+"Lyon, France",2021,82.3,78.7,73.2
+"Nice, France",2021,82.0,74.8,80.6
+"Strasbourg, France",2021,82.0,76.1,71.7
+"Munich, Germany",2021,82.0,67.2,78.3
+"Helsinki, Finland",2021,81.4,70.0,90.2
+"Oulu, Finland",2021,81.1,79.6,73.4
+"Brighton, United Kingdom",2021,81.0,60.6,88.7
+"Peterborough, United Kingdom",2021,81.0,78.7,69.7
+"Gothenburg, Sweden",2021,81.0,72.7,86.9
+"Haarlem, Netherlands",2021,80.8,61.1,81.2
+"Leiden, Netherlands",2021,80.8,61.4,86.1
+"Rennes, France",2021,80.7,84.1,67.4
+"Linz, Austria",2021,80.7,72.7,80.7
+"Groningen, Netherlands",2021,80.6,61.7,81.2
+"Lund, Sweden",2021,80.4,72.9,87.2
+"Montpellier, France",2021,79.9,77.0,72.2
+"Genoa, Italy",2021,79.7,73.9,74.4
+"Turku, Finland",2021,79.6,68.8,84.1
+"Graz, Austria",2021,79.5,74.5,63.2
+"Antwerp, Belgium",2021,79.4,66.8,90.1
+"Grenoble, France",2021,79.2,76.1,74.4
+"Maastricht, Netherlands",2021,79.1,60.7,83.5
+"Bergamo, Italy",2021,79.1,71.2,78.9
+"Brescia, Italy",2021,79.1,74.0,78.9
+"Brussels, Belgium",2021,79.1,67.8,85.0
+"Leuven, Belgium",2021,78.9,68.7,81.4
+"Nijmegen, Netherlands",2021,78.9,61.4,82.5
+"Sliema, Malta",2021,78.9,68.5,87.0
+"Rome, Italy",2021,78.8,67.4,78.1
+"Toulouse, France",2021,78.7,75.9,76.4
+"Salzburg, Austria",2021,78.6,76.1,69.8
+"Malmo, Sweden",2021,78.5,72.3,77.6
+"Rotterdam, Netherlands",2021,78.2,60.8,75.8
+"Limerick, Ireland",2021,77.9,66.3,73.1
+"Espoo, Finland",2021,77.8,67.5,81.8
+"Tampere, Finland",2021,77.5,65.6,81.4
+"Gent, Belgium",2021,77.4,66.2,79.5
+"Parma, Italy",2021,77.2,59.3,90.5
+"Bologna, Italy",2021,77.0,70.2,78.5
+"Guildford, United Kingdom",2021,76.4,63.1,71.3
+"Nantes, France",2021,76.3,72.4,66.1
+"Edinburgh, United Kingdom",2021,76.0,60.5,87.9
+"Florence, Italy",2021,75.9,65.5,78.0
+"Reading, United Kingdom",2021,75.7,67.9,68.8
+"Frankfurt, Germany",2021,75.6,54.0,71.2
+"Lille, France",2021,75.6,69.9,68.9
+"York, United Kingdom",2021,75.5,62.8,78.0
+"Cambridge, United Kingdom",2021,75.5,58.6,83.2
+"Heidelberg, Germany",2021,75.3,52.0,80.7
+"Bristol, United Kingdom",2021,75.3,58.3,83.3
+"Delft, Netherlands",2021,75.2,61.1,71.9
+"Trieste, Italy",2021,75.2,69.6,71.3
+"Enschede, Netherlands",2021,75.1,62.1,79.8
+"Marseille, France",2021,74.9,68.8,73.9
+"Milton Keynes, United Kingdom",2021,74.9,61.6,73.5
+"Aberdeen, United Kingdom",2021,74.8,60.3,81.7
+"Bonn, Germany",2021,74.5,52.0,78.2
+"Hamburg, Germany",2021,74.5,59.0,65.8
+"Augsburg, Germany",2021,74.4,57.0,74.1
+"Swansea, United Kingdom",2021,74.3,59.2,79.3
+"Verona, Italy",2021,74.2,64.4,70.9
+"Mannheim, Germany",2021,73.8,53.2,71.2
+"Turin, Italy",2021,73.4,62.0,77.0
+"Swindon, United Kingdom",2021,73.4,56.3,72.8
+"Oxford, United Kingdom",2021,73.3,59.6,73.5
+"Portsmouth, United Kingdom",2021,73.1,59.2,84.9
+"Erlangen, Germany",2021,73.0,55.2,72.5
+"Nuremberg, Germany",2021,72.8,60.0,62.5
+"Cologne, Germany",2021,72.7,53.3,67.8
+"The Hague (Den Haag), Netherlands",2021,72.5,60.3,69.7
+"Berlin, Germany",2021,72.5,59.7,62.5
+"Manchester, United Kingdom",2021,72.5,59.0,85.0
+"Stuttgart, Germany",2021,72.5,56.5,72.3
+"Lincoln, United Kingdom",2021,72.5,59.8,82.5
+"Dusseldorf, Germany",2021,72.4,53.3,69.8
+"Nottingham, United Kingdom",2021,72.4,61.9,70.9
+"Plymouth, United Kingdom",2021,72.1,55.8,77.5
+"Southampton, United Kingdom",2021,71.9,57.2,74.2
+"Coventry, United Kingdom",2021,71.9,63.8,67.0
+"Derby, United Kingdom",2021,71.7,57.3,73.5
+"Dortmund, Germany",2021,71.5,55.5,63.9
+"Exeter, United Kingdom",2021,71.4,52.7,75.6
+"Vienna, Austria",2021,71.3,61.2,67.2
+"Birmingham, United Kingdom",2021,70.8,56.8,69.2
+"Freiburg im Breisgau, Germany",2021,70.5,53.6,68.8
+"Norwich, United Kingdom",2021,70.4,57.0,73.4
+"Dundee, United Kingdom",2021,70.4,59.9,75.7
+"Liverpool, United Kingdom",2021,69.8,54.3,79.1
+"Padova, Italy",2021,69.8,55.2,70.5
+"Cardiff, United Kingdom",2021,69.6,58.5,65.0
+"Dresden, Germany",2021,69.3,52.4,63.4
+"Glasgow, United Kingdom",2021,69.1,56.3,74.5
+"Karlsruhe, Germany",2021,68.6,51.7,63.7
+"Cagliari, Italy",2021,68.5,62.8,63.8
+"Leicester, United Kingdom",2021,68.5,54.6,70.0
+"Darmstadt, Germany",2021,68.4,54.4,60.4
+"Hanover, Germany",2021,68.3,51.8,64.5
+"Naples, Italy",2021,67.9,59.0,58.7
+"Stoke-on-Trent, United Kingdom",2021,67.7,50.7,67.4
+"Sheffield, United Kingdom",2021,67.5,58.8,63.7
+"Bremen, Germany",2021,67.5,51.9,63.5
+"Bilbao, Spain",2021,67.5,57.7,64.8
+"Newcastle upon Tyne, United Kingdom",2021,67.5,55.8,69.2
+"Essen, Germany",2021,67.3,50.9,69.0
+"Bournemouth, United Kingdom",2021,66.8,48.7,73.5
+"Aachen, Germany",2021,66.3,51.9,54.4
+"Barcelona, Spain",2021,66.2,54.1,65.7
+"Belfast, United Kingdom",2021,65.8,56.9,71.1
+"Leipzig, Germany",2021,65.8,49.7,57.5
+"Leeds, United Kingdom",2021,65.8,53.0,71.3
+"Madrid, Spain",2021,65.7,53.7,66.2
+"Kingston upon Hull, United Kingdom",2021,65.6,49.9,67.2
+"Zadar, Croatia",2021,65.3,56.0,63.8
+"Catania, Italy",2021,63.0,47.0,63.7
+"Thessaloniki, Greece",2021,62.9,48.2,59.5
+"Ljubljana, Slovenia",2021,62.6,53.2,55.4
+"Palma de Mallorca, Spain",2021,62.5,49.1,70.2
+"Bari, Italy",2021,62.1,51.6,67.5
+"Heraklion, Greece",2021,61.0,46.8,47.6
+"Athens, Greece",2021,61.0,48.2,59.0
+"Zaragoza (Saragossa), Spain",2021,60.8,52.8,58.4
+"Palermo, Italy",2021,60.8,48.4,50.3
+"Patras, Greece",2021,60.5,46.1,44.9
+"Granada, Spain",2021,60.2,48.7,53.4
+"Tallinn, Estonia",2021,59.2,44.9,61.0
+"Split, Croatia",2021,58.0,50.9,49.2
+"Seville (Sevilla), Spain",2021,57.3,51.5,46.8
+"Alicante, Spain",2021,57.0,46.8,54.6
+"Malaga, Spain",2021,56.9,46.0,54.7
+"Tartu, Estonia",2021,56.7,45.8,56.8
+"Rijeka, Croatia",2021,56.6,49.0,52.4
+"Santa Cruz de Tenerife, Spain",2021,56.1,47.3,56.6
+"Maribor, Slovenia",2021,56.0,47.4,41.1
+"Murcia, Spain",2021,55.9,47.3,50.8
+"Riga, Latvia",2021,55.4,42.1,52.3
+"Valencia, Spain",2021,55.4,46.0,50.2
+"Funchal, Portugal",2021,55.3,42.6,42.2
+"Lisbon, Portugal",2021,55.0,42.2,47.3
+"Porto, Portugal",2021,54.3,44.4,44.1
+"Zagreb, Croatia",2021,54.1,45.1,46.1
+"Braga, Portugal",2021,53.4,45.5,38.4
+"Bratislava, Slovakia",2021,52.7,43.9,46.1
+"Coimbra, Portugal",2021,52.5,44.3,44.9
+"Prague, Czech Republic",2021,52.4,44.6,39.7
+"Klaipeda, Lithuania",2021,51.1,39.4,46.1
+"Aveiro, Portugal",2021,50.6,41.9,38.2
+"Kosice, Slovakia",2021,50.3,41.2,42.1
+"Brno, Czech Republic",2021,49.7,42.7,38.7
+"Vilnius, Lithuania",2021,48.8,37.3,50.8
+"Kaunas, Lithuania",2021,47.2,37.6,43.9
+"Warsaw, Poland",2021,46.7,37.2,42.2
+"Osijek, Croatia",2021,46.6,38.8,33.9
+"Olomouc, Czech Republic",2021,46.6,41.9,30.8
+"Ostrava, Czech Republic",2021,45.8,41.6,30.7
+"Budapest, Hungary",2021,45.4,37.2,37.2
+"Gdansk, Poland",2021,44.8,35.1,35.9
+"Sofia, Bulgaria",2021,43.9,37.2,36.9
+"Gdynia, Poland",2021,43.8,34.5,34.5
+"Wroclaw, Poland",2021,43.5,34.6,37.6
+"Poznan, Poland",2021,43.4,35.1,36.3
+"Krakow (Cracow), Poland",2021,43.0,34.3,36.7
+"Bucharest, Romania",2021,42.8,35.7,40.1
+"Podgorica, Montenegro",2021,42.6,33.8,32.4
+"Belgrade, Serbia",2021,42.6,31.2,36.6
+"Tirana, Albania",2021,42.1,34.4,31.6
+"Moscow, Russia",2021,41.5,31.9,42.9
+"Debrecen, Hungary",2021,41.3,34.7,34.1
+"Varna, Bulgaria",2021,41.3,36.0,32.7
+"Lodz, Poland",2021,41.3,32.3,32.8
+"Cluj-Napoca, Romania",2021,41.2,35.7,38.8
+"Szeged, Hungary",2021,41.2,35.8,30.1
+"Plovdiv, Bulgaria",2021,41.1,35.6,32.6
+"Constanta, Romania",2021,41.0,32.3,42.2
+"Banja Luka, Bosnia And Herzegovina",2021,40.9,34.8,27.9
+"Brasov, Romania",2021,40.4,35.7,34.7
+"Sarajevo, Bosnia And Herzegovina",2021,40.3,33.2,27.3
+"Lublin, Poland",2021,40.2,30.4,32.7
+"Burgas, Bulgaria",2021,40.1,33.8,33.9
+"Szczecin, Poland",2021,39.9,32.6,30.6
+"Novi Sad, Serbia",2021,39.8,30.3,30.9
+"Katowice, Poland",2021,39.7,31.3,30.2
+"Bialystok, Poland",2021,39.5,31.1,28.7
+"Rzeszow, Poland",2021,39.3,31.7,32.2
+"Vladivostok, Russia",2021,39.2,34.7,34.7
+"Sibiu, Romania",2021,39.0,35.3,32.7
+"Iasi, Romania",2021,39.0,33.8,30.5
+"Oradea, Romania",2021,38.3,33.0,29.8
+"Timisoara, Romania",2021,38.3,33.6,31.1
+"Ploiesti, Romania",2021,37.8,31.7,33.7
+"Arad, Romania",2021,37.4,34.3,25.6
+"Skopje, North Macedonia",2021,37.4,31.0,25.9
+"Craiova, Romania",2021,36.9,32.9,27.3
+"Saint Petersburg, Russia",2021,36.4,30.2,32.9
+"Nis, Serbia",2021,34.9,27.8,25.9
+"Chisinau, Moldova",2021,34.1,27.0,27.7
+"Nizhny Novgorod, Russia",2021,33.8,27.2,32.2
+"Tyumen, Russia",2021,33.5,28.3,35.1
+"Samara, Russia",2021,33.4,27.2,33.8
+"Irkutsk, Russia",2021,33.3,29.1,33.5
+"Rostov-on-Don (Rostov-na-donu), Russia",2021,32.7,26.2,33.7
+"Kaliningrad, Russia",2021,32.5,27.4,27.1
+"Krasnoyarsk, Russia",2021,32.4,28.8,30.4
+"Minsk, Belarus",2021,32.1,27.8,32.8
+"Novosibirsk, Russia",2021,31.9,28.4,26.8
+"Kiev (Kyiv), Ukraine",2021,31.9,26.8,25.8
+"Yekaterinburg, Russia",2021,31.9,25.7,28.4
+"Ufa, Russia",2021,31.7,25.6,30.4
+"Perm, Russia",2021,31.7,26.3,28.4
+"Voronezh, Russia",2021,31.6,26.6,30.1
+"Omsk, Russia",2021,31.4,28.6,26.9
+"Krasnodar, Russia",2021,31.2,25.8,29.2
+"Odessa (Odesa), Ukraine",2021,31.0,25.3,26.1
+"Kazan, Russia",2021,30.8,26.6,28.1
+"Tomsk, Russia",2021,30.8,28.1,23.1
+"Volgograd, Russia",2021,30.6,24.1,33.8
+"Saratov, Russia",2021,30.5,25.4,28.7
+"Chelyabinsk, Russia",2021,30.4,26.2,24.1
+"Kharkiv, Ukraine",2021,30.1,24.3,23.3
+"Izhevsk, Russia",2021,29.2,26.3,25.0
+"Dnipro, Ukraine",2021,29.1,22.9,24.4
+"Lviv, Ukraine",2021,29.1,26.0,22.4
+"Mykolaiv, Ukraine",2021,29.1,23.4,28.2
+"Vinnytsia, Ukraine",2021,28.8,25.5,21.0
+"Pristina, Kosovo (Disputed Territory)",2021,28.6,25.5,21.9
+"Ivano-Frankivsk, Ukraine",2021,28.2,24.4,20.3
+"Zaporizhzhya, Ukraine",2021,28.1,24.1,17.6
+"Sumy, Ukraine",2021,26.6,23.7,17.9
+"Ternopil, Ukraine",2021,26.6,24.0,16.3
+"Zurich, Switzerland",2022,131.2,136.1,132.5
+"Basel, Switzerland",2022,130.9,137.1,130.9
+"Zug, Switzerland",2022,128.1,132.6,130.9
+"Lugano, Switzerland",2022,124.0,129.2,119.8
+"Lausanne, Switzerland",2022,122.0,122.6,127.0
+"Bern, Switzerland",2022,118.2,118.4,120.9
+"Geneva, Switzerland",2022,114.1,112.7,126.3
+"Stavanger, Norway",2022,104.6,102.5,107.5
+"Oslo, Norway",2022,102.3,97.6,111.5
+"Bergen, Norway",2022,100.4,96.2,103.5
+"Trondheim, Norway",2022,99.4,95.1,103.2
+"Tromso, Norway",2022,99.0,97.7,103.5
+"Reykjavik, Iceland",2022,97.6,91.9,105.8
+"Saint Helier, Jersey",2022,96.5,79.9,109.5
+"Copenhagen, Denmark",2022,88.3,71.5,106.0
+"Aarhus, Denmark",2022,88.2,69.2,111.8
+"London, United Kingdom",2022,85.6,64.1,89.4
+"Nice, France",2022,84.6,83.4,87.6
+"Paris, France",2022,84.4,83.6,81.6
+"Luxembourg, Luxembourg",2022,83.0,75.8,95.2
+"Espoo, Finland",2022,82.5,74.5,100.7
+"Aalborg, Denmark",2022,82.4,71.2,93.3
+"Amsterdam, Netherlands",2022,80.8,64.5,85.6
+"Breda, Netherlands",2022,80.6,67.2,85.8
+"Haarlem, Netherlands",2022,79.8,66.3,79.4
+"Utrecht, Netherlands",2022,79.8,65.5,85.9
+"Brighton, United Kingdom",2022,79.6,63.4,86.9
+"Turku, Finland",2022,79.1,71.2,89.3
+"Dublin, Ireland",2022,79.0,63.6,83.3
+"Stockholm, Sweden",2022,78.9,70.6,82.0
+"Eindhoven, Netherlands",2022,78.2,64.1,78.1
+"Odense, Denmark",2022,78.2,63.2,90.8
+"Groningen, Netherlands",2022,77.9,65.8,77.8
+"Nijmegen, Netherlands",2022,77.8,65.8,79.6
+"Munich, Germany",2022,77.5,66.8,76.8
+"Galway, Ireland",2022,77.4,67.7,77.7
+"Innsbruck, Austria",2022,77.3,66.3,79.9
+"Lyon, France",2022,77.2,76.0,71.3
+"Leiden, Netherlands",2022,77.2,66.2,76.2
+"Helsinki, Finland",2022,77.2,69.7,83.7
+"Lund, Sweden",2022,76.6,72.6,72.5
+"Toulouse, France",2022,76.6,75.3,79.4
+"Rotterdam, Netherlands",2022,76.2,64.8,76.3
+"Cork, Ireland",2022,76.1,62.6,82.0
+"Guildford, United Kingdom",2022,76.0,66.5,74.9
+"Oxford, United Kingdom",2022,75.7,65.9,75.4
+"Lincoln, United Kingdom",2022,75.6,60.9,90.1
+"York, United Kingdom",2022,75.5,62.4,80.7
+"Leuven, Belgium",2022,75.3,64.6,85.8
+"Reading, United Kingdom",2022,75.3,63.4,85.8
+"Uppsala, Sweden",2022,75.1,68.0,76.4
+"Milan, Italy",2022,74.8,62.8,80.4
+"Sliema, Malta",2022,74.8,68.8,82.1
+"Graz, Austria",2022,74.6,70.7,62.7
+"Brussels, Belgium",2022,74.4,64.7,77.0
+"Limerick, Ireland",2022,74.1,61.1,77.5
+"The Hague (Den Haag), Netherlands",2022,73.9,64.7,76.4
+"Malmo, Sweden",2022,73.8,67.5,79.0
+"Enschede, Netherlands",2022,73.6,66.3,77.0
+"Maastricht, Netherlands",2022,73.6,66.0,72.8
+"Linz, Austria",2022,73.6,67.6,75.4
+"Edinburgh, United Kingdom",2022,73.1,59.7,84.7
+"Milton Keynes, United Kingdom",2022,73.1,60.6,73.6
+"Manchester, United Kingdom",2022,73.1,60.1,87.5
+"Cambridge, United Kingdom",2022,73.0,60.4,83.1
+"Gothenburg, Sweden",2022,73.0,65.0,77.3
+"Parma, Italy",2022,72.8,60.1,77.7
+"Genoa, Italy",2022,72.8,69.6,71.1
+"Frankfurt, Germany",2022,72.8,58.4,66.4
+"Grenoble, France",2022,72.7,72.2,66.8
+"Bergamo, Italy",2022,72.6,65.2,73.6
+"Derby, United Kingdom",2022,72.6,58.0,80.4
+"Delft, Netherlands",2022,72.5,66.0,63.1
+"Heidelberg, Germany",2022,72.1,52.7,77.4
+"Hamburg, Germany",2022,72.0,57.2,68.1
+"Trieste, Italy",2022,71.6,64.5,73.1
+"Liverpool, United Kingdom",2022,71.4,56.4,86.7
+"Nottingham, United Kingdom",2022,71.3,65.7,70.7
+"Antwerp, Belgium",2022,71.3,61.6,76.0
+"Bristol, United Kingdom",2022,71.3,56.7,83.2
+"Tampere, Finland",2022,71.2,61.8,84.1
+"Portsmouth, United Kingdom",2022,71.2,62.3,78.1
+"Bonn, Germany",2022,71.1,53.9,73.9
+"Marseille, France",2022,71.1,72.7,64.7
+"Rome, Italy",2022,71.0,62.7,70.3
+"Florence, Italy",2022,70.8,65.2,73.1
+"Plymouth, United Kingdom",2022,70.7,58.0,73.7
+"Oulu, Finland",2022,70.6,66.7,69.7
+"Salzburg, Austria",2022,70.5,67.0,68.5
+"Norwich, United Kingdom",2022,70.1,62.4,73.9
+"Gent, Belgium",2022,70.0,60.2,76.8
+"Exeter, United Kingdom",2022,69.9,54.9,74.2
+"Dortmund, Germany",2022,69.9,56.2,60.7
+"Bologna, Italy",2022,69.8,61.8,74.2
+"Brescia, Italy",2022,69.6,63.2,69.0
+"Cologne, Germany",2022,69.6,56.5,64.7
+"Berlin, Germany",2022,68.9,56.4,61.0
+"Cardiff, United Kingdom",2022,68.9,56.9,76.5
+"Glasgow, United Kingdom",2022,68.8,55.6,77.9
+"Augsburg, Germany",2022,68.5,55.0,67.0
+"Stuttgart, Germany",2022,68.4,55.5,71.3
+"Vienna, Austria",2022,68.4,61.7,66.9
+"Mannheim, Germany",2022,68.4,51.3,65.4
+"Dusseldorf, Germany",2022,68.3,52.6,68.8
+"Pisa, Italy",2022,68.2,66.1,66.8
+"Verona, Italy",2022,68.0,62.3,68.7
+"Southampton, United Kingdom",2022,67.6,55.7,69.6
+"Leeds, United Kingdom",2022,67.6,56.2,75.7
+"Treviso, Italy",2022,67.5,60.1,72.3
+"Birmingham, United Kingdom",2022,67.3,55.4,68.9
+"Hanover, Germany",2022,67.0,55.6,60.7
+"Nuremberg, Germany",2022,67.0,55.6,60.2
+"Coventry, United Kingdom",2022,66.9,58.1,63.7
+"Newcastle upon Tyne, United Kingdom",2022,66.9,56.1,71.1
+"Ulm, Germany",2022,66.7,50.4,68.6
+"Stoke-on-Trent, United Kingdom",2022,66.6,52.8,73.8
+"Dundee, United Kingdom",2022,66.5,56.2,73.5
+"Saarbrucken, Germany",2022,66.3,50.4,73.2
+"Cagliari, Italy",2022,66.1,58.2,67.4
+"Karlsruhe, Germany",2022,65.9,51.6,66.2
+"Sheffield, United Kingdom",2022,65.9,57.4,63.8
+"Belfast, United Kingdom",2022,65.7,57.7,74.0
+"Darmstadt, Germany",2022,65.5,53.0,60.5
+"Turin, Italy",2022,65.2,59.3,64.0
+"Best, Netherlands",2022,65.1,59.3,66.3
+"Padova, Italy",2022,64.9,52.2,70.0
+"Leicester, United Kingdom",2022,64.9,52.5,72.2
+"Freiburg im Breisgau, Germany",2022,64.7,50.0,62.7
+"Erlangen, Germany",2022,64.5,49.2,67.9
+"Bilbao, Spain",2022,63.8,57.8,62.0
+"Bournemouth, United Kingdom",2022,63.7,48.7,68.9
+"Essen, Germany",2022,63.6,47.3,65.8
+"Aberdeen, United Kingdom",2022,63.4,47.9,77.5
+"Leipzig, Germany",2022,62.8,47.9,55.9
+"Bari, Italy",2022,62.6,53.3,65.6
+"Dresden, Germany",2022,62.5,47.7,58.6
+"Naples, Italy",2022,62.3,53.2,59.3
+"Bremen, Germany",2022,62.2,48.7,61.6
+"Kingston upon Hull, United Kingdom",2022,62.1,52.7,63.9
+"Aachen, Germany",2022,61.8,49.5,58.0
+"Regensburg, Germany",2022,61.4,47.3,61.7
+"Barcelona, Spain",2022,61.2,49.4,61.9
+"Madrid, Spain",2022,59.0,49.1,62.3
+"Palma de Mallorca, Spain",2022,59.0,48.4,61.5
+"Athens, Greece",2022,59.0,47.0,60.8
+"Patras, Greece",2022,58.7,43.0,43.7
+"Thessaloniki, Greece",2022,58.4,43.9,55.3
+"Palermo, Italy",2022,58.0,49.5,52.1
+"Catania, Italy",2022,57.3,44.6,61.4
+"Ljubljana, Slovenia",2022,57.2,49.4,52.0
+"Heraklion, Greece",2022,57.1,47.3,44.7
+"Tallinn, Estonia",2022,55.7,42.7,58.5
+"Zaragoza (Saragossa), Spain",2022,54.8,48.8,54.8
+"Tartu, Estonia",2022,53.8,45.8,54.9
+"Vigo, Spain",2022,53.4,43.9,55.1
+"Seville (Sevilla), Spain",2022,53.3,49.6,47.3
+"Valencia, Spain",2022,53.0,45.3,55.2
+"Malaga, Spain",2022,52.5,44.1,51.6
+"Granada, Spain",2022,52.0,44.5,46.0
+"Prague, Czech Republic",2022,51.8,45.2,42.5
+"Murcia, Spain",2022,51.7,44.2,51.5
+"Lisbon, Portugal",2022,51.7,40.3,50.7
+"Maribor, Slovenia",2022,51.6,44.3,43.4
+"Split, Croatia",2022,51.6,44.7,46.6
+"Riga, Latvia",2022,51.5,39.0,51.0
+"Alicante, Spain",2022,51.5,43.1,52.1
+"Santa Cruz de Tenerife, Spain",2022,50.9,43.0,52.2
+"Cascais, Portugal",2022,50.9,38.2,55.2
+"Las Palmas de Gran Canaria, Spain",2022,50.5,45.6,47.9
+"Rijeka, Croatia",2022,50.1,44.3,46.9
+"Zagreb, Croatia",2022,49.9,42.0,40.4
+"Bratislava, Slovakia",2022,49.4,42.0,44.7
+"Porto, Portugal",2022,49.4,40.3,42.4
+"Brno, Czech Republic",2022,49.3,42.9,39.2
+"Funchal, Portugal",2022,49.2,38.9,40.1
+"Olomouc, Czech Republic",2022,48.2,44.0,33.2
+"Kosice, Slovakia",2022,48.2,39.3,44.5
+"Coimbra, Portugal",2022,47.4,39.9,38.2
+"Braga, Portugal",2022,47.0,39.3,39.0
+"Vilnius, Lithuania",2022,46.9,36.8,48.8
+"Ostrava, Czech Republic",2022,46.5,41.3,33.7
+"Aveiro, Portugal",2022,46.5,39.3,37.1
+"Budapest, Hungary",2022,46.1,39.2,42.0
+"Leiria, Portugal",2022,45.7,36.4,45.8
+"Kaunas, Lithuania",2022,44.7,36.2,45.8
+"Warsaw, Poland",2022,43.9,33.9,42.1
+"Osijek, Croatia",2022,43.6,37.2,35.4
+"Gdynia, Poland",2022,42.9,34.6,38.3
+"Sofia, Bulgaria",2022,42.2,36.7,38.8
+"Moscow, Russia",2022,42.2,33.4,44.9
+"Gdansk, Poland",2022,41.3,35.0,35.0
+"Krakow (Cracow), Poland",2022,41.3,33.1,37.8
+"Wroclaw, Poland",2022,41.1,33.9,35.1
+"Pecs, Hungary",2022,40.8,37.7,33.4
+"Poznan, Poland",2022,40.7,33.9,35.7
+"Katowice, Poland",2022,40.3,34.4,33.4
+"Cluj-Napoca, Romania",2022,40.2,35.4,36.6
+"Bucharest, Romania",2022,40.1,33.5,39.4
+"Szeged, Hungary",2022,40.1,35.4,32.3
+"Belgrade, Serbia",2022,40.0,30.1,34.5
+"Debrecen, Hungary",2022,40.0,37.0,30.4
+"Podgorica, Montenegro",2022,39.3,32.9,30.7
+"Szczecin, Poland",2022,39.3,33.7,32.3
+"Varna, Bulgaria",2022,39.1,34.3,36.3
+"Tirana, Albania",2022,38.7,31.0,29.9
+"Plovdiv, Bulgaria",2022,38.4,34.5,31.1
+"Sarajevo, Bosnia And Herzegovina",2022,38.4,32.3,27.8
+"Lublin, Poland",2022,38.0,30.3,31.1
+"Lodz, Poland",2022,37.9,31.5,30.2
+"Saint Petersburg, Russia",2022,37.8,32.3,36.5
+"Banja Luka, Bosnia And Herzegovina",2022,37.6,32.6,27.1
+"Novi Sad, Serbia",2022,37.4,29.5,29.8
+"Constanta, Romania",2022,37.3,30.7,37.3
+"Iasi, Romania",2022,37.1,31.3,33.6
+"Burgas, Bulgaria",2022,36.8,32.3,34.4
+"Brasov, Romania",2022,36.6,34.0,31.0
+"Sibiu, Romania",2022,36.2,32.8,33.8
+"Timisoara, Romania",2022,36.2,32.2,32.5
+"Oradea, Romania",2022,35.3,32.1,28.5
+"Skopje, North Macedonia",2022,34.9,28.8,25.7
+"Craiova, Romania",2022,34.9,31.6,28.0
+"Arad, Romania",2022,34.5,32.7,25.0
+"Kiev (Kyiv), Ukraine",2022,34.1,28.9,30.7
+"Kazan, Russia",2022,34.0,29.7,32.7
+"Nizhny Novgorod, Russia",2022,33.9,27.3,35.0
+"Nis, Serbia",2022,33.4,26.5,25.0
+"Yekaterinburg, Russia",2022,33.2,29.5,27.8
+"Minsk, Belarus",2022,32.8,28.5,33.5
+"Krasnodar, Russia",2022,32.7,28.0,33.8
+"Novosibirsk, Russia",2022,32.3,28.7,31.3
+"Rostov-on-Don (Rostov-na-donu), Russia",2022,32.1,26.6,30.1
+"Odessa (Odesa), Ukraine",2022,31.9,26.5,30.2
+"Chisinau, Moldova",2022,31.8,25.5,26.6
+"Kharkiv, Ukraine",2022,30.5,26.1,24.6
+"Lviv, Ukraine",2022,29.7,26.6,24.3
+"Dnipro, Ukraine",2022,29.3,24.6,23.7
+"Pristina, Kosovo (Disputed Territory)",2022,26.2,23.0,19.7
+"Basel, Switzerland",2023,127.0,133.2,119.6
+"Zurich, Switzerland",2023,120.8,116.8,119.0
+"Lausanne, Switzerland",2023,119.7,116.3,113.0
+"Zug, Switzerland",2023,118.5,112.8,126.6
+"Bern, Switzerland",2023,116.1,118.4,108.2
+"Geneva, Switzerland",2023,107.1,102.3,113.6
+"Oslo, Norway",2023,93.5,85.5,98.2
+"Stavanger, Norway",2023,91.0,83.4,93.5
+"Bergen, Norway",2023,90.0,86.0,86.4
+"Trondheim, Norway",2023,86.7,79.5,92.5
+"Tromso, Norway",2023,86.4,80.1,96.8
+"Saint Helier, Jersey",2023,86.0,65.0,111.9
+"Reykjavik, Iceland",2023,85.8,80.6,90.2
+"Odense, Denmark",2023,85.0,73.8,102.4
+"Copenhagen, Denmark",2023,82.3,63.6,98.3
+"Aarhus, Denmark",2023,80.7,63.0,93.3
+"Espoo, Finland",2023,77.3,69.5,86.3
+"Dublin, Ireland",2023,77.1,59.1,83.9
+"Nice, France",2023,77.0,70.8,82.1
+"Aalborg, Denmark",2023,76.9,64.2,86.0
+"Haarlem, Netherlands",2023,76.4,59.0,78.4
+"Paris, France",2023,76.1,74.2,69.8
+"Luxembourg, Luxembourg",2023,74.6,66.3,84.7
+"Utrecht, Netherlands",2023,74.4,60.4,73.7
+"Lyon, France",2023,74.2,70.8,67.2
+"London, United Kingdom",2023,74.2,53.4,77.9
+"Milan, Italy",2023,73.6,60.7,80.8
+"Munich, Germany",2023,73.1,63.0,66.6
+"Nijmegen, Netherlands",2023,72.9,58.9,72.8
+"Amsterdam, Netherlands",2023,71.4,56.0,76.2
+"Breda, Netherlands",2023,71.2,58.8,74.3
+"Valletta, Malta",2023,70.9,58.2,73.4
+"Stockholm, Sweden",2023,70.8,63.1,66.5
+"Hamburg, Germany",2023,70.4,54.8,62.6
+"Maastricht, Netherlands",2023,70.3,59.3,65.7
+"Turku, Finland",2023,70.2,60.2,78.5
+"Frankfurt, Germany",2023,70.1,55.3,63.2
+"Groningen, Netherlands",2023,70.1,57.6,72.4
+"Cambridge, United Kingdom",2023,69.8,56.8,71.8
+"Innsbruck, Austria",2023,69.7,57.4,70.4
+"Berlin, Germany",2023,69.7,56.6,60.3
+"Guildford, United Kingdom",2023,69.3,58.7,70.0
+"Galway, Ireland",2023,69.2,57.2,69.0
+"Antwerp, Belgium",2023,69.1,53.9,78.3
+"Toulouse, France",2023,69.0,66.6,68.1
+"Helsinki, Finland",2023,68.9,59.0,74.2
+"Brussels, Belgium",2023,68.8,57.9,70.4
+"Cork, Ireland",2023,68.8,52.9,73.6
+"Eindhoven, Netherlands",2023,68.5,56.9,66.4
+"Graz, Austria",2023,68.1,63.4,57.4
+"Dusseldorf, Germany",2023,68.1,58.2,61.3
+"Grenoble, France",2023,67.5,65.8,60.1
+"Rotterdam, Netherlands",2023,67.2,58.1,65.2
+"Brighton, United Kingdom",2023,67.2,53.4,71.2
+"Salzburg, Austria",2023,67.1,57.4,66.5
+"Leuven, Belgium",2023,67.0,54.6,71.6
+"Bonn, Germany",2023,67.0,50.2,67.8
+"Linz, Austria",2023,66.7,58.8,64.5
+"Florence, Italy",2023,66.7,60.0,65.0
+"Nantes, France",2023,66.7,64.3,62.7
+"Heidelberg, Germany",2023,66.2,50.1,64.5
+"Gent, Belgium",2023,66.2,54.0,72.7
+"Bologna, Italy",2023,66.2,54.1,68.6
+"Rome, Italy",2023,66.1,57.3,68.2
+"Cologne, Germany",2023,66.1,53.3,58.6
+"Sliema, Malta",2023,65.8,57.4,69.3
+"Bristol, United Kingdom",2023,65.6,49.9,72.1
+"Karlsruhe, Germany",2023,65.6,56.0,58.3
+"Limerick, Ireland",2023,65.5,53.6,69.0
+"Oxford, United Kingdom",2023,65.5,55.0,62.2
+"Genoa, Italy",2023,65.5,60.2,62.5
+"Marseille, France",2023,65.5,64.3,61.4
+"Delft, Netherlands",2023,65.4,57.7,55.7
+"Mannheim, Germany",2023,65.4,52.9,56.9
+"Trento, Italy",2023,65.3,57.4,63.1
+"Reading, United Kingdom",2023,65.2,52.3,79.6
+"Bergamo, Italy",2023,65.2,54.8,62.0
+"Dortmund, Germany",2023,65.1,54.8,54.5
+"Trieste, Italy",2023,64.9,54.7,66.0
+"Lund, Sweden",2023,64.7,58.6,55.0
+"Parma, Italy",2023,64.7,52.4,66.4
+"Freiburg im Breisgau, Germany",2023,64.7,53.3,59.1
+"Uppsala, Sweden",2023,64.3,54.9,64.6
+"Brescia, Italy",2023,64.2,56.2,62.5
+"Enschede, Netherlands",2023,64.1,57.4,65.5
+"Stuttgart, Germany",2023,64.1,51.5,61.0
+"Manchester, United Kingdom",2023,64.0,50.2,71.3
+"Treviso, Italy",2023,63.7,52.1,66.0
+"Tampere, Finland",2023,63.7,52.8,71.3
+"Bremen, Germany",2023,63.6,55.5,56.8
+"Liverpool, United Kingdom",2023,63.6,48.9,72.2
+"Bournemouth, United Kingdom",2023,63.4,49.2,79.6
+"Glasgow, United Kingdom",2023,63.3,48.5,70.1
+"Padova, Italy",2023,62.8,50.2,61.4
+"Malmo, Sweden",2023,62.7,55.4,61.4
+"The Hague (Den Haag), Netherlands",2023,62.7,52.7,62.3
+"Cagliari, Italy",2023,62.7,53.5,61.4
+"Nottingham, United Kingdom",2023,62.5,55.9,60.5
+"Plymouth, United Kingdom",2023,62.4,47.2,63.3
+"Lille, France",2023,62.4,55.1,60.7
+"Hanover, Germany",2023,62.3,51.6,53.8
+"Gothenburg, Sweden",2023,62.2,55.5,57.3
+"Leeds, United Kingdom",2023,62.0,49.2,60.8
+"Bari, Italy",2023,61.9,52.2,55.6
+"Vienna, Austria",2023,61.8,54.1,66.2
+"Belfast, United Kingdom",2023,61.8,50.3,71.9
+"Verona, Italy",2023,61.4,53.2,59.3
+"Derby, United Kingdom",2023,61.4,49.0,64.9
+"Edinburgh, United Kingdom",2023,61.4,47.5,71.1
+"Turin, Italy",2023,61.2,53.9,59.1
+"Newcastle upon Tyne, United Kingdom",2023,61.0,49.8,68.3
+"Leipzig, Germany",2023,60.9,48.6,51.8
+"Norwich, United Kingdom",2023,60.9,46.7,75.4
+"Southampton, United Kingdom",2023,60.6,47.0,61.4
+"Essen, Germany",2023,60.6,47.0,54.1
+"Nuremberg, Germany",2023,59.9,47.7,52.9
+"Athens, Greece",2023,59.8,46.4,55.1
+"Exeter, United Kingdom",2023,59.8,45.5,63.2
+"Sheffield, United Kingdom",2023,59.8,46.8,58.6
+"Tallinn, Estonia",2023,59.6,44.3,61.5
+"Aachen, Germany",2023,59.4,50.1,52.1
+"Portsmouth, United Kingdom",2023,59.1,51.5,60.5
+"Cardiff, United Kingdom",2023,59.1,47.0,68.2
+"Coventry, United Kingdom",2023,58.8,45.3,51.3
+"Barcelona, Spain",2023,58.7,45.3,60.8
+"Dresden, Germany",2023,58.6,45.6,50.8
+"Aberdeen, United Kingdom",2023,58.6,46.7,66.5
+"Birmingham, United Kingdom",2023,58.2,46.7,57.3
+"Naples, Italy",2023,57.5,46.4,57.3
+"Dundee, United Kingdom",2023,57.1,47.9,60.9
+"Bilbao, Spain",2023,57.1,50.3,54.5
+"Leicester, United Kingdom",2023,57.0,43.7,64.6
+"Palermo, Italy",2023,56.1,46.0,48.9
+"Thessaloniki, Greece",2023,55.8,43.1,51.2
+"Riga, Latvia",2023,54.9,42.5,50.3
+"Prague, Czech Republic",2023,54.6,46.5,42.4
+"Madrid, Spain",2023,54.5,43.5,53.3
+"Palma de Mallorca, Spain",2023,54.2,41.7,54.3
+"Ljubljana, Slovenia",2023,54.1,46.0,45.2
+"Heraklion, Greece",2023,53.2,40.7,43.0
+"Zadar, Croatia",2023,53.2,45.4,50.4
+"Catania, Italy",2023,52.9,42.4,50.4
+"Larissa, Greece",2023,52.9,40.7,48.8
+"Tartu, Estonia",2023,52.7,44.1,52.2
+"Dubrovnik, Croatia",2023,51.8,38.4,53.4
+"Vilnius, Lithuania",2023,51.6,41.5,52.0
+"Lisbon, Portugal",2023,51.5,40.8,51.1
+"Valencia, Spain",2023,51.4,45.3,50.5
+"Pamplona, Spain",2023,51.2,45.9,50.7
+"Zagreb, Croatia",2023,51.0,42.8,45.1
+"Oviedo, Spain",2023,50.4,43.2,47.7
+"Bratislava, Slovakia",2023,50.4,43.8,43.0
+"Alicante, Spain",2023,50.2,39.9,51.0
+"Seville (Sevilla), Spain",2023,49.9,44.6,43.7
+"Granada, Spain",2023,49.8,41.9,48.2
+"Malaga, Spain",2023,49.3,39.4,46.2
+"Vladivostok, Russia",2023,49.0,43.3,35.7
+"Brno, Czech Republic",2023,48.5,39.6,36.6
+"Porto, Portugal",2023,48.3,39.0,40.9
+"Kaunas, Lithuania",2023,48.2,39.3,45.5
+"Olomouc, Czech Republic",2023,47.8,41.9,33.8
+"Plzen, Czech Republic",2023,47.7,38.7,37.8
+"Ostrava, Czech Republic",2023,47.7,39.7,36.4
+"Maribor, Slovenia",2023,47.6,41.0,38.3
+"Murcia, Spain",2023,47.5,35.9,50.5
+"Las Palmas de Gran Canaria, Spain",2023,47.3,41.7,40.4
+"Cascais, Portugal",2023,46.7,35.0,47.4
+"Santa Cruz de Tenerife, Spain",2023,46.7,40.1,43.9
+"Kosice, Slovakia",2023,46.3,40.2,35.3
+"Moscow, Russia",2023,46.2,36.1,49.8
+"Sofia, Bulgaria",2023,46.2,40.5,43.1
+"Rijeka, Croatia",2023,45.9,40.1,41.6
+"Split, Croatia",2023,45.6,39.8,41.1
+"Zaragoza (Saragossa), Spain",2023,45.5,37.8,42.7
+"Funchal, Portugal",2023,45.3,33.2,38.5
+"Budapest, Hungary",2023,45.3,40.5,36.9
+"Klaipeda, Lithuania",2023,45.1,36.1,40.2
+"Saint Petersburg, Russia",2023,44.8,35.3,41.4
+"Vigo, Spain",2023,44.5,36.1,44.1
+"Warsaw, Poland",2023,44.0,35.1,41.6
+"Coimbra, Portugal",2023,43.7,35.6,36.1
+"Bucharest, Romania",2023,43.2,35.7,44.2
+"Braga, Portugal",2023,43.0,36.2,36.7
+"Aveiro, Portugal",2023,42.9,36.5,34.9
+"Leiria, Portugal",2023,42.8,31.3,36.6
+"Belgrade, Serbia",2023,42.4,34.7,37.3
+"Yekaterinburg, Russia",2023,42.0,36.6,35.4
+"Budva, Montenegro",2023,41.6,31.6,39.6
+"Osijek, Croatia",2023,41.5,35.3,30.6
+"Cluj-Napoca, Romania",2023,41.3,35.6,36.8
+"Krakow (Cracow), Poland",2023,41.2,32.5,37.5
+"Wroclaw, Poland",2023,41.1,31.8,37.0
+"Novosibirsk, Russia",2023,41.1,34.6,38.5
+"Tirana, Albania",2023,41.0,34.3,32.0
+"Constanta, Romania",2023,41.0,33.6,36.5
+"Gdynia, Poland",2023,40.5,31.3,37.8
+"Varna, Bulgaria",2023,40.1,34.4,34.0
+"Kazan, Russia",2023,40.0,34.0,33.6
+"Krasnodar, Russia",2023,39.9,30.9,46.0
+"Gdansk, Poland",2023,39.6,31.5,34.2
+"Katowice, Poland",2023,39.5,31.5,33.4
+"Szeged, Hungary",2023,39.1,37.0,29.1
+"Brasov, Romania",2023,38.9,33.3,34.2
+"Kaliningrad, Russia",2023,38.7,34.0,35.2
+"Voronezh, Russia",2023,38.7,31.7,40.9
+"Sarajevo, Bosnia And Herzegovina",2023,38.6,32.6,27.1
+"Bialystok, Poland",2023,38.6,31.3,31.0
+"Plovdiv, Bulgaria",2023,38.4,34.9,33.4
+"Szczecin, Poland",2023,38.3,32.2,33.5
+"Samara, Russia",2023,38.2,30.2,39.2
+"Podgorica, Montenegro",2023,38.2,33.3,28.4
+"Nizhny Novgorod, Russia",2023,37.9,31.5,34.8
+"Poznan, Poland",2023,37.8,30.9,34.1
+"Burgas, Bulgaria",2023,37.4,33.2,34.3
+"Oradea, Romania",2023,37.3,33.8,37.3
+"Ufa, Russia",2023,37.3,32.0,32.4
+"Novi Sad, Serbia",2023,37.2,31.6,29.0
+"Perm, Russia",2023,37.2,32.8,36.0
+"Minsk, Belarus",2023,37.1,32.1,40.3
+"Lodz, Poland",2023,36.9,28.6,31.5
+"Skopje, North Macedonia",2023,36.8,31.3,28.2
+"Timisoara, Romania",2023,36.7,31.0,32.5
+"Banja Luka, Bosnia And Herzegovina",2023,36.6,31.4,24.9
+"Iasi, Romania",2023,36.6,30.6,32.5
+"Rostov-on-Don (Rostov-na-donu), Russia",2023,36.6,32.0,33.6
+"Debrecen, Hungary",2023,35.7,31.6,29.3
+"Tuzla, Bosnia And Herzegovina",2023,35.5,30.0,23.9
+"Lublin, Poland",2023,35.4,29.1,29.2
+"Craiova, Romania",2023,35.1,29.0,29.6
+"Sibiu, Romania",2023,34.7,29.6,30.3
+"Chisinau, Moldova",2023,33.9,28.0,28.3
+"Nis, Serbia",2023,33.2,26.1,27.2
+"Kiev (Kyiv), Ukraine",2023,30.8,25.8,26.6
+"Pristina, Kosovo (Disputed Territory)",2023,29.9,25.5,23.3
+"Dnipro, Ukraine",2023,27.1,22.7,24.0
+"Odessa (Odesa), Ukraine",2023,26.6,22.8,22.1
+"Lviv, Ukraine",2023,26.2,22.3,19.7
+"Kharkiv, Ukraine",2023,24.5,20.8,19.4
+"Basel, Switzerland",2024,120.2,135.7,106.7
+"Zurich, Switzerland",2024,118.3,121.0,109.0
+"Lausanne, Switzerland",2024,117.7,123.3,106.2
+"Bern, Switzerland",2024,110.5,108.3,96.5
+"Geneva, Switzerland",2024,109.8,114.0,107.3
+"Reykjavik, Iceland",2024,88.5,90.1,92.6
+"Trondheim, Norway",2024,86.3,77.9,87.9
+"Bergen, Norway",2024,84.5,83.1,81.9
+"Stavanger, Norway",2024,82.5,77.1,83.9
+"London, United Kingdom",2024,80.1,64.2,79.7
+"Oslo, Norway",2024,80.0,80.1,75.8
+"Copenhagen, Denmark",2024,79.0,67.5,89.2
+"Aarhus, Denmark",2024,77.0,70.1,81.7
+"Espoo, Finland",2024,75.7,71.9,81.3
+"Paris, France",2024,75.4,78.7,70.1
+"Dublin, Ireland",2024,73.4,63.3,76.7
+"Oxford, United Kingdom",2024,72.6,69.1,64.2
+"Bordeaux, France",2024,71.2,78.8,62.6
+"Salzburg, Austria",2024,70.9,69.1,61.8
+"Amsterdam, Netherlands",2024,69.9,58.1,76.7
+"Hamburg, Germany",2024,69.8,61.4,64.9
+"Edinburgh, United Kingdom",2024,69.7,64.0,70.6
+"Milan, Italy",2024,69.7,65.0,70.1
+"Helsinki, Finland",2024,69.4,65.2,71.8
+"Cambridge, United Kingdom",2024,69.2,64.0,69.7
+"Lyon, France",2024,68.9,73.0,57.1
+"Brighton, United Kingdom",2024,68.8,60.6,68.0
+"Stockholm, Sweden",2024,68.8,65.3,63.1
+"Cork, Ireland",2024,68.7,62.1,66.0
+"Essen, Germany",2024,67.8,59.5,54.7
+"Dusseldorf, Germany",2024,67.8,62.7,63.0
+"Maastricht, Netherlands",2024,67.4,59.0,59.1
+"Brussels, Belgium",2024,67.3,62.2,69.8
+"Antwerp, Belgium",2024,67.1,59.1,71.2
+"Linz, Austria",2024,67.1,67.0,57.8
+"Manchester, United Kingdom",2024,67.0,59.7,66.2
+"Munich, Germany",2024,66.7,58.6,61.9
+"Coventry, United Kingdom",2024,66.6,58.1,65.6
+"Liverpool, United Kingdom",2024,66.4,57.6,64.1
+"Freiburg im Breisgau, Germany",2024,66.3,63.7,53.9
+"Erlangen, Germany",2024,66.3,58.4,54.8
+"Vienna, Austria",2024,66.2,65.0,61.1
+"Glasgow, United Kingdom",2024,66.2,58.3,64.5
+"Bonn, Germany",2024,65.9,58.2,62.2
+"Berlin, Germany",2024,65.7,59.2,55.3
+"Gent, Belgium",2024,65.7,58.0,72.0
+"Mannheim, Germany",2024,65.5,59.3,47.9
+"Florence, Italy",2024,65.4,63.3,62.3
+"Bologna, Italy",2024,65.3,62.5,64.0
+"Montpellier, France",2024,65.3,70.8,52.9
+"Graz, Austria",2024,65.2,61.9,56.1
+"Luxembourg, Luxembourg",2024,65.2,64.6,72.5
+"Aberdeen, United Kingdom",2024,65.1,56.1,61.3
+"Nottingham, United Kingdom",2024,64.8,62.2,55.9
+"Hanover, Germany",2024,64.7,57.5,59.6
+"Heidelberg, Germany",2024,64.6,60.7,58.3
+"Malmo, Sweden",2024,64.6,64.8,55.2
+"Nuremberg, Germany",2024,64.6,58.8,61.5
+"Bristol, United Kingdom",2024,64.4,57.5,64.6
+"Eindhoven, Netherlands",2024,64.4,57.4,61.8
+"Utrecht, Netherlands",2024,64.3,56.7,63.3
+"Bremen, Germany",2024,64.1,59.1,52.4
+"Frankfurt, Germany",2024,63.9,56.9,60.5
+"Sheffield, United Kingdom",2024,63.4,54.3,57.8
+"Uppsala, Sweden",2024,63.1,62.1,55.2
+"Newcastle upon Tyne, United Kingdom",2024,63.0,58.1,61.6
+"Groningen, Netherlands",2024,62.8,57.4,63.1
+"Belfast, United Kingdom",2024,62.7,54.2,76.0
+"Leeds, United Kingdom",2024,62.6,51.8,64.5
+"Parma, Italy",2024,62.4,58.3,59.2
+"Galway, Ireland",2024,62.4,58.2,59.6
+"Genoa, Italy",2024,62.3,61.3,55.7
+"Gothenburg, Sweden",2024,62.0,61.3,54.2
+"Leipzig, Germany",2024,61.9,59.6,48.9
+"Rotterdam, Netherlands",2024,61.9,57.2,56.4
+"Stuttgart, Germany",2024,61.7,58.3,53.9
+"Tampere, Finland",2024,61.7,59.2,62.0
+"Dresden, Germany",2024,61.7,54.8,53.0
+"Birmingham, United Kingdom",2024,61.6,51.9,60.8
+"Delft, Netherlands",2024,61.5,58.2,56.1
+"Aachen, Germany",2024,61.3,56.7,52.1
+"Cologne, Germany",2024,61.2,59.7,50.7
+"Padova, Italy",2024,60.9,55.8,55.5
+"Augsburg, Germany",2024,60.6,57.3,48.6
+"Cardiff, United Kingdom",2024,60.5,54.3,58.3
+"The Hague (Den Haag), Netherlands",2024,59.6,55.0,56.1
+"Turin, Italy",2024,59.6,58.4,55.2
+"Sliema, Malta",2024,59.5,55.1,60.7
+"Leuven, Belgium",2024,58.3,52.6,55.1
+"Rome, Italy",2024,57.9,53.6,55.8
+"Athens, Greece",2024,55.9,49.5,54.9
+"Naples, Italy",2024,55.7,52.6,53.3
+"Tallinn, Estonia",2024,55.6,46.0,55.3
+"Thessaloniki, Greece",2024,55.5,48.6,51.6
+"Tartu, Estonia",2024,54.5,48.7,46.2
+"Bilbao, Spain",2024,54.2,51.9,51.6
+"Barcelona, Spain",2024,53.7,47.6,52.9
+"Heraklion, Greece",2024,53.2,51.0,46.0
+"Ljubljana, Slovenia",2024,53.2,49.6,46.2
+"Madrid, Spain",2024,52.7,49.2,52.9
+"Riga, Latvia",2024,52.5,43.2,47.0
+"Bratislava, Slovakia",2024,52.0,49.3,41.2
+"Prague, Czech Republic",2024,51.5,45.5,38.9
+"Lisbon, Portugal",2024,51.1,44.9,47.5
+"Seville (Sevilla), Spain",2024,50.8,48.3,42.9
+"Alicante, Spain",2024,50.4,48.8,44.5
+"Vilnius, Lithuania",2024,50.2,44.4,51.1
+"Zagreb, Croatia",2024,49.7,45.4,46.9
+"Vigo, Spain",2024,49.0,45.5,39.4
+"Ostrava, Czech Republic",2024,48.3,44.7,36.4
+"Rijeka, Croatia",2024,48.1,42.7,45.1
+"Malaga, Spain",2024,47.8,42.5,44.0
+"Plzen, Czech Republic",2024,47.2,45.3,32.7
+"Budapest, Hungary",2024,46.8,42.2,42.3
+"Kosice, Slovakia",2024,46.2,43.4,31.5
+"Warsaw, Poland",2024,46.0,38.2,41.4
+"Kaunas, Lithuania",2024,45.9,42.9,38.4
+"Coimbra, Portugal",2024,45.7,42.4,36.2
+"Porto, Portugal",2024,45.6,43.2,35.7
+"Split, Croatia",2024,45.1,42.8,44.0
+"Valencia, Spain",2024,45.1,44.0,40.9
+"Brno, Czech Republic",2024,44.8,42.5,30.5
+"Krakow (Cracow), Poland",2024,44.8,38.1,40.1
+"Tirana, Albania",2024,44.6,42.2,39.2
+"Budva, Montenegro",2024,44.5,36.8,41.0
+"Braga, Portugal",2024,44.2,39.8,37.1
+"Osijek, Croatia",2024,43.9,40.7,32.3
+"Wroclaw, Poland",2024,43.1,36.6,37.8
+"Gdansk, Poland",2024,42.8,36.4,38.9
+"Belgrade, Serbia",2024,42.7,38.1,38.0
+"Poznan, Poland",2024,42.1,37.5,35.6
+"Gdynia, Poland",2024,42.1,34.1,36.5
+"Katowice, Poland",2024,42.0,37.4,35.4
+"Sofia, Bulgaria",2024,41.6,39.7,36.5
+"Cluj-Napoca, Romania",2024,41.6,39.3,39.2
+"Bucharest, Romania",2024,41.3,37.7,40.8
+"Lodz, Poland",2024,41.3,34.1,35.2
+"Szeged, Hungary",2024,40.6,40.4,26.6
+"Szczecin, Poland",2024,40.1,35.3,35.1
+"Brasov, Romania",2024,40.1,38.4,37.8
+"Novi Sad, Serbia",2024,40.0,37.4,30.5
+"Debrecen, Hungary",2024,40.0,36.9,32.0
+"Podgorica, Montenegro",2024,39.7,36.6,29.4
+"Iasi, Romania",2024,38.8,34.8,35.8
+"Timisoara, Romania",2024,38.7,36.2,35.5
+"Varna, Bulgaria",2024,38.4,36.8,31.6
+"Burgas, Bulgaria",2024,38.3,36.6,35.0
+"Sibiu, Romania",2024,37.5,34.0,34.1
+"Banja Luka, Bosnia And Herzegovina",2024,37.1,34.7,26.7
+"Plovdiv, Bulgaria",2024,37.0,37.6,30.2
+"Sarajevo, Bosnia And Herzegovina",2024,36.8,34.0,23.8
+"Skopje, North Macedonia",2024,36.3,33.2,26.8
+"Chisinau, Moldova",2024,36.3,31.9,27.5
+"Moscow, Russia",2024,35.7,30.2,32.6
+"Nis, Serbia",2024,33.8,31.2,25.8
+"Vladivostok, Russia",2024,33.2,30.6,29.7
+"Pristina, Kosovo (Disputed Territory)",2024,32.4,29.7,21.9
+"Kiev (Kyiv), Ukraine",2024,32.3,28.7,29.2
+"Saint Petersburg, Russia",2024,31.3,26.9,28.2
+"Yekaterinburg, Russia",2024,29.8,26.0,26.0
+"Novosibirsk, Russia",2024,29.6,26.2,26.2
+"Kazan, Russia",2024,29.3,25.4,22.5
+"Odessa (Odesa), Ukraine",2024,29.3,27.0,24.6
+"Samara, Russia",2024,29.2,23.5,27.1
+"Nizhny Novgorod, Russia",2024,29.0,25.2,26.4
+"Kaliningrad, Russia",2024,29.0,26.1,24.6
+"Ufa, Russia",2024,28.8,25.2,24.7
+"Kharkiv, Ukraine",2024,28.7,26.4,22.6
+"Lviv, Ukraine",2024,28.6,27.1,20.4
+"Krasnodar, Russia",2024,28.6,24.4,29.3
+"Rostov-on-Don (Rostov-na-donu), Russia",2024,28.5,23.7,24.0
+"Dnipro, Ukraine",2024,28.4,25.8,23.9
+"Minsk, Belarus",2024,28.2,25.5,26.5
+"Perm, Russia",2024,27.1,25.1,25.2
+"Zurich, Switzerland",2025,103.8,103.2,104.1
+"Lausanne, Switzerland",2025,100.9,105.9,101.6
+"Geneva, Switzerland",2025,100.7,104.6,107.2
+"Basel, Switzerland",2025,98.0,103.9,102.9
+"Bern, Switzerland",2025,95.0,98.8,87.6
+"Reykjavik, Iceland",2025,83.7,89.9,97.0
+"London, United Kingdom",2025,77.9,61.6,79.9
+"Trondheim, Norway",2025,76.8,75.2,82.3
+"Oslo, Norway",2025,74.4,78.3,81.8
+"Bergen, Norway",2025,72.2,74.8,80.2
+"Copenhagen, Denmark",2025,71.3,63.4,86.3
+"Paris, France",2025,68.2,70.9,64.8
+"Amsterdam, Netherlands",2025,67.7,58.0,76.6
+"Aarhus, Denmark",2025,66.5,60.3,84.1
+"Luxembourg, Luxembourg",2025,66.0,66.1,77.2
+"Munich, Germany",2025,65.9,58.0,67.1
+"Haarlem, Netherlands",2025,65.3,58.6,78.6
+"Brighton, United Kingdom",2025,65.1,62.4,66.9
+"Dublin, Ireland",2025,64.9,57.9,73.2
+"Edinburgh, United Kingdom",2025,64.8,61.4,68.6
+"Helsinki, Finland",2025,63.6,62.5,72.6
+"Lyon, France",2025,63.2,70.5,60.6
+"Hamburg, Germany",2025,63.1,57.9,66.7
+"Cork, Ireland",2025,63.1,62.2,68.5
+"Aberdeen, United Kingdom",2025,62.3,57.2,64.3
+"Milan, Italy",2025,62.1,61.5,65.2
+"Brussels, Belgium",2025,61.9,60.8,72.2
+"Frankfurt, Germany",2025,61.8,57.6,62.4
+"Stockholm, Sweden",2025,61.8,58.0,64.3
+"Rotterdam, Netherlands",2025,61.5,57.7,70.3
+"Manchester, United Kingdom",2025,61.5,58.3,67.5
+"Bristol, United Kingdom",2025,61.3,57.0,68.1
+"Cologne, Germany",2025,61.3,59.5,57.5
+"Vienna, Austria",2025,61.2,62.5,60.5
+"Antwerp, Belgium",2025,61.2,60.1,73.8
+"Dusseldorf, Germany",2025,60.8,57.9,60.8
+"Glasgow, United Kingdom",2025,60.7,56.5,66.9
+"Stuttgart, Germany",2025,60.2,58.5,61.5
+"Utrecht, Netherlands",2025,60.2,56.6,65.0
+"Nuremberg, Germany",2025,60.0,57.2,61.7
+"Eindhoven, Netherlands",2025,59.9,55.3,64.1
+"Gent, Belgium",2025,59.8,58.1,73.4
+"Berlin, Germany",2025,59.6,55.1,60.1
+"Graz, Austria",2025,59.6,60.1,58.3
+"Essen, Germany",2025,59.1,57.3,55.1
+"Montpellier, France",2025,59.0,66.7,54.6
+"Bologna, Italy",2025,58.9,63.6,60.3
+"Karlsruhe, Germany",2025,58.9,57.7,56.6
+"Bremen, Germany",2025,58.6,58.8,56.5
+"Toulouse, France",2025,58.5,67.3,55.6
+"Leeds, United Kingdom",2025,58.3,56.1,63.3
+"The Hague (Den Haag), Netherlands",2025,58.3,57.4,61.4
+"Hanover, Germany",2025,58.1,55.8,58.5
+"Mannheim, Germany",2025,58.1,58.2,49.5
+"Tampere, Finland",2025,57.7,61.0,61.1
+"Aachen, Germany",2025,57.5,55.7,54.6
+"Liverpool, United Kingdom",2025,57.3,55.7,65.3
+"Birmingham, United Kingdom",2025,56.8,51.3,63.3
+"Leipzig, Germany",2025,56.4,59.0,52.7
+"Gothenburg, Sweden",2025,56.2,56.1,61.0
+"Sheffield, United Kingdom",2025,56.0,53.2,60.4
+"Dresden, Germany",2025,55.9,54.6,56.2
+"Malmo, Sweden",2025,55.8,60.4,57.1
+"Sliema, Malta",2025,55.5,54.7,62.8
+"Belfast, United Kingdom",2025,55.3,54.0,68.4
+"Groningen, Netherlands",2025,54.5,55.7,61.6
+"Padova, Italy",2025,53.6,54.0,54.9
+"Tallinn, Estonia",2025,52.7,47.8,58.6
+"Verona, Italy",2025,52.4,51.9,56.0
+"Turin, Italy",2025,51.3,54.8,53.3
+"Rome, Italy",2025,51.0,51.3,52.3
+"Naples, Italy",2025,50.7,49.9,52.3
+"Barcelona, Spain",2025,50.6,49.3,53.3
+"Madrid, Spain",2025,48.9,45.6,52.8
+"Ljubljana, Slovenia",2025,48.5,46.5,50.8
+"Athens, Greece",2025,47.8,46.4,51.8
+"Split, Croatia",2025,47.4,44.7,53.8
+"Thessaloniki, Greece",2025,46.9,44.5,52.4
+"Prague, Czech Republic",2025,46.1,42.2,39.8
+"Lisbon, Portugal",2025,46.1,43.5,46.5
+"Riga, Latvia",2025,45.5,41.2,48.5
+"Bratislava, Slovakia",2025,45.3,44.6,41.8
+"Vilnius, Lithuania",2025,45.2,40.3,51.2
+"Zagreb, Croatia",2025,43.1,41.7,43.6
+"Warsaw, Poland",2025,42.7,36.5,43.2
+"Porto, Portugal",2025,42.3,40.2,41.3
+"Kosice, Slovakia",2025,42.3,43.5,37.5
+"Tirana, Albania",2025,42.2,43.1,40.0
+"Kaunas, Lithuania",2025,42.2,40.8,42.6
+"Seville (Sevilla), Spain",2025,42.2,45.3,39.9
+"Brno, Czech Republic",2025,42.1,40.5,35.5
+"Malaga, Spain",2025,42.0,40.1,43.7
+"Valencia, Spain",2025,41.5,40.3,46.4
+"Plzen, Czech Republic",2025,41.1,41.5,34.3
+"Krakow (Cracow), Poland",2025,40.7,35.2,43.1
+"Gdansk, Poland",2025,40.2,34.7,42.0
+"Wroclaw, Poland",2025,39.9,35.9,41.0
+"Belgrade, Serbia",2025,39.6,36.5,41.2
+"Braga, Portugal",2025,39.4,39.5,37.2
+"Sofia, Bulgaria",2025,39.1,40.2,39.3
+"Katowice, Poland",2025,38.7,38.0,39.1
+"Poznan, Poland",2025,38.6,35.2,38.7
+"Budapest, Hungary",2025,38.6,36.5,38.9
+"Bucharest, Romania",2025,38.2,36.5,43.5
+"Lodz, Poland",2025,37.4,32.2,37.4
+"Constanta, Romania",2025,37.3,36.9,38.7
+"Cluj-Napoca, Romania",2025,37.2,36.1,42.5
+"Novi Sad, Serbia",2025,37.2,35.4,37.8
+"Szczecin, Poland",2025,35.8,32.6,37.3
+"Varna, Bulgaria",2025,35.7,35.6,37.4
+"Podgorica, Montenegro",2025,35.7,35.8,35.0
+"Brasov, Romania",2025,35.5,34.9,38.3
+"Timisoara, Romania",2025,34.7,34.2,39.3
+"Burgas, Bulgaria",2025,33.9,36.0,35.2
+"Banja Luka, Bosnia And Herzegovina",2025,33.7,34.6,29.0
+"Iasi, Romania",2025,33.7,33.4,34.2
+"Debrecen, Hungary",2025,33.4,33.5,31.3
+"Sarajevo, Bosnia And Herzegovina",2025,33.1,33.7,25.1
+"Plovdiv, Bulgaria",2025,33.0,35.5,32.0
+"Sibiu, Romania",2025,32.4,31.7,34.6
+"Chisinau, Moldova",2025,32.0,30.1,28.9
+"Skopje, North Macedonia",2025,31.8,31.5,26.8
+"Moscow, Russia",2025,30.8,27.1,32.9
+"Nis, Serbia",2025,30.5,30.7,26.8
+"Kiev (Kyiv), Ukraine",2025,27.9,28.0,25.6
+"Dnipro, Ukraine",2025,26.6,25.2,29.5
+"Minsk, Belarus",2025,26.2,26.2,28.0
+"Saint Petersburg, Russia",2025,25.8,24.5,24.9
+"Pristina, Kosovo (Disputed Territory)",2025,25.4,26.2,22.0
+"Odessa (Odesa), Ukraine",2025,25.0,25.3,23.5
+"Lviv, Ukraine",2025,24.4,25.0,21.6
+"Kharkiv, Ukraine",2025,24.3,24.5,22.9
+"Yekaterinburg, Russia",2025,22.8,22.3,22.9
+"Nizhny Novgorod, Russia",2025,22.5,21.6,22.8
+"Kazan, Russia",2025,22.1,20.7,22.3
+"Krasnodar, Russia",2025,21.9,20.1,23.2
+"Novosibirsk, Russia",2025,21.9,22.9,20.9
+"Kaliningrad, Russia",2025,21.8,21.8,22.1
+"Ufa, Russia",2025,21.7,20.9,21.3
+"Rostov-on-Don (Rostov-na-donu), Russia",2025,21.4,19.8,21.4
+"Perm, Russia",2025,20.4,20.4,20.9
+"Zurich, Switzerland",2026,118.5,115.4,121.0
+"Geneva, Switzerland",2026,116.5,114.3,121.8
+"Basel, Switzerland",2026,112.4,110.4,114.9
+"Lausanne, Switzerland",2026,111.5,108.9,116.2
+"Lugano, Switzerland",2026,110.1,107.3,125.3
+"Bern, Switzerland",2026,110.0,107.3,110.2
+"Reykjavik, Iceland",2026,98.9,105.2,109.3
+"Oslo, Norway",2026,90.2,90.7,99.1
+"London, United Kingdom",2026,87.5,68.9,89.7
+"Copenhagen, Denmark",2026,85.7,78.3,99.9
+"Bergen, Norway",2026,85.6,84.5,98.3
+"Trondheim, Norway",2026,84.9,88.0,89.8
+"Stavanger, Norway",2026,82.7,84.3,89.5
+"Amsterdam, Netherlands",2026,82.6,71.5,91.8
+"Aalborg, Denmark",2026,80.9,79.2,93.1
+"Luxembourg, Luxembourg",2026,80.6,78.5,90.7
+"Haarlem, Netherlands",2026,79.5,70.9,92.9
+"Aarhus, Denmark",2026,78.9,71.1,95.6
+"Stockholm, Sweden",2026,78.6,72.8,82.0
+"Paris, France",2026,78.6,77.9,75.2
+"Odense, Denmark",2026,77.3,74.3,103.0
+"Utrecht, Netherlands",2026,77.3,68.8,79.6
+"Dublin, Ireland",2026,76.7,71.7,89.2
+"Espoo, Finland",2026,76.4,75.6,85.2
+"Oxford, United Kingdom",2026,76.2,68.0,88.8
+"Munich, Germany",2026,76.1,63.5,81.9
+"Guildford, United Kingdom",2026,75.4,71.5,76.7
+"Strasbourg, France",2026,74.7,87.9,68.8
+"Rotterdam, Netherlands",2026,74.6,68.2,82.2
+"Brighton, United Kingdom",2026,74.5,67.7,79.9
+"Helsinki, Finland",2026,74.3,70.6,82.2
+"Delft, Netherlands",2026,74.2,70.7,87.1
+"Frankfurt, Germany",2026,74.0,66.8,75.7
+"Cambridge, United Kingdom",2026,73.9,66.4,82.8
+"Vienna, Austria",2026,73.9,74.0,75.0
+"Marseille, France",2026,73.9,89.3,70.6
+"Dusseldorf, Germany",2026,73.9,65.5,75.3
+"Brussels, Belgium",2026,73.5,72.0,89.6
+"Nice, France",2026,73.4,78.4,75.7
+"Heidelberg, Germany",2026,73.4,68.5,68.9
+"Gent, Belgium",2026,73.2,70.7,89.9
+"Milan, Italy",2026,73.1,70.3,78.2
+"Edinburgh, United Kingdom",2026,73.0,65.6,84.2
+"The Hague (Den Haag), Netherlands",2026,72.3,67.6,79.3
+"Lyon, France",2026,72.2,79.4,66.2
+"Cork, Ireland",2026,72.2,74.5,77.4
+"Galway, Ireland",2026,71.9,71.2,79.7
+"Hamburg, Germany",2026,71.9,63.8,75.1
+"Wiesbaden, Germany",2026,71.7,65.9,76.9
+"Eindhoven, Netherlands",2026,71.7,65.5,79.1
+"Antwerp, Belgium",2026,71.6,67.6,89.4
+"Darmstadt, Germany",2026,71.6,68.0,71.4
+"Stuttgart, Germany",2026,71.5,66.6,72.4
+"Cologne, Germany",2026,71.4,66.5,71.7
+"Reading, United Kingdom",2026,71.3,62.5,83.7
+"Graz, Austria",2026,71.3,72.7,71.6
+"Leiden, Netherlands",2026,71.2,67.1,72.8
+"Bristol, United Kingdom",2026,71.1,65.8,79.9
+"Augsburg, Germany",2026,70.9,66.6,72.3
+"Essen, Germany",2026,70.8,66.8,69.3
+"Southampton, United Kingdom",2026,70.4,64.0,82.8
+"Bordeaux, France",2026,70.1,75.4,71.3
+"Dortmund, Germany",2026,70.0,67.2,65.6
+"Manchester, United Kingdom",2026,70.0,67.8,75.3
+"Berlin, Germany",2026,70.0,63.0,68.1
+"Malmo, Sweden",2026,69.8,72.2,72.8
+"Kiel, Germany",2026,69.7,70.0,68.9
+"Florence, Italy",2026,69.5,73.1,75.3
+"Bonn, Germany",2026,69.4,69.4,63.7
+"Brescia, Italy",2026,69.3,71.3,77.3
+"Toulouse, France",2026,69.1,76.4,67.5
+"Nuremberg, Germany",2026,69.0,64.4,70.4
+"Dresden, Germany",2026,68.8,65.3,71.1
+"Karlsruhe, Germany",2026,68.7,67.8,65.3
+"Gothenburg, Sweden",2026,68.7,68.0,76.5
+"Groningen, Netherlands",2026,68.7,67.1,75.0
+"Birmingham, United Kingdom",2026,68.6,64.7,69.7
+"Turku, Finland",2026,68.6,66.6,81.3
+"Uppsala, Sweden",2026,68.5,70.6,70.4
+"Leeds, United Kingdom",2026,68.4,66.7,71.2
+"Bologna, Italy",2026,68.3,71.0,72.6
+"Mannheim, Germany",2026,68.3,67.5,60.2
+"Bremen, Germany",2026,68.2,67.3,66.5
+"Hanover, Germany",2026,67.9,64.8,66.2
+"Glasgow, United Kingdom",2026,67.8,64.3,72.2
+"Newcastle upon Tyne, United Kingdom",2026,67.7,62.3,77.4
+"Limerick, Ireland",2026,67.4,72.0,70.4
+"Milton Keynes, United Kingdom",2026,67.3,59.4,70.9
+"Leipzig, Germany",2026,67.3,66.3,62.6
+"York, United Kingdom",2026,67.2,61.8,81.6
+"Cardiff, United Kingdom",2026,67.0,66.2,72.6
+"Bournemouth, United Kingdom",2026,67.0,58.0,73.6
+"Erlangen, Germany",2026,66.8,68.8,61.0
+"Aachen, Germany",2026,66.8,64.4,61.6
+"Treviso, Italy",2026,66.6,63.6,76.0
+"Lille, France",2026,66.5,73.9,69.6
+"Bolzano-Bozen, Italy",2026,66.2,60.6,73.3
+"Liverpool, United Kingdom",2026,66.1,60.8,75.6
+"Belfast, United Kingdom",2026,65.9,67.5,74.6
+"Villach, Austria",2026,65.9,62.4,66.7
+"Grenoble, France",2026,65.9,70.1,62.4
+"Montpellier, France",2026,65.6,75.2,61.5
+"Lund, Sweden",2026,65.5,68.2,69.7
+"Nottingham, United Kingdom",2026,65.4,64.8,66.4
+"Coventry, United Kingdom",2026,64.8,66.1,68.9
+"Tallinn, Estonia",2026,64.8,58.8,70.8
+"Padova, Italy",2026,64.3,63.6,67.5
+"Trento, Italy",2026,64.0,59.7,72.5
+"Rome, Italy",2026,63.4,64.9,63.5
+"Sliema, Malta",2026,63.3,62.6,71.9
+"Sheffield, United Kingdom",2026,63.1,56.3,68.4
+"Cagliari, Italy",2026,62.9,65.8,72.3
+"Leuven, Belgium",2026,62.5,59.5,69.6
+"Genoa, Italy",2026,62.3,65.8,65.9
+"Trieste, Italy",2026,61.8,62.3,63.7
+"Bergamo, Italy",2026,61.2,61.8,65.5
+"Turin, Italy",2026,60.1,62.1,62.0
+"Madrid, Spain",2026,60.0,56.1,63.4
+"Valletta, Malta",2026,60.0,56.0,67.9
+"Reggio Nell'emilia, Italy",2026,59.8,60.3,65.3
+"Prague, Czech Republic",2026,59.6,52.9,50.5
+"Remagen, Germany",2026,59.3,56.1,49.7
+"Barcelona, Spain",2026,59.2,56.0,63.8
+"Naples, Italy",2026,59.0,59.0,61.4
+"Palma de Mallorca, Spain",2026,59.0,52.1,64.8
+"Split, Croatia",2026,58.6,53.1,66.3
+"Pisa, Italy",2026,58.2,61.6,57.4
+"Athens, Greece",2026,57.9,55.1,62.9
+"Ljubljana, Slovenia",2026,57.4,52.8,59.0
+"Tartu, Estonia",2026,57.1,50.0,66.6
+"Bari, Italy",2026,56.4,57.0,58.1
+"Heraklion, Greece",2026,55.3,53.9,53.3
+"Riga, Latvia",2026,54.9,48.4,59.6
+"Bilbao, Spain",2026,54.6,50.6,62.1
+"Bratislava, Slovakia",2026,54.5,52.9,49.9
+"Lisbon, Portugal",2026,54.2,50.1,53.1
+"Zagreb, Croatia",2026,53.7,51.9,54.7
+"Rijeka, Croatia",2026,53.6,49.4,56.9
+"Oviedo, Spain",2026,53.6,53.3,58.4
+"Warsaw, Poland",2026,53.5,46.4,52.5
+"Thessaloniki, Greece",2026,53.4,50.3,61.1
+"Brno, Czech Republic",2026,53.2,50.7,43.6
+"Vilnius, Lithuania",2026,53.0,45.9,58.3
+"Kaunas, Lithuania",2026,52.7,49.7,59.0
+"Kosice, Slovakia",2026,52.2,51.2,48.7
+"Catania, Italy",2026,51.9,46.7,56.5
+"Malaga, Spain",2026,51.4,49.4,58.3
+"Santa Cruz de Tenerife, Spain",2026,51.3,52.6,54.7
+"Budapest, Hungary",2026,51.1,47.8,50.5
+"Alicante, Spain",2026,50.9,51.8,53.7
+"Plzen, Czech Republic",2026,50.8,50.9,42.6
+"Valencia, Spain",2026,50.6,46.2,58.9
+"Ostrava, Czech Republic",2026,50.5,50.7,43.6
+"Seville (Sevilla), Spain",2026,49.9,52.3,50.0
+"Gdansk, Poland",2026,49.7,42.1,51.8
+"Tirana, Albania",2026,49.5,49.6,49.7
+"Krakow (Cracow), Poland",2026,49.5,41.9,50.9
+"Wroclaw, Poland",2026,49.4,42.3,51.4
+"Porto, Portugal",2026,49.3,46.5,47.0
+"Las Palmas de Gran Canaria, Spain",2026,49.3,53.6,47.4
+"Granada, Spain",2026,48.9,47.1,49.9
+"Pecs, Hungary",2026,48.3,48.7,44.7
+"Belgrade, Serbia",2026,47.6,42.0,52.3
+"Moscow, Russia",2026,47.5,40.7,47.3
+"Lodz, Poland",2026,47.3,40.9,49.9
+"Coimbra, Portugal",2026,47.2,47.8,42.5
+"Braga, Portugal",2026,46.6,46.3,43.8
+"Poznan, Poland",2026,46.6,39.7,47.3
+"Bucharest, Romania",2026,46.3,42.9,53.4
+"Sofia, Bulgaria",2026,46.2,45.2,47.1
+"Debrecen, Hungary",2026,45.7,45.5,44.3
+"Varna, Bulgaria",2026,45.5,46.9,45.6
+"Novi Sad, Serbia",2026,45.0,41.3,45.3
+"Szczecin, Poland",2026,44.8,39.2,43.7
+"Katowice, Poland",2026,44.7,41.6,46.1
+"Cluj-Napoca, Romania",2026,44.6,42.4,49.1
+"Vladivostok, Russia",2026,44.0,40.4,43.4
+"Brasov, Romania",2026,43.7,40.5,49.6
+"Constanta, Romania",2026,43.4,39.6,52.0
+"Sarajevo, Bosnia And Herzegovina",2026,42.8,42.7,37.0
+"Podgorica, Montenegro",2026,42.3,41.1,43.5
+"Timisoara, Romania",2026,41.3,38.5,46.9
+"Yekaterinburg, Russia",2026,40.7,37.8,42.5
+"Burgas, Bulgaria",2026,40.6,42.2,43.0
+"Iasi, Romania",2026,40.5,39.1,41.2
+"Saint Petersburg, Russia",2026,40.3,37.4,37.2
+"Plovdiv, Bulgaria",2026,40.1,42.0,39.1
+"Craiova, Romania",2026,39.9,37.1,39.7
+"Tyumen, Russia",2026,39.2,37.9,41.4
+"Sibiu, Romania",2026,38.6,36.5,43.8
+"Oradea, Romania",2026,38.3,37.7,40.1
+"Skopje, North Macedonia",2026,38.1,37.2,32.6
+"Nis, Serbia",2026,37.7,35.4,34.9
+"Kazan, Russia",2026,36.9,35.5,35.2
+"Novosibirsk, Russia",2026,36.8,35.6,33.3
+"Kaliningrad, Russia",2026,36.5,36.6,34.1
+"Chisinau, Moldova",2026,36.5,33.8,34.0
+"Ufa, Russia",2026,36.3,35.0,38.3
+"Samara, Russia",2026,36.2,32.0,37.4
+"Krasnodar, Russia",2026,36.1,32.5,35.7
+"Nizhny Novgorod, Russia",2026,36.1,33.7,38.7
+"Tomsk, Russia",2026,35.8,36.6,28.7
+"Rostov-on-Don (Rostov-na-donu), Russia",2026,35.7,33.5,37.6
+"Chelyabinsk, Russia",2026,35.5,34.7,32.4
+"Stara Zagora, Bulgaria",2026,33.6,34.8,33.1
+"Perm, Russia",2026,33.3,34.2,29.5
+"Minsk, Belarus",2026,32.0,31.5,35.3
+"Kiev (Kyiv), Ukraine",2026,31.9,32.2,31.0
+"Dnipro, Ukraine",2026,31.0,28.7,36.6
+"Odessa (Odesa), Ukraine",2026,29.7,29.5,28.5
+"Lviv, Ukraine",2026,29.5,29.6,27.4
+"Pristina, Kosovo (Disputed Territory)",2026,28.8,29.9,25.5
+"Kharkiv, Ukraine",2026,26.9,27.3,24.8
