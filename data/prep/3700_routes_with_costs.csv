@@ -17962,770 +17962,770 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Vadsø, Norway","Batsfjord, Norway",59.79,airplane,Widerøe,ENVD,ENBS,,,
 "Hammerfest, Norway","Honningsvag, Norway",92.08,airplane,Widerøe,ENHF,ENHV,,,
 "Mehamn, Norway","Honningsvag, Norway",66.69,airplane,Widerøe,ENMH,ENHV,,,
-"Aberdeen, United Kingdom","Kirkwall, United Kingdom",211.1,ferry,Northlink Ferries,,,52.22,,62.3
-"Abu Dhabi, United Arab Emirates","Dubai, United Arab Emirates",86.8,ferry,"ADSB Marine Services, Dubai Ferry",,,26.04,,
-"Ajaccio, France","Nice, France",230.0,ferry,Corsica Ferries,,,56.0,,73.4
-"Ajaccio, France","Toulon, France",265.3,ferry,Corsica Ferries,,,63.06,,
-"Ajaccio, France","Marseille, France",316.1,ferry,"Corsica Linea, La Meridionale",,,73.22,,73.9
-"Ajaccio, France","Genoa, Italy",276.6,ferry,Moby Lines,,,65.32,,62.3
-"Aktau, Kazakhstan","Makhachkala, Russia",307.9,ferry,Caspian Maritime Services,,,71.58,,
-"Aktau, Kazakhstan","Baku, Azerbaijan",382.6,ferry,Caspian Sea Shipping Company,,,86.52,,
-"Algiers, Algeria","Barcelona, Spain",516.6,ferry,"Algerie Ferries, Balearia",,,112.49,,59.2
-"Algiers, Algeria","Alicante, Spain",357.3,ferry,Algerie Ferries,,,81.46,,50.9
-"Algiers, Algeria","Marseille, France",751.9,ferry,"Algerie Ferries, Corsica Linea",,,147.78,,73.9
-"Algiers, Algeria","Valencia, Spain",419.9,ferry,Balearia,,,93.98,,50.6
-"Alicante, Spain","Algiers, Algeria",357.3,ferry,Algerie Ferries,,,81.46,,50.9
-"Alicante, Spain","Oran, Algeria",292.8,ferry,"Algerie Ferries, Balearia, Naviera Armas",,,68.56,,50.9
-"Almeria, Spain","Nador, Morocco",178.9,ferry,"Balearia, Grandi Navi Veloci, Naviera Armas, Trasmediterranea",,,45.78,,
-"Almeria, Spain","Melilla, Spain",176.5,ferry,"Balearia, Naviera Armas",,,45.3,,
-"Almeria, Spain","Oran, Algeria",205.8,ferry,"Naviera Armas, Trasmediterranea",,,51.16,,
-"Ancona, Italy","Patras, Greece",913.4,ferry,"Anek Superfast, Minoan Lines",,,172.01,,58.7
-"Ancona, Italy","Split, Croatia",237.4,ferry,SNAV,,,57.48,,58.6
-"Annaba, Algeria","Marseille, France",740.7,ferry,Corsica Linea,,,146.11,,73.9
-"Arrecife, Spain","Santa Cruz De La Palma, Spain",414.3,ferry,"Naviera Armas, Trasmediterranea",,,92.86,,
-"Astrakhan, Russia","Atyrau, Kazakhstan",304.0,ferry,Astrakhan River Shipping,,,70.8,,
-"Atyrau, Kazakhstan","Astrakhan, Russia",304.0,ferry,Astrakhan River Shipping,,,70.8,,
-"Baku, Azerbaijan","Aktau, Kazakhstan",382.6,ferry,Caspian Sea Shipping Company,,,86.52,,
-"Barcelona, Spain","Algiers, Algeria",516.6,ferry,"Algerie Ferries, Balearia",,,112.49,,59.2
-"Barcelona, Spain","Oran, Algeria",675.8,ferry,Algerie Ferries,,,136.37,,59.2
-"Barcelona, Spain","Ibiza, Spain",280.6,ferry,"Balearia, Grandi Navi Veloci, Trasmed GLE, Trasmediterranea",,,66.12,,59.2
-"Barcelona, Spain","Genoa, Italy",643.9,ferry,Grandi Navi Veloci,,,131.59,,60.75
-"Barcelona, Spain","Nador, Morocco",811.3,ferry,Grandi Navi Veloci,,,156.69,,59.2
-"Bari, Italy","Patras, Greece",525.9,ferry,Anek Superfast,,,113.88,,57.55
-"Bari, Italy","Vlora, Albania",232.5,ferry,Red Star Ferries,,,56.5,,56.4
-"Bari, Italy","Zakynthos, Greece",508.7,ferry,Ventouris Ferries,,,111.3,,56.4
-"Bastia, France","Nice, France",207.7,ferry,Corsica Ferries,,,51.54,,73.4
-"Bastia, France","Toulon, France",290.3,ferry,Corsica Ferries,,,68.06,,
-"Bastia, France","Marseille, France",339.3,ferry,Corsica Linea,,,77.86,,73.9
-"Bastia, France","Genoa, Italy",194.8,ferry,Moby Lines,,,48.96,,62.3
-"Batumi, Georgia","Istanbul, Turkiye",1058.1,ferry,Black Sea Ferries,,,193.71,,
-"Batumi, Georgia","Burgas, Bulgaria",1171.0,ferry,PBM,,,210.65,,40.6
-"Bejaia, Algeria","Marseille, France",729.3,ferry,"Algerie Ferries, Corsica Linea",,,144.39,,73.9
-"Belem, Brazil","Manaus, Brazil",1293.4,ferry,Navegacao Prates,,,229.01,,
-"Bergen, Norway","Stavanger, Norway",164.6,ferry,Fjord Line,,,42.92,16.16,84.15
-"Bergen, Norway","Kristiansand, Norway",292.4,ferry,Fjord Line,,,68.48,,85.6
-"Bergen, Norway","Sogndal, Norway",134.0,ferry,Norled,,,36.8,,85.6
-"Bergen, Norway","Floro, Norway",135.0,ferry,Norled,,,37.0,,85.6
-"Bergen, Norway","Kirkenes, Norway",1536.1,ferry,"Hurtigruten, Havila Kystruten",,,265.41,,85.6
-"Bergen, Norway","Sandane, Norway",161.0,ferry,Norled,,,42.2,,85.6
-"Bodrum, Turkiye","Kos, Greece",19.2,ferry,"Dentur Avrasya, Dentur Avrasya, Exas Shipping Services, Makri Travel, Sky Marine",,,5.76,,
-"Bodrum, Turkiye","Leros, Greece",51.5,ferry,Exas Shipping Services,,,15.45,,
-"Bol, Croatia","Split, Croatia",32.0,ferry,"Krilo Kapetan Luka, TP Line",,,9.6,,58.6
-"Bol, Croatia","Dubrovnik, Croatia",134.3,ferry,Krilo Kapetan Luka,,,36.86,,51.8
-"Bratislava, Slovakia","Vienna, Austria",54.6,ferry,"Balearia Caribbean, Twin City Liner",,,16.38,,64.2
-"Brindisi, Italy","Vlora, Albania",129.9,ferry,"European Ferries, Starlines",,,35.98,,
-"Brindisi, Italy","Patras, Greece",419.9,ferry,Grimaldi Lines,,,93.98,,58.7
-"Buenos Aires, Argentina","Montevideo, Uruguay",199.9,ferry,"Buquebus, Buquebus, Colonia Express",,,49.98,,
-"Burgas, Bulgaria","Varna, Bulgaria",87.0,ferry,Bulgarian Ferry Services,,,26.1,,43.05
-"Burgas, Bulgaria","Batumi, Georgia",1171.0,ferry,PBM,,,210.65,,40.6
-"Bursa, Turkiye","Istanbul, Turkiye",71.3,ferry,Istanbul Sea Bus,,,21.39,,
-"Busan, Republic of Korea","Osaka, Japan",584.2,ferry,Panstar Cruise,,,122.63,,
-"Cagliari, Italy","Naples, Italy",473.8,ferry,Grimaldi Lines,,,104.76,,60.95
-"Cagliari, Italy","Palermo, Italy",388.2,ferry,Grimaldi Lines,,,87.64,,59.5
-"Catania, Italy","Naples, Italy",378.3,ferry,TTT Lines,,,85.66,,55.45
-"Catania, Italy","Salerno, Italy",354.6,ferry,TTT Lines,,,80.92,,51.9
-"Chania, Greece","Milos, Greece",139.3,ferry,SeaJets,,,37.86,,
-"Chios, Greece","Mykonos, Greece",123.4,ferry,Hellenic Seaways,,,34.68,,
-"Chios, Greece","Thessaloniki, Greece",372.7,ferry,Hellenic Seaways,,,84.54,,53.4
-"Chios, Greece","Mytilene, Greece",89.6,ferry,Hellenic Seaways,,,26.88,,
-"Chios, Greece","Kavala, Greece",321.0,ferry,Hellenic Seaways,,,74.2,,
-"Chios, Greece","Leros, Greece",151.6,ferry,Hellenic Seaways,,,40.32,,
-"Copenhagen, Denmark","Oslo, Norway",479.8,ferry,"DFDS, DFDS",,,105.96,,87.95
-"Dar Es Salaam, United Republic of Tanzania","Zanzibar, United Republic of Tanzania",74.3,ferry,Azam Marine,,,22.29,,
-"Dubai, United Arab Emirates","Abu Dhabi, United Arab Emirates",86.8,ferry,"ADSB Marine Services, Dubai Ferry",,,26.04,,
-"Dubai, United Arab Emirates","Sharjah, United Arab Emirates",40.6,ferry,"Dubai Ferry, Dubai-Sharjah Marine Transport",,,12.18,,
-"Dubrovnik, Croatia","Split, Croatia",163.3,ferry,"Krilo Kapetan Luka, TP Line",,,42.66,,55.2
-"Dubrovnik, Croatia","Bol, Croatia",134.3,ferry,Krilo Kapetan Luka,,,36.86,,51.8
-"Floro, Norway","Bergen, Norway",135.0,ferry,Norled,,,37.0,,85.6
-"Funchal, Portugal","Porto Santo, Portugal",73.3,ferry,Porto Santo Line,,,21.99,,45.3
-"Genoa, Italy","Tunis, Tunisia",852.9,ferry,"CTN Ferries, Grandi Navi Veloci, Tirrenia",,,162.94,,62.3
-"Genoa, Italy","Olbia, Italy",390.7,ferry,"Grandi Navi Veloci, Moby Lines, Tirrenia",,,88.14,,62.3
-"Genoa, Italy","Barcelona, Spain",643.9,ferry,Grandi Navi Veloci,,,131.59,,60.75
-"Genoa, Italy","Palermo, Italy",791.0,ferry,Grandi Navi Veloci,,,153.65,,59.2
-"Genoa, Italy","Nador, Morocco",1430.5,ferry,Grandi Navi Veloci,,,249.57,,62.3
-"Genoa, Italy","Bastia, France",194.8,ferry,Moby Lines,,,48.96,,62.3
-"Genoa, Italy","Ajaccio, France",276.6,ferry,Moby Lines,,,65.32,,62.3
-"Goa, India","Mumbai, India",395.0,ferry,Konkan Ferries,,,89.0,,
-"Guangzhou, China","Hong Kong, Hong Kong SAR",128.9,ferry,Chu Kong Passenger Transport,,,35.78,,
-"Haikou, China","Sanya, China",211.9,ferry,Hainan Coastal Passenger Service,,,52.38,,
-"Helsinki, Finland","Tallinn, Estonia",80.7,ferry,"Eckero Line, Tallink Silja, Viking Line",,,24.21,,69.55
-"Helsinki, Finland","Stockholm, Sweden",393.9,ferry,"St Peter Line, Tallink Silja, Viking Line",,,88.78,60.18,76.45
-"Helsinki, Finland","Mariehamn, Finland",278.9,ferry,"Tallink Silja, Viking Line",,,65.78,,74.3
-"Helsinki, Finland","Riga, Latvia",359.7,ferry,Tallink Silja,,,81.94,,64.6
-"Heraklion, Greece","Karpathos, Greece",188.7,ferry,"Anek Lines, Blue Star Ferries",,,47.74,,55.3
-"Heraklion, Greece","Kasos, Greece",161.5,ferry,"Anek Lines, Blue Star Ferries",,,42.3,,55.3
-"Heraklion, Greece","Milos, Greece",165.8,ferry,"Anek Lines, Minoan Lines, SeaJets",,,43.16,,55.3
-"Heraklion, Greece","Sitia, Greece",89.1,ferry,"Anek Lines, Blue Star Ferries",,,26.73,,55.3
-"Heraklion, Greece","Mykonos, Greece",236.4,ferry,"Cyclades Fast Ferries, SeaJets",,,57.28,,55.3
-"Heraklion, Greece","Paros, Greece",193.9,ferry,"Cyclades Fast Ferries, SeaJets",,,48.78,,55.3
-"Hong Kong, Hong Kong SAR","Guangzhou, China",128.9,ferry,Chu Kong Passenger Transport,,,35.78,,
-"Hong Kong, Hong Kong SAR","Shenzhen, China",28.6,ferry,TurboJET,,,8.58,,
-"Horta, Portugal","Ponta Delgada, Portugal",273.3,ferry,"Atlanticoline, Atlanticoline Vehicle",,,64.66,,
-"Ibiza, Spain","Valencia, Spain",163.1,ferry,"Balearia, Grandi Navi Veloci, Trasmed GLE, Trasmediterranea",,,42.62,,50.6
-"Ibiza, Spain","Barcelona, Spain",280.6,ferry,"Balearia, Grandi Navi Veloci, Trasmed GLE, Trasmediterranea",,,66.12,,59.2
-"Istanbul, Turkiye","Batumi, Georgia",1058.1,ferry,Black Sea Ferries,,,193.71,,
-"Istanbul, Turkiye","Bursa, Turkiye",71.3,ferry,Istanbul Sea Bus,,,21.39,,
-"Izmir, Turkiye","Thessaloniki, Greece",435.4,ferry,Levante Ferries,,,97.08,,53.4
-"Jeddah, Saudi Arabia","Port Sudan, Sudan",292.4,ferry,Red Sea Passenger Service,,,68.48,,
-"Kalymnos, Greece","Kastelorizo, Greece",248.9,ferry,Blue Star Ferries,,,59.78,,
-"Kalymnos, Greece","Kos, Greece",27.7,ferry,"Blue Star Ferries, Dodekanisos Seaways",,,8.31,,
-"Kalymnos, Greece","Leros, Greece",23.2,ferry,"Blue Star Ferries, Dodekanisos Seaways, SAOS Ferries",,,6.96,,
-"Kalymnos, Greece","Karpathos, Greece",161.2,ferry,Blue Star Ferries,,,42.24,,
-"Kalymnos, Greece","Kasos, Greece",170.0,ferry,Blue Star Ferries,,,44.0,,
-"Karpathos, Greece","Heraklion, Greece",188.7,ferry,"Anek Lines, Blue Star Ferries",,,47.74,,55.3
-"Karpathos, Greece","Kasos, Greece",28.5,ferry,"Anek Lines, Blue Star Ferries, SeaJets",,,8.55,,
-"Karpathos, Greece","Milos, Greece",283.1,ferry,Anek Lines,,,66.62,,
-"Karpathos, Greece","Sitia, Greece",105.4,ferry,"Anek Lines, Blue Star Ferries, SeaJets",,,31.08,,
-"Karpathos, Greece","Kalymnos, Greece",161.2,ferry,Blue Star Ferries,,,42.24,,
-"Karpathos, Greece","Kos, Greece",154.5,ferry,Blue Star Ferries,,,40.9,,
-"Karpathos, Greece","Leros, Greece",183.0,ferry,Blue Star Ferries,,,46.6,,
-"Kasos, Greece","Karpathos, Greece",28.5,ferry,"Anek Lines, Blue Star Ferries, SeaJets",,,8.55,,
-"Kasos, Greece","Heraklion, Greece",161.5,ferry,"Anek Lines, Blue Star Ferries",,,42.3,,55.3
-"Kasos, Greece","Milos, Greece",265.7,ferry,Anek Lines,,,63.14,,
-"Kasos, Greece","Sitia, Greece",77.0,ferry,"Anek Lines, Blue Star Ferries, SeaJets",,,23.1,,
-"Kasos, Greece","Kalymnos, Greece",170.0,ferry,Blue Star Ferries,,,44.0,,
-"Kasos, Greece","Kos, Greece",167.8,ferry,Blue Star Ferries,,,43.56,,
-"Kasos, Greece","Leros, Greece",190.4,ferry,Blue Star Ferries,,,48.08,,
-"Kastelorizo, Greece","Kos, Greece",221.6,ferry,Blue Star Ferries,,,54.32,,
-"Kastelorizo, Greece","Kalymnos, Greece",248.9,ferry,Blue Star Ferries,,,59.78,,
-"Kavala, Greece","Chios, Greece",321.0,ferry,Hellenic Seaways,,,74.2,,
-"Kavala, Greece","Mytilene, Greece",273.5,ferry,Hellenic Seaways,,,64.7,,
-"Kavala, Greece","Mykonos, Greece",393.5,ferry,Hellenic Seaways,,,88.7,,
-"Kavala, Greece","Leros, Greece",472.6,ferry,Hellenic Seaways,,,104.52,,
-"Kirkenes, Norway","Bergen, Norway",1536.1,ferry,"Hurtigruten, Havila Kystruten",,,265.41,,85.6
-"Kirkwall, United Kingdom","Aberdeen, United Kingdom",211.1,ferry,Northlink Ferries,,,52.22,,62.3
-"Kos, Greece","Leros, Greece",46.1,ferry,"Blue Star Ferries, Dodekanisos Seaways",,,13.83,,
-"Kos, Greece","Paros, Greece",191.3,ferry,Blue Star Ferries,,,48.26,,
-"Kos, Greece","Kalymnos, Greece",27.7,ferry,"Blue Star Ferries, Dodekanisos Seaways",,,8.31,,
-"Kos, Greece","Kastelorizo, Greece",221.6,ferry,Blue Star Ferries,,,54.32,,
-"Kos, Greece","Karpathos, Greece",154.5,ferry,Blue Star Ferries,,,40.9,,
-"Kos, Greece","Kasos, Greece",167.8,ferry,Blue Star Ferries,,,43.56,,
-"Kos, Greece","Bodrum, Turkiye",19.2,ferry,"Dentur Avrasya, Dentur Avrasya, Exas Shipping Services, Makri Travel, Sky Marine",,,5.76,,
-"Kristiansand, Norway","Bergen, Norway",292.4,ferry,Fjord Line,,,68.48,,85.6
-"Kristiansand, Norway","Stavanger, Norway",164.0,ferry,Fjord Line,,,42.8,,82.7
-"Leros, Greece","Kalymnos, Greece",23.2,ferry,"Blue Star Ferries, Dodekanisos Seaways, SAOS Ferries",,,6.96,,
-"Leros, Greece","Kos, Greece",46.1,ferry,"Blue Star Ferries, Dodekanisos Seaways",,,13.83,,
-"Leros, Greece","Paros, Greece",151.8,ferry,Blue Star Ferries,,,40.36,,
-"Leros, Greece","Karpathos, Greece",183.0,ferry,Blue Star Ferries,,,46.6,,
-"Leros, Greece","Kasos, Greece",190.4,ferry,Blue Star Ferries,,,48.08,,
-"Leros, Greece","Bodrum, Turkiye",51.5,ferry,Exas Shipping Services,,,15.45,,
-"Leros, Greece","Chios, Greece",151.6,ferry,Hellenic Seaways,,,40.32,,
-"Leros, Greece","Kavala, Greece",472.6,ferry,Hellenic Seaways,,,104.52,,
-"Leros, Greece","Mytilene, Greece",221.0,ferry,Hellenic Seaways,,,54.2,,
-"Makhachkala, Russia","Aktau, Kazakhstan",307.9,ferry,Caspian Maritime Services,,,71.58,,
-"Malaga, Spain","Melilla, Spain",207.3,ferry,"Balearia, Naviera Armas, Trasmediterranea",,,51.46,,51.4
-"Manaus, Brazil","Belem, Brazil",1293.4,ferry,Navegacao Prates,,,229.01,,
-"Mariehamn, Finland","Tallinn, Estonia",280.1,ferry,"Tallink Silja, Viking Line",,,66.02,,64.8
-"Mariehamn, Finland","Helsinki, Finland",278.9,ferry,"Tallink Silja, Viking Line",,,65.78,,74.3
-"Mariehamn, Finland","Stockholm, Sweden",131.1,ferry,"Tallink Silja, Viking Line",,,36.22,,78.6
-"Mariehamn, Finland","Turku, Finland",131.9,ferry,"Tallink Silja, Viking Line",,,36.38,,68.6
-"Marseille, France","Bejaia, Algeria",729.3,ferry,"Algerie Ferries, Corsica Linea",,,144.39,,73.9
-"Marseille, France","Oran, Algeria",989.0,ferry,Algerie Ferries,,,183.35,,73.9
-"Marseille, France","Algiers, Algeria",751.9,ferry,"Algerie Ferries, Corsica Linea",,,147.78,,73.9
-"Marseille, France","Ajaccio, France",316.1,ferry,"Corsica Linea, La Meridionale",,,73.22,,73.9
-"Marseille, France","Bastia, France",339.3,ferry,Corsica Linea,,,77.86,,73.9
-"Marseille, France","Tunis, Tunisia",835.4,ferry,"Corsica Linea, CTN Ferries, CTN Ferries",,,160.31,,73.9
-"Marseille, France","Annaba, Algeria",740.7,ferry,Corsica Linea,,,146.11,,73.9
-"Melilla, Spain","Almeria, Spain",176.5,ferry,"Balearia, Naviera Armas",,,45.3,,
-"Melilla, Spain","Malaga, Spain",207.3,ferry,"Balearia, Naviera Armas, Trasmediterranea",,,51.46,,51.4
-"Milos, Greece","Heraklion, Greece",165.8,ferry,"Anek Lines, Minoan Lines, SeaJets",,,43.16,,55.3
-"Milos, Greece","Karpathos, Greece",283.1,ferry,Anek Lines,,,66.62,,
-"Milos, Greece","Kasos, Greece",265.7,ferry,Anek Lines,,,63.14,,
-"Milos, Greece","Sitia, Greece",225.1,ferry,Anek Lines,,,55.02,,
-"Milos, Greece","Paros, Greece",74.5,ferry,"Hellenic Seaways, SeaJets",,,22.35,,
-"Milos, Greece","Mykonos, Greece",113.5,ferry,SeaJets,,,32.7,,
-"Milos, Greece","Chania, Greece",139.3,ferry,SeaJets,,,37.86,,
-"Mombasa, Kenya","Zanzibar, United Republic of Tanzania",239.5,ferry,Azam Marine,,,57.9,,
-"Montevideo, Uruguay","Buenos Aires, Argentina",199.9,ferry,"Buquebus, Buquebus, Colonia Express",,,49.98,,
-"Mumbai, India","Goa, India",395.0,ferry,Konkan Ferries,,,89.0,,
-"Muscat, Oman","Salalah, Oman",880.5,ferry,National Ferries Company,,,167.07,,
-"Mykonos, Greece","Paros, Greece",44.7,ferry,"Cyclades Fast Ferries, Golden Star Ferries, SAOS Ferries, SeaJets",,,13.41,,
-"Mykonos, Greece","Heraklion, Greece",236.4,ferry,"Cyclades Fast Ferries, SeaJets",,,57.28,,55.3
-"Mykonos, Greece","Chios, Greece",123.4,ferry,Hellenic Seaways,,,34.68,,
-"Mykonos, Greece","Mytilene, Greece",211.9,ferry,Hellenic Seaways,,,52.38,,
-"Mykonos, Greece","Kavala, Greece",393.5,ferry,Hellenic Seaways,,,88.7,,
-"Mykonos, Greece","Thessaloniki, Greece",408.4,ferry,Hellenic Seaways,,,91.68,,53.4
-"Mykonos, Greece","Milos, Greece",113.5,ferry,SeaJets,,,32.7,,
-"Mytilene, Greece","Chios, Greece",89.6,ferry,Hellenic Seaways,,,26.88,,
-"Mytilene, Greece","Thessaloniki, Greece",353.1,ferry,"Hellenic Seaways, SeaJets",,,80.62,,53.4
-"Mytilene, Greece","Kavala, Greece",273.5,ferry,Hellenic Seaways,,,64.7,,
-"Mytilene, Greece","Mykonos, Greece",211.9,ferry,Hellenic Seaways,,,52.38,,
-"Mytilene, Greece","Leros, Greece",221.0,ferry,Hellenic Seaways,,,54.2,,
-"Nador, Morocco","Almeria, Spain",178.9,ferry,"Balearia, Grandi Navi Veloci, Naviera Armas, Trasmediterranea",,,45.78,,
-"Nador, Morocco","Barcelona, Spain",811.3,ferry,Grandi Navi Veloci,,,156.69,,59.2
-"Nador, Morocco","Genoa, Italy",1430.5,ferry,Grandi Navi Veloci,,,249.57,,62.3
-"Naples, Italy","Palermo, Italy",311.0,ferry,"Grandi Navi Veloci, Grimaldi Lines, Tirrenia",,,72.2,,57.55
-"Naples, Italy","Cagliari, Italy",473.8,ferry,Grimaldi Lines,,,104.76,,60.95
-"Naples, Italy","Trapani, Italy",348.2,ferry,Liberty Lines Fast Ferries,,,79.64,,59.0
-"Naples, Italy","Salerno, Italy",45.0,ferry,NLG,,,13.5,,59.0
-"Naples, Italy","Catania, Italy",378.3,ferry,TTT Lines,,,85.66,,55.45
-"Nice, France","Ajaccio, France",230.0,ferry,Corsica Ferries,,,56.0,,73.4
-"Nice, France","Bastia, France",207.7,ferry,Corsica Ferries,,,51.54,,73.4
-"Nice, France","Trapani, Italy",769.1,ferry,Corsica Ferries,,,150.37,,73.4
-"Olbia, Italy","Genoa, Italy",390.7,ferry,"Grandi Navi Veloci, Moby Lines, Tirrenia",,,88.14,,62.3
-"Oran, Algeria","Marseille, France",989.0,ferry,Algerie Ferries,,,183.35,,73.9
-"Oran, Algeria","Barcelona, Spain",675.8,ferry,Algerie Ferries,,,136.37,,59.2
-"Oran, Algeria","Alicante, Spain",292.8,ferry,"Algerie Ferries, Balearia, Naviera Armas",,,68.56,,50.9
-"Oran, Algeria","Valencia, Spain",417.3,ferry,Balearia,,,93.46,,50.6
-"Oran, Algeria","Almeria, Spain",205.8,ferry,"Naviera Armas, Trasmediterranea",,,51.16,,
-"Osaka, Japan","Busan, Republic of Korea",584.2,ferry,Panstar Cruise,,,122.63,,
-"Osaka, Japan","Shanghai, China",1354.5,ferry,Shanghai Ferry Company,,,238.17,,
-"Oslo, Norway","Copenhagen, Denmark",479.8,ferry,"DFDS, DFDS",,,105.96,,87.95
-"Palermo, Italy","Tunis, Tunisia",307.2,ferry,"Grandi Navi Veloci, Grimaldi Lines",,,71.44,,56.1
-"Palermo, Italy","Genoa, Italy",791.0,ferry,Grandi Navi Veloci,,,153.65,,59.2
-"Palermo, Italy","Naples, Italy",311.0,ferry,"Grandi Navi Veloci, Grimaldi Lines, Tirrenia",,,72.2,,57.55
-"Palermo, Italy","Salerno, Italy",307.2,ferry,Grimaldi Lines,,,71.44,,56.1
-"Palermo, Italy","Cagliari, Italy",388.2,ferry,Grimaldi Lines,,,87.64,,59.5
-"Pantelleria, Italy","Trapani, Italy",140.7,ferry,"Liberty Lines Fast Ferries, Siremar",,,38.14,,
-"Paros, Greece","Leros, Greece",151.8,ferry,Blue Star Ferries,,,40.36,,
-"Paros, Greece","Kos, Greece",191.3,ferry,Blue Star Ferries,,,48.26,,
-"Paros, Greece","Mykonos, Greece",44.7,ferry,"Cyclades Fast Ferries, Golden Star Ferries, SAOS Ferries, SeaJets",,,13.41,,
-"Paros, Greece","Heraklion, Greece",193.9,ferry,"Cyclades Fast Ferries, SeaJets",,,48.78,,55.3
-"Paros, Greece","Milos, Greece",74.5,ferry,"Hellenic Seaways, SeaJets",,,22.35,,
-"Patras, Greece","Ancona, Italy",913.4,ferry,"Anek Superfast, Minoan Lines",,,172.01,,58.7
-"Patras, Greece","Bari, Italy",525.9,ferry,Anek Superfast,,,113.88,,57.55
-"Patras, Greece","Venice, Italy",1116.8,ferry,Anek Superfast,,,202.52,,84.25
-"Patras, Greece","Brindisi, Italy",419.9,ferry,Grimaldi Lines,,,93.98,,58.7
-"Ponta Delgada, Portugal","Horta, Portugal",273.3,ferry,"Atlanticoline, Atlanticoline Vehicle",,,64.66,,
-"Port Sudan, Sudan","Jeddah, Saudi Arabia",292.4,ferry,Red Sea Passenger Service,,,68.48,,
-"Port Sudan, Sudan","Yanbu, Saudi Arabia",504.8,ferry,Saudi Ports Authority,,,110.72,,
-"Porto Santo, Portugal","Funchal, Portugal",73.3,ferry,Porto Santo Line,,,21.99,,45.3
-"Pula, Croatia","Venice, Italy",135.8,ferry,Kompas,,,37.16,,109.8
-"Pula, Croatia","Zadar, Croatia",138.4,ferry,Krilo Kapetan Luka,,,37.68,,53.2
-"Qingdao, China","Shanghai, China",547.2,ferry,Qingdao Ferry Company,,,117.08,,
-"Riga, Latvia","Stockholm, Sweden",439.3,ferry,Tallink Silja,,,97.86,,66.75
-"Riga, Latvia","Helsinki, Finland",359.7,ferry,Tallink Silja,,,81.94,,64.6
-"Salalah, Oman","Muscat, Oman",880.5,ferry,National Ferries Company,,,167.07,,
-"Salerno, Italy","Palermo, Italy",307.2,ferry,Grimaldi Lines,,,71.44,,56.1
-"Salerno, Italy","Tunis, Tunisia",577.0,ferry,Grimaldi Lines,,,121.55,,
-"Salerno, Italy","Naples, Italy",45.0,ferry,NLG,,,13.5,,59.0
-"Salerno, Italy","Catania, Italy",354.6,ferry,TTT Lines,,,80.92,,51.9
-"San Juan, Puerto Rico","Santo Domingo, Dominican Republic",397.4,ferry,Ferries del Caribe,,,89.48,,
-"San Sebastian de la Gomera, Spain","Santa Cruz De La Palma, Spain",91.9,ferry,"Fred Olsen Express, Naviera Armas",,,27.57,,
-"Sandane, Norway","Bergen, Norway",161.0,ferry,Norled,,,42.2,,85.6
-"Santa Cruz De La Palma, Spain","San Sebastian de la Gomera, Spain",91.9,ferry,"Fred Olsen Express, Naviera Armas",,,27.57,,
-"Santa Cruz De La Palma, Spain","Arrecife, Spain",414.3,ferry,"Naviera Armas, Trasmediterranea",,,92.86,,
-"Santo Domingo, Dominican Republic","San Juan, Puerto Rico",397.4,ferry,Ferries del Caribe,,,89.48,,
-"Sanya, China","Haikou, China",211.9,ferry,Hainan Coastal Passenger Service,,,52.38,,
-"Shanghai, China","Qingdao, China",547.2,ferry,Qingdao Ferry Company,,,117.08,,
-"Shanghai, China","Osaka, Japan",1354.5,ferry,Shanghai Ferry Company,,,238.17,,
-"Sharjah, United Arab Emirates","Dubai, United Arab Emirates",40.6,ferry,"Dubai Ferry, Dubai-Sharjah Marine Transport",,,12.18,,
-"Shenzhen, China","Hong Kong, Hong Kong SAR",28.6,ferry,TurboJET,,,8.58,,
-"Sitia, Greece","Heraklion, Greece",89.1,ferry,"Anek Lines, Blue Star Ferries",,,26.73,,55.3
-"Sitia, Greece","Karpathos, Greece",105.4,ferry,"Anek Lines, Blue Star Ferries, SeaJets",,,31.08,,
-"Sitia, Greece","Kasos, Greece",77.0,ferry,"Anek Lines, Blue Star Ferries, SeaJets",,,23.1,,
-"Sitia, Greece","Milos, Greece",225.1,ferry,Anek Lines,,,55.02,,
-"Skiathos, Greece","Thessaloniki, Greece",170.4,ferry,SeaJets,,,44.08,,53.4
-"Sogndal, Norway","Bergen, Norway",134.0,ferry,Norled,,,36.8,,85.6
-"Split, Croatia","Dubrovnik, Croatia",163.3,ferry,"Krilo Kapetan Luka, TP Line",,,42.66,,55.2
-"Split, Croatia","Bol, Croatia",32.0,ferry,"Krilo Kapetan Luka, TP Line",,,9.6,,58.6
-"Split, Croatia","Ancona, Italy",237.4,ferry,SNAV,,,57.48,,58.6
-"Stavanger, Norway","Bergen, Norway",164.6,ferry,Fjord Line,,,42.92,16.1,84.15
-"Stavanger, Norway","Kristiansand, Norway",164.0,ferry,Fjord Line,,,42.8,,82.7
-"Stockholm, Sweden","Tallinn, Estonia",376.2,ferry,"St Peter Line, Tallink Silja, Viking Line",,,85.24,,71.7
-"Stockholm, Sweden","Helsinki, Finland",393.9,ferry,"St Peter Line, Tallink Silja, Viking Line",,,88.78,60.18,76.45
-"Stockholm, Sweden","Turku, Finland",258.7,ferry,"Tallink Silja, Viking Line",,,61.74,,73.6
-"Stockholm, Sweden","Mariehamn, Finland",131.1,ferry,"Tallink Silja, Viking Line",,,36.22,,78.6
-"Stockholm, Sweden","Riga, Latvia",439.3,ferry,Tallink Silja,,,97.86,,66.75
-"Tallinn, Estonia","Helsinki, Finland",80.7,ferry,"Eckero Line, Tallink Silja, Viking Line",,,24.21,,69.55
-"Tallinn, Estonia","Stockholm, Sweden",376.2,ferry,"St Peter Line, Tallink Silja, Viking Line",,,85.24,,71.7
-"Tallinn, Estonia","Mariehamn, Finland",280.1,ferry,"Tallink Silja, Viking Line",,,66.02,,64.8
-"Tallinn, Estonia","Turku, Finland",179.5,ferry,Tallink Silja,,,45.9,,66.7
-"Thessaloniki, Greece","Chios, Greece",372.7,ferry,Hellenic Seaways,,,84.54,,53.4
-"Thessaloniki, Greece","Mytilene, Greece",353.1,ferry,"Hellenic Seaways, SeaJets",,,80.62,,53.4
-"Thessaloniki, Greece","Mykonos, Greece",408.4,ferry,Hellenic Seaways,,,91.68,,53.4
-"Thessaloniki, Greece","Izmir, Turkiye",435.4,ferry,Levante Ferries,,,97.08,,53.4
-"Thessaloniki, Greece","Skiathos, Greece",170.4,ferry,SeaJets,,,44.08,,53.4
-"Toulon, France","Ajaccio, France",265.3,ferry,Corsica Ferries,,,63.06,,
-"Toulon, France","Bastia, France",290.3,ferry,Corsica Ferries,,,68.06,,
-"Toulon, France","Trapani, Italy",793.4,ferry,Corsica Ferries,,,154.01,,
-"Trapani, Italy","Toulon, France",793.4,ferry,Corsica Ferries,,,154.01,,
-"Trapani, Italy","Nice, France",769.1,ferry,Corsica Ferries,,,150.37,,73.4
-"Trapani, Italy","Naples, Italy",348.2,ferry,Liberty Lines Fast Ferries,,,79.64,,59.0
-"Trapani, Italy","Pantelleria, Italy",140.7,ferry,"Liberty Lines Fast Ferries, Siremar",,,38.14,,
-"Tunis, Tunisia","Marseille, France",835.4,ferry,"Corsica Linea, CTN Ferries, CTN Ferries",,,160.31,,73.9
-"Tunis, Tunisia","Genoa, Italy",852.9,ferry,"CTN Ferries, Grandi Navi Veloci, Tirrenia",,,162.94,,62.3
-"Tunis, Tunisia","Palermo, Italy",307.2,ferry,"Grandi Navi Veloci, Grimaldi Lines",,,71.44,,56.1
-"Tunis, Tunisia","Salerno, Italy",577.0,ferry,Grimaldi Lines,,,121.55,,
-"Turku, Finland","Stockholm, Sweden",258.7,ferry,"Tallink Silja, Viking Line",,,61.74,,73.6
-"Turku, Finland","Mariehamn, Finland",131.9,ferry,"Tallink Silja, Viking Line",,,36.38,,68.6
-"Turku, Finland","Tallinn, Estonia",179.5,ferry,Tallink Silja,,,45.9,,66.7
-"Umea, Sweden","Vaasa, Finland",89.4,ferry,Wasaline,,,26.82,,
-"Vaasa, Finland","Umea, Sweden",89.4,ferry,Wasaline,,,26.82,,
-"Valencia, Spain","Ibiza, Spain",163.1,ferry,"Balearia, Grandi Navi Veloci, Trasmed GLE, Trasmediterranea",,,42.62,,50.6
-"Valencia, Spain","Algiers, Algeria",419.9,ferry,Balearia,,,93.98,,50.6
-"Valencia, Spain","Oran, Algeria",417.3,ferry,Balearia,,,93.46,,50.6
-"Varna, Bulgaria","Burgas, Bulgaria",87.0,ferry,Bulgarian Ferry Services,,,26.1,,43.05
-"Venice, Italy","Patras, Greece",1116.8,ferry,Anek Superfast,,,202.52,,84.25
-"Venice, Italy","Pula, Croatia",135.8,ferry,Kompas,,,37.16,,109.8
-"Vienna, Austria","Bratislava, Slovakia",54.6,ferry,"Balearia Caribbean, Twin City Liner",,,16.38,,64.2
-"Vlora, Albania","Brindisi, Italy",129.9,ferry,"European Ferries, Starlines",,,35.98,,
-"Vlora, Albania","Bari, Italy",232.5,ferry,Red Star Ferries,,,56.5,,56.4
-"Yanbu, Saudi Arabia","Port Sudan, Sudan",504.8,ferry,Saudi Ports Authority,,,110.72,,
-"Zadar, Croatia","Pula, Croatia",138.4,ferry,Krilo Kapetan Luka,,,37.68,,53.2
-"Zakynthos, Greece","Bari, Italy",508.7,ferry,Ventouris Ferries,,,111.3,,56.4
-"Zanzibar, United Republic of Tanzania","Dar Es Salaam, United Republic of Tanzania",74.3,ferry,Azam Marine,,,22.29,,
-"Zanzibar, United Republic of Tanzania","Mombasa, Kenya",239.5,ferry,Azam Marine,,,57.9,,
-"Amsterdam, Netherlands","London, United Kingdom",585.0,train,,,,,5.7,85.05
-"London, United Kingdom","Edinburgh, United Kingdom",641.0,train,,,,,5.96,80.25
-"London, United Kingdom","Edinburgh, United Kingdom",641.0,train,,,,,5.96,80.25
-"London, United Kingdom","Barcelona, Spain",1601.0,train,,,,,14.18,73.35
-"London, United Kingdom","Barcelona, Spain",1601.0,train,,,,,14.18,73.35
-"Paris, France","Toulouse, France",713.0,train,,,,,6.4,73.85
-"Paris, France","Toulouse, France",797.0,train,,,,,6.4,73.85
-"Paris, France","Nice, France",975.0,train,,,,,5.98,76.0
-"London, United Kingdom","Madrid, Spain",2222.0,train,,,,,22.15,73.75
-"Madrid, Spain","London, United Kingdom",2222.0,train,,,,,12.32,73.75
-"Milano, Italy","London, United Kingdom",1390.0,train,,,,,12.06,87.5
-"Milano, Italy","London, United Kingdom",1390.0,train,,,,,12.06,87.5
-"Paris, France","Barcelona, Spain",1139.0,train,,,,,11.26,68.9
-"Paris, France","Barcelona, Spain",1109.0,train,,,,,11.26,68.9
-"Madrid, Spain","Barcelona, Spain",621.0,train,,,,,2.5,59.6
-"Paris, France","Madrid, Spain",1760.0,train,,,,,14.37,69.3
-"Paris, France","Madrid, Spain",1730.0,train,,,,,14.37,69.3
-"London, United Kingdom","Glasgow, United Kingdom",643.0,train,,,,,6.01,77.65
-"London, United Kingdom","Glasgow, United Kingdom",643.0,train,,,,,6.01,77.65
-"Frankfurt, Germany","Berlin, Germany",541.0,train,,,,,5.34,72.0
-"Frankfurt, Germany","Berlin, Germany",541.0,train,,,,,5.34,72.0
-"Milano, Italy","Paris, France",898.0,train,,,,,8.94,78.6
-"Milano, Italy","Paris, France",886.0,train,,,,,8.94,78.6
-"Paris, France","London, United Kingdom",492.0,train,,,,,2.52,83.05
-"Oslo, Norway",,553.0,train,,,,,,90.2
-"Oslo, Norway",,553.0,train,,,,,,90.2
+"Aberdeen, United Kingdom","Kirkwall, United Kingdom",211.1,ferry,Northlink Ferries,,,55.33,,62.3
+"Abu Dhabi, United Arab Emirates","Dubai, United Arab Emirates",86.8,ferry,"ADSB Marine Services, Dubai Ferry",,,40.42,,
+"Ajaccio, France","Nice, France",230.0,ferry,Corsica Ferries,,,57.6,,73.4
+"Ajaccio, France","Toulon, France",265.3,ferry,Corsica Ferries,,,61.84,,
+"Ajaccio, France","Marseille, France",316.1,ferry,"Corsica Linea, La Meridionale",,,67.61,,73.9
+"Ajaccio, France","Genoa, Italy",276.6,ferry,Moby Lines,,,63.19,,62.3
+"Aktau, Kazakhstan","Makhachkala, Russia",307.9,ferry,Caspian Maritime Services,,,66.79,,
+"Aktau, Kazakhstan","Baku, Azerbaijan",382.6,ferry,Caspian Sea Shipping Company,,,74.26,,
+"Algiers, Algeria","Barcelona, Spain",516.6,ferry,"Algerie Ferries, Balearia",,,87.66,,59.2
+"Algiers, Algeria","Alicante, Spain",357.3,ferry,Algerie Ferries,,,71.73,,50.9
+"Algiers, Algeria","Marseille, France",751.9,ferry,"Algerie Ferries, Corsica Linea",,,111.19,,73.9
+"Algiers, Algeria","Valencia, Spain",419.9,ferry,Balearia,,,77.99,,50.6
+"Alicante, Spain","Algiers, Algeria",357.3,ferry,Algerie Ferries,,,71.73,,50.9
+"Alicante, Spain","Oran, Algeria",292.8,ferry,"Algerie Ferries, Balearia, Naviera Armas",,,65.14,,50.9
+"Almeria, Spain","Nador, Morocco",178.9,ferry,"Balearia, Grandi Navi Veloci, Naviera Armas, Trasmediterranea",,,51.47,,
+"Almeria, Spain","Melilla, Spain",176.5,ferry,"Balearia, Naviera Armas",,,51.18,,
+"Almeria, Spain","Oran, Algeria",205.8,ferry,"Naviera Armas, Trasmediterranea",,,54.7,,
+"Ancona, Italy","Patras, Greece",913.4,ferry,"Anek Superfast, Minoan Lines",,,127.34,,58.7
+"Ancona, Italy","Split, Croatia",237.4,ferry,SNAV,,,58.49,,58.6
+"Annaba, Algeria","Marseille, France",740.7,ferry,Corsica Linea,,,110.07,,73.9
+"Arrecife, Spain","Santa Cruz De La Palma, Spain",414.3,ferry,"Naviera Armas, Trasmediterranea",,,77.43,,
+"Astrakhan, Russia","Atyrau, Kazakhstan",304.0,ferry,Astrakhan River Shipping,,,66.4,,
+"Atyrau, Kazakhstan","Astrakhan, Russia",304.0,ferry,Astrakhan River Shipping,,,66.4,,
+"Baku, Azerbaijan","Aktau, Kazakhstan",382.6,ferry,Caspian Sea Shipping Company,,,74.26,,
+"Barcelona, Spain","Algiers, Algeria",516.6,ferry,"Algerie Ferries, Balearia",,,87.66,,59.2
+"Barcelona, Spain","Oran, Algeria",675.8,ferry,Algerie Ferries,,,103.58,,59.2
+"Barcelona, Spain","Ibiza, Spain",280.6,ferry,"Balearia, Grandi Navi Veloci, Trasmed GLE, Trasmediterranea",,,63.67,,59.2
+"Barcelona, Spain","Genoa, Italy",643.9,ferry,Grandi Navi Veloci,,,100.39,,60.75
+"Barcelona, Spain","Nador, Morocco",811.3,ferry,Grandi Navi Veloci,,,117.13,,59.2
+"Bari, Italy","Patras, Greece",525.9,ferry,Anek Superfast,,,88.59,,57.55
+"Bari, Italy","Vlora, Albania",232.5,ferry,Red Star Ferries,,,57.9,,56.4
+"Bari, Italy","Zakynthos, Greece",508.7,ferry,Ventouris Ferries,,,86.87,,56.4
+"Bastia, France","Nice, France",207.7,ferry,Corsica Ferries,,,54.92,,73.4
+"Bastia, France","Toulon, France",290.3,ferry,Corsica Ferries,,,64.84,,
+"Bastia, France","Marseille, France",339.3,ferry,Corsica Linea,,,69.93,,73.9
+"Bastia, France","Genoa, Italy",194.8,ferry,Moby Lines,,,53.38,,62.3
+"Batumi, Georgia","Istanbul, Turkiye",1058.1,ferry,Black Sea Ferries,,,141.81,,
+"Batumi, Georgia","Burgas, Bulgaria",1171.0,ferry,PBM,,,153.1,,40.6
+"Bejaia, Algeria","Marseille, France",729.3,ferry,"Algerie Ferries, Corsica Linea",,,108.93,,73.9
+"Belem, Brazil","Manaus, Brazil",1293.4,ferry,Navegacao Prates,,,165.34,,
+"Bergen, Norway","Stavanger, Norway",164.6,ferry,Fjord Line,,,49.75,16.16,84.15
+"Bergen, Norway","Kristiansand, Norway",292.4,ferry,Fjord Line,,,65.09,,85.6
+"Bergen, Norway","Sogndal, Norway",134.0,ferry,Norled,,,46.08,,85.6
+"Bergen, Norway","Floro, Norway",135.0,ferry,Norled,,,46.2,,85.6
+"Bergen, Norway","Kirkenes, Norway",1536.1,ferry,"Hurtigruten, Havila Kystruten",,,189.61,,85.6
+"Bergen, Norway","Sandane, Norway",161.0,ferry,Norled,,,49.32,,85.6
+"Bodrum, Turkiye","Kos, Greece",19.2,ferry,"Dentur Avrasya, Dentur Avrasya, Exas Shipping Services, Makri Travel, Sky Marine",,,32.3,,
+"Bodrum, Turkiye","Leros, Greece",51.5,ferry,Exas Shipping Services,,,36.18,,
+"Bol, Croatia","Split, Croatia",32.0,ferry,"Krilo Kapetan Luka, TP Line",,,33.84,,58.6
+"Bol, Croatia","Dubrovnik, Croatia",134.3,ferry,Krilo Kapetan Luka,,,46.12,,51.8
+"Bratislava, Slovakia","Vienna, Austria",54.6,ferry,"Balearia Caribbean, Twin City Liner",,,36.55,,64.2
+"Brindisi, Italy","Vlora, Albania",129.9,ferry,"European Ferries, Starlines",,,45.59,,
+"Brindisi, Italy","Patras, Greece",419.9,ferry,Grimaldi Lines,,,77.99,,58.7
+"Buenos Aires, Argentina","Montevideo, Uruguay",199.9,ferry,"Buquebus, Buquebus, Colonia Express",,,53.99,,
+"Burgas, Bulgaria","Varna, Bulgaria",87.0,ferry,Bulgarian Ferry Services,,,40.44,,43.05
+"Burgas, Bulgaria","Batumi, Georgia",1171.0,ferry,PBM,,,153.1,,40.6
+"Bursa, Turkiye","Istanbul, Turkiye",71.3,ferry,Istanbul Sea Bus,,,38.56,,
+"Busan, Republic of Korea","Osaka, Japan",584.2,ferry,Panstar Cruise,,,94.42,,
+"Cagliari, Italy","Naples, Italy",473.8,ferry,Grimaldi Lines,,,83.38,,60.95
+"Cagliari, Italy","Palermo, Italy",388.2,ferry,Grimaldi Lines,,,74.82,,59.5
+"Catania, Italy","Naples, Italy",378.3,ferry,TTT Lines,,,73.83,,55.45
+"Catania, Italy","Salerno, Italy",354.6,ferry,TTT Lines,,,71.46,,51.9
+"Chania, Greece","Milos, Greece",139.3,ferry,SeaJets,,,46.72,,
+"Chios, Greece","Mykonos, Greece",123.4,ferry,Hellenic Seaways,,,44.81,,
+"Chios, Greece","Thessaloniki, Greece",372.7,ferry,Hellenic Seaways,,,73.27,,53.4
+"Chios, Greece","Mytilene, Greece",89.6,ferry,Hellenic Seaways,,,40.75,,
+"Chios, Greece","Kavala, Greece",321.0,ferry,Hellenic Seaways,,,68.1,,
+"Chios, Greece","Leros, Greece",151.6,ferry,Hellenic Seaways,,,48.19,,
+"Copenhagen, Denmark","Oslo, Norway",479.8,ferry,"DFDS, DFDS",,,83.98,,87.95
+"Dar Es Salaam, United Republic of Tanzania","Zanzibar, United Republic of Tanzania",74.3,ferry,Azam Marine,,,38.92,,
+"Dubai, United Arab Emirates","Abu Dhabi, United Arab Emirates",86.8,ferry,"ADSB Marine Services, Dubai Ferry",,,40.42,,
+"Dubai, United Arab Emirates","Sharjah, United Arab Emirates",40.6,ferry,"Dubai Ferry, Dubai-Sharjah Marine Transport",,,34.87,,
+"Dubrovnik, Croatia","Split, Croatia",163.3,ferry,"Krilo Kapetan Luka, TP Line",,,49.6,,55.2
+"Dubrovnik, Croatia","Bol, Croatia",134.3,ferry,Krilo Kapetan Luka,,,46.12,,51.8
+"Floro, Norway","Bergen, Norway",135.0,ferry,Norled,,,46.2,,85.6
+"Funchal, Portugal","Porto Santo, Portugal",73.3,ferry,Porto Santo Line,,,38.8,,45.3
+"Genoa, Italy","Tunis, Tunisia",852.9,ferry,"CTN Ferries, Grandi Navi Veloci, Tirrenia",,,121.29,,62.3
+"Genoa, Italy","Olbia, Italy",390.7,ferry,"Grandi Navi Veloci, Moby Lines, Tirrenia",,,75.07,,62.3
+"Genoa, Italy","Barcelona, Spain",643.9,ferry,Grandi Navi Veloci,,,100.39,,60.75
+"Genoa, Italy","Palermo, Italy",791.0,ferry,Grandi Navi Veloci,,,115.1,,59.2
+"Genoa, Italy","Nador, Morocco",1430.5,ferry,Grandi Navi Veloci,,,179.05,,62.3
+"Genoa, Italy","Bastia, France",194.8,ferry,Moby Lines,,,53.38,,62.3
+"Genoa, Italy","Ajaccio, France",276.6,ferry,Moby Lines,,,63.19,,62.3
+"Goa, India","Mumbai, India",395.0,ferry,Konkan Ferries,,,75.5,,
+"Guangzhou, China","Hong Kong, Hong Kong SAR",128.9,ferry,Chu Kong Passenger Transport,,,45.47,,
+"Haikou, China","Sanya, China",211.9,ferry,Hainan Coastal Passenger Service,,,55.43,,
+"Helsinki, Finland","Tallinn, Estonia",80.7,ferry,"Eckero Line, Tallink Silja, Viking Line",,,39.68,,69.55
+"Helsinki, Finland","Stockholm, Sweden",393.9,ferry,"St Peter Line, Tallink Silja, Viking Line",,,75.39,60.18,76.45
+"Helsinki, Finland","Mariehamn, Finland",278.9,ferry,"Tallink Silja, Viking Line",,,63.47,,74.3
+"Helsinki, Finland","Riga, Latvia",359.7,ferry,Tallink Silja,,,71.97,,64.6
+"Heraklion, Greece","Karpathos, Greece",188.7,ferry,"Anek Lines, Blue Star Ferries",,,52.64,,55.3
+"Heraklion, Greece","Kasos, Greece",161.5,ferry,"Anek Lines, Blue Star Ferries",,,49.38,,55.3
+"Heraklion, Greece","Milos, Greece",165.8,ferry,"Anek Lines, Minoan Lines, SeaJets",,,49.9,,55.3
+"Heraklion, Greece","Sitia, Greece",89.1,ferry,"Anek Lines, Blue Star Ferries",,,40.69,,55.3
+"Heraklion, Greece","Mykonos, Greece",236.4,ferry,"Cyclades Fast Ferries, SeaJets",,,58.37,,55.3
+"Heraklion, Greece","Paros, Greece",193.9,ferry,"Cyclades Fast Ferries, SeaJets",,,53.27,,55.3
+"Hong Kong, Hong Kong SAR","Guangzhou, China",128.9,ferry,Chu Kong Passenger Transport,,,45.47,,
+"Hong Kong, Hong Kong SAR","Shenzhen, China",28.6,ferry,TurboJET,,,33.43,,
+"Horta, Portugal","Ponta Delgada, Portugal",273.3,ferry,"Atlanticoline, Atlanticoline Vehicle",,,62.8,,
+"Ibiza, Spain","Valencia, Spain",163.1,ferry,"Balearia, Grandi Navi Veloci, Trasmed GLE, Trasmediterranea",,,49.57,,50.6
+"Ibiza, Spain","Barcelona, Spain",280.6,ferry,"Balearia, Grandi Navi Veloci, Trasmed GLE, Trasmediterranea",,,63.67,,59.2
+"Istanbul, Turkiye","Batumi, Georgia",1058.1,ferry,Black Sea Ferries,,,141.81,,
+"Istanbul, Turkiye","Bursa, Turkiye",71.3,ferry,Istanbul Sea Bus,,,38.56,,
+"Izmir, Turkiye","Thessaloniki, Greece",435.4,ferry,Levante Ferries,,,79.54,,53.4
+"Jeddah, Saudi Arabia","Port Sudan, Sudan",292.4,ferry,Red Sea Passenger Service,,,65.09,,
+"Kalymnos, Greece","Kastelorizo, Greece",248.9,ferry,Blue Star Ferries,,,59.87,,
+"Kalymnos, Greece","Kos, Greece",27.7,ferry,"Blue Star Ferries, Dodekanisos Seaways",,,33.32,,
+"Kalymnos, Greece","Leros, Greece",23.2,ferry,"Blue Star Ferries, Dodekanisos Seaways, SAOS Ferries",,,32.78,,
+"Kalymnos, Greece","Karpathos, Greece",161.2,ferry,Blue Star Ferries,,,49.34,,
+"Kalymnos, Greece","Kasos, Greece",170.0,ferry,Blue Star Ferries,,,50.4,,
+"Karpathos, Greece","Heraklion, Greece",188.7,ferry,"Anek Lines, Blue Star Ferries",,,52.64,,55.3
+"Karpathos, Greece","Kasos, Greece",28.5,ferry,"Anek Lines, Blue Star Ferries, SeaJets",,,33.42,,
+"Karpathos, Greece","Milos, Greece",283.1,ferry,Anek Lines,,,63.97,,
+"Karpathos, Greece","Sitia, Greece",105.4,ferry,"Anek Lines, Blue Star Ferries, SeaJets",,,42.65,,
+"Karpathos, Greece","Kalymnos, Greece",161.2,ferry,Blue Star Ferries,,,49.34,,
+"Karpathos, Greece","Kos, Greece",154.5,ferry,Blue Star Ferries,,,48.54,,
+"Karpathos, Greece","Leros, Greece",183.0,ferry,Blue Star Ferries,,,51.96,,
+"Kasos, Greece","Karpathos, Greece",28.5,ferry,"Anek Lines, Blue Star Ferries, SeaJets",,,33.42,,
+"Kasos, Greece","Heraklion, Greece",161.5,ferry,"Anek Lines, Blue Star Ferries",,,49.38,,55.3
+"Kasos, Greece","Milos, Greece",265.7,ferry,Anek Lines,,,61.88,,
+"Kasos, Greece","Sitia, Greece",77.0,ferry,"Anek Lines, Blue Star Ferries, SeaJets",,,39.24,,
+"Kasos, Greece","Kalymnos, Greece",170.0,ferry,Blue Star Ferries,,,50.4,,
+"Kasos, Greece","Kos, Greece",167.8,ferry,Blue Star Ferries,,,50.14,,
+"Kasos, Greece","Leros, Greece",190.4,ferry,Blue Star Ferries,,,52.85,,
+"Kastelorizo, Greece","Kos, Greece",221.6,ferry,Blue Star Ferries,,,56.59,,
+"Kastelorizo, Greece","Kalymnos, Greece",248.9,ferry,Blue Star Ferries,,,59.87,,
+"Kavala, Greece","Chios, Greece",321.0,ferry,Hellenic Seaways,,,68.1,,
+"Kavala, Greece","Mytilene, Greece",273.5,ferry,Hellenic Seaways,,,62.82,,
+"Kavala, Greece","Mykonos, Greece",393.5,ferry,Hellenic Seaways,,,75.35,,
+"Kavala, Greece","Leros, Greece",472.6,ferry,Hellenic Seaways,,,83.26,,
+"Kirkenes, Norway","Bergen, Norway",1536.1,ferry,"Hurtigruten, Havila Kystruten",,,189.61,,85.6
+"Kirkwall, United Kingdom","Aberdeen, United Kingdom",211.1,ferry,Northlink Ferries,,,55.33,,62.3
+"Kos, Greece","Leros, Greece",46.1,ferry,"Blue Star Ferries, Dodekanisos Seaways",,,35.53,,
+"Kos, Greece","Paros, Greece",191.3,ferry,Blue Star Ferries,,,52.96,,
+"Kos, Greece","Kalymnos, Greece",27.7,ferry,"Blue Star Ferries, Dodekanisos Seaways",,,33.32,,
+"Kos, Greece","Kastelorizo, Greece",221.6,ferry,Blue Star Ferries,,,56.59,,
+"Kos, Greece","Karpathos, Greece",154.5,ferry,Blue Star Ferries,,,48.54,,
+"Kos, Greece","Kasos, Greece",167.8,ferry,Blue Star Ferries,,,50.14,,
+"Kos, Greece","Bodrum, Turkiye",19.2,ferry,"Dentur Avrasya, Dentur Avrasya, Exas Shipping Services, Makri Travel, Sky Marine",,,32.3,,
+"Kristiansand, Norway","Bergen, Norway",292.4,ferry,Fjord Line,,,65.09,,85.6
+"Kristiansand, Norway","Stavanger, Norway",164.0,ferry,Fjord Line,,,49.68,,82.7
+"Leros, Greece","Kalymnos, Greece",23.2,ferry,"Blue Star Ferries, Dodekanisos Seaways, SAOS Ferries",,,32.78,,
+"Leros, Greece","Kos, Greece",46.1,ferry,"Blue Star Ferries, Dodekanisos Seaways",,,35.53,,
+"Leros, Greece","Paros, Greece",151.8,ferry,Blue Star Ferries,,,48.22,,
+"Leros, Greece","Karpathos, Greece",183.0,ferry,Blue Star Ferries,,,51.96,,
+"Leros, Greece","Kasos, Greece",190.4,ferry,Blue Star Ferries,,,52.85,,
+"Leros, Greece","Bodrum, Turkiye",51.5,ferry,Exas Shipping Services,,,36.18,,
+"Leros, Greece","Chios, Greece",151.6,ferry,Hellenic Seaways,,,48.19,,
+"Leros, Greece","Kavala, Greece",472.6,ferry,Hellenic Seaways,,,83.26,,
+"Leros, Greece","Mytilene, Greece",221.0,ferry,Hellenic Seaways,,,56.52,,
+"Makhachkala, Russia","Aktau, Kazakhstan",307.9,ferry,Caspian Maritime Services,,,66.79,,
+"Malaga, Spain","Melilla, Spain",207.3,ferry,"Balearia, Naviera Armas, Trasmediterranea",,,54.88,,51.4
+"Manaus, Brazil","Belem, Brazil",1293.4,ferry,Navegacao Prates,,,165.34,,
+"Mariehamn, Finland","Tallinn, Estonia",280.1,ferry,"Tallink Silja, Viking Line",,,63.61,,64.8
+"Mariehamn, Finland","Helsinki, Finland",278.9,ferry,"Tallink Silja, Viking Line",,,63.47,,74.3
+"Mariehamn, Finland","Stockholm, Sweden",131.1,ferry,"Tallink Silja, Viking Line",,,45.73,,78.6
+"Mariehamn, Finland","Turku, Finland",131.9,ferry,"Tallink Silja, Viking Line",,,45.83,,68.6
+"Marseille, France","Bejaia, Algeria",729.3,ferry,"Algerie Ferries, Corsica Linea",,,108.93,,73.9
+"Marseille, France","Oran, Algeria",989.0,ferry,Algerie Ferries,,,134.9,,73.9
+"Marseille, France","Algiers, Algeria",751.9,ferry,"Algerie Ferries, Corsica Linea",,,111.19,,73.9
+"Marseille, France","Ajaccio, France",316.1,ferry,"Corsica Linea, La Meridionale",,,67.61,,73.9
+"Marseille, France","Bastia, France",339.3,ferry,Corsica Linea,,,69.93,,73.9
+"Marseille, France","Tunis, Tunisia",835.4,ferry,"Corsica Linea, CTN Ferries, CTN Ferries",,,119.54,,73.9
+"Marseille, France","Annaba, Algeria",740.7,ferry,Corsica Linea,,,110.07,,73.9
+"Melilla, Spain","Almeria, Spain",176.5,ferry,"Balearia, Naviera Armas",,,51.18,,
+"Melilla, Spain","Malaga, Spain",207.3,ferry,"Balearia, Naviera Armas, Trasmediterranea",,,54.88,,51.4
+"Milos, Greece","Heraklion, Greece",165.8,ferry,"Anek Lines, Minoan Lines, SeaJets",,,49.9,,55.3
+"Milos, Greece","Karpathos, Greece",283.1,ferry,Anek Lines,,,63.97,,
+"Milos, Greece","Kasos, Greece",265.7,ferry,Anek Lines,,,61.88,,
+"Milos, Greece","Sitia, Greece",225.1,ferry,Anek Lines,,,57.01,,
+"Milos, Greece","Paros, Greece",74.5,ferry,"Hellenic Seaways, SeaJets",,,38.94,,
+"Milos, Greece","Mykonos, Greece",113.5,ferry,SeaJets,,,43.62,,
+"Milos, Greece","Chania, Greece",139.3,ferry,SeaJets,,,46.72,,
+"Mombasa, Kenya","Zanzibar, United Republic of Tanzania",239.5,ferry,Azam Marine,,,58.74,,
+"Montevideo, Uruguay","Buenos Aires, Argentina",199.9,ferry,"Buquebus, Buquebus, Colonia Express",,,53.99,,
+"Mumbai, India","Goa, India",395.0,ferry,Konkan Ferries,,,75.5,,
+"Muscat, Oman","Salalah, Oman",880.5,ferry,National Ferries Company,,,124.05,,
+"Mykonos, Greece","Paros, Greece",44.7,ferry,"Cyclades Fast Ferries, Golden Star Ferries, SAOS Ferries, SeaJets",,,35.36,,
+"Mykonos, Greece","Heraklion, Greece",236.4,ferry,"Cyclades Fast Ferries, SeaJets",,,58.37,,55.3
+"Mykonos, Greece","Chios, Greece",123.4,ferry,Hellenic Seaways,,,44.81,,
+"Mykonos, Greece","Mytilene, Greece",211.9,ferry,Hellenic Seaways,,,55.43,,
+"Mykonos, Greece","Kavala, Greece",393.5,ferry,Hellenic Seaways,,,75.35,,
+"Mykonos, Greece","Thessaloniki, Greece",408.4,ferry,Hellenic Seaways,,,76.84,,53.4
+"Mykonos, Greece","Milos, Greece",113.5,ferry,SeaJets,,,43.62,,
+"Mytilene, Greece","Chios, Greece",89.6,ferry,Hellenic Seaways,,,40.75,,
+"Mytilene, Greece","Thessaloniki, Greece",353.1,ferry,"Hellenic Seaways, SeaJets",,,71.31,,53.4
+"Mytilene, Greece","Kavala, Greece",273.5,ferry,Hellenic Seaways,,,62.82,,
+"Mytilene, Greece","Mykonos, Greece",211.9,ferry,Hellenic Seaways,,,55.43,,
+"Mytilene, Greece","Leros, Greece",221.0,ferry,Hellenic Seaways,,,56.52,,
+"Nador, Morocco","Almeria, Spain",178.9,ferry,"Balearia, Grandi Navi Veloci, Naviera Armas, Trasmediterranea",,,51.47,,
+"Nador, Morocco","Barcelona, Spain",811.3,ferry,Grandi Navi Veloci,,,117.13,,59.2
+"Nador, Morocco","Genoa, Italy",1430.5,ferry,Grandi Navi Veloci,,,179.05,,62.3
+"Naples, Italy","Palermo, Italy",311.0,ferry,"Grandi Navi Veloci, Grimaldi Lines, Tirrenia",,,67.1,,57.55
+"Naples, Italy","Cagliari, Italy",473.8,ferry,Grimaldi Lines,,,83.38,,60.95
+"Naples, Italy","Trapani, Italy",348.2,ferry,Liberty Lines Fast Ferries,,,70.82,,59.0
+"Naples, Italy","Salerno, Italy",45.0,ferry,NLG,,,35.4,,59.0
+"Naples, Italy","Catania, Italy",378.3,ferry,TTT Lines,,,73.83,,55.45
+"Nice, France","Ajaccio, France",230.0,ferry,Corsica Ferries,,,57.6,,73.4
+"Nice, France","Bastia, France",207.7,ferry,Corsica Ferries,,,54.92,,73.4
+"Nice, France","Trapani, Italy",769.1,ferry,Corsica Ferries,,,112.91,,73.4
+"Olbia, Italy","Genoa, Italy",390.7,ferry,"Grandi Navi Veloci, Moby Lines, Tirrenia",,,75.07,,62.3
+"Oran, Algeria","Marseille, France",989.0,ferry,Algerie Ferries,,,134.9,,73.9
+"Oran, Algeria","Barcelona, Spain",675.8,ferry,Algerie Ferries,,,103.58,,59.2
+"Oran, Algeria","Alicante, Spain",292.8,ferry,"Algerie Ferries, Balearia, Naviera Armas",,,65.14,,50.9
+"Oran, Algeria","Valencia, Spain",417.3,ferry,Balearia,,,77.73,,50.6
+"Oran, Algeria","Almeria, Spain",205.8,ferry,"Naviera Armas, Trasmediterranea",,,54.7,,
+"Osaka, Japan","Busan, Republic of Korea",584.2,ferry,Panstar Cruise,,,94.42,,
+"Osaka, Japan","Shanghai, China",1354.5,ferry,Shanghai Ferry Company,,,171.45,,
+"Oslo, Norway","Copenhagen, Denmark",479.8,ferry,"DFDS, DFDS",,,83.98,,87.95
+"Palermo, Italy","Tunis, Tunisia",307.2,ferry,"Grandi Navi Veloci, Grimaldi Lines",,,66.72,,56.1
+"Palermo, Italy","Genoa, Italy",791.0,ferry,Grandi Navi Veloci,,,115.1,,59.2
+"Palermo, Italy","Naples, Italy",311.0,ferry,"Grandi Navi Veloci, Grimaldi Lines, Tirrenia",,,67.1,,57.55
+"Palermo, Italy","Salerno, Italy",307.2,ferry,Grimaldi Lines,,,66.72,,56.1
+"Palermo, Italy","Cagliari, Italy",388.2,ferry,Grimaldi Lines,,,74.82,,59.5
+"Pantelleria, Italy","Trapani, Italy",140.7,ferry,"Liberty Lines Fast Ferries, Siremar",,,46.88,,
+"Paros, Greece","Leros, Greece",151.8,ferry,Blue Star Ferries,,,48.22,,
+"Paros, Greece","Kos, Greece",191.3,ferry,Blue Star Ferries,,,52.96,,
+"Paros, Greece","Mykonos, Greece",44.7,ferry,"Cyclades Fast Ferries, Golden Star Ferries, SAOS Ferries, SeaJets",,,35.36,,
+"Paros, Greece","Heraklion, Greece",193.9,ferry,"Cyclades Fast Ferries, SeaJets",,,53.27,,55.3
+"Paros, Greece","Milos, Greece",74.5,ferry,"Hellenic Seaways, SeaJets",,,38.94,,
+"Patras, Greece","Ancona, Italy",913.4,ferry,"Anek Superfast, Minoan Lines",,,127.34,,58.7
+"Patras, Greece","Bari, Italy",525.9,ferry,Anek Superfast,,,88.59,,57.55
+"Patras, Greece","Venice, Italy",1116.8,ferry,Anek Superfast,,,147.68,,84.25
+"Patras, Greece","Brindisi, Italy",419.9,ferry,Grimaldi Lines,,,77.99,,58.7
+"Ponta Delgada, Portugal","Horta, Portugal",273.3,ferry,"Atlanticoline, Atlanticoline Vehicle",,,62.8,,
+"Port Sudan, Sudan","Jeddah, Saudi Arabia",292.4,ferry,Red Sea Passenger Service,,,65.09,,
+"Port Sudan, Sudan","Yanbu, Saudi Arabia",504.8,ferry,Saudi Ports Authority,,,86.48,,
+"Porto Santo, Portugal","Funchal, Portugal",73.3,ferry,Porto Santo Line,,,38.8,,45.3
+"Pula, Croatia","Venice, Italy",135.8,ferry,Kompas,,,46.3,,109.8
+"Pula, Croatia","Zadar, Croatia",138.4,ferry,Krilo Kapetan Luka,,,46.61,,53.2
+"Qingdao, China","Shanghai, China",547.2,ferry,Qingdao Ferry Company,,,90.72,,
+"Riga, Latvia","Stockholm, Sweden",439.3,ferry,Tallink Silja,,,79.93,,66.75
+"Riga, Latvia","Helsinki, Finland",359.7,ferry,Tallink Silja,,,71.97,,64.6
+"Salalah, Oman","Muscat, Oman",880.5,ferry,National Ferries Company,,,124.05,,
+"Salerno, Italy","Palermo, Italy",307.2,ferry,Grimaldi Lines,,,66.72,,56.1
+"Salerno, Italy","Tunis, Tunisia",577.0,ferry,Grimaldi Lines,,,93.7,,
+"Salerno, Italy","Naples, Italy",45.0,ferry,NLG,,,35.4,,59.0
+"Salerno, Italy","Catania, Italy",354.6,ferry,TTT Lines,,,71.46,,51.9
+"San Juan, Puerto Rico","Santo Domingo, Dominican Republic",397.4,ferry,Ferries del Caribe,,,75.74,,
+"San Sebastian de la Gomera, Spain","Santa Cruz De La Palma, Spain",91.9,ferry,"Fred Olsen Express, Naviera Armas",,,41.03,,
+"Sandane, Norway","Bergen, Norway",161.0,ferry,Norled,,,49.32,,85.6
+"Santa Cruz De La Palma, Spain","San Sebastian de la Gomera, Spain",91.9,ferry,"Fred Olsen Express, Naviera Armas",,,41.03,,
+"Santa Cruz De La Palma, Spain","Arrecife, Spain",414.3,ferry,"Naviera Armas, Trasmediterranea",,,77.43,,
+"Santo Domingo, Dominican Republic","San Juan, Puerto Rico",397.4,ferry,Ferries del Caribe,,,75.74,,
+"Sanya, China","Haikou, China",211.9,ferry,Hainan Coastal Passenger Service,,,55.43,,
+"Shanghai, China","Qingdao, China",547.2,ferry,Qingdao Ferry Company,,,90.72,,
+"Shanghai, China","Osaka, Japan",1354.5,ferry,Shanghai Ferry Company,,,171.45,,
+"Sharjah, United Arab Emirates","Dubai, United Arab Emirates",40.6,ferry,"Dubai Ferry, Dubai-Sharjah Marine Transport",,,34.87,,
+"Shenzhen, China","Hong Kong, Hong Kong SAR",28.6,ferry,TurboJET,,,33.43,,
+"Sitia, Greece","Heraklion, Greece",89.1,ferry,"Anek Lines, Blue Star Ferries",,,40.69,,55.3
+"Sitia, Greece","Karpathos, Greece",105.4,ferry,"Anek Lines, Blue Star Ferries, SeaJets",,,42.65,,
+"Sitia, Greece","Kasos, Greece",77.0,ferry,"Anek Lines, Blue Star Ferries, SeaJets",,,39.24,,
+"Sitia, Greece","Milos, Greece",225.1,ferry,Anek Lines,,,57.01,,
+"Skiathos, Greece","Thessaloniki, Greece",170.4,ferry,SeaJets,,,50.45,,53.4
+"Sogndal, Norway","Bergen, Norway",134.0,ferry,Norled,,,46.08,,85.6
+"Split, Croatia","Dubrovnik, Croatia",163.3,ferry,"Krilo Kapetan Luka, TP Line",,,49.6,,55.2
+"Split, Croatia","Bol, Croatia",32.0,ferry,"Krilo Kapetan Luka, TP Line",,,33.84,,58.6
+"Split, Croatia","Ancona, Italy",237.4,ferry,SNAV,,,58.49,,58.6
+"Stavanger, Norway","Bergen, Norway",164.6,ferry,Fjord Line,,,49.75,16.1,84.15
+"Stavanger, Norway","Kristiansand, Norway",164.0,ferry,Fjord Line,,,49.68,,82.7
+"Stockholm, Sweden","Tallinn, Estonia",376.2,ferry,"St Peter Line, Tallink Silja, Viking Line",,,73.62,,71.7
+"Stockholm, Sweden","Helsinki, Finland",393.9,ferry,"St Peter Line, Tallink Silja, Viking Line",,,75.39,60.18,76.45
+"Stockholm, Sweden","Turku, Finland",258.7,ferry,"Tallink Silja, Viking Line",,,61.04,,73.6
+"Stockholm, Sweden","Mariehamn, Finland",131.1,ferry,"Tallink Silja, Viking Line",,,45.73,,78.6
+"Stockholm, Sweden","Riga, Latvia",439.3,ferry,Tallink Silja,,,79.93,,66.75
+"Tallinn, Estonia","Helsinki, Finland",80.7,ferry,"Eckero Line, Tallink Silja, Viking Line",,,39.68,,69.55
+"Tallinn, Estonia","Stockholm, Sweden",376.2,ferry,"St Peter Line, Tallink Silja, Viking Line",,,73.62,,71.7
+"Tallinn, Estonia","Mariehamn, Finland",280.1,ferry,"Tallink Silja, Viking Line",,,63.61,,64.8
+"Tallinn, Estonia","Turku, Finland",179.5,ferry,Tallink Silja,,,51.54,,66.7
+"Thessaloniki, Greece","Chios, Greece",372.7,ferry,Hellenic Seaways,,,73.27,,53.4
+"Thessaloniki, Greece","Mytilene, Greece",353.1,ferry,"Hellenic Seaways, SeaJets",,,71.31,,53.4
+"Thessaloniki, Greece","Mykonos, Greece",408.4,ferry,Hellenic Seaways,,,76.84,,53.4
+"Thessaloniki, Greece","Izmir, Turkiye",435.4,ferry,Levante Ferries,,,79.54,,53.4
+"Thessaloniki, Greece","Skiathos, Greece",170.4,ferry,SeaJets,,,50.45,,53.4
+"Toulon, France","Ajaccio, France",265.3,ferry,Corsica Ferries,,,61.84,,
+"Toulon, France","Bastia, France",290.3,ferry,Corsica Ferries,,,64.84,,
+"Toulon, France","Trapani, Italy",793.4,ferry,Corsica Ferries,,,115.34,,
+"Trapani, Italy","Toulon, France",793.4,ferry,Corsica Ferries,,,115.34,,
+"Trapani, Italy","Nice, France",769.1,ferry,Corsica Ferries,,,112.91,,73.4
+"Trapani, Italy","Naples, Italy",348.2,ferry,Liberty Lines Fast Ferries,,,70.82,,59.0
+"Trapani, Italy","Pantelleria, Italy",140.7,ferry,"Liberty Lines Fast Ferries, Siremar",,,46.88,,
+"Tunis, Tunisia","Marseille, France",835.4,ferry,"Corsica Linea, CTN Ferries, CTN Ferries",,,119.54,,73.9
+"Tunis, Tunisia","Genoa, Italy",852.9,ferry,"CTN Ferries, Grandi Navi Veloci, Tirrenia",,,121.29,,62.3
+"Tunis, Tunisia","Palermo, Italy",307.2,ferry,"Grandi Navi Veloci, Grimaldi Lines",,,66.72,,56.1
+"Tunis, Tunisia","Salerno, Italy",577.0,ferry,Grimaldi Lines,,,93.7,,
+"Turku, Finland","Stockholm, Sweden",258.7,ferry,"Tallink Silja, Viking Line",,,61.04,,73.6
+"Turku, Finland","Mariehamn, Finland",131.9,ferry,"Tallink Silja, Viking Line",,,45.83,,68.6
+"Turku, Finland","Tallinn, Estonia",179.5,ferry,Tallink Silja,,,51.54,,66.7
+"Umea, Sweden","Vaasa, Finland",89.4,ferry,Wasaline,,,40.73,,
+"Vaasa, Finland","Umea, Sweden",89.4,ferry,Wasaline,,,40.73,,
+"Valencia, Spain","Ibiza, Spain",163.1,ferry,"Balearia, Grandi Navi Veloci, Trasmed GLE, Trasmediterranea",,,49.57,,50.6
+"Valencia, Spain","Algiers, Algeria",419.9,ferry,Balearia,,,77.99,,50.6
+"Valencia, Spain","Oran, Algeria",417.3,ferry,Balearia,,,77.73,,50.6
+"Varna, Bulgaria","Burgas, Bulgaria",87.0,ferry,Bulgarian Ferry Services,,,40.44,,43.05
+"Venice, Italy","Patras, Greece",1116.8,ferry,Anek Superfast,,,147.68,,84.25
+"Venice, Italy","Pula, Croatia",135.8,ferry,Kompas,,,46.3,,109.8
+"Vienna, Austria","Bratislava, Slovakia",54.6,ferry,"Balearia Caribbean, Twin City Liner",,,36.55,,64.2
+"Vlora, Albania","Brindisi, Italy",129.9,ferry,"European Ferries, Starlines",,,45.59,,
+"Vlora, Albania","Bari, Italy",232.5,ferry,Red Star Ferries,,,57.9,,56.4
+"Yanbu, Saudi Arabia","Port Sudan, Sudan",504.8,ferry,Saudi Ports Authority,,,86.48,,
+"Zadar, Croatia","Pula, Croatia",138.4,ferry,Krilo Kapetan Luka,,,46.61,,53.2
+"Zakynthos, Greece","Bari, Italy",508.7,ferry,Ventouris Ferries,,,86.87,,56.4
+"Zanzibar, United Republic of Tanzania","Dar Es Salaam, United Republic of Tanzania",74.3,ferry,Azam Marine,,,38.92,,
+"Zanzibar, United Republic of Tanzania","Mombasa, Kenya",239.5,ferry,Azam Marine,,,58.74,,
+"Amsterdam, Netherlands","London, United Kingdom",585.0,train,,,,68.5,5.7,85.05
+"London, United Kingdom","Edinburgh, United Kingdom",641.0,train,,,,74.1,5.96,80.25
+"London, United Kingdom","Edinburgh, United Kingdom",641.0,train,,,,74.1,5.96,80.25
+"London, United Kingdom","Barcelona, Spain",1601.0,train,,,,154.08,14.18,73.35
+"London, United Kingdom","Barcelona, Spain",1601.0,train,,,,154.08,14.18,73.35
+"Paris, France","Toulouse, France",713.0,train,,,,81.3,6.4,73.85
+"Paris, France","Toulouse, France",797.0,train,,,,89.7,6.4,73.85
+"Paris, France","Nice, France",975.0,train,,,,104.0,5.98,76.0
+"London, United Kingdom","Madrid, Spain",2222.0,train,,,,203.76,22.15,73.75
+"Madrid, Spain","London, United Kingdom",2222.0,train,,,,203.76,12.32,73.75
+"Milano, Italy","London, United Kingdom",1390.0,train,,,,137.2,12.06,87.5
+"Milano, Italy","London, United Kingdom",1390.0,train,,,,137.2,12.06,87.5
+"Paris, France","Barcelona, Spain",1139.0,train,,,,117.12,11.26,68.9
+"Paris, France","Barcelona, Spain",1109.0,train,,,,114.72,11.26,68.9
+"Madrid, Spain","Barcelona, Spain",621.0,train,,,,72.1,2.5,59.6
+"Paris, France","Madrid, Spain",1760.0,train,,,,166.8,14.37,69.3
+"Paris, France","Madrid, Spain",1730.0,train,,,,164.4,14.37,69.3
+"London, United Kingdom","Glasgow, United Kingdom",643.0,train,,,,74.3,6.01,77.65
+"London, United Kingdom","Glasgow, United Kingdom",643.0,train,,,,74.3,6.01,77.65
+"Frankfurt, Germany","Berlin, Germany",541.0,train,,,,64.1,5.34,72.0
+"Frankfurt, Germany","Berlin, Germany",541.0,train,,,,64.1,5.34,72.0
+"Milano, Italy","Paris, France",898.0,train,,,,97.84,8.94,78.6
+"Milano, Italy","Paris, France",886.0,train,,,,96.88,8.94,78.6
+"Paris, France","London, United Kingdom",492.0,train,,,,59.2,2.52,83.05
+"Oslo, Norway",,553.0,train,,,,65.3,,90.2
+"Oslo, Norway",,553.0,train,,,,65.3,,90.2
 "Frankfurt, Germany","London, United Kingdom",,train,,,,,6.47,80.75
-"Milano, Italy","Catania, Italy",1324.0,train,,,,,13.95,51.9
-"Milano, Italy","Catania, Italy",1324.0,train,,,,,13.95,51.9
+"Milano, Italy","Catania, Italy",1324.0,train,,,,131.92,13.95,51.9
+"Milano, Italy","Catania, Italy",1324.0,train,,,,131.92,13.95,51.9
 "Berlin, Germany","London, United Kingdom",,train,,,,,9.27,78.75
-"Oslo, Norway","Bergen, Norway",489.0,train,,,,,6.96,87.9
-"Oslo, Norway","Bergen, Norway",489.0,train,,,,,6.96,87.9
+"Oslo, Norway","Bergen, Norway",489.0,train,,,,58.9,6.96,87.9
+"Oslo, Norway","Bergen, Norway",489.0,train,,,,58.9,6.96,87.9
 "Budapest, Hungary","London, United Kingdom",,train,,,,,17.83,69.3
-"Oslo, Norway","Stavanger, Norway",587.0,train,,,,,8.3,86.45
-"Oslo, Norway","Stavanger, Norway",587.0,train,,,,,8.3,86.45
+"Oslo, Norway","Stavanger, Norway",587.0,train,,,,68.7,8.3,86.45
+"Oslo, Norway","Stavanger, Norway",587.0,train,,,,68.7,8.3,86.45
 "London, United Kingdom","Stockholm, Sweden",,train,,,,,24.32,83.05
-"London, United Kingdom","Alicante, Spain",2708.0,train,,,,,24.7,69.2
-"Alicante, Spain","London, United Kingdom",2708.0,train,,,,,15.58,69.2
-"Paris, France","Marseille, France",750.0,train,,,,,4.08,76.25
-"Paris, France","Porto, Portugal",1714.0,train,,,,,18.93,63.95
-"Milano, Italy","Palermo, Italy",1461.0,train,,,,,15.58,56.1
-"Milano, Italy","Palermo, Italy",1461.0,train,,,,,15.58,56.1
-"Nice, France","London, United Kingdom",1467.0,train,,,,,9.7,80.45
-"Milano, Italy","Madrid, Spain",2628.0,train,,,,,17.98,60.0
-"Milano, Italy","Madrid, Spain",1704.0,train,,,,,17.98,60.0
-"Frankfurt, Germany","Hamburg, Germany",645.0,train,,,,,5.48,72.95
-"Frankfurt, Germany","Hamburg, Germany",645.0,train,,,,,5.48,72.95
+"London, United Kingdom","Alicante, Spain",2708.0,train,,,,242.64,24.7,69.2
+"Alicante, Spain","London, United Kingdom",2708.0,train,,,,242.64,15.58,69.2
+"Paris, France","Marseille, France",750.0,train,,,,85.0,4.08,76.25
+"Paris, France","Porto, Portugal",1714.0,train,,,,163.12,18.93,63.95
+"Milano, Italy","Palermo, Italy",1461.0,train,,,,142.88,15.58,56.1
+"Milano, Italy","Palermo, Italy",1461.0,train,,,,142.88,15.58,56.1
+"Nice, France","London, United Kingdom",1467.0,train,,,,143.36,9.7,80.45
+"Milano, Italy","Madrid, Spain",2628.0,train,,,,236.24,17.98,60.0
+"Milano, Italy","Madrid, Spain",1704.0,train,,,,162.32,17.98,60.0
+"Frankfurt, Germany","Hamburg, Germany",645.0,train,,,,74.5,5.48,72.95
+"Frankfurt, Germany","Hamburg, Germany",645.0,train,,,,74.5,5.48,72.95
 "Stockholm, Sweden","Oslo, Norway",,train,,,,,5.98,84.4
-"Helsinki, Finland","Stockholm, Sweden",4232.0,train,,,,,60.18,76.45
-"Amsterdam, Netherlands","Paris, France",524.0,train,,,,,3.38,80.6
-"Amsterdam, Netherlands","Barcelona, Spain",1663.0,train,,,,,16.08,70.9
-"Amsterdam, Netherlands","Barcelona, Spain",1633.0,train,,,,,16.08,70.9
+"Helsinki, Finland","Stockholm, Sweden",4232.0,train,,,,364.56,60.18,76.45
+"Amsterdam, Netherlands","Paris, France",524.0,train,,,,62.4,3.38,80.6
+"Amsterdam, Netherlands","Barcelona, Spain",1663.0,train,,,,159.04,16.08,70.9
+"Amsterdam, Netherlands","Barcelona, Spain",1633.0,train,,,,156.64,16.08,70.9
 "London, United Kingdom","Oslo, Norway",,train,,,,,30.88,88.85
-"Milano, Italy","Barcelona, Spain",2007.0,train,,,,,14.61,59.2
-"Milano, Italy","Barcelona, Spain",1083.0,train,,,,,14.61,59.2
-"Paris, France","Berlin, Germany",1205.0,train,,,,,10.48,74.3
-"Paris, France","Berlin, Germany",1205.0,train,,,,,10.48,74.3
-"Berlin, Germany","Stuttgart, Germany",729.0,train,,,,,7.31,70.75
-"Berlin, Germany","Stuttgart, Germany",729.0,train,,,,,7.31,70.75
-"Paris, France","Bordeaux, France",537.0,train,,,,,2.15,74.35
-"Milano, Italy","Amsterdam, Netherlands",1169.0,train,,,,,13.28,82.6
-"Milano, Italy","Amsterdam, Netherlands",1169.0,train,,,,,13.28,82.6
-"Milano, Italy","Bari, Italy",869.0,train,,,,,9.14,56.4
-"Milano, Italy","Bari, Italy",869.0,train,,,,,9.14,56.4
-"Amsterdam, Netherlands","Madrid, Spain",2284.0,train,,,,,19.42,71.3
-"Amsterdam, Netherlands","Madrid, Spain",2254.0,train,,,,,19.42,71.3
-"Madrid, Spain","Frankfurt, Germany",2394.0,train,,,,,25.3,67.0
-"Amsterdam, Netherlands","Manchester, United Kingdom",881.0,train,,,,,7.22,76.3
-"Barcelona, Spain","Sevilla, Spain",1091.0,train,,,,,5.42,59.2
-"Paris, France","Frankfurt, Germany",664.0,train,,,,,3.65,76.3
-"Barcelona, Spain","Frankfurt, Germany",1803.0,train,,,,,17.04,66.6
-"Barcelona, Spain","Frankfurt, Germany",1773.0,train,,,,,17.04,66.6
-"Amsterdam, Netherlands","Berlin, Germany",647.0,train,,,,,6.37,76.3
-"Paris, France","Montpellier, France",736.0,train,,,,,3.48,72.1
+"Milano, Italy","Barcelona, Spain",2007.0,train,,,,186.56,14.61,59.2
+"Milano, Italy","Barcelona, Spain",1083.0,train,,,,112.64,14.61,59.2
+"Paris, France","Berlin, Germany",1205.0,train,,,,122.4,10.48,74.3
+"Paris, France","Berlin, Germany",1205.0,train,,,,122.4,10.48,74.3
+"Berlin, Germany","Stuttgart, Germany",729.0,train,,,,82.9,7.31,70.75
+"Berlin, Germany","Stuttgart, Germany",729.0,train,,,,82.9,7.31,70.75
+"Paris, France","Bordeaux, France",537.0,train,,,,63.7,2.15,74.35
+"Milano, Italy","Amsterdam, Netherlands",1169.0,train,,,,119.52,13.28,82.6
+"Milano, Italy","Amsterdam, Netherlands",1169.0,train,,,,119.52,13.28,82.6
+"Milano, Italy","Bari, Italy",869.0,train,,,,95.52,9.14,56.4
+"Milano, Italy","Bari, Italy",869.0,train,,,,95.52,9.14,56.4
+"Amsterdam, Netherlands","Madrid, Spain",2284.0,train,,,,208.72,19.42,71.3
+"Amsterdam, Netherlands","Madrid, Spain",2254.0,train,,,,206.32,19.42,71.3
+"Madrid, Spain","Frankfurt, Germany",2394.0,train,,,,217.52,25.3,67.0
+"Amsterdam, Netherlands","Manchester, United Kingdom",881.0,train,,,,96.48,7.22,76.3
+"Barcelona, Spain","Sevilla, Spain",1091.0,train,,,,113.28,5.42,59.2
+"Paris, France","Frankfurt, Germany",664.0,train,,,,76.4,3.65,76.3
+"Barcelona, Spain","Frankfurt, Germany",1803.0,train,,,,170.24,17.04,66.6
+"Barcelona, Spain","Frankfurt, Germany",1773.0,train,,,,167.84,17.04,66.6
+"Amsterdam, Netherlands","Berlin, Germany",647.0,train,,,,74.7,6.37,76.3
+"Paris, France","Montpellier, France",736.0,train,,,,83.6,3.48,72.1
 "London, United Kingdom","Hamburg, Germany",,train,,,,,8.62,79.7
-"Madrid, Spain","Porto, Portugal",729.0,train,,,,,10.2,54.65
-"Madrid, Spain","Porto, Portugal",852.0,train,,,,,10.2,54.65
-"Helsinki, Finland","Oulu, Finland",680.0,train,,,,,7.22,72.45
-"Helsinki, Finland","Oulu, Finland",680.0,train,,,,,7.22,72.45
-"Milano, Italy","Frankfurt, Germany",1255.0,train,,,,,11.61,74.0
-"Milano, Italy","Frankfurt, Germany",705.0,train,,,,,11.61,74.0
+"Madrid, Spain","Porto, Portugal",729.0,train,,,,82.9,10.2,54.65
+"Madrid, Spain","Porto, Portugal",852.0,train,,,,94.16,10.2,54.65
+"Helsinki, Finland","Oulu, Finland",680.0,train,,,,78.0,7.22,72.45
+"Helsinki, Finland","Oulu, Finland",680.0,train,,,,78.0,7.22,72.45
+"Milano, Italy","Frankfurt, Germany",1255.0,train,,,,126.4,11.61,74.0
+"Milano, Italy","Frankfurt, Germany",705.0,train,,,,80.5,11.61,74.0
 "Krakow, Poland","London, United Kingdom",,train,,,,,22.08,87.5
-"Milano, Italy","Brindisi, Italy",980.0,train,,,,,9.66,
-"Milano, Italy","Brindisi, Italy",980.0,train,,,,,9.66,
-"Amsterdam, Netherlands","Frankfurt, Germany",464.0,train,,,,,4.08,78.3
-"Amsterdam, Netherlands","Stockholm, Sweden",1485.0,train,,,,,18.77,80.6
-"Amsterdam, Netherlands","Stockholm, Sweden",1485.0,train,,,,,18.77,80.6
-"Barcelona, Spain","Malaga, Spain",1186.0,train,,,,,5.37,55.3
-"Madrid, Spain","Bilbao, Spain",565.0,train,,,,,5.07,57.3
+"Milano, Italy","Brindisi, Italy",980.0,train,,,,104.4,9.66,
+"Milano, Italy","Brindisi, Italy",980.0,train,,,,104.4,9.66,
+"Amsterdam, Netherlands","Frankfurt, Germany",464.0,train,,,,56.4,4.08,78.3
+"Amsterdam, Netherlands","Stockholm, Sweden",1485.0,train,,,,144.8,18.77,80.6
+"Amsterdam, Netherlands","Stockholm, Sweden",1485.0,train,,,,144.8,18.77,80.6
+"Barcelona, Spain","Malaga, Spain",1186.0,train,,,,120.88,5.37,55.3
+"Madrid, Spain","Bilbao, Spain",565.0,train,,,,66.5,5.07,57.3
 "London, United Kingdom","Porto, Portugal",,train,,,,,22.82,68.4
-"Paris, France","Malaga, Spain",2273.0,train,,,,,17.81,65.0
-"Paris, France","Malaga, Spain",2243.0,train,,,,,17.81,65.0
+"Paris, France","Malaga, Spain",2273.0,train,,,,207.84,17.81,65.0
+"Paris, France","Malaga, Spain",2243.0,train,,,,205.44,17.81,65.0
 "Bologna, Italy","London, United Kingdom",,train,,,,,13.52,77.9
 "Bologna, Italy","London, United Kingdom",,train,,,,,13.52,77.9
 "Pisa, Italy","London, United Kingdom",,train,,,,,16.97,72.85
-"London, United Kingdom","Aberdeen, United Kingdom",851.0,train,,,,,8.64,74.9
-"London, United Kingdom","Aberdeen, United Kingdom",851.0,train,,,,,8.64,74.9
-"Hamburg, Germany","Stuttgart, Germany",833.0,train,,,,,7.21,71.7
-"Hamburg, Germany","Stuttgart, Germany",833.0,train,,,,,7.21,71.7
-"Frankfurt, Germany","Budapest, Hungary",1001.0,train,,,,,10.59,62.55
-"Frankfurt, Germany","Budapest, Hungary",1001.0,train,,,,,10.59,62.55
-"Amsterdam, Netherlands","Oslo, Norway",1544.0,train,,,,,25.87,86.4
-"Santiago, Spain","Madrid, Spain",677.0,train,,,,,12.85,60.0
-"Madrid, Spain","Santiago, Spain",677.0,train,,,,,5.58,60.0
-"Paris, France","Lyon, France",427.0,train,,,,,2.05,75.4
-"Amsterdam, Netherlands","Helsinki, Finland",3060.0,train,,,,,54.95,78.45
+"London, United Kingdom","Aberdeen, United Kingdom",851.0,train,,,,94.08,8.64,74.9
+"London, United Kingdom","Aberdeen, United Kingdom",851.0,train,,,,94.08,8.64,74.9
+"Hamburg, Germany","Stuttgart, Germany",833.0,train,,,,92.64,7.21,71.7
+"Hamburg, Germany","Stuttgart, Germany",833.0,train,,,,92.64,7.21,71.7
+"Frankfurt, Germany","Budapest, Hungary",1001.0,train,,,,106.08,10.59,62.55
+"Frankfurt, Germany","Budapest, Hungary",1001.0,train,,,,106.08,10.59,62.55
+"Amsterdam, Netherlands","Oslo, Norway",1544.0,train,,,,149.52,25.87,86.4
+"Santiago, Spain","Madrid, Spain",677.0,train,,,,77.7,12.85,60.0
+"Madrid, Spain","Santiago, Spain",677.0,train,,,,77.7,5.58,60.0
+"Paris, France","Lyon, France",427.0,train,,,,52.7,2.05,75.4
+"Amsterdam, Netherlands","Helsinki, Finland",3060.0,train,,,,270.8,54.95,78.45
 "London, United Kingdom","Toulouse, France",,train,,,,,7.13,78.3
-"Amsterdam, Netherlands","Birmingham, United Kingdom",767.0,train,,,,,7.3,75.6
-"Stockholm, Sweden","Frankfurt, Germany",1637.0,train,,,,,17.85,76.3
-"Barcelona, Spain","Porto, Portugal",1350.0,train,,,,,14.35,54.25
-"Vigo, Spain","Madrid, Spain",678.0,train,,,,,11.27,54.5
-"Madrid, Spain","Vigo, Spain",678.0,train,,,,,6.13,54.5
-"Manchester, United Kingdom","Paris, France",788.0,train,,,,,4.75,74.3
-"Amsterdam, Netherlands","Edinburgh, United Kingdom",1226.0,train,,,,,12.63,77.8
-"Amsterdam, Netherlands","Edinburgh, United Kingdom",1226.0,train,,,,,12.63,77.8
-"Barcelona, Spain","Berlin, Germany",2314.0,train,,,,,22.48,64.6
+"Amsterdam, Netherlands","Birmingham, United Kingdom",767.0,train,,,,86.7,7.3,75.6
+"Stockholm, Sweden","Frankfurt, Germany",1637.0,train,,,,156.96,17.85,76.3
+"Barcelona, Spain","Porto, Portugal",1350.0,train,,,,134.0,14.35,54.25
+"Vigo, Spain","Madrid, Spain",678.0,train,,,,77.8,11.27,54.5
+"Madrid, Spain","Vigo, Spain",678.0,train,,,,77.8,6.13,54.5
+"Manchester, United Kingdom","Paris, France",788.0,train,,,,88.8,4.75,74.3
+"Amsterdam, Netherlands","Edinburgh, United Kingdom",1226.0,train,,,,124.08,12.63,77.8
+"Amsterdam, Netherlands","Edinburgh, United Kingdom",1226.0,train,,,,124.08,12.63,77.8
+"Barcelona, Spain","Berlin, Germany",2314.0,train,,,,211.12,22.48,64.6
 "London, United Kingdom","Lyon, France",,train,,,,,4.92,79.85
-"Barcelona, Spain","Bilbao, Spain",661.0,train,,,,,6.57,56.9
-"Milano, Italy","Berlin, Germany",1465.0,train,,,,,14.52,70.0
-"Milano, Italy","Berlin, Germany",1265.0,train,,,,,14.52,70.0
+"Barcelona, Spain","Bilbao, Spain",661.0,train,,,,76.1,6.57,56.9
+"Milano, Italy","Berlin, Germany",1465.0,train,,,,143.2,14.52,70.0
+"Milano, Italy","Berlin, Germany",1265.0,train,,,,127.2,14.52,70.0
 "London, United Kingdom","Marseille, France",,train,,,,,6.18,80.7
-"Oslo, Norway","Narvik, Norway",2111.0,train,,,,,24.97,90.2
+"Oslo, Norway","Narvik, Norway",2111.0,train,,,,194.88,24.97,90.2
 "London, United Kingdom","Gdansk, Poland",,train,,,,,21.9,68.6
-"Lyon, France","Bordeaux, France",815.0,train,,,,,4.87,71.15
-"Bergen, Norway","Stavanger, Norway",1076.0,train,,,,,16.16,84.15
-"Bergen, Norway","Stavanger, Norway",1076.0,train,,,,,16.16,84.15
+"Lyon, France","Bordeaux, France",815.0,train,,,,91.2,4.87,71.15
+"Bergen, Norway","Stavanger, Norway",1076.0,train,,,,112.08,16.16,84.15
+"Bergen, Norway","Stavanger, Norway",1076.0,train,,,,112.08,16.16,84.15
 "London, United Kingdom","Valencia, Spain",,train,,,,,17.61,69.05
 "London, United Kingdom","Valencia, Spain",,train,,,,,17.61,69.05
-"Paris, France","Valencia, Spain",1492.0,train,,,,,15.59,64.6
-"Paris, France","Valencia, Spain",1462.0,train,,,,,15.59,64.6
-"Helsinki, Finland","Berlin, Germany",2949.0,train,,,,,41.53,72.15
-"Paris, France","Nantes, France",390.0,train,,,,,2.17,72.65
-"Lyon, France","Nantes, France",817.0,train,,,,,5.05,69.45
-"Paris, France","Brest, France",612.0,train,,,,,4.0,78.6
-"London, United Kingdom","Manchester, United Kingdom",296.0,train,,,,,2.12,78.75
+"Paris, France","Valencia, Spain",1492.0,train,,,,145.36,15.59,64.6
+"Paris, France","Valencia, Spain",1462.0,train,,,,142.96,15.59,64.6
+"Helsinki, Finland","Berlin, Germany",2949.0,train,,,,261.92,41.53,72.15
+"Paris, France","Nantes, France",390.0,train,,,,49.0,2.17,72.65
+"Lyon, France","Nantes, France",817.0,train,,,,91.36,5.05,69.45
+"Paris, France","Brest, France",612.0,train,,,,71.2,4.0,78.6
+"London, United Kingdom","Manchester, United Kingdom",296.0,train,,,,39.6,2.12,78.75
 "London, United Kingdom","Inverness, United Kingdom",,train,,,,,9.66,87.5
 "London, United Kingdom","Inverness, United Kingdom",,train,,,,,9.66,87.5
-"Helsinki, Finland","Rovaniemi, Finland",900.0,train,,,,,9.88,74.3
-"Helsinki, Finland","Rovaniemi, Finland",900.0,train,,,,,9.88,74.3
+"Helsinki, Finland","Rovaniemi, Finland",900.0,train,,,,98.0,9.88,74.3
+"Helsinki, Finland","Rovaniemi, Finland",900.0,train,,,,98.0,9.88,74.3
 "Oslo, Norway","Frankfurt, Germany",,train,,,,,24.88,82.1
 "London, United Kingdom","Luxembourg, Luxembourg",,train,,,,,4.85,84.05
 "Helsinki, Finland","Oslo, Norway",,train,,,,,68.42,82.25
-"Stockholm, Sweden","Berlin, Germany",1283.0,train,,,,,14.66,74.3
-"Stockholm, Sweden","Berlin, Germany",1283.0,train,,,,,14.66,74.3
+"Stockholm, Sweden","Berlin, Germany",1283.0,train,,,,128.64,14.66,74.3
+"Stockholm, Sweden","Berlin, Germany",1283.0,train,,,,128.64,14.66,74.3
 "Paris, France","Oslo, Norway",,train,,,,,32.95,84.4
-"Oslo, Norway","Kristiansand, Norway",353.0,train,,,,,4.47,90.2
+"Oslo, Norway","Kristiansand, Norway",353.0,train,,,,45.3,4.47,90.2
 "Manchester, United Kingdom","Frankfurt, Germany",,train,,,,,8.12,72.0
 "London, United Kingdom","Bordeaux, France",,train,,,,,4.92,78.8
-"Barcelona, Spain","Manchester, United Kingdom",1897.0,train,,,,,11.67,64.6
-"Barcelona, Spain","Granada, Spain",1120.0,train,,,,,6.5,54.05
-"Budapest, Hungary","Paris, France",1572.0,train,,,,,14.16,64.85
-"Budapest, Hungary","Paris, France",1572.0,train,,,,,14.16,64.85
-"Madrid, Spain","Sevilla, Spain",470.0,train,,,,,2.53,60.0
-"Paris, France","Pau, France",931.0,train,,,,,7.7,78.6
-"Paris, France","Pau, France",770.0,train,,,,,7.7,78.6
-"Amsterdam, Netherlands","Nice, France",1499.0,train,,,,,10.82,78.0
-"Amsterdam, Netherlands","Hamburg, Germany",488.0,train,,,,,4.3,77.25
-"Krakow, Poland","Frankfurt, Germany",1119.0,train,,,,,14.95,74.0
-"Krakow, Poland","Frankfurt, Germany",937.0,train,,,,,14.95,74.0
-"Paris, France","Sevilla, Spain",2230.0,train,,,,,17.46,78.6
-"Paris, France","Sevilla, Spain",2200.0,train,,,,,17.46,78.6
+"Barcelona, Spain","Manchester, United Kingdom",1897.0,train,,,,177.76,11.67,64.6
+"Barcelona, Spain","Granada, Spain",1120.0,train,,,,115.6,6.5,54.05
+"Budapest, Hungary","Paris, France",1572.0,train,,,,151.76,14.16,64.85
+"Budapest, Hungary","Paris, France",1572.0,train,,,,151.76,14.16,64.85
+"Madrid, Spain","Sevilla, Spain",470.0,train,,,,57.0,2.53,60.0
+"Paris, France","Pau, France",931.0,train,,,,100.48,7.7,78.6
+"Paris, France","Pau, France",770.0,train,,,,87.0,7.7,78.6
+"Amsterdam, Netherlands","Nice, France",1499.0,train,,,,145.92,10.82,78.0
+"Amsterdam, Netherlands","Hamburg, Germany",488.0,train,,,,58.8,4.3,77.25
+"Krakow, Poland","Frankfurt, Germany",1119.0,train,,,,115.52,14.95,74.0
+"Krakow, Poland","Frankfurt, Germany",937.0,train,,,,100.96,14.95,74.0
+"Paris, France","Sevilla, Spain",2230.0,train,,,,204.4,17.46,78.6
+"Paris, France","Sevilla, Spain",2200.0,train,,,,202.0,17.46,78.6
 "London, United Kingdom","Stuttgart, Germany",,train,,,,,6.05,79.5
-"Paris, France","Hamburg, Germany",998.0,train,,,,,8.32,75.25
-"Sofia, Bulgaria","Frankfurt, Germany",2401.0,train,,,,,50.13,60.1
+"Paris, France","Hamburg, Germany",998.0,train,,,,105.84,8.32,75.25
+"Sofia, Bulgaria","Frankfurt, Germany",2401.0,train,,,,218.08,50.13,60.1
 "Amsterdam, Netherlands","Bristol, United Kingdom",,train,,,,,6.88,76.85
-"Budapest, Hungary","Amsterdam, Netherlands",1465.0,train,,,,,17.3,66.85
-"Budapest, Hungary","Amsterdam, Netherlands",1465.0,train,,,,,17.3,66.85
-"Barcelona, Spain","Alicante, Spain",536.0,train,,,,,4.93,55.05
-"Lyon, France","Toulouse, France",558.0,train,,,,,4.07,70.65
-"Marseille, France","Bordeaux, France",689.0,train,,,,,5.93,72.0
-"Barcelona, Spain","Santiago, Spain",1298.0,train,,,,,9.67,59.2
-"Amsterdam, Netherlands","Billund, Denmark",816.0,train,,,,,9.57,82.6
-"Paris, France","Bologna, Italy",1103.0,train,,,,,10.35,73.45
-"Paris, France","Bologna, Italy",1092.0,train,,,,,10.35,73.45
-"Bologna, Italy","Catania, Italy",1109.0,train,,,,,13.04,60.1
-"Bologna, Italy","Catania, Italy",1109.0,train,,,,,13.04,60.1
-"Amsterdam, Netherlands","Valencia, Spain",2016.0,train,,,,,20.46,66.6
-"Amsterdam, Netherlands","Valencia, Spain",1986.0,train,,,,,20.46,66.6
-"Nantes, France","Marseille, France",1140.0,train,,,,,6.92,70.3
-"Frankfurt, Germany","Hannover, Germany",345.0,train,,,,,2.6,74.0
-"Madrid, Spain","Malaga, Spain",565.0,train,,,,,2.75,55.7
-"Amsterdam, Netherlands","Stuttgart, Germany",652.0,train,,,,,5.0,77.05
-"Verona, Italy","Catania, Italy",1223.0,train,,,,,14.08,52.15
-"Verona, Italy","Catania, Italy",1223.0,train,,,,,14.08,52.15
-"Valencia, Spain","Madrid, Spain",391.0,train,,,,,1.68,55.3
-"Frankfurt, Germany","Dresden, Germany",500.0,train,,,,,4.38,71.4
-"Nantes, France","Toulouse, France",1103.0,train,,,,,8.99,67.9
-"Nantes, France","Toulouse, France",1187.0,train,,,,,8.99,67.9
-"Frankfurt, Germany","Stuttgart, Germany",188.0,train,,,,,1.3,72.75
-"Amsterdam, Netherlands","Lyon, France",951.0,train,,,,,5.68,77.4
-"Lille, France","Nice, France",1202.0,train,,,,,7.42,69.95
-"Madrid, Spain","Jerez, Spain",577.0,train,,,,,3.78,60.0
-"Frankfurt, Germany","Bremen, Germany",467.0,train,,,,,3.87,71.1
-"Catania, Italy","Torino, Italy",1472.0,train,,,,,14.46,51.9
-"Catania, Italy","Torino, Italy",1472.0,train,,,,,14.46,51.9
-"Amsterdam, Netherlands","Bordeaux, France",849.0,train,,,,,5.68,76.35
-"Madrid, Spain","Alicante, Spain",486.0,train,,,,,2.58,55.45
-"Bilbao, Spain","Sevilla, Spain",1035.0,train,,,,,8.02,54.6
-"Amsterdam, Netherlands","Marseille, France",1274.0,train,,,,,7.77,78.25
-"Budapest, Hungary","Eindhoven, Netherlands",1506.0,train,,,,,17.85,61.4
-"Budapest, Hungary","Eindhoven, Netherlands",1506.0,train,,,,,17.85,61.4
-"Palermo, Italy","Pisa, Italy",1229.0,train,,,,,17.0,57.15
-"Palermo, Italy","Pisa, Italy",1229.0,train,,,,,17.0,57.15
-"Palermo, Italy","Bologna, Italy",1246.0,train,,,,,13.93,62.2
-"Palermo, Italy","Bologna, Italy",1246.0,train,,,,,13.93,62.2
-"Palermo, Italy","Torino, Italy",1609.0,train,,,,,16.29,56.1
-"Palermo, Italy","Torino, Italy",1609.0,train,,,,,16.29,56.1
-"Nantes, France","Nice, France",1365.0,train,,,,,9.0,70.05
-"Madrid, Spain","Santander, Spain",451.0,train,,,,,4.08,60.0
-"Nice, France","Bordeaux, France",1512.0,train,,,,,9.72,71.75
-"Amsterdam, Netherlands","Duesseldorf, Germany",219.0,train,,,,,2.23,82.6
-"Amsterdam, Netherlands","Toulouse, France",1237.0,train,,,,,10.28,75.85
-"Amsterdam, Netherlands","Toulouse, France",1321.0,train,,,,,10.28,75.85
-"Bilbao, Spain","Malaga, Spain",1130.0,train,,,,,9.0,53.0
-"Milano, Italy","Pescara, Italy",569.0,train,,,,,5.7,
-"Catania, Italy","Pisa, Italy",1092.0,train,,,,,15.35,55.05
-"Catania, Italy","Pisa, Italy",1092.0,train,,,,,15.35,55.05
-"Paris, France","Perpignan, France",926.0,train,,,,,7.98,78.6
-"Paris, France","Perpignan, France",896.0,train,,,,,7.98,78.6
-"Frankfurt, Germany","Graz, Austria",855.0,train,,,,,10.33,72.65
-"Lille, France","Toulouse, France",940.0,train,,,,,8.22,67.8
-"Lille, France","Toulouse, France",1024.0,train,,,,,8.22,67.8
-"Lille, France","Bordeaux, France",764.0,train,,,,,3.72,68.3
-"Frankfurt, Germany","Salzburg, Austria",562.0,train,,,,,5.07,72.45
-"Lille, France","Marseille, France",977.0,train,,,,,4.77,70.2
-"Nice, France","Lyon, France",548.0,train,,,,,5.18,72.8
-"Valencia, Spain","Sevilla, Spain",861.0,train,,,,,4.47,50.6
-"Madrid, Spain","Almeria, Spain",565.0,train,,,,,6.28,60.0
-"Madrid, Spain","Granada, Spain",499.0,train,,,,,4.17,54.45
-"Madrid, Spain","San Sebastian, Spain",624.0,train,,,,,5.4,60.0
-"Barcelona, Spain","Santander, Spain",1072.0,train,,,,,7.25,59.2
-"Barcelona, Spain","Vigo, Spain",1299.0,train,,,,,12.07,54.1
-"Barcelona, Spain","Jerez, Spain",1198.0,train,,,,,6.88,59.2
-"Bilbao, Spain","Alicante, Spain",1051.0,train,,,,,8.0,52.75
-"Lyon, France","Rennes, France",791.0,train,,,,,4.35,76.45
-"Linz, Austria","Frankfurt, Germany",558.0,train,,,,,6.71,70.55
-"Linz, Austria","Frankfurt, Germany",687.0,train,,,,,6.71,70.55
-"Stuttgart, Germany","Bremen, Germany",655.0,train,,,,,6.95,69.85
-"Stuttgart, Germany","Bremen, Germany",655.0,train,,,,,6.95,69.85
-"Nantes, France","Montpellier, France",1126.0,train,,,,,6.5,66.15
-"Lyon, France","Brest, France",1039.0,train,,,,,6.35,72.2
-"Nice, France","Toulouse, France",657.0,train,,,,,8.02,71.25
-"Hannover, Germany","Stuttgart, Germany",533.0,train,,,,,4.48,71.5
-"Paris, France","Rennes, France",364.0,train,,,,,2.02,79.65
-"Santiago, Spain","Alicante, Spain",1163.0,train,,,,,9.53,50.9
-"Friedrichshafen, Germany","Frankfurt, Germany",514.0,train,,,,,5.12,74.0
-"Pisa, Italy","Bari, Italy",839.0,train,,,,,9.33,57.3
-"Pisa, Italy","Bari, Italy",839.0,train,,,,,9.33,57.3
-"Strasbourg, France","Toulouse, France",1152.0,train,,,,,9.3,71.9
-"Strasbourg, France","Toulouse, France",1236.0,train,,,,,9.3,71.9
-"Santiago, Spain","Malaga, Spain",1242.0,train,,,,,9.5,51.4
-"Strasbourg, France","Bordeaux, France",976.0,train,,,,,4.72,72.4
-"Brest, France","Marseille, France",1362.0,train,,,,,7.72,73.9
-"Strasbourg, France","Nice, France",1055.0,train,,,,,8.78,74.05
-"Nantes, France","Strasbourg, France",829.0,train,,,,,5.58,70.7
-"San Sebastian, Spain","Barcelona, Spain",635.0,train,,,,,5.87,59.2
-"Milano, Italy","Trapani, Italy",1657.0,train,,,,,21.38,
-"Almeria, Spain","Barcelona, Spain",1186.0,train,,,,,8.92,59.2
-"Milano, Italy","Reggio Calabria, Italy",1235.0,train,,,,,13.07,
-"Milano, Italy","Reggio Calabria, Italy",1235.0,train,,,,,13.07,
-"Pisa, Italy","Brindisi, Italy",950.0,train,,,,,10.49,58.2
-"Pisa, Italy","Brindisi, Italy",950.0,train,,,,,10.49,58.2
-"Lyon, France","Caen, France",666.0,train,,,,,4.93,72.2
-"Bilbao, Spain","Valencia, Spain",956.0,train,,,,,8.0,52.6
-"Strasbourg, France","Lyon, France",507.0,train,,,,,3.95,73.45
-"Santiago, Spain","Valencia, Spain",1068.0,train,,,,,8.27,50.6
-"Stuttgart, Germany","Dresden, Germany",688.0,train,,,,,6.25,70.15
-"Santiago, Spain","Sevilla, Spain",1147.0,train,,,,,8.28,
-"Valencia, Spain","Barcelona, Spain",353.0,train,,,,,3.25,54.9
-"London, United Kingdom","Amsterdam, Netherlands",585.0,train,,,,,5.7,85.05
-"Edinburgh, United Kingdom","London, United Kingdom",641.0,train,,,,,7.55,80.25
-"Barcelona, Spain","London, United Kingdom",1601.0,train,,,,,19.13,73.35
-"Toulouse, France","Paris, France",713.0,train,,,,,7.88,73.85
-"Nice, France","Paris, France",975.0,train,,,,,5.98,76.0
-"London, United Kingdom","Milano, Italy",1390.0,train,,,,,13.33,87.5
-"Barcelona, Spain","Paris, France",1139.0,train,,,,,16.08,68.9
-"Barcelona, Spain","Madrid, Spain",621.0,train,,,,,2.5,59.6
-"Madrid, Spain","Paris, France",1760.0,train,,,,,19.1,69.3
-"Glasgow, United Kingdom","London, United Kingdom",643.0,train,,,,,7.53,77.65
-"Berlin, Germany","Frankfurt, Germany",541.0,train,,,,,6.9,72.0
-"Paris, France","Milano, Italy",898.0,train,,,,,10.45,78.6
-"London, United Kingdom","Paris, France",492.0,train,,,,,2.52,83.05
-,"Oslo, Norway",553.0,train,,,,,,90.2
+"Budapest, Hungary","Amsterdam, Netherlands",1465.0,train,,,,143.2,17.3,66.85
+"Budapest, Hungary","Amsterdam, Netherlands",1465.0,train,,,,143.2,17.3,66.85
+"Barcelona, Spain","Alicante, Spain",536.0,train,,,,63.6,4.93,55.05
+"Lyon, France","Toulouse, France",558.0,train,,,,65.8,4.07,70.65
+"Marseille, France","Bordeaux, France",689.0,train,,,,78.9,5.93,72.0
+"Barcelona, Spain","Santiago, Spain",1298.0,train,,,,129.84,9.67,59.2
+"Amsterdam, Netherlands","Billund, Denmark",816.0,train,,,,91.28,9.57,82.6
+"Paris, France","Bologna, Italy",1103.0,train,,,,114.24,10.35,73.45
+"Paris, France","Bologna, Italy",1092.0,train,,,,113.36,10.35,73.45
+"Bologna, Italy","Catania, Italy",1109.0,train,,,,114.72,13.04,60.1
+"Bologna, Italy","Catania, Italy",1109.0,train,,,,114.72,13.04,60.1
+"Amsterdam, Netherlands","Valencia, Spain",2016.0,train,,,,187.28,20.46,66.6
+"Amsterdam, Netherlands","Valencia, Spain",1986.0,train,,,,184.88,20.46,66.6
+"Nantes, France","Marseille, France",1140.0,train,,,,117.2,6.92,70.3
+"Frankfurt, Germany","Hannover, Germany",345.0,train,,,,44.5,2.6,74.0
+"Madrid, Spain","Malaga, Spain",565.0,train,,,,66.5,2.75,55.7
+"Amsterdam, Netherlands","Stuttgart, Germany",652.0,train,,,,75.2,5.0,77.05
+"Verona, Italy","Catania, Italy",1223.0,train,,,,123.84,14.08,52.15
+"Verona, Italy","Catania, Italy",1223.0,train,,,,123.84,14.08,52.15
+"Valencia, Spain","Madrid, Spain",391.0,train,,,,49.1,1.68,55.3
+"Frankfurt, Germany","Dresden, Germany",500.0,train,,,,60.0,4.38,71.4
+"Nantes, France","Toulouse, France",1103.0,train,,,,114.24,8.99,67.9
+"Nantes, France","Toulouse, France",1187.0,train,,,,120.96,8.99,67.9
+"Frankfurt, Germany","Stuttgart, Germany",188.0,train,,,,28.2,1.3,72.75
+"Amsterdam, Netherlands","Lyon, France",951.0,train,,,,102.08,5.68,77.4
+"Lille, France","Nice, France",1202.0,train,,,,122.16,7.42,69.95
+"Madrid, Spain","Jerez, Spain",577.0,train,,,,67.7,3.78,60.0
+"Frankfurt, Germany","Bremen, Germany",467.0,train,,,,56.7,3.87,71.1
+"Catania, Italy","Torino, Italy",1472.0,train,,,,143.76,14.46,51.9
+"Catania, Italy","Torino, Italy",1472.0,train,,,,143.76,14.46,51.9
+"Amsterdam, Netherlands","Bordeaux, France",849.0,train,,,,93.92,5.68,76.35
+"Madrid, Spain","Alicante, Spain",486.0,train,,,,58.6,2.58,55.45
+"Bilbao, Spain","Sevilla, Spain",1035.0,train,,,,108.8,8.02,54.6
+"Amsterdam, Netherlands","Marseille, France",1274.0,train,,,,127.92,7.77,78.25
+"Budapest, Hungary","Eindhoven, Netherlands",1506.0,train,,,,146.48,17.85,61.4
+"Budapest, Hungary","Eindhoven, Netherlands",1506.0,train,,,,146.48,17.85,61.4
+"Palermo, Italy","Pisa, Italy",1229.0,train,,,,124.32,17.0,57.15
+"Palermo, Italy","Pisa, Italy",1229.0,train,,,,124.32,17.0,57.15
+"Palermo, Italy","Bologna, Italy",1246.0,train,,,,125.68,13.93,62.2
+"Palermo, Italy","Bologna, Italy",1246.0,train,,,,125.68,13.93,62.2
+"Palermo, Italy","Torino, Italy",1609.0,train,,,,154.72,16.29,56.1
+"Palermo, Italy","Torino, Italy",1609.0,train,,,,154.72,16.29,56.1
+"Nantes, France","Nice, France",1365.0,train,,,,135.2,9.0,70.05
+"Madrid, Spain","Santander, Spain",451.0,train,,,,55.1,4.08,60.0
+"Nice, France","Bordeaux, France",1512.0,train,,,,146.96,9.72,71.75
+"Amsterdam, Netherlands","Duesseldorf, Germany",219.0,train,,,,31.9,2.23,82.6
+"Amsterdam, Netherlands","Toulouse, France",1237.0,train,,,,124.96,10.28,75.85
+"Amsterdam, Netherlands","Toulouse, France",1321.0,train,,,,131.68,10.28,75.85
+"Bilbao, Spain","Malaga, Spain",1130.0,train,,,,116.4,9.0,53.0
+"Milano, Italy","Pescara, Italy",569.0,train,,,,66.9,5.7,
+"Catania, Italy","Pisa, Italy",1092.0,train,,,,113.36,15.35,55.05
+"Catania, Italy","Pisa, Italy",1092.0,train,,,,113.36,15.35,55.05
+"Paris, France","Perpignan, France",926.0,train,,,,100.08,7.98,78.6
+"Paris, France","Perpignan, France",896.0,train,,,,97.68,7.98,78.6
+"Frankfurt, Germany","Graz, Austria",855.0,train,,,,94.4,10.33,72.65
+"Lille, France","Toulouse, France",940.0,train,,,,101.2,8.22,67.8
+"Lille, France","Toulouse, France",1024.0,train,,,,107.92,8.22,67.8
+"Lille, France","Bordeaux, France",764.0,train,,,,86.4,3.72,68.3
+"Frankfurt, Germany","Salzburg, Austria",562.0,train,,,,66.2,5.07,72.45
+"Lille, France","Marseille, France",977.0,train,,,,104.16,4.77,70.2
+"Nice, France","Lyon, France",548.0,train,,,,64.8,5.18,72.8
+"Valencia, Spain","Sevilla, Spain",861.0,train,,,,94.88,4.47,50.6
+"Madrid, Spain","Almeria, Spain",565.0,train,,,,66.5,6.28,60.0
+"Madrid, Spain","Granada, Spain",499.0,train,,,,59.9,4.17,54.45
+"Madrid, Spain","San Sebastian, Spain",624.0,train,,,,72.4,5.4,60.0
+"Barcelona, Spain","Santander, Spain",1072.0,train,,,,111.76,7.25,59.2
+"Barcelona, Spain","Vigo, Spain",1299.0,train,,,,129.92,12.07,54.1
+"Barcelona, Spain","Jerez, Spain",1198.0,train,,,,121.84,6.88,59.2
+"Bilbao, Spain","Alicante, Spain",1051.0,train,,,,110.08,8.0,52.75
+"Lyon, France","Rennes, France",791.0,train,,,,89.1,4.35,76.45
+"Linz, Austria","Frankfurt, Germany",558.0,train,,,,65.8,6.71,70.55
+"Linz, Austria","Frankfurt, Germany",687.0,train,,,,78.7,6.71,70.55
+"Stuttgart, Germany","Bremen, Germany",655.0,train,,,,75.5,6.95,69.85
+"Stuttgart, Germany","Bremen, Germany",655.0,train,,,,75.5,6.95,69.85
+"Nantes, France","Montpellier, France",1126.0,train,,,,116.08,6.5,66.15
+"Lyon, France","Brest, France",1039.0,train,,,,109.12,6.35,72.2
+"Nice, France","Toulouse, France",657.0,train,,,,75.7,8.02,71.25
+"Hannover, Germany","Stuttgart, Germany",533.0,train,,,,63.3,4.48,71.5
+"Paris, France","Rennes, France",364.0,train,,,,46.4,2.02,79.65
+"Santiago, Spain","Alicante, Spain",1163.0,train,,,,119.04,9.53,50.9
+"Friedrichshafen, Germany","Frankfurt, Germany",514.0,train,,,,61.4,5.12,74.0
+"Pisa, Italy","Bari, Italy",839.0,train,,,,93.12,9.33,57.3
+"Pisa, Italy","Bari, Italy",839.0,train,,,,93.12,9.33,57.3
+"Strasbourg, France","Toulouse, France",1152.0,train,,,,118.16,9.3,71.9
+"Strasbourg, France","Toulouse, France",1236.0,train,,,,124.88,9.3,71.9
+"Santiago, Spain","Malaga, Spain",1242.0,train,,,,125.36,9.5,51.4
+"Strasbourg, France","Bordeaux, France",976.0,train,,,,104.08,4.72,72.4
+"Brest, France","Marseille, France",1362.0,train,,,,134.96,7.72,73.9
+"Strasbourg, France","Nice, France",1055.0,train,,,,110.4,8.78,74.05
+"Nantes, France","Strasbourg, France",829.0,train,,,,92.32,5.58,70.7
+"San Sebastian, Spain","Barcelona, Spain",635.0,train,,,,73.5,5.87,59.2
+"Milano, Italy","Trapani, Italy",1657.0,train,,,,158.56,21.38,
+"Almeria, Spain","Barcelona, Spain",1186.0,train,,,,120.88,8.92,59.2
+"Milano, Italy","Reggio Calabria, Italy",1235.0,train,,,,124.8,13.07,
+"Milano, Italy","Reggio Calabria, Italy",1235.0,train,,,,124.8,13.07,
+"Pisa, Italy","Brindisi, Italy",950.0,train,,,,102.0,10.49,58.2
+"Pisa, Italy","Brindisi, Italy",950.0,train,,,,102.0,10.49,58.2
+"Lyon, France","Caen, France",666.0,train,,,,76.6,4.93,72.2
+"Bilbao, Spain","Valencia, Spain",956.0,train,,,,102.48,8.0,52.6
+"Strasbourg, France","Lyon, France",507.0,train,,,,60.7,3.95,73.45
+"Santiago, Spain","Valencia, Spain",1068.0,train,,,,111.44,8.27,50.6
+"Stuttgart, Germany","Dresden, Germany",688.0,train,,,,78.8,6.25,70.15
+"Santiago, Spain","Sevilla, Spain",1147.0,train,,,,117.76,8.28,
+"Valencia, Spain","Barcelona, Spain",353.0,train,,,,45.3,3.25,54.9
+"London, United Kingdom","Amsterdam, Netherlands",585.0,train,,,,68.5,5.7,85.05
+"Edinburgh, United Kingdom","London, United Kingdom",641.0,train,,,,74.1,7.55,80.25
+"Barcelona, Spain","London, United Kingdom",1601.0,train,,,,154.08,19.13,73.35
+"Toulouse, France","Paris, France",713.0,train,,,,81.3,7.88,73.85
+"Nice, France","Paris, France",975.0,train,,,,104.0,5.98,76.0
+"London, United Kingdom","Milano, Italy",1390.0,train,,,,137.2,13.33,87.5
+"Barcelona, Spain","Paris, France",1139.0,train,,,,117.12,16.08,68.9
+"Barcelona, Spain","Madrid, Spain",621.0,train,,,,72.1,2.5,59.6
+"Madrid, Spain","Paris, France",1760.0,train,,,,166.8,19.1,69.3
+"Glasgow, United Kingdom","London, United Kingdom",643.0,train,,,,74.3,7.53,77.65
+"Berlin, Germany","Frankfurt, Germany",541.0,train,,,,64.1,6.9,72.0
+"Paris, France","Milano, Italy",898.0,train,,,,97.84,10.45,78.6
+"London, United Kingdom","Paris, France",492.0,train,,,,59.2,2.52,83.05
+,"Oslo, Norway",553.0,train,,,,65.3,,90.2
 "London, United Kingdom","Frankfurt, Germany",,train,,,,,6.47,80.75
-"Catania, Italy","Milano, Italy",1324.0,train,,,,,14.28,51.9
+"Catania, Italy","Milano, Italy",1324.0,train,,,,131.92,14.28,51.9
 "London, United Kingdom","Berlin, Germany",,train,,,,,9.27,78.75
-"Bergen, Norway","Oslo, Norway",489.0,train,,,,,7.38,87.9
+"Bergen, Norway","Oslo, Norway",489.0,train,,,,58.9,7.38,87.9
 "London, United Kingdom","Budapest, Hungary",,train,,,,,17.83,69.3
-"Stavanger, Norway","Oslo, Norway",587.0,train,,,,,8.92,86.45
+"Stavanger, Norway","Oslo, Norway",587.0,train,,,,68.7,8.92,86.45
 "Stockholm, Sweden","London, United Kingdom",,train,,,,,24.32,83.05
-"Marseille, France","Paris, France",750.0,train,,,,,4.08,76.25
-"Porto, Portugal","Paris, France",1714.0,train,,,,,18.93,63.95
-"Palermo, Italy","Milano, Italy",1461.0,train,,,,,16.08,56.1
-"London, United Kingdom","Nice, France",1467.0,train,,,,,9.7,80.45
-"Madrid, Spain","Milano, Italy",2628.0,train,,,,,20.67,60.0
-"Hamburg, Germany","Frankfurt, Germany",645.0,train,,,,,6.98,72.95
+"Marseille, France","Paris, France",750.0,train,,,,85.0,4.08,76.25
+"Porto, Portugal","Paris, France",1714.0,train,,,,163.12,18.93,63.95
+"Palermo, Italy","Milano, Italy",1461.0,train,,,,142.88,16.08,56.1
+"London, United Kingdom","Nice, France",1467.0,train,,,,143.36,9.7,80.45
+"Madrid, Spain","Milano, Italy",2628.0,train,,,,236.24,20.67,60.0
+"Hamburg, Germany","Frankfurt, Germany",645.0,train,,,,74.5,6.98,72.95
 "Oslo, Norway","Stockholm, Sweden",,train,,,,,5.98,84.4
-"Stockholm, Sweden","Helsinki, Finland",4232.0,train,,,,,60.18,76.45
-"Paris, France","Amsterdam, Netherlands",524.0,train,,,,,3.38,80.6
-"Barcelona, Spain","Amsterdam, Netherlands",1663.0,train,,,,,19.9,70.9
+"Stockholm, Sweden","Helsinki, Finland",4232.0,train,,,,364.56,60.18,76.45
+"Paris, France","Amsterdam, Netherlands",524.0,train,,,,62.4,3.38,80.6
+"Barcelona, Spain","Amsterdam, Netherlands",1663.0,train,,,,159.04,19.9,70.9
 "Oslo, Norway","London, United Kingdom",,train,,,,,30.88,88.85
-"Barcelona, Spain","Milano, Italy",2007.0,train,,,,,17.4,59.2
-"Berlin, Germany","Paris, France",1205.0,train,,,,,12.8,74.3
-"Stuttgart, Germany","Berlin, Germany",729.0,train,,,,,8.95,70.75
-"Bordeaux, France","Paris, France",537.0,train,,,,,2.15,74.35
-"Amsterdam, Netherlands","Milano, Italy",1169.0,train,,,,,14.57,82.6
-"Bari, Italy","Milano, Italy",869.0,train,,,,,9.9,56.4
-"Madrid, Spain","Amsterdam, Netherlands",2284.0,train,,,,,22.92,71.3
-"Frankfurt, Germany","Madrid, Spain",2394.0,train,,,,,25.3,67.0
-"Manchester, United Kingdom","Amsterdam, Netherlands",881.0,train,,,,,7.22,76.3
-"Sevilla, Spain","Barcelona, Spain",1091.0,train,,,,,5.42,59.2
-"Frankfurt, Germany","Paris, France",664.0,train,,,,,3.65,76.3
-"Frankfurt, Germany","Barcelona, Spain",1803.0,train,,,,,21.53,66.6
-"Berlin, Germany","Amsterdam, Netherlands",647.0,train,,,,,6.37,76.3
-"Montpellier, France","Paris, France",736.0,train,,,,,3.48,72.1
+"Barcelona, Spain","Milano, Italy",2007.0,train,,,,186.56,17.4,59.2
+"Berlin, Germany","Paris, France",1205.0,train,,,,122.4,12.8,74.3
+"Stuttgart, Germany","Berlin, Germany",729.0,train,,,,82.9,8.95,70.75
+"Bordeaux, France","Paris, France",537.0,train,,,,63.7,2.15,74.35
+"Amsterdam, Netherlands","Milano, Italy",1169.0,train,,,,119.52,14.57,82.6
+"Bari, Italy","Milano, Italy",869.0,train,,,,95.52,9.9,56.4
+"Madrid, Spain","Amsterdam, Netherlands",2284.0,train,,,,208.72,22.92,71.3
+"Frankfurt, Germany","Madrid, Spain",2394.0,train,,,,217.52,25.3,67.0
+"Manchester, United Kingdom","Amsterdam, Netherlands",881.0,train,,,,96.48,7.22,76.3
+"Sevilla, Spain","Barcelona, Spain",1091.0,train,,,,113.28,5.42,59.2
+"Frankfurt, Germany","Paris, France",664.0,train,,,,76.4,3.65,76.3
+"Frankfurt, Germany","Barcelona, Spain",1803.0,train,,,,170.24,21.53,66.6
+"Berlin, Germany","Amsterdam, Netherlands",647.0,train,,,,74.7,6.37,76.3
+"Montpellier, France","Paris, France",736.0,train,,,,83.6,3.48,72.1
 "Hamburg, Germany","London, United Kingdom",,train,,,,,8.62,79.7
-"Porto, Portugal","Madrid, Spain",729.0,train,,,,,10.05,54.65
-"Oulu, Finland","Helsinki, Finland",680.0,train,,,,,8.95,72.45
-"Frankfurt, Germany","Milano, Italy",1255.0,train,,,,,15.47,74.0
+"Porto, Portugal","Madrid, Spain",729.0,train,,,,82.9,10.05,54.65
+"Oulu, Finland","Helsinki, Finland",680.0,train,,,,78.0,8.95,72.45
+"Frankfurt, Germany","Milano, Italy",1255.0,train,,,,126.4,15.47,74.0
 "London, United Kingdom","Krakow, Poland",,train,,,,,22.08,87.5
-"Brindisi, Italy","Milano, Italy",980.0,train,,,,,11.18,
-"Frankfurt, Germany","Amsterdam, Netherlands",464.0,train,,,,,4.08,78.3
-"Stockholm, Sweden","Amsterdam, Netherlands",1485.0,train,,,,,20.92,80.6
-"Malaga, Spain","Barcelona, Spain",1186.0,train,,,,,5.37,55.3
-"Bilbao, Spain","Madrid, Spain",565.0,train,,,,,5.07,57.3
+"Brindisi, Italy","Milano, Italy",980.0,train,,,,104.4,11.18,
+"Frankfurt, Germany","Amsterdam, Netherlands",464.0,train,,,,56.4,4.08,78.3
+"Stockholm, Sweden","Amsterdam, Netherlands",1485.0,train,,,,144.8,20.92,80.6
+"Malaga, Spain","Barcelona, Spain",1186.0,train,,,,120.88,5.37,55.3
+"Bilbao, Spain","Madrid, Spain",565.0,train,,,,66.5,5.07,57.3
 "Porto, Portugal","London, United Kingdom",,train,,,,,22.82,68.4
-"Malaga, Spain","Paris, France",2273.0,train,,,,,22.07,65.0
+"Malaga, Spain","Paris, France",2273.0,train,,,,207.84,22.07,65.0
 "London, United Kingdom","Bologna, Italy",,train,,,,,14.87,77.9
 "London, United Kingdom","Pisa, Italy",,train,,,,,16.97,72.85
-"Aberdeen, United Kingdom","London, United Kingdom",851.0,train,,,,,10.4,74.9
-"Stuttgart, Germany","Hamburg, Germany",833.0,train,,,,,8.85,71.7
-"Budapest, Hungary","Frankfurt, Germany",1001.0,train,,,,,11.18,62.55
-"Oslo, Norway","Amsterdam, Netherlands",1544.0,train,,,,,25.87,86.4
-"Lyon, France","Paris, France",427.0,train,,,,,2.05,75.4
-"Helsinki, Finland","Amsterdam, Netherlands",3060.0,train,,,,,54.95,78.45
+"Aberdeen, United Kingdom","London, United Kingdom",851.0,train,,,,94.08,10.4,74.9
+"Stuttgart, Germany","Hamburg, Germany",833.0,train,,,,92.64,8.85,71.7
+"Budapest, Hungary","Frankfurt, Germany",1001.0,train,,,,106.08,11.18,62.55
+"Oslo, Norway","Amsterdam, Netherlands",1544.0,train,,,,149.52,25.87,86.4
+"Lyon, France","Paris, France",427.0,train,,,,52.7,2.05,75.4
+"Helsinki, Finland","Amsterdam, Netherlands",3060.0,train,,,,270.8,54.95,78.45
 "Toulouse, France","London, United Kingdom",,train,,,,,7.13,78.3
-"Birmingham, United Kingdom","Amsterdam, Netherlands",767.0,train,,,,,7.3,75.6
-"Frankfurt, Germany","Stockholm, Sweden",1637.0,train,,,,,17.85,76.3
-"Porto, Portugal","Barcelona, Spain",1350.0,train,,,,,14.35,54.25
-"Paris, France","Manchester, United Kingdom",788.0,train,,,,,4.75,74.3
-"Edinburgh, United Kingdom","Amsterdam, Netherlands",1226.0,train,,,,,15.13,77.8
-"Berlin, Germany","Barcelona, Spain",2314.0,train,,,,,22.48,64.6
+"Birmingham, United Kingdom","Amsterdam, Netherlands",767.0,train,,,,86.7,7.3,75.6
+"Frankfurt, Germany","Stockholm, Sweden",1637.0,train,,,,156.96,17.85,76.3
+"Porto, Portugal","Barcelona, Spain",1350.0,train,,,,134.0,14.35,54.25
+"Paris, France","Manchester, United Kingdom",788.0,train,,,,88.8,4.75,74.3
+"Edinburgh, United Kingdom","Amsterdam, Netherlands",1226.0,train,,,,124.08,15.13,77.8
+"Berlin, Germany","Barcelona, Spain",2314.0,train,,,,211.12,22.48,64.6
 "Lyon, France","London, United Kingdom",,train,,,,,4.92,79.85
-"Bilbao, Spain","Barcelona, Spain",661.0,train,,,,,6.57,56.9
-"Berlin, Germany","Milano, Italy",1465.0,train,,,,,16.82,70.0
+"Bilbao, Spain","Barcelona, Spain",661.0,train,,,,76.1,6.57,56.9
+"Berlin, Germany","Milano, Italy",1465.0,train,,,,143.2,16.82,70.0
 "Marseille, France","London, United Kingdom",,train,,,,,6.18,80.7
-"Narvik, Norway","Oslo, Norway",2111.0,train,,,,,24.97,90.2
+"Narvik, Norway","Oslo, Norway",2111.0,train,,,,194.88,24.97,90.2
 "Gdansk, Poland","London, United Kingdom",,train,,,,,21.9,68.6
-"Bordeaux, France","Lyon, France",815.0,train,,,,,4.87,71.15
-"Stavanger, Norway","Bergen, Norway",1076.0,train,,,,,16.1,84.15
+"Bordeaux, France","Lyon, France",815.0,train,,,,91.2,4.87,71.15
+"Stavanger, Norway","Bergen, Norway",1076.0,train,,,,112.08,16.1,84.15
 "Valencia, Spain","London, United Kingdom",,train,,,,,20.4,69.05
-"Valencia, Spain","Paris, France",1492.0,train,,,,,20.6,64.6
-"Berlin, Germany","Helsinki, Finland",2949.0,train,,,,,41.53,72.15
-"Nantes, France","Paris, France",390.0,train,,,,,2.17,72.65
-"Nantes, France","Lyon, France",817.0,train,,,,,5.05,69.45
-"Brest, France","Paris, France",612.0,train,,,,,4.0,78.6
-"Manchester, United Kingdom","London, United Kingdom",296.0,train,,,,,2.12,78.75
+"Valencia, Spain","Paris, France",1492.0,train,,,,145.36,20.6,64.6
+"Berlin, Germany","Helsinki, Finland",2949.0,train,,,,261.92,41.53,72.15
+"Nantes, France","Paris, France",390.0,train,,,,49.0,2.17,72.65
+"Nantes, France","Lyon, France",817.0,train,,,,91.36,5.05,69.45
+"Brest, France","Paris, France",612.0,train,,,,71.2,4.0,78.6
+"Manchester, United Kingdom","London, United Kingdom",296.0,train,,,,39.6,2.12,78.75
 "Inverness, United Kingdom","London, United Kingdom",,train,,,,,11.45,87.5
-"Rovaniemi, Finland","Helsinki, Finland",900.0,train,,,,,11.87,74.3
+"Rovaniemi, Finland","Helsinki, Finland",900.0,train,,,,98.0,11.87,74.3
 "Frankfurt, Germany","Oslo, Norway",,train,,,,,24.88,82.1
 "Luxembourg, Luxembourg","London, United Kingdom",,train,,,,,4.85,84.05
 "Oslo, Norway","Helsinki, Finland",,train,,,,,68.42,82.25
-"Berlin, Germany","Stockholm, Sweden",1283.0,train,,,,,15.02,74.3
+"Berlin, Germany","Stockholm, Sweden",1283.0,train,,,,128.64,15.02,74.3
 "Oslo, Norway","Paris, France",,train,,,,,32.95,84.4
-"Kristiansand, Norway","Oslo, Norway",353.0,train,,,,,4.47,90.2
+"Kristiansand, Norway","Oslo, Norway",353.0,train,,,,45.3,4.47,90.2
 "Frankfurt, Germany","Manchester, United Kingdom",,train,,,,,8.12,72.0
 "Bordeaux, France","London, United Kingdom",,train,,,,,4.92,78.8
-"Manchester, United Kingdom","Barcelona, Spain",1897.0,train,,,,,11.67,64.6
-"Granada, Spain","Barcelona, Spain",1120.0,train,,,,,6.5,54.05
-"Paris, France","Budapest, Hungary",1572.0,train,,,,,15.38,64.85
-"Sevilla, Spain","Madrid, Spain",470.0,train,,,,,2.53,60.0
-"Pau, France","Paris, France",931.0,train,,,,,10.97,78.6
-"Nice, France","Amsterdam, Netherlands",1499.0,train,,,,,10.82,78.0
-"Hamburg, Germany","Amsterdam, Netherlands",488.0,train,,,,,4.3,77.25
-"Frankfurt, Germany","Krakow, Poland",1119.0,train,,,,,17.03,74.0
-"Sevilla, Spain","Paris, France",2230.0,train,,,,,21.78,78.6
+"Manchester, United Kingdom","Barcelona, Spain",1897.0,train,,,,177.76,11.67,64.6
+"Granada, Spain","Barcelona, Spain",1120.0,train,,,,115.6,6.5,54.05
+"Paris, France","Budapest, Hungary",1572.0,train,,,,151.76,15.38,64.85
+"Sevilla, Spain","Madrid, Spain",470.0,train,,,,57.0,2.53,60.0
+"Pau, France","Paris, France",931.0,train,,,,100.48,10.97,78.6
+"Nice, France","Amsterdam, Netherlands",1499.0,train,,,,145.92,10.82,78.0
+"Hamburg, Germany","Amsterdam, Netherlands",488.0,train,,,,58.8,4.3,77.25
+"Frankfurt, Germany","Krakow, Poland",1119.0,train,,,,115.52,17.03,74.0
+"Sevilla, Spain","Paris, France",2230.0,train,,,,204.4,21.78,78.6
 "Stuttgart, Germany","London, United Kingdom",,train,,,,,6.05,79.5
-"Hamburg, Germany","Paris, France",998.0,train,,,,,8.32,75.25
-"Frankfurt, Germany","Sofia, Bulgaria",2401.0,train,,,,,50.13,60.1
+"Hamburg, Germany","Paris, France",998.0,train,,,,105.84,8.32,75.25
+"Frankfurt, Germany","Sofia, Bulgaria",2401.0,train,,,,218.08,50.13,60.1
 "Bristol, United Kingdom","Amsterdam, Netherlands",,train,,,,,6.88,76.85
-"Amsterdam, Netherlands","Budapest, Hungary",1465.0,train,,,,,18.8,66.85
-"Alicante, Spain","Barcelona, Spain",536.0,train,,,,,4.93,55.05
-"Toulouse, France","Lyon, France",558.0,train,,,,,4.07,70.65
-"Bordeaux, France","Marseille, France",689.0,train,,,,,5.93,72.0
-"Santiago, Spain","Barcelona, Spain",1298.0,train,,,,,9.67,59.2
-"Billund, Denmark","Amsterdam, Netherlands",816.0,train,,,,,9.57,82.6
-"Bologna, Italy","Paris, France",1103.0,train,,,,,12.07,73.45
-"Catania, Italy","Bologna, Italy",1109.0,train,,,,,13.37,60.1
-"Valencia, Spain","Amsterdam, Netherlands",2016.0,train,,,,,24.42,66.6
-"Marseille, France","Nantes, France",1140.0,train,,,,,6.92,70.3
-"Hannover, Germany","Frankfurt, Germany",345.0,train,,,,,2.6,74.0
-"Malaga, Spain","Madrid, Spain",565.0,train,,,,,2.75,55.7
-"Stuttgart, Germany","Amsterdam, Netherlands",652.0,train,,,,,5.0,77.05
-"Catania, Italy","Verona, Italy",1223.0,train,,,,,14.42,52.15
-"Madrid, Spain","Valencia, Spain",391.0,train,,,,,1.68,55.3
-"Dresden, Germany","Frankfurt, Germany",500.0,train,,,,,4.38,71.4
-"Toulouse, France","Nantes, France",1103.0,train,,,,,10.37,67.9
-"Stuttgart, Germany","Frankfurt, Germany",188.0,train,,,,,1.3,72.75
-"Lyon, France","Amsterdam, Netherlands",951.0,train,,,,,5.68,77.4
-"Nice, France","Lille, France",1202.0,train,,,,,7.42,69.95
-"Jerez, Spain","Madrid, Spain",577.0,train,,,,,3.78,60.0
-"Bremen, Germany","Frankfurt, Germany",467.0,train,,,,,3.87,71.1
-"Torino, Italy","Catania, Italy",1472.0,train,,,,,14.57,51.9
-"Bordeaux, France","Amsterdam, Netherlands",849.0,train,,,,,5.68,76.35
-"Alicante, Spain","Madrid, Spain",486.0,train,,,,,2.58,55.45
-"Sevilla, Spain","Bilbao, Spain",1035.0,train,,,,,8.02,54.6
-"Marseille, France","Amsterdam, Netherlands",1274.0,train,,,,,7.77,78.25
-"Eindhoven, Netherlands","Budapest, Hungary",1506.0,train,,,,,19.4,61.4
-"Pisa, Italy","Palermo, Italy",1229.0,train,,,,,18.18,57.15
-"Bologna, Italy","Palermo, Italy",1246.0,train,,,,,14.17,62.2
-"Torino, Italy","Palermo, Italy",1609.0,train,,,,,16.55,56.1
-"Nice, France","Nantes, France",1365.0,train,,,,,9.0,70.05
-"Santander, Spain","Madrid, Spain",451.0,train,,,,,4.08,60.0
-"Bordeaux, France","Nice, France",1512.0,train,,,,,9.72,71.75
-"Duesseldorf, Germany","Amsterdam, Netherlands",219.0,train,,,,,2.23,82.6
-"Toulouse, France","Amsterdam, Netherlands",1237.0,train,,,,,11.77,75.85
-"Malaga, Spain","Bilbao, Spain",1130.0,train,,,,,9.0,53.0
-"Pescara, Italy","Milano, Italy",569.0,train,,,,,5.7,
-"Pisa, Italy","Catania, Italy",1092.0,train,,,,,16.55,55.05
-"Perpignan, France","Paris, France",926.0,train,,,,,10.68,78.6
-"Graz, Austria","Frankfurt, Germany",855.0,train,,,,,10.33,72.65
-"Toulouse, France","Lille, France",940.0,train,,,,,10.43,67.8
-"Bordeaux, France","Lille, France",764.0,train,,,,,3.72,68.3
-"Salzburg, Austria","Frankfurt, Germany",562.0,train,,,,,5.07,72.45
-"Marseille, France","Lille, France",977.0,train,,,,,4.77,70.2
-"Lyon, France","Nice, France",548.0,train,,,,,5.18,72.8
-"Sevilla, Spain","Valencia, Spain",861.0,train,,,,,4.47,50.6
-"Almeria, Spain","Madrid, Spain",565.0,train,,,,,6.28,60.0
-"Granada, Spain","Madrid, Spain",499.0,train,,,,,4.17,54.45
-"San Sebastian, Spain","Madrid, Spain",624.0,train,,,,,5.4,60.0
-"Santander, Spain","Barcelona, Spain",1072.0,train,,,,,7.25,59.2
-"Vigo, Spain","Barcelona, Spain",1299.0,train,,,,,12.07,54.1
-"Jerez, Spain","Barcelona, Spain",1198.0,train,,,,,6.88,59.2
-"Alicante, Spain","Bilbao, Spain",1051.0,train,,,,,8.0,52.75
-"Rennes, France","Lyon, France",791.0,train,,,,,4.35,76.45
-"Frankfurt, Germany","Linz, Austria",558.0,train,,,,,7.12,70.55
-"Bremen, Germany","Stuttgart, Germany",655.0,train,,,,,8.57,69.85
-"Montpellier, France","Nantes, France",1126.0,train,,,,,6.5,66.15
-"Brest, France","Lyon, France",1039.0,train,,,,,6.35,72.2
-"Toulouse, France","Nice, France",657.0,train,,,,,8.02,71.25
-"Stuttgart, Germany","Hannover, Germany",533.0,train,,,,,4.48,71.5
-"Rennes, France","Paris, France",364.0,train,,,,,2.02,79.65
-"Alicante, Spain","Santiago, Spain",1163.0,train,,,,,9.53,50.9
-"Frankfurt, Germany","Friedrichshafen, Germany",514.0,train,,,,,5.12,74.0
-"Bari, Italy","Pisa, Italy",839.0,train,,,,,10.7,57.3
-"Toulouse, France","Strasbourg, France",1152.0,train,,,,,11.1,71.9
-"Malaga, Spain","Santiago, Spain",1242.0,train,,,,,9.5,51.4
-"Bordeaux, France","Strasbourg, France",976.0,train,,,,,4.72,72.4
-"Marseille, France","Brest, France",1362.0,train,,,,,7.72,73.9
-"Nice, France","Strasbourg, France",1055.0,train,,,,,8.78,74.05
-"Strasbourg, France","Nantes, France",829.0,train,,,,,5.58,70.7
-"Barcelona, Spain","San Sebastian, Spain",635.0,train,,,,,5.87,59.2
-"Trapani, Italy","Milano, Italy",1657.0,train,,,,,21.38,
-"Barcelona, Spain","Almeria, Spain",1186.0,train,,,,,8.92,59.2
-"Reggio Calabria, Italy","Milano, Italy",1235.0,train,,,,,16.35,
-"Brindisi, Italy","Pisa, Italy",950.0,train,,,,,11.93,58.2
-"Caen, France","Lyon, France",666.0,train,,,,,4.93,72.2
-"Valencia, Spain","Bilbao, Spain",956.0,train,,,,,8.0,52.6
-"Lyon, France","Strasbourg, France",507.0,train,,,,,3.95,73.45
-"Valencia, Spain","Santiago, Spain",1068.0,train,,,,,8.27,50.6
-"Dresden, Germany","Stuttgart, Germany",688.0,train,,,,,6.25,70.15
-"Sevilla, Spain","Santiago, Spain",1147.0,train,,,,,8.28,
-"Barcelona, Spain","Valencia, Spain",353.0,train,,,,,3.25,54.9
+"Amsterdam, Netherlands","Budapest, Hungary",1465.0,train,,,,143.2,18.8,66.85
+"Alicante, Spain","Barcelona, Spain",536.0,train,,,,63.6,4.93,55.05
+"Toulouse, France","Lyon, France",558.0,train,,,,65.8,4.07,70.65
+"Bordeaux, France","Marseille, France",689.0,train,,,,78.9,5.93,72.0
+"Santiago, Spain","Barcelona, Spain",1298.0,train,,,,129.84,9.67,59.2
+"Billund, Denmark","Amsterdam, Netherlands",816.0,train,,,,91.28,9.57,82.6
+"Bologna, Italy","Paris, France",1103.0,train,,,,114.24,12.07,73.45
+"Catania, Italy","Bologna, Italy",1109.0,train,,,,114.72,13.37,60.1
+"Valencia, Spain","Amsterdam, Netherlands",2016.0,train,,,,187.28,24.42,66.6
+"Marseille, France","Nantes, France",1140.0,train,,,,117.2,6.92,70.3
+"Hannover, Germany","Frankfurt, Germany",345.0,train,,,,44.5,2.6,74.0
+"Malaga, Spain","Madrid, Spain",565.0,train,,,,66.5,2.75,55.7
+"Stuttgart, Germany","Amsterdam, Netherlands",652.0,train,,,,75.2,5.0,77.05
+"Catania, Italy","Verona, Italy",1223.0,train,,,,123.84,14.42,52.15
+"Madrid, Spain","Valencia, Spain",391.0,train,,,,49.1,1.68,55.3
+"Dresden, Germany","Frankfurt, Germany",500.0,train,,,,60.0,4.38,71.4
+"Toulouse, France","Nantes, France",1103.0,train,,,,114.24,10.37,67.9
+"Stuttgart, Germany","Frankfurt, Germany",188.0,train,,,,28.2,1.3,72.75
+"Lyon, France","Amsterdam, Netherlands",951.0,train,,,,102.08,5.68,77.4
+"Nice, France","Lille, France",1202.0,train,,,,122.16,7.42,69.95
+"Jerez, Spain","Madrid, Spain",577.0,train,,,,67.7,3.78,60.0
+"Bremen, Germany","Frankfurt, Germany",467.0,train,,,,56.7,3.87,71.1
+"Torino, Italy","Catania, Italy",1472.0,train,,,,143.76,14.57,51.9
+"Bordeaux, France","Amsterdam, Netherlands",849.0,train,,,,93.92,5.68,76.35
+"Alicante, Spain","Madrid, Spain",486.0,train,,,,58.6,2.58,55.45
+"Sevilla, Spain","Bilbao, Spain",1035.0,train,,,,108.8,8.02,54.6
+"Marseille, France","Amsterdam, Netherlands",1274.0,train,,,,127.92,7.77,78.25
+"Eindhoven, Netherlands","Budapest, Hungary",1506.0,train,,,,146.48,19.4,61.4
+"Pisa, Italy","Palermo, Italy",1229.0,train,,,,124.32,18.18,57.15
+"Bologna, Italy","Palermo, Italy",1246.0,train,,,,125.68,14.17,62.2
+"Torino, Italy","Palermo, Italy",1609.0,train,,,,154.72,16.55,56.1
+"Nice, France","Nantes, France",1365.0,train,,,,135.2,9.0,70.05
+"Santander, Spain","Madrid, Spain",451.0,train,,,,55.1,4.08,60.0
+"Bordeaux, France","Nice, France",1512.0,train,,,,146.96,9.72,71.75
+"Duesseldorf, Germany","Amsterdam, Netherlands",219.0,train,,,,31.9,2.23,82.6
+"Toulouse, France","Amsterdam, Netherlands",1237.0,train,,,,124.96,11.77,75.85
+"Malaga, Spain","Bilbao, Spain",1130.0,train,,,,116.4,9.0,53.0
+"Pescara, Italy","Milano, Italy",569.0,train,,,,66.9,5.7,
+"Pisa, Italy","Catania, Italy",1092.0,train,,,,113.36,16.55,55.05
+"Perpignan, France","Paris, France",926.0,train,,,,100.08,10.68,78.6
+"Graz, Austria","Frankfurt, Germany",855.0,train,,,,94.4,10.33,72.65
+"Toulouse, France","Lille, France",940.0,train,,,,101.2,10.43,67.8
+"Bordeaux, France","Lille, France",764.0,train,,,,86.4,3.72,68.3
+"Salzburg, Austria","Frankfurt, Germany",562.0,train,,,,66.2,5.07,72.45
+"Marseille, France","Lille, France",977.0,train,,,,104.16,4.77,70.2
+"Lyon, France","Nice, France",548.0,train,,,,64.8,5.18,72.8
+"Sevilla, Spain","Valencia, Spain",861.0,train,,,,94.88,4.47,50.6
+"Almeria, Spain","Madrid, Spain",565.0,train,,,,66.5,6.28,60.0
+"Granada, Spain","Madrid, Spain",499.0,train,,,,59.9,4.17,54.45
+"San Sebastian, Spain","Madrid, Spain",624.0,train,,,,72.4,5.4,60.0
+"Santander, Spain","Barcelona, Spain",1072.0,train,,,,111.76,7.25,59.2
+"Vigo, Spain","Barcelona, Spain",1299.0,train,,,,129.92,12.07,54.1
+"Jerez, Spain","Barcelona, Spain",1198.0,train,,,,121.84,6.88,59.2
+"Alicante, Spain","Bilbao, Spain",1051.0,train,,,,110.08,8.0,52.75
+"Rennes, France","Lyon, France",791.0,train,,,,89.1,4.35,76.45
+"Frankfurt, Germany","Linz, Austria",558.0,train,,,,65.8,7.12,70.55
+"Bremen, Germany","Stuttgart, Germany",655.0,train,,,,75.5,8.57,69.85
+"Montpellier, France","Nantes, France",1126.0,train,,,,116.08,6.5,66.15
+"Brest, France","Lyon, France",1039.0,train,,,,109.12,6.35,72.2
+"Toulouse, France","Nice, France",657.0,train,,,,75.7,8.02,71.25
+"Stuttgart, Germany","Hannover, Germany",533.0,train,,,,63.3,4.48,71.5
+"Rennes, France","Paris, France",364.0,train,,,,46.4,2.02,79.65
+"Alicante, Spain","Santiago, Spain",1163.0,train,,,,119.04,9.53,50.9
+"Frankfurt, Germany","Friedrichshafen, Germany",514.0,train,,,,61.4,5.12,74.0
+"Bari, Italy","Pisa, Italy",839.0,train,,,,93.12,10.7,57.3
+"Toulouse, France","Strasbourg, France",1152.0,train,,,,118.16,11.1,71.9
+"Malaga, Spain","Santiago, Spain",1242.0,train,,,,125.36,9.5,51.4
+"Bordeaux, France","Strasbourg, France",976.0,train,,,,104.08,4.72,72.4
+"Marseille, France","Brest, France",1362.0,train,,,,134.96,7.72,73.9
+"Nice, France","Strasbourg, France",1055.0,train,,,,110.4,8.78,74.05
+"Strasbourg, France","Nantes, France",829.0,train,,,,92.32,5.58,70.7
+"Barcelona, Spain","San Sebastian, Spain",635.0,train,,,,73.5,5.87,59.2
+"Trapani, Italy","Milano, Italy",1657.0,train,,,,158.56,21.38,
+"Barcelona, Spain","Almeria, Spain",1186.0,train,,,,120.88,8.92,59.2
+"Reggio Calabria, Italy","Milano, Italy",1235.0,train,,,,124.8,16.35,
+"Brindisi, Italy","Pisa, Italy",950.0,train,,,,102.0,11.93,58.2
+"Caen, France","Lyon, France",666.0,train,,,,76.6,4.93,72.2
+"Valencia, Spain","Bilbao, Spain",956.0,train,,,,102.48,8.0,52.6
+"Lyon, France","Strasbourg, France",507.0,train,,,,60.7,3.95,73.45
+"Valencia, Spain","Santiago, Spain",1068.0,train,,,,111.44,8.27,50.6
+"Dresden, Germany","Stuttgart, Germany",688.0,train,,,,78.8,6.25,70.15
+"Sevilla, Spain","Santiago, Spain",1147.0,train,,,,117.76,8.28,
+"Barcelona, Spain","Valencia, Spain",353.0,train,,,,45.3,3.25,54.9
