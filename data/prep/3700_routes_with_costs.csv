@@ -191,7 +191,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Barcelona, Spain","Stuttgart, Germany",994.66,airplane,Iberia Airlines,LEBL,EDDS,50.0,2.0,65.35
 "Barcelona, Spain","Stuttgart, Germany",994.66,airplane,Formosa Airlines,LEBL,EDDS,50.0,2.0,65.35
 "Barcelona, Spain","Stuttgart, Germany",994.66,airplane,Vueling Airlines,LEBL,EDDS,50.0,2.0,65.35
-"Dresden, Germany","Stuttgart, Germany",423.79,airplane,Germanwings,EDDC,EDDS,,6.25,70.15
+"Dresden, Germany","Stuttgart, Germany",423.79,airplane,Germanwings,EDDC,EDDS,,,70.15
 "Duesseldorf, Germany","Stuttgart, Germany",338.13,airplane,Air Berlin,EDDL,EDDS,,,71.5
 "Graz, Austria","Stuttgart, Germany",500.83,airplane,Lufthansa,LOWG,EDDS,,,71.4
 "Graz, Austria","Stuttgart, Germany",500.83,airplane,Lufthansa Cargo,LOWG,EDDS,,,71.4
@@ -206,9 +206,9 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Olbia, Italy","Stuttgart, Germany",866.65,airplane,Germanwings,LIEO,EDDS,130.0,1.67,71.5
 "Olbia, Italy","Stuttgart, Germany",866.65,airplane,Air Berlin,LIEO,EDDS,130.0,1.67,71.5
 "Olbia, Italy","Stuttgart, Germany",866.65,airplane,Meridiana,LIEO,EDDS,130.0,1.67,71.5
-"Berlin, Germany","Stuttgart, Germany",516.94,airplane,Germanwings,EDDT,EDDS,,7.31,70.75
-"Berlin, Germany","Stuttgart, Germany",516.94,airplane,Air Berlin,EDDT,EDDS,,7.31,70.75
-"Berlin, Germany","Stuttgart, Germany",516.94,airplane,Hainan Airlines,EDDT,EDDS,,7.31,70.75
+"Berlin, Germany","Stuttgart, Germany",516.94,airplane,Germanwings,EDDT,EDDS,,,70.75
+"Berlin, Germany","Stuttgart, Germany",516.94,airplane,Air Berlin,EDDT,EDDS,,,70.75
+"Berlin, Germany","Stuttgart, Germany",516.94,airplane,Hainan Airlines,EDDT,EDDS,,,70.75
 "Zadar, Croatia","Stuttgart, Germany",692.47,airplane,Germanwings,LDZD,EDDS,170.0,1.42,62.35
 "Amsterdam, Netherlands","Stuttgart, Germany",511.01,airplane,KLM Royal Dutch Airlines,EHAM,EDDS,100.0,1.17,77.05
 "Brussels, Belgium","Stuttgart, Germany",419.51,airplane,Germanwings,EBBR,EDDS,,,72.5
@@ -248,8 +248,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Rome, Italy","Stuttgart, Germany",801.5,airplane,Germanwings,LIRF,EDDS,110.0,1.67,67.45
 "Frankfurt, Germany","Stuttgart, Germany",156.65,airplane,Lufthansa,EDDF,EDDS,140.0,0.75,72.75
 "Frankfurt, Germany","Stuttgart, Germany",156.65,airplane,Lufthansa Cargo,EDDF,EDDS,140.0,0.75,72.75
-"Hannover, Germany","Stuttgart, Germany",420.61,airplane,Germanwings,EDDV,EDDS,,4.48,71.5
-"Hannover, Germany","Stuttgart, Germany",420.61,airplane,Air Berlin,EDDV,EDDS,,4.48,71.5
+"Hannover, Germany","Stuttgart, Germany",420.61,airplane,Germanwings,EDDV,EDDS,,,71.5
+"Hannover, Germany","Stuttgart, Germany",420.61,airplane,Air Berlin,EDDV,EDDS,,,71.5
 "Heringsdorf, Germany","Stuttgart, Germany",670.8,airplane,Germanwings,EDAH,EDDS,,,71.5
 "Heraklion, Greece","Stuttgart, Germany",1977.29,airplane,Germanwings,LGIR,EDDS,130.0,3.08,63.4
 "Heraklion, Greece","Stuttgart, Germany",1977.29,airplane,Condor Flugdienst,LGIR,EDDS,130.0,3.08,63.4
@@ -278,7 +278,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Thessaloniki, Greece","Stuttgart, Germany",1414.01,airplane,Lufthansa,LGTS,EDDS,110.0,2.33,62.45
 "Thessaloniki, Greece","Stuttgart, Germany",1414.01,airplane,Lufthansa Cargo,LGTS,EDDS,110.0,2.33,62.45
 "Split, Croatia","Stuttgart, Germany",790.26,airplane,Germanwings,LDSP,EDDS,110.0,1.5,65.05
-"London, United Kingdom","Stuttgart, Germany",729.96,airplane,Germanwings,EGSS,EDDS,,6.05,79.5
+"London, United Kingdom","Stuttgart, Germany",729.96,airplane,Germanwings,EGSS,EDDS,,,79.5
 "Lamezia, Italy","Stuttgart, Germany",1223.97,airplane,Germanwings,LICA,EDDS,160.0,2.08,71.5
 "Venice, Italy","Stuttgart, Germany",425.98,airplane,Air Berlin,LIPZ,EDDS,80.0,1.17,90.65
 "Venice, Italy","Stuttgart, Germany",425.98,airplane,Meridiana,LIPZ,EDDS,80.0,1.17,90.65
@@ -1076,8 +1076,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Barcelona, Spain","Bologna, Italy",831.32,airplane,Iberia Airlines,LEBL,LIPE,30.0,1.75,63.75
 "Barcelona, Spain","Bologna, Italy",831.32,airplane,Formosa Airlines,LEBL,LIPE,30.0,1.75,63.75
 "Barcelona, Spain","Bologna, Italy",831.32,airplane,Vueling Airlines,LEBL,LIPE,30.0,1.75,63.75
-"London, United Kingdom","Bologna, Italy",1126.7,airplane,easyJet,EGKK,LIPE,,14.87,77.9
-"London, United Kingdom","Bologna, Italy",1126.7,airplane,United Feeder Service,EGKK,LIPE,,14.87,77.9
+"London, United Kingdom","Bologna, Italy",1126.7,airplane,easyJet,EGKK,LIPE,,,77.9
+"London, United Kingdom","Bologna, Italy",1126.7,airplane,United Feeder Service,EGKK,LIPE,,,77.9
 "Munich, Germany","Bologna, Italy",426.29,airplane,Lufthansa,EDDM,LIPE,180.0,1.08,72.2
 "Munich, Germany","Bologna, Italy",426.29,airplane,Lufthansa Cargo,EDDM,LIPE,180.0,1.08,72.2
 "Olbia, Italy","Bologna, Italy",429.46,airplane,Meridiana,LIEO,LIPE,10.0,1.08,68.3
@@ -1136,9 +1136,9 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Tirana, Albania","Bologna, Italy",768.23,airplane,Alitalia,LATI,LIPE,20.0,1.58,58.9
 "Tirana, Albania","Bologna, Italy",768.23,airplane,Blue Panorama Airlines,LATI,LIPE,20.0,1.58,58.9
 "Tirana, Albania","Bologna, Italy",768.23,airplane,Excel Airways,LATI,LIPE,20.0,1.58,58.9
-"Paris, France","Bologna, Italy",823.58,airplane,Iberia Airlines,LFPO,LIPE,,10.35,73.45
-"Paris, France","Bologna, Italy",823.58,airplane,Formosa Airlines,LFPO,LIPE,,10.35,73.45
-"Paris, France","Bologna, Italy",823.58,airplane,Vueling Airlines,LFPO,LIPE,,10.35,73.45
+"Paris, France","Bologna, Italy",823.58,airplane,Iberia Airlines,LFPO,LIPE,,,73.45
+"Paris, France","Bologna, Italy",823.58,airplane,Formosa Airlines,LFPO,LIPE,,,73.45
+"Paris, France","Bologna, Italy",823.58,airplane,Vueling Airlines,LFPO,LIPE,,,73.45
 "Arrecife, Spain","Bologna, Italy",2795.71,airplane,Ryanair,GCRR,LIPE,80.0,4.08,68.3
 "Alicante, Spain","Bologna, Italy",1206.17,airplane,Ryanair,LEAL,LIPE,30.0,2.08,59.6
 "Malta, Malta","Bologna, Italy",1002.0,airplane,Ryanair,LMML,LIPE,30.0,1.83,68.3
@@ -1528,7 +1528,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Stockholm, Sweden","Pisa, Italy",1737.83,airplane,Ryanair,ESKN,LIRP,,,68.4
 "Warsaw, Poland","Pisa, Italy",1235.02,airplane,Ryanair,EPMO,LIRP,,,55.85
 "Brindisi, Italy","London, United Kingdom",1838.16,airplane,Ryanair,LIBR,EGSS,50.0,3.0,87.5
-"Bordeaux, France","London, United Kingdom",787.79,airplane,Ryanair,LFBD,EGSS,,4.92,78.8
+"Bordeaux, France","London, United Kingdom",787.79,airplane,Ryanair,LFBD,EGSS,,,78.8
 "Gran Canaria, Spain","London, United Kingdom",2963.76,airplane,Ryanair,GCLP,EGSS,30.0,4.42,87.5
 "Gran Canaria, Spain","London, United Kingdom",2963.76,airplane,President Airlines,GCLP,EGSS,30.0,4.42,87.5
 "Gran Canaria, Spain","London, United Kingdom",2963.76,airplane,Transavia France,GCLP,EGSS,30.0,4.42,87.5
@@ -1550,8 +1550,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Bergamo, Italy","London, United Kingdom",977.47,airplane,Ryanair,LIME,EGSS,10.0,2.08,74.35
 "Bologna, Italy","London, United Kingdom",1154.66,airplane,Ryanair,LIPE,EGSS,20.0,2.33,77.9
 "Cologne, Germany","London, United Kingdom",492.46,airplane,Germanwings,EDDK,EGSS,20.0,1.33,79.45
-"Lyon, France","London, United Kingdom",770.98,airplane,easyJet,LFLL,EGSS,,4.92,79.85
-"Lyon, France","London, United Kingdom",770.98,airplane,United Feeder Service,LFLL,EGSS,,4.92,79.85
+"Lyon, France","London, United Kingdom",770.98,airplane,easyJet,LFLL,EGSS,,,79.85
+"Lyon, France","London, United Kingdom",770.98,airplane,United Feeder Service,LFLL,EGSS,,,79.85
 "Palma de Mallorca, Spain","London, United Kingdom",1384.89,airplane,Ryanair,LEPA,EGSS,30.0,2.58,73.25
 "Palma de Mallorca, Spain","London, United Kingdom",1384.89,airplane,President Airlines,LEPA,EGSS,30.0,2.58,73.25
 "Palma de Mallorca, Spain","London, United Kingdom",1384.89,airplane,Transavia France,LEPA,EGSS,30.0,2.58,73.25
@@ -1608,12 +1608,12 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Rhodos, Greece","London, United Kingdom",2781.79,airplane,President Airlines,LGRP,EGSS,70.0,4.25,87.5
 "Rhodos, Greece","London, United Kingdom",2781.79,airplane,Transavia France,LGRP,EGSS,70.0,4.25,87.5
 "Thessaloniki, Greece","London, United Kingdom",2143.56,airplane,Ryanair,LGTS,EGSS,40.0,3.42,70.45
-"Stuttgart, Germany","London, United Kingdom",729.96,airplane,Germanwings,EDDS,EGSS,,6.05,79.5
+"Stuttgart, Germany","London, United Kingdom",729.96,airplane,Germanwings,EDDS,EGSS,,,79.5
 "Lamezia, Italy","London, United Kingdom",1900.72,airplane,Ryanair,LICA,EGSS,40.0,3.08,87.5
 "Torino, Italy","London, United Kingdom",921.14,airplane,Ryanair,LIMF,EGSS,30.0,1.92,87.5
 "Wroclaw, Poland","London, United Kingdom",1153.47,airplane,Ryanair,EPWR,EGSS,20.0,2.17,68.45
 "Jerez, Spain","London, United Kingdom",1754.81,airplane,Ryanair,LEJR,EGSS,50.0,2.92,87.5
-"Berlin, Germany","London, United Kingdom",907.33,airplane,Ryanair,EDDB,EGSS,,9.27,78.75
+"Berlin, Germany","London, United Kingdom",907.33,airplane,Ryanair,EDDB,EGSS,,,78.75
 "Copenhagen, Denmark","London, United Kingdom",914.32,airplane,easyJet,EKCH,EGSS,10.0,1.92,86.6
 "Copenhagen, Denmark","London, United Kingdom",914.32,airplane,United Feeder Service,EKCH,EGSS,10.0,1.92,86.6
 "Riga, Latvia","London, United Kingdom",1625.19,airplane,Ryanair,EVRA,EGSS,30.0,2.92,71.2
@@ -1692,7 +1692,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Londonderry, United Kingdom","London, United Kingdom",602.0,airplane,Ryanair,EGAE,EGSS,,,87.5
 "Lublin, Poland","London, United Kingdom",1549.31,airplane,Ryanair,EPLB,EGSS,,,61.45
 "Weeze, Germany","London, United Kingdom",407.81,airplane,Ryanair,EDLV,EGSS,,,87.5
-"Stockholm, Sweden","London, United Kingdom",1298.69,airplane,Ryanair,ESKN,EGSS,,24.32,83.05
+"Stockholm, Sweden","London, United Kingdom",1298.69,airplane,Ryanair,ESKN,EGSS,,,83.05
 "Osijek, Croatia","London, United Kingdom",1533.48,airplane,Ryanair,LDOS,EGSS,,,65.7
 "Ostrava, Czech Republic","London, United Kingdom",1276.48,airplane,Ryanair,LKMT,EGSS,,,69.0
 "Plovdiv, Bulgaria","London, United Kingdom",2147.72,airplane,Ryanair,LBPD,EGSS,,,63.8
@@ -2129,8 +2129,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Naples, Italy","Milano, Italy",693.37,airplane,United Feeder Service,LIRN,LIMC,10.0,1.58,59.0
 "Olbia, Italy","Milano, Italy",530.02,airplane,easyJet,LIEO,LIMC,30.0,1.17,
 "Olbia, Italy","Milano, Italy",530.02,airplane,United Feeder Service,LIEO,LIMC,30.0,1.17,
-"Berlin, Germany","Milano, Italy",838.54,airplane,Air Berlin,EDDT,LIMC,,16.82,70.0
-"Berlin, Germany","Milano, Italy",838.54,airplane,Meridiana,EDDT,LIMC,,16.82,70.0
+"Berlin, Germany","Milano, Italy",838.54,airplane,Air Berlin,EDDT,LIMC,,,70.0
+"Berlin, Germany","Milano, Italy",838.54,airplane,Meridiana,EDDT,LIMC,,,70.0
 "Amsterdam, Netherlands","Milano, Italy",796.64,airplane,easyJet,EHAM,LIMC,60.0,1.75,82.6
 "Amsterdam, Netherlands","Milano, Italy",796.64,airplane,United Feeder Service,EHAM,LIMC,60.0,1.75,82.6
 "Brussels, Belgium","Milano, Italy",664.69,airplane,Hainan Airlines,EBBR,LIMC,30.0,1.5,73.5
@@ -2221,8 +2221,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Vienna, Austria","Milano, Italy",656.37,airplane,Austrian Airlines,LOWW,LIMC,10.0,1.5,73.9
 "Vienna, Austria","Milano, Italy",656.37,airplane,Royal Jordanian,LOWW,LIMC,10.0,1.5,73.9
 "Warsaw, Poland","Milano, Italy",1149.98,airplane,LOT Polish Airlines,EPWA,LIMC,40.0,2.25,53.5
-"Berlin, Germany","Milano, Italy",827.53,airplane,easyJet,EDDB,LIMC,,16.82,70.0
-"Berlin, Germany","Milano, Italy",827.53,airplane,United Feeder Service,EDDB,LIMC,,16.82,70.0
+"Berlin, Germany","Milano, Italy",827.53,airplane,easyJet,EDDB,LIMC,,,70.0
+"Berlin, Germany","Milano, Italy",827.53,airplane,United Feeder Service,EDDB,LIMC,,,70.0
 "Copenhagen, Denmark","Milano, Italy",1144.11,airplane,Scandinavian Airlines System,EKCH,LIMC,50.0,2.08,85.7
 "Copenhagen, Denmark","Milano, Italy",1144.11,airplane,easyJet,EKCH,LIMC,50.0,2.08,85.7
 "Copenhagen, Denmark","Milano, Italy",1144.11,airplane,United Feeder Service,EKCH,LIMC,50.0,2.08,85.7
@@ -2521,8 +2521,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Prague, Czech Republic","Lyon, France",838.48,airplane,Airlinair,LKPR,LFLL,30.0,1.75,65.9
 "Prague, Czech Republic","Lyon, France",838.48,airplane,Air France,LKPR,LFLL,30.0,1.75,65.9
 "Split, Croatia","Lyon, France",919.41,airplane,Croatia Airlines,LDSP,LFLL,100.0,1.75,65.4
-"London, United Kingdom","Lyon, France",770.98,airplane,easyJet,EGSS,LFLL,,4.92,79.85
-"London, United Kingdom","Lyon, France",770.98,airplane,United Feeder Service,EGSS,LFLL,,4.92,79.85
+"London, United Kingdom","Lyon, France",770.98,airplane,easyJet,EGSS,LFLL,,,79.85
+"London, United Kingdom","Lyon, France",770.98,airplane,United Feeder Service,EGSS,LFLL,,,79.85
 "Venice, Italy","Lyon, France",565.84,airplane,Airlinair,LIPZ,LFLL,20.0,1.42,91.0
 "Venice, Italy","Lyon, France",565.84,airplane,Air France,LIPZ,LFLL,20.0,1.42,91.0
 "Venice, Italy","Lyon, France",565.84,airplane,easyJet,LIPZ,LFLL,20.0,1.42,91.0
@@ -2546,7 +2546,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Brest, France","Lyon, France",779.65,airplane,United Feeder Service,LFRB,LFLL,60.0,1.5,72.2
 "Biarritz-bayonne, France","Lyon, France",580.35,airplane,Airlinair,LFBZ,LFLL,60.0,1.25,72.2
 "Clermont-Ferrand, France","Lyon, France",148.48,airplane,Airlinair,LFLC,LFLL,,,72.2
-"Caen, France","Lyon, France",565.37,airplane,Airlinair,LFRK,LFLL,,4.93,72.2
+"Caen, France","Lyon, France",565.37,airplane,Airlinair,LFRK,LFLL,,,72.2
 "Metz, France","Lyon, France",372.67,airplane,Airlinair,LFJL,LFLL,,,72.2
 "Florence, Italy","Lyon, France",528.11,airplane,Airlinair,LIRQ,LFLL,50.0,1.33,70.85
 "Florence, Italy","Lyon, France",528.11,airplane,Air France,LIRQ,LFLL,50.0,1.33,70.85
@@ -2554,7 +2554,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Gothenborg, Sweden","Lyon, France",1415.16,airplane,Air France,ESGG,LFLL,,,72.2
 "Lille, France","Lyon, France",557.86,airplane,Airlinair,LFQQ,LFLL,,,69.35
 "Lorient, France","Lyon, France",687.16,airplane,Eastern Airways,LFRH,LFLL,,,72.2
-"Paris, France","Lyon, France",390.76,airplane,Air France,LFPO,LFLL,,2.05,75.4
+"Paris, France","Lyon, France",390.76,airplane,Air France,LFPO,LFLL,,,75.4
 "Poitiers, France","Lyon, France",379.97,airplane,Airlinair,LFBI,LFLL,,,72.2
 "Poitiers, France","Lyon, France",379.97,airplane,Air France,LFBI,LFLL,,,72.2
 "Pau, France","Lyon, France",507.7,airplane,Airlinair,LFBP,LFLL,,,72.2
@@ -2816,7 +2816,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Figari, France","Nantes, France",1057.04,airplane,Air Senegal International,LFKF,LFRS,50.0,2.0,66.7
 "Figari, France","Nantes, France",1057.04,airplane,VOLOTEA Airways,LFKF,LFRS,50.0,2.0,66.7
 "Lille, France","Nantes, France",511.55,airplane,Airlinair,LFQQ,LFRS,,,66.6
-"Paris, France","Nantes, France",344.66,airplane,Air France,LFPO,LFRS,,2.17,72.65
+"Paris, France","Nantes, France",344.66,airplane,Air France,LFPO,LFRS,,,72.65
 "Perpignan, France","Nantes, France",604.05,airplane,Air Senegal International,LFMP,LFRS,,,66.7
 "Perpignan, France","Nantes, France",604.05,airplane,VOLOTEA Airways,LFMP,LFRS,,,66.7
 "Strasbourg, France","Nantes, France",705.98,airplane,Airlinair,LFST,LFRS,30.0,1.58,70.7
@@ -2926,8 +2926,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Munich, Germany","Amsterdam, Netherlands",664.17,airplane,Lufthansa Cargo,EDDM,EHAM,130.0,1.58,79.35
 "Naples, Italy","Amsterdam, Netherlands",1461.09,airplane,Transavia Holland,LIRN,EHAM,80.0,2.67,70.8
 "Olbia, Italy","Amsterdam, Netherlands",1318.94,airplane,Transavia Holland,LIEO,EHAM,70.0,2.42,82.6
-"Berlin, Germany","Amsterdam, Netherlands",578.19,airplane,Alitalia,EDDT,EHAM,,6.37,76.3
-"Berlin, Germany","Amsterdam, Netherlands",578.19,airplane,KLM Royal Dutch Airlines,EDDT,EHAM,,6.37,76.3
+"Berlin, Germany","Amsterdam, Netherlands",578.19,airplane,Alitalia,EDDT,EHAM,,,76.3
+"Berlin, Germany","Amsterdam, Netherlands",578.19,airplane,KLM Royal Dutch Airlines,EDDT,EHAM,,,76.3
 "Bologna, Italy","Amsterdam, Netherlands",988.46,airplane,Alitalia,LIPE,EHAM,160.0,2.0,75.45
 "Bologna, Italy","Amsterdam, Netherlands",988.46,airplane,KLM Royal Dutch Airlines,LIPE,EHAM,160.0,2.0,75.45
 "Bologna, Italy","Amsterdam, Netherlands",988.46,airplane,China Eastern Airlines,LIPE,EHAM,160.0,2.0,75.45
@@ -3061,8 +3061,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Warsaw, Poland","Amsterdam, Netherlands",1101.17,airplane,KLM Royal Dutch Airlines,EPWA,EHAM,120.0,2.25,68.05
 "Warsaw, Poland","Amsterdam, Netherlands",1101.17,airplane,LOT Polish Airlines,EPWA,EHAM,120.0,2.25,68.05
 "Zagreb, Croatia","Amsterdam, Netherlands",1098.85,airplane,Croatia Airlines,LDZA,EHAM,150.0,2.08,68.15
-"Berlin, Germany","Amsterdam, Netherlands",594.67,airplane,easyJet,EDDB,EHAM,,6.37,76.3
-"Berlin, Germany","Amsterdam, Netherlands",594.67,airplane,United Feeder Service,EDDB,EHAM,,6.37,76.3
+"Berlin, Germany","Amsterdam, Netherlands",594.67,airplane,easyJet,EDDB,EHAM,,,76.3
+"Berlin, Germany","Amsterdam, Netherlands",594.67,airplane,United Feeder Service,EDDB,EHAM,,,76.3
 "Copenhagen, Denmark","Amsterdam, Netherlands",633.38,airplane,Air Canada,EKCH,EHAM,40.0,1.5,84.15
 "Copenhagen, Denmark","Amsterdam, Netherlands",633.38,airplane,Alitalia,EKCH,EHAM,40.0,1.5,84.15
 "Copenhagen, Denmark","Amsterdam, Netherlands",633.38,airplane,Norwegian Air Shuttle,EKCH,EHAM,40.0,1.5,84.15
@@ -3224,10 +3224,10 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Naples, Italy","Paris, France",1289.61,airplane,easyJet,LIRN,LFPG,50.0,2.5,68.8
 "Naples, Italy","Paris, France",1289.61,airplane,United Feeder Service,LIRN,LFPG,50.0,2.5,68.8
 "Olbia, Italy","Paris, France",1054.73,airplane,Meridiana,LIEO,LFPG,70.0,2.17,78.6
-"Berlin, Germany","Paris, France",850.5,airplane,Air France,EDDT,LFPG,,12.8,74.3
-"Berlin, Germany","Paris, France",850.5,airplane,Alitalia,EDDT,LFPG,,12.8,74.3
-"Berlin, Germany","Paris, France",850.5,airplane,Lufthansa,EDDT,LFPG,,12.8,74.3
-"Berlin, Germany","Paris, France",850.5,airplane,Lufthansa Cargo,EDDT,LFPG,,12.8,74.3
+"Berlin, Germany","Paris, France",850.5,airplane,Air France,EDDT,LFPG,,,74.3
+"Berlin, Germany","Paris, France",850.5,airplane,Alitalia,EDDT,LFPG,,,74.3
+"Berlin, Germany","Paris, France",850.5,airplane,Lufthansa,EDDT,LFPG,,,74.3
+"Berlin, Germany","Paris, France",850.5,airplane,Lufthansa Cargo,EDDT,LFPG,,,74.3
 "Amsterdam, Netherlands","Paris, France",398.27,airplane,Air France,EHAM,LFPG,60.0,1.33,80.6
 "Amsterdam, Netherlands","Paris, France",398.27,airplane,KLM Royal Dutch Airlines,EHAM,LFPG,60.0,1.33,80.6
 "Amsterdam, Netherlands","Paris, France",398.27,airplane,China Eastern Airlines,EHAM,LFPG,60.0,1.33,80.6
@@ -3405,8 +3405,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Florence, Italy","Paris, France",879.35,airplane,Alitalia,LIRQ,LFPG,130.0,1.83,74.05
 "Gothenborg, Sweden","Paris, France",1156.16,airplane,Air France,ESGG,LFPG,140.0,2.33,78.6
 "Gothenborg, Sweden","Paris, France",1156.16,airplane,Alitalia,ESGG,LFPG,140.0,2.33,78.6
-"Pau, France","Paris, France",666.57,airplane,Air France,LFBP,LFPG,,10.97,78.6
-"Pau, France","Paris, France",666.57,airplane,Alitalia,LFBP,LFPG,,10.97,78.6
+"Pau, France","Paris, France",666.57,airplane,Air France,LFBP,LFPG,,,78.6
+"Pau, France","Paris, France",666.57,airplane,Alitalia,LFBP,LFPG,,,78.6
 "Rennes, France","Paris, France",332.37,airplane,Air France,LFRN,LFPG,90.0,1.08,79.65
 "Rennes, France","Paris, France",332.37,airplane,Alitalia,LFRN,LFPG,90.0,1.08,79.65
 "Aberdeen, United Kingdom","Paris, France",963.58,airplane,Air France,EGPD,LFPG,0.0,1.92,70.45
@@ -3554,7 +3554,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Tours, France","Marseille, France",565.54,airplane,Ryanair,LFOT,LFML,,,73.9
 "Warsaw, Poland","Marseille, France",1519.16,airplane,Ryanair,EPMO,LFML,,,63.7
 "Augsburg, Germany","Marseille, France",708.38,airplane,Germania,EDMA,LFML,,,72.4
-"Bordeaux, France","Paris, France",492.98,airplane,Air France,LFBD,LFPO,,2.15,74.35
+"Bordeaux, France","Paris, France",492.98,airplane,Air France,LFBD,LFPO,,,74.35
 "Geneva, Switzerland","Paris, France",393.51,airplane,easyJet,LSGG,LFPO,40.0,1.08,97.55
 "Geneva, Switzerland","Paris, France",393.51,airplane,United Feeder Service,LSGG,LFPO,40.0,1.08,97.55
 "Gran Canaria, Spain","Paris, France",2768.16,airplane,Iberia Airlines,GCLP,LFPO,90.0,4.08,78.6
@@ -3570,11 +3570,11 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Naples, Italy","Paris, France",1278.88,airplane,Transavia France,LIRN,LFPO,60.0,2.33,68.8
 "Naples, Italy","Paris, France",1278.88,airplane,easyJet,LIRN,LFPO,60.0,2.33,68.8
 "Naples, Italy","Paris, France",1278.88,airplane,United Feeder Service,LIRN,LFPO,60.0,2.33,68.8
-"Berlin, Germany","Paris, France",878.29,airplane,Air Berlin,EDDT,LFPO,,12.8,74.3
-"Bologna, Italy","Paris, France",823.58,airplane,Iberia Airlines,LIPE,LFPO,,12.07,73.45
-"Bologna, Italy","Paris, France",823.58,airplane,Formosa Airlines,LIPE,LFPO,,12.07,73.45
-"Bologna, Italy","Paris, France",823.58,airplane,Vueling Airlines,LIPE,LFPO,,12.07,73.45
-"Lyon, France","Paris, France",390.76,airplane,Air France,LFLL,LFPO,,2.05,75.4
+"Berlin, Germany","Paris, France",878.29,airplane,Air Berlin,EDDT,LFPO,,,74.3
+"Bologna, Italy","Paris, France",823.58,airplane,Iberia Airlines,LIPE,LFPO,,,73.45
+"Bologna, Italy","Paris, France",823.58,airplane,Formosa Airlines,LIPE,LFPO,,,73.45
+"Bologna, Italy","Paris, France",823.58,airplane,Vueling Airlines,LIPE,LFPO,,,73.45
+"Lyon, France","Paris, France",390.76,airplane,Air France,LFLL,LFPO,,,75.4
 "Montpellier, France","Paris, France",585.15,airplane,Air France,LFMT,LFPO,60.0,1.5,72.1
 "Palma de Mallorca, Spain","Paris, France",1020.24,airplane,Air France,LEPA,LFPO,40.0,2.08,68.8
 "Palma de Mallorca, Spain","Paris, France",1020.24,airplane,Iberia Airlines,LEPA,LFPO,40.0,2.08,68.8
@@ -3660,8 +3660,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Venice, Italy","Paris, France",834.31,airplane,Transavia France,LIPZ,LFPO,50.0,1.83,94.2
 "Venice, Italy","Paris, France",834.31,airplane,easyJet,LIPZ,LFPO,50.0,1.83,94.2
 "Venice, Italy","Paris, France",834.31,airplane,United Feeder Service,LIPZ,LFPO,50.0,1.83,94.2
-"Berlin, Germany","Paris, France",884.77,airplane,easyJet,EDDB,LFPO,,12.8,74.3
-"Berlin, Germany","Paris, France",884.77,airplane,United Feeder Service,EDDB,LFPO,,12.8,74.3
+"Berlin, Germany","Paris, France",884.77,airplane,easyJet,EDDB,LFPO,,,74.3
+"Berlin, Germany","Paris, France",884.77,airplane,United Feeder Service,EDDB,LFPO,,,74.3
 "Copenhagen, Denmark","Paris, France",1036.6,airplane,Norwegian Air Shuttle,EKCH,LFPO,60.0,2.17,82.15
 "Marseille, France","Paris, France",627.0,airplane,Air France,LFML,LFPO,80.0,1.42,76.25
 "Marseille, France","Paris, France",627.0,airplane,Flybe,LFML,LFPO,80.0,1.42,76.25
@@ -3670,7 +3670,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Ajaccio, France","Paris, France",906.94,airplane,Air France,LFKJ,LFPO,110.0,1.67,78.6
 "Ajaccio, France","Paris, France",906.94,airplane,Corse-Mediterranee,LFKJ,LFPO,110.0,1.67,78.6
 "Aurillac, France","Paris, France",426.1,airplane,Airlinair,LFLW,LFPO,,,78.6
-"Brest, France","Paris, France",500.8,airplane,Air France,LFRB,LFPO,,4.0,78.6
+"Brest, France","Paris, France",500.8,airplane,Air France,LFRB,LFPO,,,78.6
 "Biarritz-bayonne, France","Paris, France",657.33,airplane,Air France,LFBZ,LFPO,70.0,1.5,78.6
 "Brive, France","Paris, France",415.19,airplane,Airlinair,LFSL,LFPO,,,78.6
 "Clermont-Ferrand, France","Paris, France",331.93,airplane,Air France,LFLC,LFPO,,,78.6
@@ -3684,8 +3684,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Tarbes, France","Paris, France",643.45,airplane,Airlinair,LFBT,LFPO,,,78.6
 "La Rochelle, France","Paris, France",390.14,airplane,Airlinair,LFBH,LFPO,,,78.6
 "Lorient, France","Paris, France",443.93,airplane,Airlinair,LFRH,LFPO,,,78.6
-"Perpignan, France","Paris, France",666.36,airplane,Airlinair,LFMP,LFPO,,10.68,78.6
-"Pau, France","Paris, France",632.05,airplane,Air France,LFBP,LFPO,,10.97,78.6
+"Perpignan, France","Paris, France",666.36,airplane,Airlinair,LFMP,LFPO,,,78.6
+"Pau, France","Paris, France",632.05,airplane,Air France,LFBP,LFPO,,,78.6
 "Rodez, France","Paris, France",479.92,airplane,Airlinair,LFCR,LFPO,,,78.6
 "Strasbourg, France","Paris, France",386.2,airplane,Air France,LFST,LFPO,,,76.65
 "Quimper, France","Paris, France",490.78,airplane,Airlinair,LFRQ,LFPO,,,78.6
@@ -3693,8 +3693,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Alicante, Spain","Paris, France",1184.68,airplane,Formosa Airlines,LEAL,LFPO,70.0,2.25,64.75
 "Alicante, Spain","Paris, France",1184.68,airplane,Vueling Airlines,LEAL,LFPO,70.0,2.25,64.75
 "Funchal, Portugal","Paris, France",2390.89,airplane,Aigle Azur,LPMA,LFPO,160.0,3.58,61.95
-"London, United Kingdom","Paris, France",350.89,airplane,Air France,EGLC,LFPO,,2.52,83.05
-"London, United Kingdom","Paris, France",350.89,airplane,CityJet,EGLC,LFPO,,2.52,83.05
+"London, United Kingdom","Paris, France",350.89,airplane,Air France,EGLC,LFPO,,,83.05
+"London, United Kingdom","Paris, France",350.89,airplane,CityJet,EGLC,LFPO,,,83.05
 "Malta, Malta","Paris, France",1738.03,airplane,Air France,LMML,LFPO,60.0,2.92,78.6
 "Malta, Malta","Paris, France",1738.03,airplane,Air Malta,LMML,LFPO,60.0,2.92,78.6
 "Malta, Malta","Paris, France",1738.03,airplane,President Airlines,LMML,LFPO,60.0,2.92,78.6
@@ -3784,8 +3784,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Amsterdam, Netherlands","London, United Kingdom",364.7,airplane,British Airways,EHAM,EGKK,60.0,1.25,85.05
 "Amsterdam, Netherlands","London, United Kingdom",364.7,airplane,easyJet,EHAM,EGKK,60.0,1.25,85.05
 "Amsterdam, Netherlands","London, United Kingdom",364.7,airplane,United Feeder Service,EHAM,EGKK,60.0,1.25,85.05
-"Bologna, Italy","London, United Kingdom",1126.7,airplane,easyJet,LIPE,EGKK,,13.52,77.9
-"Bologna, Italy","London, United Kingdom",1126.7,airplane,United Feeder Service,LIPE,EGKK,,13.52,77.9
+"Bologna, Italy","London, United Kingdom",1126.7,airplane,easyJet,LIPE,EGKK,,,77.9
+"Bologna, Italy","London, United Kingdom",1126.7,airplane,United Feeder Service,LIPE,EGKK,,,77.9
 "Brussels, Belgium","London, United Kingdom",328.04,airplane,easyJet,EBBR,EGKK,,,80.5
 "Brussels, Belgium","London, United Kingdom",328.04,airplane,United Feeder Service,EBBR,EGKK,,,80.5
 "Cologne, Germany","London, United Kingdom",513.81,airplane,easyJet,EDDK,EGKK,,,79.45
@@ -3952,8 +3952,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Zagreb, Croatia","London, United Kingdom",1337.5,airplane,easyJet,LDZA,EGKK,,,70.6
 "Zagreb, Croatia","London, United Kingdom",1337.5,airplane,United Feeder Service,LDZA,EGKK,,,70.6
 "Tromso, Norway","London, United Kingdom",2289.4,airplane,Norwegian Air Shuttle,ENTC,EGKK,120.0,3.92,86.95
-"Berlin, Germany","London, United Kingdom",952.1,airplane,easyJet,EDDB,EGKK,,9.27,78.75
-"Berlin, Germany","London, United Kingdom",952.1,airplane,United Feeder Service,EDDB,EGKK,,9.27,78.75
+"Berlin, Germany","London, United Kingdom",952.1,airplane,easyJet,EDDB,EGKK,,,78.75
+"Berlin, Germany","London, United Kingdom",952.1,airplane,United Feeder Service,EDDB,EGKK,,,78.75
 "Copenhagen, Denmark","London, United Kingdom",984.19,airplane,Norwegian Air Shuttle,EKCH,EGKK,40.0,2.08,86.6
 "Copenhagen, Denmark","London, United Kingdom",984.19,airplane,easyJet,EKCH,EGKK,40.0,2.08,86.6
 "Copenhagen, Denmark","London, United Kingdom",984.19,airplane,United Feeder Service,EKCH,EGKK,40.0,2.08,86.6
@@ -4103,7 +4103,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Marseille, France","Brest, France",929.3,airplane,Ryanair,LFML,LFRB,60.0,1.83,73.9
 "Ajaccio, France","Brest, France",1262.1,airplane,Air Senegal International,LFKJ,LFRB,100.0,2.25,
 "Ajaccio, France","Brest, France",1262.1,airplane,VOLOTEA Airways,LFKJ,LFRB,100.0,2.25,
-"Paris, France","Brest, France",500.8,airplane,Air France,LFPO,LFRB,,4.0,78.6
+"Paris, France","Brest, France",500.8,airplane,Air France,LFPO,LFRB,,,78.6
 "London, United Kingdom","Brest, France",466.66,airplane,Air France,EGLC,LFRB,,,87.5
 "London, United Kingdom","Brest, France",466.66,airplane,CityJet,EGLC,LFRB,,,87.5
 "Southampton, United Kingdom","Brest, France",354.78,airplane,Air France,EGHI,LFRB,,,70.4
@@ -4488,7 +4488,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Frankfurt, Germany","Porto, Portugal",1652.75,airplane,Lufthansa,EDDF,LPPR,50.0,2.75,61.65
 "Frankfurt, Germany","Porto, Portugal",1652.75,airplane,Lufthansa Cargo,EDDF,LPPR,50.0,2.75,61.65
 "Frankfurt, Germany","Porto, Portugal",1652.75,airplane,TAP Portugal,EDDF,LPPR,50.0,2.75,61.65
-"London, United Kingdom","Porto, Portugal",1298.08,airplane,British Airways,EGLL,LPPR,,22.82,68.4
+"London, United Kingdom","Porto, Portugal",1298.08,airplane,British Airways,EGLL,LPPR,,,68.4
 "Lisbon, Portugal","Porto, Portugal",277.01,airplane,Ryanair,LPPT,LPPR,50.0,1.0,51.75
 "Lisbon, Portugal","Porto, Portugal",277.01,airplane,SATA International,LPPT,LPPR,50.0,1.0,51.75
 "Lisbon, Portugal","Porto, Portugal",277.01,airplane,TAP Portugal,LPPT,LPPR,50.0,1.0,51.75
@@ -4679,12 +4679,12 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Naples, Italy","Barcelona, Spain",1023.61,airplane,Iberia Airlines,LIRN,LEBL,30.0,2.0,59.1
 "Naples, Italy","Barcelona, Spain",1023.61,airplane,Formosa Airlines,LIRN,LEBL,30.0,2.0,59.1
 "Naples, Italy","Barcelona, Spain",1023.61,airplane,Vueling Airlines,LIRN,LEBL,30.0,2.0,59.1
-"Berlin, Germany","Barcelona, Spain",1510.39,airplane,Air Berlin,EDDT,LEBL,,22.48,64.6
-"Berlin, Germany","Barcelona, Spain",1510.39,airplane,Iberia Airlines,EDDT,LEBL,,22.48,64.6
-"Berlin, Germany","Barcelona, Spain",1510.39,airplane,Lufthansa,EDDT,LEBL,,22.48,64.6
-"Berlin, Germany","Barcelona, Spain",1510.39,airplane,Lufthansa Cargo,EDDT,LEBL,,22.48,64.6
-"Berlin, Germany","Barcelona, Spain",1510.39,airplane,Formosa Airlines,EDDT,LEBL,,22.48,64.6
-"Berlin, Germany","Barcelona, Spain",1510.39,airplane,Vueling Airlines,EDDT,LEBL,,22.48,64.6
+"Berlin, Germany","Barcelona, Spain",1510.39,airplane,Air Berlin,EDDT,LEBL,,,64.6
+"Berlin, Germany","Barcelona, Spain",1510.39,airplane,Iberia Airlines,EDDT,LEBL,,,64.6
+"Berlin, Germany","Barcelona, Spain",1510.39,airplane,Lufthansa,EDDT,LEBL,,,64.6
+"Berlin, Germany","Barcelona, Spain",1510.39,airplane,Lufthansa Cargo,EDDT,LEBL,,,64.6
+"Berlin, Germany","Barcelona, Spain",1510.39,airplane,Formosa Airlines,EDDT,LEBL,,,64.6
+"Berlin, Germany","Barcelona, Spain",1510.39,airplane,Vueling Airlines,EDDT,LEBL,,,64.6
 "Amsterdam, Netherlands","Barcelona, Spain",1241.14,airplane,Transavia Holland,EHAM,LEBL,70.0,2.25,70.9
 "Amsterdam, Netherlands","Barcelona, Spain",1241.14,airplane,Iberia Airlines,EHAM,LEBL,70.0,2.25,70.9
 "Amsterdam, Netherlands","Barcelona, Spain",1241.14,airplane,KLM Royal Dutch Airlines,EHAM,LEBL,70.0,2.25,70.9
@@ -4878,9 +4878,9 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Zagreb, Croatia","Barcelona, Spain",1229.44,airplane,Croatia Airlines,LDZA,LEBL,100.0,2.17,56.45
 "Zagreb, Croatia","Barcelona, Spain",1229.44,airplane,Formosa Airlines,LDZA,LEBL,100.0,2.17,56.45
 "Zagreb, Croatia","Barcelona, Spain",1229.44,airplane,Vueling Airlines,LDZA,LEBL,100.0,2.17,56.45
-"Berlin, Germany","Barcelona, Spain",1504.88,airplane,Norwegian Air Shuttle,EDDB,LEBL,,22.48,64.6
-"Berlin, Germany","Barcelona, Spain",1504.88,airplane,easyJet,EDDB,LEBL,,22.48,64.6
-"Berlin, Germany","Barcelona, Spain",1504.88,airplane,United Feeder Service,EDDB,LEBL,,22.48,64.6
+"Berlin, Germany","Barcelona, Spain",1504.88,airplane,Norwegian Air Shuttle,EDDB,LEBL,,,64.6
+"Berlin, Germany","Barcelona, Spain",1504.88,airplane,easyJet,EDDB,LEBL,,,64.6
+"Berlin, Germany","Barcelona, Spain",1504.88,airplane,United Feeder Service,EDDB,LEBL,,,64.6
 "Copenhagen, Denmark","Barcelona, Spain",1768.57,airplane,Norwegian Air Shuttle,EKCH,LEBL,40.0,2.92,72.45
 "Copenhagen, Denmark","Barcelona, Spain",1768.57,airplane,Iberia Airlines,EKCH,LEBL,40.0,2.92,72.45
 "Copenhagen, Denmark","Barcelona, Spain",1768.57,airplane,Scandinavian Airlines System,EKCH,LEBL,40.0,2.92,72.45
@@ -4972,9 +4972,9 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Genoa, Italy","Barcelona, Spain",650.53,airplane,Iberia Airlines,LIMJ,LEBL,40.0,1.5,60.75
 "Genoa, Italy","Barcelona, Spain",650.53,airplane,Formosa Airlines,LIMJ,LEBL,40.0,1.5,60.75
 "Genoa, Italy","Barcelona, Spain",650.53,airplane,Vueling Airlines,LIMJ,LEBL,40.0,1.5,60.75
-"Vigo, Spain","Barcelona, Spain",893.34,airplane,Iberia Airlines,LEVX,LEBL,,12.07,54.1
-"Vigo, Spain","Barcelona, Spain",893.34,airplane,Formosa Airlines,LEVX,LEBL,,12.07,54.1
-"Vigo, Spain","Barcelona, Spain",893.34,airplane,Vueling Airlines,LEVX,LEBL,,12.07,54.1
+"Vigo, Spain","Barcelona, Spain",893.34,airplane,Iberia Airlines,LEVX,LEBL,,,54.1
+"Vigo, Spain","Barcelona, Spain",893.34,airplane,Formosa Airlines,LEVX,LEBL,,,54.1
+"Vigo, Spain","Barcelona, Spain",893.34,airplane,Vueling Airlines,LEVX,LEBL,,,54.1
 "Tenerife, Spain","Barcelona, Spain",2194.5,airplane,Ryanair,GCXO,LEBL,40.0,3.33,59.2
 "Tenerife, Spain","Barcelona, Spain",2194.5,airplane,Iberia Airlines,GCXO,LEBL,40.0,3.33,59.2
 "Tenerife, Spain","Barcelona, Spain",2194.5,airplane,Air Europa,GCXO,LEBL,40.0,3.33,59.2
@@ -5026,9 +5026,9 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Valladolid, Spain","Barcelona, Spain",578.78,airplane,Formosa Airlines,LEVD,LEBL,,,59.2
 "Valladolid, Spain","Barcelona, Spain",578.78,airplane,Vueling Airlines,LEVD,LEBL,,,59.2
 "Warsaw, Poland","Barcelona, Spain",1869.31,airplane,Ryanair,EPMO,LEBL,50.0,3.08,56.35
-"San Sebastian, Spain","Barcelona, Spain",391.86,airplane,Iberia Airlines,LESO,LEBL,,5.87,59.2
-"San Sebastian, Spain","Barcelona, Spain",391.86,airplane,Formosa Airlines,LESO,LEBL,,5.87,59.2
-"San Sebastian, Spain","Barcelona, Spain",391.86,airplane,Vueling Airlines,LESO,LEBL,,5.87,59.2
+"San Sebastian, Spain","Barcelona, Spain",391.86,airplane,Iberia Airlines,LESO,LEBL,,,59.2
+"San Sebastian, Spain","Barcelona, Spain",391.86,airplane,Formosa Airlines,LESO,LEBL,,,59.2
+"San Sebastian, Spain","Barcelona, Spain",391.86,airplane,Vueling Airlines,LESO,LEBL,,,59.2
 "Leon, Spain","Barcelona, Spain",655.34,airplane,Iberia Airlines,LELN,LEBL,,,59.2
 "Aviles, Spain","Barcelona, Spain",711.58,airplane,Iberia Airlines,LEAS,LEBL,20.0,1.42,59.2
 "Aviles, Spain","Barcelona, Spain",711.58,airplane,Formosa Airlines,LEAS,LEBL,20.0,1.42,59.2
@@ -5222,10 +5222,10 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Valencia, Spain","Madrid, Spain",284.33,airplane,Finnair,LEVC,LEMD,30.0,1.08,55.3
 "Valencia, Spain","Madrid, Spain",284.33,airplane,Iberia Airlines,LEVC,LEMD,30.0,1.08,55.3
 "Valencia, Spain","Madrid, Spain",284.33,airplane,Air Europa,LEVC,LEMD,30.0,1.08,55.3
-"Vigo, Spain","Madrid, Spain",465.7,airplane,Finnair,LEVX,LEMD,,11.27,54.5
-"Vigo, Spain","Madrid, Spain",465.7,airplane,Alitalia,LEVX,LEMD,,11.27,54.5
-"Vigo, Spain","Madrid, Spain",465.7,airplane,Iberia Airlines,LEVX,LEMD,,11.27,54.5
-"Vigo, Spain","Madrid, Spain",465.7,airplane,Air Europa,LEVX,LEMD,,11.27,54.5
+"Vigo, Spain","Madrid, Spain",465.7,airplane,Finnair,LEVX,LEMD,,,54.5
+"Vigo, Spain","Madrid, Spain",465.7,airplane,Alitalia,LEVX,LEMD,,,54.5
+"Vigo, Spain","Madrid, Spain",465.7,airplane,Iberia Airlines,LEVX,LEMD,,,54.5
+"Vigo, Spain","Madrid, Spain",465.7,airplane,Air Europa,LEVX,LEMD,,,54.5
 "Tenerife, Spain","Madrid, Spain",1770.7,airplane,Alitalia,GCXO,LEMD,40.0,2.75,60.0
 "Tenerife, Spain","Madrid, Spain",1770.7,airplane,Ryanair,GCXO,LEMD,40.0,2.75,60.0
 "Tenerife, Spain","Madrid, Spain",1770.7,airplane,Iberia Airlines,GCXO,LEMD,40.0,2.75,60.0
@@ -5258,7 +5258,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "London, United Kingdom","Madrid, Spain",1291.23,airplane,easyJet,EGGW,LEMD,40.0,2.5,73.75
 "London, United Kingdom","Madrid, Spain",1291.23,airplane,United Feeder Service,EGGW,LEMD,40.0,2.5,73.75
 "Santander, Spain","Madrid, Spain",329.29,airplane,Iberia Airlines,LEXJ,LEMD,50.0,1.17,60.0
-"San Sebastian, Spain","Madrid, Spain",352.65,airplane,Iberia Airlines,LESO,LEMD,,5.4,60.0
+"San Sebastian, Spain","Madrid, Spain",352.65,airplane,Iberia Airlines,LESO,LEMD,,,60.0
 "Melilla, Spain","Madrid, Spain",579.78,airplane,Iberia Airlines,GEML,LEMD,,,60.0
 "Aviles, Spain","Madrid, Spain",399.81,airplane,Iberia Airlines,LEAS,LEMD,40.0,1.25,60.0
 "Aviles, Spain","Madrid, Spain",399.81,airplane,Air Europa,LEAS,LEMD,40.0,1.25,60.0
@@ -6185,8 +6185,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Zurich, Switzerland","London, United Kingdom",806.7,airplane,United Feeder Service,LSZH,EGGW,50.0,1.83,103.0
 "Barcelona, Spain","London, United Kingdom",1190.76,airplane,easyJet,LEBL,EGGW,30.0,2.5,73.35
 "Barcelona, Spain","London, United Kingdom",1190.76,airplane,United Feeder Service,LEBL,EGGW,30.0,2.5,73.35
-"Hamburg, Germany","London, United Kingdom",723.1,airplane,easyJet,EDDH,EGGW,,8.62,79.7
-"Hamburg, Germany","London, United Kingdom",723.1,airplane,United Feeder Service,EDDH,EGGW,,8.62,79.7
+"Hamburg, Germany","London, United Kingdom",723.1,airplane,easyJet,EDDH,EGGW,,,79.7
+"Hamburg, Germany","London, United Kingdom",723.1,airplane,United Feeder Service,EDDH,EGGW,,,79.7
 "Naples, Italy","London, United Kingdom",1654.44,airplane,Air Bourbon,LIRN,EGGW,30.0,3.0,73.25
 "Naples, Italy","London, United Kingdom",1654.44,airplane,Monarch Airlines,LIRN,EGGW,30.0,3.0,73.25
 "Amsterdam, Netherlands","London, United Kingdom",353.85,airplane,easyJet,EHAM,EGGW,60.0,1.17,85.05
@@ -6251,8 +6251,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Venice, Italy","London, United Kingdom",1169.19,airplane,United Feeder Service,LIPZ,EGGW,40.0,2.25,98.65
 "Warsaw, Poland","London, United Kingdom",1455.02,airplane,Wizz Air,EPWA,EGGW,30.0,2.75,70.5
 "Wroclaw, Poland","London, United Kingdom",1194.9,airplane,Wizz Air,EPWR,EGGW,20.0,2.3,68.45
-"Berlin, Germany","London, United Kingdom",948.43,airplane,easyJet,EDDB,EGGW,,9.27,78.75
-"Berlin, Germany","London, United Kingdom",948.43,airplane,United Feeder Service,EDDB,EGGW,,9.27,78.75
+"Berlin, Germany","London, United Kingdom",948.43,airplane,easyJet,EDDB,EGGW,,,78.75
+"Berlin, Germany","London, United Kingdom",948.43,airplane,United Feeder Service,EDDB,EGGW,,,78.75
 "Riga, Latvia","London, United Kingdom",1661.84,airplane,Wizz Air,EVRA,EGGW,,,71.2
 "Bucharest, Romania","London, United Kingdom",2106.46,airplane,Wizz Air,LROP,EGGW,40.0,3.58,66.9
 "Kiev, Ukraine","London, United Kingdom",2140.36,airplane,Wizz Air,UKKK,EGGW,,,87.5
@@ -7275,7 +7275,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Stavanger, Norway","Aberdeen, United Kingdom",497.01,airplane,Scandinavian Airlines System,ENZV,EGPD,150.0,1.17,72.5
 "Stavanger, Norway","Aberdeen, United Kingdom",497.01,airplane,Eastern Airways,ENZV,EGPD,150.0,1.17,72.5
 "Stavanger, Norway","Aberdeen, United Kingdom",497.01,airplane,Widerøe,ENZV,EGPD,150.0,1.17,72.5
-"London, United Kingdom","Aberdeen, United Kingdom",649.95,airplane,British Airways,EGLC,EGPD,,8.64,74.9
+"London, United Kingdom","Aberdeen, United Kingdom",649.95,airplane,British Airways,EGLC,EGPD,,,74.9
 "Humberside, United Kingdom","Aberdeen, United Kingdom",419.85,airplane,Eastern Airways,EGNJ,EGPD,,,62.3
 "Teesside, United Kingdom","Aberdeen, United Kingdom",303.23,airplane,Eastern Airways,EGNV,EGPD,,,62.3
 "Norwich, United Kingdom","Aberdeen, United Kingdom",550.02,airplane,Air Sicilia,EGSH,EGPD,,,61.6
@@ -7330,8 +7330,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Duesseldorf, Germany","Frankfurt, Germany",188.87,airplane,Ethiopian Airlines,EDDL,EDDF,150.0,0.83,74.0
 "Duesseldorf, Germany","Frankfurt, Germany",188.87,airplane,Lufthansa,EDDL,EDDF,150.0,0.83,74.0
 "Duesseldorf, Germany","Frankfurt, Germany",188.87,airplane,Lufthansa Cargo,EDDL,EDDF,150.0,0.83,74.0
-"Friedrichshafen, Germany","Frankfurt, Germany",271.51,airplane,Lufthansa,EDNY,EDDF,,5.12,74.0
-"Friedrichshafen, Germany","Frankfurt, Germany",271.51,airplane,Lufthansa Cargo,EDNY,EDDF,,5.12,74.0
+"Friedrichshafen, Germany","Frankfurt, Germany",271.51,airplane,Lufthansa,EDNY,EDDF,,,74.0
+"Friedrichshafen, Germany","Frankfurt, Germany",271.51,airplane,Lufthansa Cargo,EDNY,EDDF,,,74.0
 "Graz, Austria","Frankfurt, Germany",608.27,airplane,Lufthansa,LOWG,EDDF,150.0,1.42,72.65
 "Graz, Austria","Frankfurt, Germany",608.27,airplane,Lufthansa Cargo,LOWG,EDDF,150.0,1.42,72.65
 "Graz, Austria","Frankfurt, Germany",608.27,airplane,Austrian Airlines,LOWG,EDDF,150.0,1.42,72.65
@@ -7350,11 +7350,11 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Salzburg, Austria","Frankfurt, Germany",408.56,airplane,Lufthansa,LOWS,EDDF,140.0,1.08,72.45
 "Salzburg, Austria","Frankfurt, Germany",408.56,airplane,Lufthansa Cargo,LOWS,EDDF,140.0,1.08,72.45
 "Salzburg, Austria","Frankfurt, Germany",408.56,airplane,Austrian Airlines,LOWS,EDDF,140.0,1.08,72.45
-"Berlin, Germany","Frankfurt, Germany",431.68,airplane,Air Berlin,EDDT,EDDF,,6.9,72.0
-"Berlin, Germany","Frankfurt, Germany",431.68,airplane,Ethiopian Airlines,EDDT,EDDF,,6.9,72.0
-"Berlin, Germany","Frankfurt, Germany",431.68,airplane,Hainan Airlines,EDDT,EDDF,,6.9,72.0
-"Berlin, Germany","Frankfurt, Germany",431.68,airplane,Lufthansa,EDDT,EDDF,,6.9,72.0
-"Berlin, Germany","Frankfurt, Germany",431.68,airplane,Lufthansa Cargo,EDDT,EDDF,,6.9,72.0
+"Berlin, Germany","Frankfurt, Germany",431.68,airplane,Air Berlin,EDDT,EDDF,,,72.0
+"Berlin, Germany","Frankfurt, Germany",431.68,airplane,Ethiopian Airlines,EDDT,EDDF,,,72.0
+"Berlin, Germany","Frankfurt, Germany",431.68,airplane,Hainan Airlines,EDDT,EDDF,,,72.0
+"Berlin, Germany","Frankfurt, Germany",431.68,airplane,Lufthansa,EDDT,EDDF,,,72.0
+"Berlin, Germany","Frankfurt, Germany",431.68,airplane,Lufthansa Cargo,EDDT,EDDF,,,72.0
 "Zadar, Croatia","Frankfurt, Germany",834.39,airplane,Lufthansa,LDZD,EDDF,170.0,1.67,63.6
 "Zadar, Croatia","Frankfurt, Germany",834.39,airplane,Lufthansa Cargo,LDZD,EDDF,170.0,1.67,63.6
 "Zadar, Croatia","Frankfurt, Germany",834.39,airplane,Croatia Airlines,LDZD,EDDF,170.0,1.67,63.6
@@ -7806,8 +7806,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Saarbruecken, Germany","Hamburg, Germany",529.92,airplane,Luxair,EDDR,EDDH,,,71.9
 "Saarbruecken, Germany","Hamburg, Germany",529.92,airplane,Lufthansa,EDDR,EDDH,,,71.9
 "Saarbruecken, Germany","Hamburg, Germany",529.92,airplane,Lufthansa Cargo,EDDR,EDDH,,,71.9
-"London, United Kingdom","Hamburg, Germany",723.1,airplane,easyJet,EGGW,EDDH,,8.62,79.7
-"London, United Kingdom","Hamburg, Germany",723.1,airplane,United Feeder Service,EGGW,EDDH,,8.62,79.7
+"London, United Kingdom","Hamburg, Germany",723.1,airplane,easyJet,EGGW,EDDH,,,79.7
+"London, United Kingdom","Hamburg, Germany",723.1,airplane,United Feeder Service,EGGW,EDDH,,,79.7
 "Bern, Switzerland","Hamburg, Germany",767.39,airplane,Sky Work Airlines,LSZB,EDDH,,,90.95
 "Bern, Switzerland","Hamburg, Germany",767.39,airplane,Skybus Airlines,LSZB,EDDH,,,90.95
 "Bern, Switzerland","Hamburg, Germany",767.39,airplane,Starling Airlines Spain,LSZB,EDDH,,,90.95
@@ -9648,7 +9648,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Nice, France","Bordeaux, France",644.77,airplane,United Feeder Service,LFMN,LFBD,40.0,1.5,71.75
 "Palermo, Italy","Bordeaux, France",1364.31,airplane,Air Senegal International,LICJ,LFBD,50.0,2.33,63.1
 "Palermo, Italy","Bordeaux, France",1364.31,airplane,VOLOTEA Airways,LICJ,LFBD,50.0,2.33,63.1
-"London, United Kingdom","Bordeaux, France",787.79,airplane,Ryanair,EGSS,LFBD,,4.92,78.8
+"London, United Kingdom","Bordeaux, France",787.79,airplane,Ryanair,EGSS,LFBD,,,78.8
 "Venice, Italy","Bordeaux, France",1026.08,airplane,Air Senegal International,LIPZ,LFBD,30.0,2.0,89.95
 "Venice, Italy","Bordeaux, France",1026.08,airplane,VOLOTEA Airways,LIPZ,LFBD,30.0,2.0,89.95
 "Marseille, France","Bordeaux, France",498.21,airplane,Air France,LFML,LFBD,20.0,1.17,72.0
@@ -9665,7 +9665,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Lille, France","Bordeaux, France",698.09,airplane,Airlinair,LFQQ,LFBD,20.0,1.5,68.3
 "Lille, France","Bordeaux, France",698.09,airplane,easyJet,LFQQ,LFBD,20.0,1.5,68.3
 "Lille, France","Bordeaux, France",698.09,airplane,United Feeder Service,LFQQ,LFBD,20.0,1.5,68.3
-"Paris, France","Bordeaux, France",492.98,airplane,Air France,LFPO,LFBD,,2.15,74.35
+"Paris, France","Bordeaux, France",492.98,airplane,Air France,LFPO,LFBD,,,74.35
 "Rennes, France","Bordeaux, France",368.76,airplane,Nationwide Airlines,LFRN,LFBD,,,75.4
 "Strasbourg, France","Bordeaux, France",757.83,airplane,Airlinair,LFST,LFBD,30.0,1.58,72.4
 "Strasbourg, France","Bordeaux, France",757.83,airplane,Air Senegal International,LFST,LFBD,30.0,1.58,72.4
@@ -10484,21 +10484,21 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Tenerife, Spain","Berlin, Germany",3671.17,airplane,Norwegian Air Shuttle,GCTS,EDDB,,,70.0
 "Tenerife, Spain","Berlin, Germany",3671.17,airplane,easyJet,GCTS,EDDB,,,70.0
 "Tenerife, Spain","Berlin, Germany",3671.17,airplane,United Feeder Service,GCTS,EDDB,,,70.0
-"Stockholm, Sweden","Berlin, Germany",853.05,airplane,Norwegian Air Shuttle,ESSA,EDDB,,14.66,74.3
+"Stockholm, Sweden","Berlin, Germany",853.05,airplane,Norwegian Air Shuttle,ESSA,EDDB,,,74.3
 "Oslo, Norway","Berlin, Germany",874.05,airplane,Norwegian Air Shuttle,ENGM,EDDB,,,80.1
-"Barcelona, Spain","Berlin, Germany",1504.88,airplane,Norwegian Air Shuttle,LEBL,EDDB,,22.48,64.6
-"Barcelona, Spain","Berlin, Germany",1504.88,airplane,easyJet,LEBL,EDDB,,22.48,64.6
-"Barcelona, Spain","Berlin, Germany",1504.88,airplane,United Feeder Service,LEBL,EDDB,,22.48,64.6
-"London, United Kingdom","Berlin, Germany",952.1,airplane,easyJet,EGKK,EDDB,,9.27,78.75
-"London, United Kingdom","Berlin, Germany",952.1,airplane,United Feeder Service,EGKK,EDDB,,9.27,78.75
+"Barcelona, Spain","Berlin, Germany",1504.88,airplane,Norwegian Air Shuttle,LEBL,EDDB,,,64.6
+"Barcelona, Spain","Berlin, Germany",1504.88,airplane,easyJet,LEBL,EDDB,,,64.6
+"Barcelona, Spain","Berlin, Germany",1504.88,airplane,United Feeder Service,LEBL,EDDB,,,64.6
+"London, United Kingdom","Berlin, Germany",952.1,airplane,easyJet,EGKK,EDDB,,,78.75
+"London, United Kingdom","Berlin, Germany",952.1,airplane,United Feeder Service,EGKK,EDDB,,,78.75
 "Naples, Italy","Berlin, Germany",1279.4,airplane,easyJet,LIRN,EDDB,,,64.5
 "Naples, Italy","Berlin, Germany",1279.4,airplane,United Feeder Service,LIRN,EDDB,,,64.5
 "Olbia, Italy","Berlin, Germany",1312.24,airplane,easyJet,LIEO,EDDB,,,70.0
 "Olbia, Italy","Berlin, Germany",1312.24,airplane,United Feeder Service,LIEO,EDDB,,,70.0
 "Salzburg, Austria","Berlin, Germany",511.35,airplane,easyJet,LOWS,EDDB,,,70.45
 "Salzburg, Austria","Berlin, Germany",511.35,airplane,United Feeder Service,LOWS,EDDB,,,70.45
-"Amsterdam, Netherlands","Berlin, Germany",594.67,airplane,easyJet,EHAM,EDDB,,6.37,76.3
-"Amsterdam, Netherlands","Berlin, Germany",594.67,airplane,United Feeder Service,EHAM,EDDB,,6.37,76.3
+"Amsterdam, Netherlands","Berlin, Germany",594.67,airplane,easyJet,EHAM,EDDB,,,76.3
+"Amsterdam, Netherlands","Berlin, Germany",594.67,airplane,United Feeder Service,EHAM,EDDB,,,76.3
 "Bergamo, Italy","Berlin, Germany",795.67,airplane,Ryanair,LIME,EDDB,,,65.6
 "Brussels, Belgium","Berlin, Germany",644.51,airplane,easyJet,EBBR,EDDB,,,71.75
 "Brussels, Belgium","Berlin, Germany",644.51,airplane,United Feeder Service,EBBR,EDDB,,,71.75
@@ -10535,8 +10535,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Madrid, Spain","Berlin, Germany",1853.3,airplane,United Feeder Service,LEMD,EDDB,,,65.0
 "Manchester, United Kingdom","Berlin, Germany",1063.71,airplane,easyJet,EGCC,EDDB,,,70.0
 "Manchester, United Kingdom","Berlin, Germany",1063.71,airplane,United Feeder Service,EGCC,EDDB,,,70.0
-"Milano, Italy","Berlin, Germany",827.53,airplane,easyJet,LIMC,EDDB,,14.52,70.0
-"Milano, Italy","Berlin, Germany",827.53,airplane,United Feeder Service,LIMC,EDDB,,14.52,70.0
+"Milano, Italy","Berlin, Germany",827.53,airplane,easyJet,LIMC,EDDB,,,70.0
+"Milano, Italy","Berlin, Germany",827.53,airplane,United Feeder Service,LIMC,EDDB,,,70.0
 "Nice, France","Berlin, Germany",1076.29,airplane,easyJet,LFMN,EDDB,,,71.7
 "Nice, France","Berlin, Germany",1076.29,airplane,United Feeder Service,LFMN,EDDB,,,71.7
 "Pisa, Italy","Berlin, Germany",994.32,airplane,easyJet,LIRP,EDDB,,,64.1
@@ -10544,7 +10544,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Rhodos, Greece","Berlin, Germany",2111.15,airplane,Condor Flugdienst,LGRP,EDDB,,,70.0
 "Thessaloniki, Greece","Berlin, Germany",1501.5,airplane,easyJet,LGTS,EDDB,,,61.7
 "Thessaloniki, Greece","Berlin, Germany",1501.5,airplane,United Feeder Service,LGTS,EDDB,,,61.7
-"London, United Kingdom","Berlin, Germany",907.33,airplane,Ryanair,EGSS,EDDB,,9.27,78.75
+"London, United Kingdom","Berlin, Germany",907.33,airplane,Ryanair,EGSS,EDDB,,,78.75
 "Venice, Italy","Berlin, Germany",769.17,airplane,easyJet,LIPZ,EDDB,,,89.9
 "Venice, Italy","Berlin, Germany",769.17,airplane,United Feeder Service,LIPZ,EDDB,,,89.9
 "Jerez, Spain","Berlin, Germany",2315.03,airplane,Condor Flugdienst,LEJR,EDDB,,,70.0
@@ -10553,8 +10553,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Copenhagen, Denmark","Berlin, Germany",364.46,airplane,United Feeder Service,EKCH,EDDB,,,77.85
 "Sofia, Bulgaria","Berlin, Germany",1305.24,airplane,easyJet,LBSF,EDDB,,,58.1
 "Sofia, Bulgaria","Berlin, Germany",1305.24,airplane,United Feeder Service,LBSF,EDDB,,,58.1
-"Paris, France","Berlin, Germany",884.77,airplane,easyJet,LFPO,EDDB,,10.48,74.3
-"Paris, France","Berlin, Germany",884.77,airplane,United Feeder Service,LFPO,EDDB,,10.48,74.3
+"Paris, France","Berlin, Germany",884.77,airplane,easyJet,LFPO,EDDB,,,74.3
+"Paris, France","Berlin, Germany",884.77,airplane,United Feeder Service,LFPO,EDDB,,,74.3
 "Glasgow, United Kingdom","Berlin, Germany",1228.6,airplane,easyJet,EGPF,EDDB,,,68.9
 "Glasgow, United Kingdom","Berlin, Germany",1228.6,airplane,United Feeder Service,EGPF,EDDB,,,68.9
 "Stavanger, Norway","Berlin, Germany",874.44,airplane,Norwegian Air Shuttle,ENZV,EDDB,,,76.35
@@ -10572,8 +10572,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Southend, United Kingdom","Berlin, Germany",882.0,airplane,easyJet,EGMC,EDDB,,,70.0
 "Southend, United Kingdom","Berlin, Germany",882.0,airplane,United Feeder Service,EGMC,EDDB,,,70.0
 "Shannon, Ireland","Berlin, Germany",1512.34,airplane,Ryanair,EINN,EDDB,,,70.0
-"London, United Kingdom","Berlin, Germany",948.43,airplane,easyJet,EGGW,EDDB,,9.27,78.75
-"London, United Kingdom","Berlin, Germany",948.43,airplane,United Feeder Service,EGGW,EDDB,,9.27,78.75
+"London, United Kingdom","Berlin, Germany",948.43,airplane,easyJet,EGGW,EDDB,,,78.75
+"London, United Kingdom","Berlin, Germany",948.43,airplane,United Feeder Service,EGGW,EDDB,,,78.75
 "Geneva, Switzerland","Duesseldorf, Germany",563.75,airplane,Germanwings,LSGG,EDDL,100.0,1.33,116.5
 "Larnaca, Cyprus","Duesseldorf, Germany",2815.99,airplane,Condor Flugdienst,LCLK,EDDL,120.0,4.33,
 "Gran Canaria, Spain","Duesseldorf, Germany",3189.8,airplane,Air Berlin,GCLP,EDDL,140.0,4.5,
@@ -11072,10 +11072,10 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Munich, Germany","London, United Kingdom",941.58,airplane,British Airways,EDDM,EGLL,110.0,2.17,81.8
 "Munich, Germany","London, United Kingdom",941.58,airplane,Lufthansa,EDDM,EGLL,110.0,2.17,81.8
 "Munich, Germany","London, United Kingdom",941.58,airplane,Lufthansa Cargo,EDDM,EGLL,110.0,2.17,81.8
-"Berlin, Germany","London, United Kingdom",947.24,airplane,Germanwings,EDDT,EGLL,,9.27,78.75
-"Berlin, Germany","London, United Kingdom",947.24,airplane,American Airlines,EDDT,EGLL,,9.27,78.75
-"Berlin, Germany","London, United Kingdom",947.24,airplane,Air Berlin,EDDT,EGLL,,9.27,78.75
-"Berlin, Germany","London, United Kingdom",947.24,airplane,British Airways,EDDT,EGLL,,9.27,78.75
+"Berlin, Germany","London, United Kingdom",947.24,airplane,Germanwings,EDDT,EGLL,,,78.75
+"Berlin, Germany","London, United Kingdom",947.24,airplane,American Airlines,EDDT,EGLL,,,78.75
+"Berlin, Germany","London, United Kingdom",947.24,airplane,Air Berlin,EDDT,EGLL,,,78.75
+"Berlin, Germany","London, United Kingdom",947.24,airplane,British Airways,EDDT,EGLL,,,78.75
 "Amsterdam, Netherlands","London, United Kingdom",370.45,airplane,American Airlines,EHAM,EGLL,90.0,1.33,85.05
 "Amsterdam, Netherlands","London, United Kingdom",370.45,airplane,British Airways,EHAM,EGLL,90.0,1.33,85.05
 "Amsterdam, Netherlands","London, United Kingdom",370.45,airplane,China Airlines,EHAM,EGLL,90.0,1.33,85.05
@@ -11235,7 +11235,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Stavanger, Norway","London, United Kingdom",909.19,airplane,Scandinavian Airlines System,ENZV,EGLL,,,85.1
 "Malta, Malta","London, United Kingdom",2102.55,airplane,Air Malta,LMML,EGLL,110.0,3.67,87.5
 "Keflavik, Iceland","London, United Kingdom",1894.99,airplane,Icelandair,BIKF,EGLL,140.0,3.17,87.5
-"Porto, Portugal","London, United Kingdom",1298.08,airplane,British Airways,LPPR,EGLL,,22.82,68.4
+"Porto, Portugal","London, United Kingdom",1298.08,airplane,British Airways,LPPR,EGLL,,,68.4
 "La Coruna, Spain","London, United Kingdom",1084.92,airplane,Iberia Airlines,LECO,EGLL,,,87.5
 "La Coruna, Spain","London, United Kingdom",1084.92,airplane,Formosa Airlines,LECO,EGLL,,,87.5
 "La Coruna, Spain","London, United Kingdom",1084.92,airplane,Vueling Airlines,LECO,EGLL,,,87.5
@@ -11274,9 +11274,9 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Munich, Germany","Helsinki, Finland",1574.54,airplane,Lufthansa,EDDM,EFHK,150.0,2.58,75.2
 "Munich, Germany","Helsinki, Finland",1574.54,airplane,Lufthansa Cargo,EDDM,EFHK,150.0,2.58,75.2
 "Munich, Germany","Helsinki, Finland",1574.54,airplane,Scandinavian Airlines System,EDDM,EFHK,150.0,2.58,75.2
-"Berlin, Germany","Helsinki, Finland",1118.84,airplane,Germanwings,EDDT,EFHK,,41.53,72.15
-"Berlin, Germany","Helsinki, Finland",1118.84,airplane,Air Berlin,EDDT,EFHK,,41.53,72.15
-"Berlin, Germany","Helsinki, Finland",1118.84,airplane,Finnair,EDDT,EFHK,,41.53,72.15
+"Berlin, Germany","Helsinki, Finland",1118.84,airplane,Germanwings,EDDT,EFHK,,,72.15
+"Berlin, Germany","Helsinki, Finland",1118.84,airplane,Air Berlin,EDDT,EFHK,,,72.15
+"Berlin, Germany","Helsinki, Finland",1118.84,airplane,Finnair,EDDT,EFHK,,,72.15
 "Amsterdam, Netherlands","Helsinki, Finland",1521.3,airplane,Finnair,EHAM,EFHK,140.0,2.33,78.45
 "Amsterdam, Netherlands","Helsinki, Finland",1521.3,airplane,Alitalia,EHAM,EFHK,140.0,2.33,78.45
 "Amsterdam, Netherlands","Helsinki, Finland",1521.3,airplane,KLM Royal Dutch Airlines,EHAM,EFHK,140.0,2.33,78.45
@@ -11342,8 +11342,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Kittila, Finland","Helsinki, Finland",821.06,airplane,Air France,EFKT,EFHK,130.0,1.42,74.3
 "Kittila, Finland","Helsinki, Finland",821.06,airplane,Finnair,EFKT,EFHK,130.0,1.42,74.3
 "Ljubljana, Slovenia","Helsinki, Finland",1710.93,airplane,Finnair,LJLJ,EFHK,220.0,2.58,65.85
-"Stockholm, Sweden","Helsinki, Finland",406.44,airplane,Finnair,ESSB,EFHK,,60.18,76.45
-"Stockholm, Sweden","Helsinki, Finland",406.44,airplane,Malmö Aviation,ESSB,EFHK,,60.18,76.45
+"Stockholm, Sweden","Helsinki, Finland",406.44,airplane,Finnair,ESSB,EFHK,,,76.45
+"Stockholm, Sweden","Helsinki, Finland",406.44,airplane,Malmö Aviation,ESSB,EFHK,,,76.45
 "Joensuu, Finland","Helsinki, Finland",358.7,airplane,Finnair,EFJO,EFHK,,,74.3
 "Jyvaskyla, Finland","Helsinki, Finland",234.65,airplane,Finnair,EFJY,EFHK,,,73.6
 "Jyvaskyla, Finland","Helsinki, Finland",234.65,airplane,Flybe,EFJY,EFHK,,,73.6
@@ -11451,12 +11451,12 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Munich, Germany","Stockholm, Sweden",1317.31,airplane,Lufthansa Cargo,EDDM,ESSA,110.0,2.25,77.35
 "Munich, Germany","Stockholm, Sweden",1317.31,airplane,Scandinavian Airlines System,EDDM,ESSA,110.0,2.25,77.35
 "Olbia, Italy","Stockholm, Sweden",2165.0,airplane,Norwegian Air Shuttle,LIEO,ESSA,360.0,3.17,78.6
-"Berlin, Germany","Stockholm, Sweden",838.77,airplane,Air Berlin,EDDT,ESSA,,15.02,74.3
-"Berlin, Germany","Stockholm, Sweden",838.77,airplane,Finnair,EDDT,ESSA,,15.02,74.3
-"Berlin, Germany","Stockholm, Sweden",838.77,airplane,Hainan Airlines,EDDT,ESSA,,15.02,74.3
-"Berlin, Germany","Stockholm, Sweden",838.77,airplane,Lufthansa,EDDT,ESSA,,15.02,74.3
-"Berlin, Germany","Stockholm, Sweden",838.77,airplane,Lufthansa Cargo,EDDT,ESSA,,15.02,74.3
-"Berlin, Germany","Stockholm, Sweden",838.77,airplane,Scandinavian Airlines System,EDDT,ESSA,,15.02,74.3
+"Berlin, Germany","Stockholm, Sweden",838.77,airplane,Air Berlin,EDDT,ESSA,,,74.3
+"Berlin, Germany","Stockholm, Sweden",838.77,airplane,Finnair,EDDT,ESSA,,,74.3
+"Berlin, Germany","Stockholm, Sweden",838.77,airplane,Hainan Airlines,EDDT,ESSA,,,74.3
+"Berlin, Germany","Stockholm, Sweden",838.77,airplane,Lufthansa,EDDT,ESSA,,,74.3
+"Berlin, Germany","Stockholm, Sweden",838.77,airplane,Lufthansa Cargo,EDDT,ESSA,,,74.3
+"Berlin, Germany","Stockholm, Sweden",838.77,airplane,Scandinavian Airlines System,EDDT,ESSA,,,74.3
 "Amsterdam, Netherlands","Stockholm, Sweden",1152.17,airplane,Alitalia,EHAM,ESSA,70.0,2.0,80.6
 "Amsterdam, Netherlands","Stockholm, Sweden",1152.17,airplane,Norwegian Air Shuttle,EHAM,ESSA,70.0,2.0,80.6
 "Amsterdam, Netherlands","Stockholm, Sweden",1152.17,airplane,KLM Royal Dutch Airlines,EHAM,ESSA,70.0,2.0,80.6
@@ -11538,7 +11538,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Vienna, Austria","Stockholm, Sweden",1286.34,airplane,Austrian Airlines,LOWW,ESSA,20.0,2.25,76.25
 "Warsaw, Poland","Stockholm, Sweden",853.61,airplane,LOT Polish Airlines,EPWA,ESSA,20.0,1.92,66.05
 "Tromso, Norway","Stockholm, Sweden",1116.42,airplane,Scandinavian Airlines System,ENTC,ESSA,190.0,2.08,82.5
-"Berlin, Germany","Stockholm, Sweden",853.05,airplane,Norwegian Air Shuttle,EDDB,ESSA,,15.02,74.3
+"Berlin, Germany","Stockholm, Sweden",853.05,airplane,Norwegian Air Shuttle,EDDB,ESSA,,,74.3
 "Copenhagen, Denmark","Stockholm, Sweden",546.75,airplane,Norwegian Air Shuttle,EKCH,ESSA,50.0,1.25,82.15
 "Copenhagen, Denmark","Stockholm, Sweden",546.75,airplane,Ethiopian Airlines,EKCH,ESSA,50.0,1.25,82.15
 "Copenhagen, Denmark","Stockholm, Sweden",546.75,airplane,Scandinavian Airlines System,EKCH,ESSA,50.0,1.25,82.15
@@ -11558,7 +11558,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Stavanger, Norway","Stockholm, Sweden",702.18,airplane,Scandinavian Airlines System,ENZV,ESSA,140.0,1.33,80.65
 "Alicante, Spain","Stockholm, Sweden",2711.29,airplane,Norwegian Air Shuttle,LEAL,ESSA,50.0,4.0,64.75
 "Alicante, Spain","Stockholm, Sweden",2711.29,airplane,Scandinavian Airlines System,LEAL,ESSA,50.0,4.0,64.75
-"London, United Kingdom","Stockholm, Sweden",1434.81,airplane,British Airways,EGLC,ESSA,,24.32,83.05
+"London, United Kingdom","Stockholm, Sweden",1434.81,airplane,British Airways,EGLC,ESSA,,,83.05
 "Malta, Malta","Stockholm, Sweden",2657.45,airplane,Scandinavian Airlines System,LMML,ESSA,60.0,3.83,78.6
 "Ponta Delgada, Portugal","Stockholm, Sweden",3910.34,airplane,SATA International,LPPD,ESSA,,,78.6
 "Trondheim, Norway","Stockholm, Sweden",561.82,airplane,Scandinavian Airlines System,ENVA,ESSA,130.0,1.25,81.75
@@ -12220,7 +12220,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Zurich, Switzerland","London, United Kingdom",759.7,airplane,Air Berlin,LSZH,EGLC,110.0,1.67,103.0
 "Zurich, Switzerland","London, United Kingdom",759.7,airplane,British Airways,LSZH,EGLC,110.0,1.67,103.0
 "Zurich, Switzerland","London, United Kingdom",759.7,airplane,Swiss International Air Lines,LSZH,EGLC,110.0,1.67,103.0
-"Stockholm, Sweden","London, United Kingdom",1434.81,airplane,British Airways,ESSA,EGLC,,24.32,83.05
+"Stockholm, Sweden","London, United Kingdom",1434.81,airplane,British Airways,ESSA,EGLC,,,83.05
 "Dresden, Germany","London, United Kingdom",952.41,airplane,Air France,EDDC,EGLC,,,78.15
 "Dresden, Germany","London, United Kingdom",952.41,airplane,CityJet,EDDC,EGLC,,,78.15
 "Duesseldorf, Germany","London, United Kingdom",466.07,airplane,British Airways,EDDL,EGLC,,,87.5
@@ -12259,9 +12259,9 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Florence, Italy","London, United Kingdom",1193.11,airplane,Air France,LIRQ,EGLC,140.0,2.25,78.5
 "Florence, Italy","London, United Kingdom",1193.11,airplane,British Airways,LIRQ,EGLC,140.0,2.25,78.5
 "Florence, Italy","London, United Kingdom",1193.11,airplane,CityJet,LIRQ,EGLC,140.0,2.25,78.5
-"Paris, France","London, United Kingdom",350.89,airplane,Air France,LFPO,EGLC,,2.52,83.05
-"Paris, France","London, United Kingdom",350.89,airplane,CityJet,LFPO,EGLC,,2.52,83.05
-"Aberdeen, United Kingdom","London, United Kingdom",649.95,airplane,British Airways,EGPD,EGLC,,10.4,74.9
+"Paris, France","London, United Kingdom",350.89,airplane,Air France,LFPO,EGLC,,,83.05
+"Paris, France","London, United Kingdom",350.89,airplane,CityJet,LFPO,EGLC,,,83.05
+"Aberdeen, United Kingdom","London, United Kingdom",649.95,airplane,British Airways,EGPD,EGLC,,,74.9
 "Glasgow, United Kingdom","London, United Kingdom",568.15,airplane,British Airways,EGPF,EGLC,100.0,1.5,77.65
 "Luxemburg, Luxembourg","London, United Kingdom",481.91,airplane,Luxair,ELLX,EGLC,60.0,1.33,87.5
 "Rotterdam, Netherlands","London, United Kingdom",305.88,airplane,Air France,EHRD,EGLC,130.0,0.92,81.05
@@ -14531,22 +14531,22 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Zurich, Switzerland","Berlin, Germany",659.68,airplane,Lufthansa,LSZH,EDDT,,,94.25
 "Zurich, Switzerland","Berlin, Germany",659.68,airplane,Lufthansa Cargo,LSZH,EDDT,,,94.25
 "Zurich, Switzerland","Berlin, Germany",659.68,airplane,Swiss International Air Lines,LSZH,EDDT,,,94.25
-"Stockholm, Sweden","Berlin, Germany",838.77,airplane,Air Berlin,ESSA,EDDT,,14.66,74.3
-"Stockholm, Sweden","Berlin, Germany",838.77,airplane,Finnair,ESSA,EDDT,,14.66,74.3
-"Stockholm, Sweden","Berlin, Germany",838.77,airplane,Hainan Airlines,ESSA,EDDT,,14.66,74.3
-"Stockholm, Sweden","Berlin, Germany",838.77,airplane,Lufthansa,ESSA,EDDT,,14.66,74.3
-"Stockholm, Sweden","Berlin, Germany",838.77,airplane,Lufthansa Cargo,ESSA,EDDT,,14.66,74.3
-"Stockholm, Sweden","Berlin, Germany",838.77,airplane,Scandinavian Airlines System,ESSA,EDDT,,14.66,74.3
+"Stockholm, Sweden","Berlin, Germany",838.77,airplane,Air Berlin,ESSA,EDDT,,,74.3
+"Stockholm, Sweden","Berlin, Germany",838.77,airplane,Finnair,ESSA,EDDT,,,74.3
+"Stockholm, Sweden","Berlin, Germany",838.77,airplane,Hainan Airlines,ESSA,EDDT,,,74.3
+"Stockholm, Sweden","Berlin, Germany",838.77,airplane,Lufthansa,ESSA,EDDT,,,74.3
+"Stockholm, Sweden","Berlin, Germany",838.77,airplane,Lufthansa Cargo,ESSA,EDDT,,,74.3
+"Stockholm, Sweden","Berlin, Germany",838.77,airplane,Scandinavian Airlines System,ESSA,EDDT,,,74.3
 "Oslo, Norway","Berlin, Germany",851.88,airplane,Air Berlin,ENGM,EDDT,,,80.1
 "Oslo, Norway","Berlin, Germany",851.88,airplane,Finnair,ENGM,EDDT,,,80.1
 "Oslo, Norway","Berlin, Germany",851.88,airplane,Hainan Airlines,ENGM,EDDT,,,80.1
 "Oslo, Norway","Berlin, Germany",851.88,airplane,Scandinavian Airlines System,ENGM,EDDT,,,80.1
-"Barcelona, Spain","Berlin, Germany",1510.39,airplane,Air Berlin,LEBL,EDDT,,22.48,64.6
-"Barcelona, Spain","Berlin, Germany",1510.39,airplane,Iberia Airlines,LEBL,EDDT,,22.48,64.6
-"Barcelona, Spain","Berlin, Germany",1510.39,airplane,Lufthansa,LEBL,EDDT,,22.48,64.6
-"Barcelona, Spain","Berlin, Germany",1510.39,airplane,Lufthansa Cargo,LEBL,EDDT,,22.48,64.6
-"Barcelona, Spain","Berlin, Germany",1510.39,airplane,Formosa Airlines,LEBL,EDDT,,22.48,64.6
-"Barcelona, Spain","Berlin, Germany",1510.39,airplane,Vueling Airlines,LEBL,EDDT,,22.48,64.6
+"Barcelona, Spain","Berlin, Germany",1510.39,airplane,Air Berlin,LEBL,EDDT,,,64.6
+"Barcelona, Spain","Berlin, Germany",1510.39,airplane,Iberia Airlines,LEBL,EDDT,,,64.6
+"Barcelona, Spain","Berlin, Germany",1510.39,airplane,Lufthansa,LEBL,EDDT,,,64.6
+"Barcelona, Spain","Berlin, Germany",1510.39,airplane,Lufthansa Cargo,LEBL,EDDT,,,64.6
+"Barcelona, Spain","Berlin, Germany",1510.39,airplane,Formosa Airlines,LEBL,EDDT,,,64.6
+"Barcelona, Spain","Berlin, Germany",1510.39,airplane,Vueling Airlines,LEBL,EDDT,,,64.6
 "Duesseldorf, Germany","Berlin, Germany",468.74,airplane,Air Berlin,EDDL,EDDT,,,70.0
 "Duesseldorf, Germany","Berlin, Germany",468.74,airplane,Hainan Airlines,EDDL,EDDT,,,70.0
 "Duesseldorf, Germany","Berlin, Germany",468.74,airplane,Lufthansa,EDDL,EDDT,,,70.0
@@ -14565,8 +14565,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Salzburg, Austria","Berlin, Germany",530.38,airplane,Air Berlin,LOWS,EDDT,,,70.45
 "Salzburg, Austria","Berlin, Germany",530.38,airplane,Finnair,LOWS,EDDT,,,70.45
 "Zadar, Croatia","Berlin, Germany",951.89,airplane,Germanwings,LDZD,EDDT,,,61.6
-"Amsterdam, Netherlands","Berlin, Germany",578.19,airplane,Alitalia,EHAM,EDDT,,6.37,76.3
-"Amsterdam, Netherlands","Berlin, Germany",578.19,airplane,KLM Royal Dutch Airlines,EHAM,EDDT,,6.37,76.3
+"Amsterdam, Netherlands","Berlin, Germany",578.19,airplane,Alitalia,EHAM,EDDT,,,76.3
+"Amsterdam, Netherlands","Berlin, Germany",578.19,airplane,KLM Royal Dutch Airlines,EHAM,EDDT,,,76.3
 "Bologna, Italy","Berlin, Germany",904.22,airplane,Germanwings,LIPE,EDDT,,,69.15
 "Brussels, Belgium","Berlin, Germany",633.23,airplane,Hainan Airlines,EBBR,EDDT,,,71.75
 "Brussels, Belgium","Berlin, Germany",633.23,airplane,Lufthansa,EBBR,EDDT,,,71.75
@@ -14597,10 +14597,10 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Bari, Italy","Berlin, Germany",1296.71,airplane,Air Berlin,LIBD,EDDT,,,63.2
 "Bari, Italy","Berlin, Germany",1296.71,airplane,Meridiana,LIBD,EDDT,,,63.2
 "Budapest, Hungary","Berlin, Germany",712.02,airplane,Air Berlin,LHBP,EDDT,,,60.55
-"Paris, France","Berlin, Germany",850.5,airplane,Air France,LFPG,EDDT,,10.48,74.3
-"Paris, France","Berlin, Germany",850.5,airplane,Alitalia,LFPG,EDDT,,10.48,74.3
-"Paris, France","Berlin, Germany",850.5,airplane,Lufthansa,LFPG,EDDT,,10.48,74.3
-"Paris, France","Berlin, Germany",850.5,airplane,Lufthansa Cargo,LFPG,EDDT,,10.48,74.3
+"Paris, France","Berlin, Germany",850.5,airplane,Air France,LFPG,EDDT,,,74.3
+"Paris, France","Berlin, Germany",850.5,airplane,Alitalia,LFPG,EDDT,,,74.3
+"Paris, France","Berlin, Germany",850.5,airplane,Lufthansa,LFPG,EDDT,,,74.3
+"Paris, France","Berlin, Germany",850.5,airplane,Lufthansa Cargo,LFPG,EDDT,,,74.3
 "Kerkyra/corfu, Greece","Berlin, Germany",1527.15,airplane,Air Berlin,LGKR,EDDT,,,70.0
 "Catania, Italy","Berlin, Germany",1683.93,airplane,Germanwings,LICC,EDDT,,,60.95
 "Catania, Italy","Berlin, Germany",1683.93,airplane,Air Berlin,LICC,EDDT,,,60.95
@@ -14617,14 +14617,14 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Rome, Italy","Berlin, Germany",1198.98,airplane,Meridiana,LIRF,EDDT,,,66.7
 "Karlsruhe/Baden-Baden, Germany","Berlin, Germany",557.71,airplane,Air Berlin,EDSB,EDDT,,,70.0
 "Karlsruhe/Baden-Baden, Germany","Berlin, Germany",557.71,airplane,Hainan Airlines,EDSB,EDDT,,,70.0
-"Frankfurt, Germany","Berlin, Germany",431.68,airplane,Air Berlin,EDDF,EDDT,,5.34,72.0
-"Frankfurt, Germany","Berlin, Germany",431.68,airplane,Ethiopian Airlines,EDDF,EDDT,,5.34,72.0
-"Frankfurt, Germany","Berlin, Germany",431.68,airplane,Hainan Airlines,EDDF,EDDT,,5.34,72.0
-"Frankfurt, Germany","Berlin, Germany",431.68,airplane,Lufthansa,EDDF,EDDT,,5.34,72.0
-"Frankfurt, Germany","Berlin, Germany",431.68,airplane,Lufthansa Cargo,EDDF,EDDT,,5.34,72.0
-"Helsinki, Finland","Berlin, Germany",1118.84,airplane,Germanwings,EFHK,EDDT,,41.53,72.15
-"Helsinki, Finland","Berlin, Germany",1118.84,airplane,Air Berlin,EFHK,EDDT,,41.53,72.15
-"Helsinki, Finland","Berlin, Germany",1118.84,airplane,Finnair,EFHK,EDDT,,41.53,72.15
+"Frankfurt, Germany","Berlin, Germany",431.68,airplane,Air Berlin,EDDF,EDDT,,,72.0
+"Frankfurt, Germany","Berlin, Germany",431.68,airplane,Ethiopian Airlines,EDDF,EDDT,,,72.0
+"Frankfurt, Germany","Berlin, Germany",431.68,airplane,Hainan Airlines,EDDF,EDDT,,,72.0
+"Frankfurt, Germany","Berlin, Germany",431.68,airplane,Lufthansa,EDDF,EDDT,,,72.0
+"Frankfurt, Germany","Berlin, Germany",431.68,airplane,Lufthansa Cargo,EDDF,EDDT,,,72.0
+"Helsinki, Finland","Berlin, Germany",1118.84,airplane,Germanwings,EFHK,EDDT,,,72.15
+"Helsinki, Finland","Berlin, Germany",1118.84,airplane,Air Berlin,EFHK,EDDT,,,72.15
+"Helsinki, Finland","Berlin, Germany",1118.84,airplane,Finnair,EFHK,EDDT,,,72.15
 "Heraklion, Greece","Berlin, Germany",2131.95,airplane,Germanwings,LGIR,EDDT,,,62.65
 "Heraklion, Greece","Berlin, Germany",2131.95,airplane,Aegean Airlines,LGIR,EDDT,,,62.65
 "Heraklion, Greece","Berlin, Germany",2131.95,airplane,Air Berlin,LGIR,EDDT,,,62.65
@@ -14634,15 +14634,15 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Klagenfurt, Austria","Berlin, Germany",662.28,airplane,Germanwings,LOWK,EDDT,,,70.0
 "Klagenfurt, Austria","Berlin, Germany",662.28,airplane,Austrian Airlines,LOWK,EDDT,,,70.0
 "Krakow, Poland","Berlin, Germany",528.89,airplane,Air Berlin,EPKK,EDDT,,,70.0
-"London, United Kingdom","Berlin, Germany",947.24,airplane,Germanwings,EGLL,EDDT,,9.27,78.75
-"London, United Kingdom","Berlin, Germany",947.24,airplane,American Airlines,EGLL,EDDT,,9.27,78.75
-"London, United Kingdom","Berlin, Germany",947.24,airplane,Air Berlin,EGLL,EDDT,,9.27,78.75
-"London, United Kingdom","Berlin, Germany",947.24,airplane,British Airways,EGLL,EDDT,,9.27,78.75
+"London, United Kingdom","Berlin, Germany",947.24,airplane,Germanwings,EGLL,EDDT,,,78.75
+"London, United Kingdom","Berlin, Germany",947.24,airplane,American Airlines,EGLL,EDDT,,,78.75
+"London, United Kingdom","Berlin, Germany",947.24,airplane,Air Berlin,EGLL,EDDT,,,78.75
+"London, United Kingdom","Berlin, Germany",947.24,airplane,British Airways,EGLL,EDDT,,,78.75
 "Milan, Italy","Berlin, Germany",843.14,airplane,Germanwings,LIML,EDDT,,,71.55
 "Madrid, Spain","Berlin, Germany",1853.64,airplane,Air Berlin,LEMD,EDDT,,,65.0
 "Madrid, Spain","Berlin, Germany",1853.64,airplane,Iberia Airlines,LEMD,EDDT,,,65.0
-"Milano, Italy","Berlin, Germany",838.54,airplane,Air Berlin,LIMC,EDDT,,14.52,70.0
-"Milano, Italy","Berlin, Germany",838.54,airplane,Meridiana,LIMC,EDDT,,14.52,70.0
+"Milano, Italy","Berlin, Germany",838.54,airplane,Air Berlin,LIMC,EDDT,,,70.0
+"Milano, Italy","Berlin, Germany",838.54,airplane,Meridiana,LIMC,EDDT,,,70.0
 "Nice, France","Berlin, Germany",1086.67,airplane,Germanwings,LFMN,EDDT,,,71.7
 "Nuernberg, Germany","Berlin, Germany",373.76,airplane,Germanwings,EDDN,EDDT,,,70.0
 "Nuernberg, Germany","Berlin, Germany",373.76,airplane,Air Berlin,EDDN,EDDT,,,70.0
@@ -14661,9 +14661,9 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Thessaloniki, Greece","Berlin, Germany",1526.89,airplane,Air Berlin,LGTS,EDDT,,,61.7
 "Split, Croatia","Berlin, Germany",1027.48,airplane,Germanwings,LDSP,EDDT,,,64.3
 "Split, Croatia","Berlin, Germany",1027.48,airplane,Croatia Airlines,LDSP,EDDT,,,64.3
-"Stuttgart, Germany","Berlin, Germany",516.94,airplane,Germanwings,EDDS,EDDT,,8.95,70.75
-"Stuttgart, Germany","Berlin, Germany",516.94,airplane,Air Berlin,EDDS,EDDT,,8.95,70.75
-"Stuttgart, Germany","Berlin, Germany",516.94,airplane,Hainan Airlines,EDDS,EDDT,,8.95,70.75
+"Stuttgart, Germany","Berlin, Germany",516.94,airplane,Germanwings,EDDS,EDDT,,,70.75
+"Stuttgart, Germany","Berlin, Germany",516.94,airplane,Air Berlin,EDDS,EDDT,,,70.75
+"Stuttgart, Germany","Berlin, Germany",516.94,airplane,Hainan Airlines,EDDS,EDDT,,,70.75
 "Venice, Italy","Berlin, Germany",787.36,airplane,Air Berlin,LIPZ,EDDT,,,89.9
 "Venice, Italy","Berlin, Germany",787.36,airplane,Meridiana,LIPZ,EDDT,,,89.9
 "Vienna, Austria","Berlin, Germany",546.7,airplane,Germanwings,LOWW,EDDT,,,71.95
@@ -14703,7 +14703,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Gothenborg, Sweden","Berlin, Germany",571.03,airplane,Air Berlin,ESGG,EDDT,,,70.0
 "Gothenborg, Sweden","Berlin, Germany",571.03,airplane,Finnair,ESGG,EDDT,,,70.0
 "Gothenborg, Sweden","Berlin, Germany",571.03,airplane,Hainan Airlines,ESGG,EDDT,,,70.0
-"Paris, France","Berlin, Germany",878.29,airplane,Air Berlin,LFPO,EDDT,,10.48,74.3
+"Paris, France","Berlin, Germany",878.29,airplane,Air Berlin,LFPO,EDDT,,,74.3
 "Luxemburg, Luxembourg","Berlin, Germany",592.31,airplane,Luxair,ELLX,EDDT,,,70.0
 "Luxemburg, Luxembourg","Berlin, Germany",592.31,airplane,Lufthansa,ELLX,EDDT,,,70.0
 "Luxemburg, Luxembourg","Berlin, Germany",592.31,airplane,Lufthansa Cargo,ELLX,EDDT,,,70.0
@@ -15111,7 +15111,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Frankfurt, Germany","Dresden, Germany",386.64,airplane,Lufthansa Cargo,EDDF,EDDC,130.0,1.08,71.4
 "Heraklion, Greece","Dresden, Germany",1979.29,airplane,Air Berlin,LGIR,EDDC,0.0,3.08,62.05
 "Rhodos, Greece","Dresden, Germany",1993.25,airplane,Air Berlin,LGRP,EDDC,,,68.8
-"Stuttgart, Germany","Dresden, Germany",423.79,airplane,Germanwings,EDDS,EDDC,,6.25,70.15
+"Stuttgart, Germany","Dresden, Germany",423.79,airplane,Germanwings,EDDS,EDDC,,,70.15
 "London, United Kingdom","Dresden, Germany",952.41,airplane,Air France,EGLC,EDDC,,,78.15
 "London, United Kingdom","Dresden, Germany",952.41,airplane,CityJet,EGLC,EDDC,,,78.15
 "Tenerife, Spain","Graz, Austria",3482.64,airplane,Air Berlin,GCTS,LOWG,100.0,4.67,71.3
@@ -16046,8 +16046,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Vaxjo, Sweden","Stockholm, Sweden",329.01,airplane,Malmö Aviation,ESMX,ESSB,,,78.6
 "Brussels, Belgium","Stockholm, Sweden",1266.35,airplane,Brussels Airlines,EBBR,ESSB,,,76.05
 "Brussels, Belgium","Stockholm, Sweden",1266.35,airplane,Malmö Aviation,EBBR,ESSB,,,76.05
-"Helsinki, Finland","Stockholm, Sweden",406.44,airplane,Finnair,EFHK,ESSB,,60.18,76.45
-"Helsinki, Finland","Stockholm, Sweden",406.44,airplane,Malmö Aviation,EFHK,ESSB,,60.18,76.45
+"Helsinki, Finland","Stockholm, Sweden",406.44,airplane,Finnair,EFHK,ESSB,,,76.45
+"Helsinki, Finland","Stockholm, Sweden",406.44,airplane,Malmö Aviation,EFHK,ESSB,,,76.45
 "Gothenborg, Sweden","Stockholm, Sweden",378.68,airplane,Finnair,ESGG,ESSB,,,78.6
 "Gothenborg, Sweden","Stockholm, Sweden",378.68,airplane,Malmö Aviation,ESGG,ESSB,,,78.6
 "Malmoe, Sweden","Stockholm, Sweden",504.59,airplane,Finnair,ESMS,ESSB,,,78.6
@@ -16356,7 +16356,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Rhodos, Greece","Stockholm, Sweden",2618.01,airplane,Ryanair,LGRP,ESKN,,,78.6
 "Rijeka, Croatia","Stockholm, Sweden",1517.36,airplane,Ryanair,LDRI,ESKN,,,66.1
 "Thessaloniki, Greece","Stockholm, Sweden",2075.66,airplane,Ryanair,LGTS,ESKN,,,66.0
-"London, United Kingdom","Stockholm, Sweden",1298.69,airplane,Ryanair,EGSS,ESKN,,24.32,83.05
+"London, United Kingdom","Stockholm, Sweden",1298.69,airplane,Ryanair,EGSS,ESKN,,,83.05
 "Warsaw, Poland","Stockholm, Sweden",779.15,airplane,Wizz Air,EPWA,ESKN,20.0,1.67,66.05
 "Beauvais, France","Stockholm, Sweden",1410.74,airplane,Ryanair,LFOB,ESKN,,,78.6
 "Chania, Greece","Stockholm, Sweden",2639.74,airplane,Ryanair,LGSA,ESKN,,,78.6
@@ -17116,8 +17116,8 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Cologne, Germany","Friedrichshafen, Germany",394.56,airplane,Germanwings,EDDK,EDNY,,,71.4
 "Palma de Mallorca, Spain","Friedrichshafen, Germany",1053.78,airplane,Air Berlin,LEPA,EDNY,140.0,2.0,59.0
 "Palma de Mallorca, Spain","Friedrichshafen, Germany",1053.78,airplane,Germania,LEPA,EDNY,140.0,2.0,59.0
-"Frankfurt, Germany","Friedrichshafen, Germany",271.51,airplane,Lufthansa,EDDF,EDNY,,5.12,74.0
-"Frankfurt, Germany","Friedrichshafen, Germany",271.51,airplane,Lufthansa Cargo,EDDF,EDNY,,5.12,74.0
+"Frankfurt, Germany","Friedrichshafen, Germany",271.51,airplane,Lufthansa,EDDF,EDNY,,,74.0
+"Frankfurt, Germany","Friedrichshafen, Germany",271.51,airplane,Lufthansa Cargo,EDDF,EDNY,,,74.0
 "Ibiza, Spain","Friedrichshafen, Germany",1178.06,airplane,Air Berlin,LEIB,EDNY,,,
 "Duesseldorf, Germany","Ancona, Italy",985.95,airplane,Germanwings,EDDL,LIPY,,,
 "Munich, Germany","Ancona, Italy",540.65,airplane,Lufthansa,EDDM,LIPY,190.0,1.25,76.1
@@ -18002,7 +18002,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Batumi, Georgia","Burgas, Bulgaria",1171.0,ferry,PBM,,,153.1,,40.6
 "Bejaia, Algeria","Marseille, France",729.3,ferry,"Algerie Ferries, Corsica Linea",,,108.93,,73.9
 "Belem, Brazil","Manaus, Brazil",1293.4,ferry,Navegacao Prates,,,165.34,,
-"Bergen, Norway","Stavanger, Norway",164.6,ferry,Fjord Line,,,49.75,16.16,84.15
+"Bergen, Norway","Stavanger, Norway",164.6,ferry,Fjord Line,,,49.75,,84.15
 "Bergen, Norway","Kristiansand, Norway",292.4,ferry,Fjord Line,,,65.09,,85.6
 "Bergen, Norway","Sogndal, Norway",134.0,ferry,Norled,,,46.08,,85.6
 "Bergen, Norway","Floro, Norway",135.0,ferry,Norled,,,46.2,,85.6
@@ -18049,7 +18049,7 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Guangzhou, China","Hong Kong, Hong Kong SAR",128.9,ferry,Chu Kong Passenger Transport,,,45.47,,
 "Haikou, China","Sanya, China",211.9,ferry,Hainan Coastal Passenger Service,,,55.43,,
 "Helsinki, Finland","Tallinn, Estonia",80.7,ferry,"Eckero Line, Tallink Silja, Viking Line",,,39.68,,69.55
-"Helsinki, Finland","Stockholm, Sweden",393.9,ferry,"St Peter Line, Tallink Silja, Viking Line",,,75.39,60.18,76.45
+"Helsinki, Finland","Stockholm, Sweden",393.9,ferry,"St Peter Line, Tallink Silja, Viking Line",,,75.39,,76.45
 "Helsinki, Finland","Mariehamn, Finland",278.9,ferry,"Tallink Silja, Viking Line",,,63.47,,74.3
 "Helsinki, Finland","Riga, Latvia",359.7,ferry,Tallink Silja,,,71.97,,64.6
 "Heraklion, Greece","Karpathos, Greece",188.7,ferry,"Anek Lines, Blue Star Ferries",,,52.64,,55.3
@@ -18220,10 +18220,10 @@ origin,destination,distance_km,mode_of_transport,transportation_company,origin_I
 "Split, Croatia","Dubrovnik, Croatia",163.3,ferry,"Krilo Kapetan Luka, TP Line",,,49.6,,55.2
 "Split, Croatia","Bol, Croatia",32.0,ferry,"Krilo Kapetan Luka, TP Line",,,33.84,,58.6
 "Split, Croatia","Ancona, Italy",237.4,ferry,SNAV,,,58.49,,58.6
-"Stavanger, Norway","Bergen, Norway",164.6,ferry,Fjord Line,,,49.75,16.1,84.15
+"Stavanger, Norway","Bergen, Norway",164.6,ferry,Fjord Line,,,49.75,,84.15
 "Stavanger, Norway","Kristiansand, Norway",164.0,ferry,Fjord Line,,,49.68,,82.7
 "Stockholm, Sweden","Tallinn, Estonia",376.2,ferry,"St Peter Line, Tallink Silja, Viking Line",,,73.62,,71.7
-"Stockholm, Sweden","Helsinki, Finland",393.9,ferry,"St Peter Line, Tallink Silja, Viking Line",,,75.39,60.18,76.45
+"Stockholm, Sweden","Helsinki, Finland",393.9,ferry,"St Peter Line, Tallink Silja, Viking Line",,,75.39,,76.45
 "Stockholm, Sweden","Turku, Finland",258.7,ferry,"Tallink Silja, Viking Line",,,61.04,,73.6
 "Stockholm, Sweden","Mariehamn, Finland",131.1,ferry,"Tallink Silja, Viking Line",,,45.73,,78.6
 "Stockholm, Sweden","Riga, Latvia",439.3,ferry,Tallink Silja,,,79.93,,66.75
