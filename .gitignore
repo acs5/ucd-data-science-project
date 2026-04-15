@@ -16,8 +16,8 @@ env/
 */.ipynb_checkpoints/
 
 # Data — keep prep/ folder tracked via .gitkeep but ignore its contents
-data/prep/*
-!data/prep/.gitkeep
+#data/prep/*
+#!data/prep/.gitkeep
 
 # OS
 .DS_Store
