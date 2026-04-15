@@ -28,6 +28,9 @@ Thumbs.db
 .idea/
 *.code-workspace
 
+# Local subrepos
+previous_bootcamp_hollywood_books/
+
 # Secrets / credentials
 .env
 *.key
