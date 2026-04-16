@@ -23,6 +23,12 @@ Andorra,2021-02,COVID-19 Wave 2 Lockdown,Crisis
 Andorra,2021-12,COVID-19 Omicron Wave,Crisis
 Andorra,2022-01,COVID-19 Omicron Wave,Crisis
 Andorra,2022-02,COVID-19 Omicron Wave,Crisis
+Austria,2017-11,Christmas Markets,Cultural Festival
+Austria,2017-12,Christmas Markets,Cultural Festival
+Austria,2018-11,Christmas Markets,Cultural Festival
+Austria,2018-12,Christmas Markets,Cultural Festival
+Austria,2019-11,Christmas Markets,Cultural Festival
+Austria,2019-12,Christmas Markets,Cultural Festival
 Austria,2020-03,COVID-19 Wave 1 Lockdown,Crisis
 Austria,2020-04,COVID-19 Wave 1 Lockdown,Crisis
 Austria,2020-05,COVID-19 Wave 1 Lockdown,Crisis
@@ -96,6 +102,9 @@ Belarus,2023-09,Belarus Political Crisis,Conflict
 Belarus,2023-10,Belarus Political Crisis,Conflict
 Belarus,2023-11,Belarus Political Crisis,Conflict
 Belarus,2023-12,Belarus Political Crisis,Conflict
+Belgium,2017-07,Ghent Festival,Cultural Festival
+Belgium,2018-07,Ghent Festival,Cultural Festival
+Belgium,2019-07,Ghent Festival,Cultural Festival
 Belgium,2020-03,COVID-19 Wave 1 Lockdown,Crisis
 Belgium,2020-04,COVID-19 Wave 1 Lockdown,Crisis
 Belgium,2020-05,COVID-19 Wave 1 Lockdown,Crisis
@@ -160,6 +169,9 @@ Cyprus,2021-02,COVID-19 Wave 2 Lockdown,Crisis
 Cyprus,2021-12,COVID-19 Omicron Wave,Crisis
 Cyprus,2022-01,COVID-19 Omicron Wave,Crisis
 Cyprus,2022-02,COVID-19 Omicron Wave,Crisis
+Czechia,2017-05,Prague Spring Music Festival,Cultural Festival
+Czechia,2018-05,Prague Spring Music Festival,Cultural Festival
+Czechia,2019-05,Prague Spring Music Festival,Cultural Festival
 Czechia,2020-03,COVID-19 Wave 1 Lockdown,Crisis
 Czechia,2020-04,COVID-19 Wave 1 Lockdown,Crisis
 Czechia,2020-05,COVID-19 Wave 1 Lockdown,Crisis
@@ -203,6 +215,9 @@ Estonia,2021-02,COVID-19 Wave 2 Lockdown,Crisis
 Estonia,2021-12,COVID-19 Omicron Wave,Crisis
 Estonia,2022-01,COVID-19 Omicron Wave,Crisis
 Estonia,2022-02,COVID-19 Omicron Wave,Crisis
+Finland,2017-06,Midsummer,National Holiday
+Finland,2018-06,Midsummer,National Holiday
+Finland,2019-06,Midsummer,National Holiday
 Finland,2020-03,COVID-19 Wave 1 Lockdown,Crisis
 Finland,2020-04,COVID-19 Wave 1 Lockdown,Crisis
 Finland,2020-05,COVID-19 Wave 1 Lockdown,Crisis
@@ -221,6 +236,18 @@ Finland,2022-06,Midsummer,National Holiday
 Finland,2023-06,Midsummer,National Holiday
 Finland,2024-06,Midsummer,National Holiday
 Finland,2025-06,Midsummer,National Holiday
+France,2017-02,Nice Carnival,Cultural Festival
+France,2017-07,Bastille Day,National Holiday
+France,2017-11,Christmas Markets,Cultural Festival
+France,2017-12,Christmas Markets,Cultural Festival
+France,2018-02,Nice Carnival,Cultural Festival
+France,2018-07,Bastille Day,National Holiday
+France,2018-11,Christmas Markets,Cultural Festival
+France,2018-12,Christmas Markets,Cultural Festival
+France,2019-02,Nice Carnival,Cultural Festival
+France,2019-07,Bastille Day,National Holiday
+France,2019-11,Christmas Markets,Cultural Festival
+France,2019-12,Christmas Markets,Cultural Festival
 France,2020-03,COVID-19 Wave 1 Lockdown,Crisis
 France,2020-04,COVID-19 Wave 1 Lockdown,Crisis
 France,2020-05,COVID-19 Wave 1 Lockdown,Crisis
@@ -258,6 +285,21 @@ France,2025-02,Nice Carnival,Cultural Festival
 France,2025-07,Bastille Day,National Holiday
 France,2025-11,Christmas Markets,Cultural Festival
 France,2025-12,Christmas Markets,Cultural Festival
+Germany,2017-02,Cologne Carnival (Karneval),Cultural Festival
+Germany,2017-09,Oktoberfest,Cultural Festival
+Germany,2017-10,Oktoberfest,Cultural Festival
+Germany,2017-11,Christmas Markets,Cultural Festival
+Germany,2017-12,Christmas Markets,Cultural Festival
+Germany,2018-02,Cologne Carnival (Karneval),Cultural Festival
+Germany,2018-09,Oktoberfest,Cultural Festival
+Germany,2018-10,Oktoberfest,Cultural Festival
+Germany,2018-11,Christmas Markets,Cultural Festival
+Germany,2018-12,Christmas Markets,Cultural Festival
+Germany,2019-02,Cologne Carnival (Karneval),Cultural Festival
+Germany,2019-09,Oktoberfest,Cultural Festival
+Germany,2019-10,Oktoberfest,Cultural Festival
+Germany,2019-11,Christmas Markets,Cultural Festival
+Germany,2019-12,Christmas Markets,Cultural Festival
 Germany,2020-03,COVID-19 Wave 1 Lockdown,Crisis
 Germany,2020-04,COVID-19 Wave 1 Lockdown,Crisis
 Germany,2020-05,COVID-19 Wave 1 Lockdown,Crisis
@@ -308,6 +350,9 @@ Greece,2022-01,COVID-19 Omicron Wave,Crisis
 Greece,2022-02,COVID-19 Omicron Wave,Crisis
 Greece,2023-07,Greece Wildfires,Natural Disaster
 Greece,2023-08,Greece Wildfires,Natural Disaster
+Hungary,2017-08,Sziget Festival,Cultural Festival
+Hungary,2018-08,Sziget Festival,Cultural Festival
+Hungary,2019-08,Sziget Festival,Cultural Festival
 Hungary,2020-03,COVID-19 Wave 1 Lockdown,Crisis
 Hungary,2020-04,COVID-19 Wave 1 Lockdown,Crisis
 Hungary,2020-05,COVID-19 Wave 1 Lockdown,Crisis
@@ -338,6 +383,9 @@ Iceland,2021-02,COVID-19 Wave 2 Lockdown,Crisis
 Iceland,2021-12,COVID-19 Omicron Wave,Crisis
 Iceland,2022-01,COVID-19 Omicron Wave,Crisis
 Iceland,2022-02,COVID-19 Omicron Wave,Crisis
+Ireland,2017-03,St. Patrick's Day,National Holiday
+Ireland,2018-03,St. Patrick's Day,National Holiday
+Ireland,2019-03,St. Patrick's Day,National Holiday
 Ireland,2020-03,COVID-19 Wave 1 Lockdown,Crisis
 Ireland,2020-04,COVID-19 Wave 1 Lockdown,Crisis
 Ireland,2020-05,COVID-19 Wave 1 Lockdown,Crisis
@@ -356,6 +404,15 @@ Ireland,2023-03,St. Patrick's Day,National Holiday
 Ireland,2024-03,St. Patrick's Day,National Holiday
 Ireland,2025-03,St. Patrick's Day,National Holiday
 Ireland,2026-03,St. Patrick's Day,National Holiday
+Italy,2017-02,Venice Carnival,Cultural Festival
+Italy,2017-08,Venice Film Festival,Cultural Festival
+Italy,2017-09,Venice Film Festival,Cultural Festival
+Italy,2018-02,Venice Carnival,Cultural Festival
+Italy,2018-08,Venice Film Festival,Cultural Festival
+Italy,2018-09,Venice Film Festival,Cultural Festival
+Italy,2019-02,Venice Carnival,Cultural Festival
+Italy,2019-08,Venice Film Festival,Cultural Festival
+Italy,2019-09,Venice Film Festival,Cultural Festival
 Italy,2020-03,COVID-19 Wave 1 Lockdown,Crisis
 Italy,2020-04,COVID-19 Wave 1 Lockdown,Crisis
 Italy,2020-05,COVID-19 Wave 1 Lockdown,Crisis
@@ -520,6 +577,18 @@ Montenegro,2021-02,COVID-19 Wave 2 Lockdown,Crisis
 Montenegro,2021-12,COVID-19 Omicron Wave,Crisis
 Montenegro,2022-01,COVID-19 Omicron Wave,Crisis
 Montenegro,2022-02,COVID-19 Omicron Wave,Crisis
+Netherlands,2017-03,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2017-04,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2017-04,King's Day,National Holiday
+Netherlands,2017-05,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2018-03,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2018-04,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2018-04,King's Day,National Holiday
+Netherlands,2018-05,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2019-03,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2019-04,Keukenhof Tulip Festival,Cultural Festival
+Netherlands,2019-04,King's Day,National Holiday
+Netherlands,2019-05,Keukenhof Tulip Festival,Cultural Festival
 Netherlands,2020-03,COVID-19 Wave 1 Lockdown,Crisis
 Netherlands,2020-04,COVID-19 Wave 1 Lockdown,Crisis
 Netherlands,2020-05,COVID-19 Wave 1 Lockdown,Crisis
@@ -566,6 +635,9 @@ North Macedonia,2021-02,COVID-19 Wave 2 Lockdown,Crisis
 North Macedonia,2021-12,COVID-19 Omicron Wave,Crisis
 North Macedonia,2022-01,COVID-19 Omicron Wave,Crisis
 North Macedonia,2022-02,COVID-19 Omicron Wave,Crisis
+Norway,2017-06,Midsummer,National Holiday
+Norway,2018-06,Midsummer,National Holiday
+Norway,2019-06,Midsummer,National Holiday
 Norway,2020-03,COVID-19 Wave 1 Lockdown,Crisis
 Norway,2020-04,COVID-19 Wave 1 Lockdown,Crisis
 Norway,2020-05,COVID-19 Wave 1 Lockdown,Crisis
@@ -596,6 +668,10 @@ Poland,2021-02,COVID-19 Wave 2 Lockdown,Crisis
 Poland,2021-12,COVID-19 Omicron Wave,Crisis
 Poland,2022-01,COVID-19 Omicron Wave,Crisis
 Poland,2022-02,COVID-19 Omicron Wave,Crisis
+Portugal,2017-06,Festa de Lisboa,National Holiday
+Portugal,2018-05,Eurovision 2018,Cultural Event
+Portugal,2018-06,Festa de Lisboa,National Holiday
+Portugal,2019-06,Festa de Lisboa,National Holiday
 Portugal,2020-03,COVID-19 Wave 1 Lockdown,Crisis
 Portugal,2020-04,COVID-19 Wave 1 Lockdown,Crisis
 Portugal,2020-05,COVID-19 Wave 1 Lockdown,Crisis
@@ -613,6 +689,9 @@ Portugal,2022-06,Festa de Lisboa,National Holiday
 Portugal,2023-06,Festa de Lisboa,National Holiday
 Portugal,2024-06,Festa de Lisboa,National Holiday
 Portugal,2025-06,Festa de Lisboa,National Holiday
+Romania,2017-08,Untold Festival,Cultural Festival
+Romania,2018-08,Untold Festival,Cultural Festival
+Romania,2019-08,Untold Festival,Cultural Festival
 Romania,2020-03,COVID-19 Wave 1 Lockdown,Crisis
 Romania,2020-04,COVID-19 Wave 1 Lockdown,Crisis
 Romania,2020-05,COVID-19 Wave 1 Lockdown,Crisis
@@ -632,6 +711,8 @@ Romania,2022-08,Untold Festival,Cultural Festival
 Romania,2023-08,Untold Festival,Cultural Festival
 Romania,2024-08,Untold Festival,Cultural Festival
 Romania,2025-08,Untold Festival,Cultural Festival
+Russia,2018-06,FIFA World Cup 2018,Sporting Event
+Russia,2018-07,FIFA World Cup 2018,Sporting Event
 Russia,2020-03,COVID-19 Wave 1 Lockdown,Crisis
 Russia,2020-04,COVID-19 Wave 1 Lockdown,Crisis
 Russia,2020-05,COVID-19 Wave 1 Lockdown,Crisis
@@ -768,6 +849,19 @@ Slovenia,2021-02,COVID-19 Wave 2 Lockdown,Crisis
 Slovenia,2021-12,COVID-19 Omicron Wave,Crisis
 Slovenia,2022-01,COVID-19 Omicron Wave,Crisis
 Slovenia,2022-02,COVID-19 Omicron Wave,Crisis
+Spain,2017-03,Las Fallas,Cultural Festival
+Spain,2017-04,Feria de Abril,Cultural Festival
+Spain,2017-07,San Fermin (Running of Bulls),Cultural Festival
+Spain,2017-08,La Tomatina,Cultural Festival
+Spain,2018-03,Las Fallas,Cultural Festival
+Spain,2018-04,Feria de Abril,Cultural Festival
+Spain,2018-07,San Fermin (Running of Bulls),Cultural Festival
+Spain,2018-08,La Tomatina,Cultural Festival
+Spain,2019-03,Las Fallas,Cultural Festival
+Spain,2019-04,Feria de Abril,Cultural Festival
+Spain,2019-06,UEFA CL Final 2019,Sporting Event
+Spain,2019-07,San Fermin (Running of Bulls),Cultural Festival
+Spain,2019-08,La Tomatina,Cultural Festival
 Spain,2020-03,COVID-19 Wave 1 Lockdown,Crisis
 Spain,2020-04,COVID-19 Wave 1 Lockdown,Crisis
 Spain,2020-05,COVID-19 Wave 1 Lockdown,Crisis
@@ -801,6 +895,9 @@ Spain,2025-04,Feria de Abril,Cultural Festival
 Spain,2025-07,San Fermin (Running of Bulls),Cultural Festival
 Spain,2025-08,La Tomatina,Cultural Festival
 Spain,2026-03,Las Fallas,Cultural Festival
+Sweden,2017-06,Midsummer,National Holiday
+Sweden,2018-06,Midsummer,National Holiday
+Sweden,2019-06,Midsummer,National Holiday
 Sweden,2020-03,COVID-19 Wave 1 Lockdown,Crisis
 Sweden,2020-04,COVID-19 Wave 1 Lockdown,Crisis
 Sweden,2020-05,COVID-19 Wave 1 Lockdown,Crisis
@@ -820,6 +917,12 @@ Sweden,2023-06,Midsummer,National Holiday
 Sweden,2024-05,Eurovision 2024,Cultural Event
 Sweden,2024-06,Midsummer,National Holiday
 Sweden,2025-06,Midsummer,National Holiday
+Switzerland,2017-11,Christmas Markets,Cultural Festival
+Switzerland,2017-12,Christmas Markets,Cultural Festival
+Switzerland,2018-11,Christmas Markets,Cultural Festival
+Switzerland,2018-12,Christmas Markets,Cultural Festival
+Switzerland,2019-11,Christmas Markets,Cultural Festival
+Switzerland,2019-12,Christmas Markets,Cultural Festival
 Switzerland,2020-03,COVID-19 Wave 1 Lockdown,Crisis
 Switzerland,2020-04,COVID-19 Wave 1 Lockdown,Crisis
 Switzerland,2020-05,COVID-19 Wave 1 Lockdown,Crisis
@@ -891,6 +994,8 @@ Turkey,2023-09,Turkey Hyperinflation,Political
 Turkey,2023-10,Turkey Hyperinflation,Political
 Turkey,2023-11,Turkey Hyperinflation,Political
 Turkey,2023-12,Turkey Hyperinflation,Political
+Ukraine,2017-05,Eurovision 2017,Cultural Event
+Ukraine,2018-05,UEFA CL Final 2018,Sporting Event
 Ukraine,2020-03,COVID-19 Wave 1 Lockdown,Crisis
 Ukraine,2020-04,COVID-19 Wave 1 Lockdown,Crisis
 Ukraine,2020-05,COVID-19 Wave 1 Lockdown,Crisis
@@ -953,6 +1058,13 @@ Ukraine,2025-12,Russia-Ukraine War,Conflict
 Ukraine,2026-01,Russia-Ukraine War,Conflict
 Ukraine,2026-02,Russia-Ukraine War,Conflict
 Ukraine,2026-03,Russia-Ukraine War,Conflict
+United Kingdom,2017-06,Glastonbury Festival,Cultural Festival
+United Kingdom,2017-06,UEFA CL Final 2017,Sporting Event
+United Kingdom,2017-08,Edinburgh Fringe Festival,Cultural Festival
+United Kingdom,2018-06,Glastonbury Festival,Cultural Festival
+United Kingdom,2018-08,Edinburgh Fringe Festival,Cultural Festival
+United Kingdom,2019-06,Glastonbury Festival,Cultural Festival
+United Kingdom,2019-08,Edinburgh Fringe Festival,Cultural Festival
 United Kingdom,2020-03,COVID-19 Wave 1 Lockdown,Crisis
 United Kingdom,2020-04,COVID-19 Wave 1 Lockdown,Crisis
 United Kingdom,2020-05,COVID-19 Wave 1 Lockdown,Crisis

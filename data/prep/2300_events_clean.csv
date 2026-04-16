@@ -23,6 +23,12 @@ Andorra,2021-02,COVID-19 Wave 2 Lockdown,Crisis,AD,1,0,0,0,0,0,0,0
 Andorra,2021-12,COVID-19 Omicron Wave,Crisis,AD,1,0,0,0,0,0,0,0
 Andorra,2022-01,COVID-19 Omicron Wave,Crisis,AD,1,0,0,0,0,0,0,0
 Andorra,2022-02,COVID-19 Omicron Wave,Crisis,AD,1,0,0,0,0,0,0,0
+Austria,2017-11,Christmas Markets,Cultural Festival,AT,0,1,0,0,0,0,0,0
+Austria,2017-12,Christmas Markets,Cultural Festival,AT,0,1,0,0,0,0,0,0
+Austria,2018-11,Christmas Markets,Cultural Festival,AT,0,1,0,0,0,0,0,0
+Austria,2018-12,Christmas Markets,Cultural Festival,AT,0,1,0,0,0,0,0,0
+Austria,2019-11,Christmas Markets,Cultural Festival,AT,0,1,0,0,0,0,0,0
+Austria,2019-12,Christmas Markets,Cultural Festival,AT,0,1,0,0,0,0,0,0
 Austria,2020-03,COVID-19 Wave 1 Lockdown,Crisis,AT,1,0,0,0,0,0,0,0
 Austria,2020-04,COVID-19 Wave 1 Lockdown,Crisis,AT,1,0,0,0,0,0,0,0
 Austria,2020-05,COVID-19 Wave 1 Lockdown,Crisis,AT,1,0,0,0,0,0,0,0
@@ -96,6 +102,9 @@ Belarus,2023-09,Belarus Political Crisis,Conflict,BY,0,0,1,0,0,0,0,0
 Belarus,2023-10,Belarus Political Crisis,Conflict,BY,0,0,1,0,0,0,0,0
 Belarus,2023-11,Belarus Political Crisis,Conflict,BY,0,0,1,0,0,0,0,0
 Belarus,2023-12,Belarus Political Crisis,Conflict,BY,0,0,1,0,0,0,0,0
+Belgium,2017-07,Ghent Festival,Cultural Festival,BE,0,1,0,0,0,0,0,0
+Belgium,2018-07,Ghent Festival,Cultural Festival,BE,0,1,0,0,0,0,0,0
+Belgium,2019-07,Ghent Festival,Cultural Festival,BE,0,1,0,0,0,0,0,0
 Belgium,2020-03,COVID-19 Wave 1 Lockdown,Crisis,BE,1,0,0,0,0,0,0,0
 Belgium,2020-04,COVID-19 Wave 1 Lockdown,Crisis,BE,1,0,0,0,0,0,0,0
 Belgium,2020-05,COVID-19 Wave 1 Lockdown,Crisis,BE,1,0,0,0,0,0,0,0
@@ -160,6 +169,9 @@ Cyprus,2021-02,COVID-19 Wave 2 Lockdown,Crisis,CY,1,0,0,0,0,0,0,0
 Cyprus,2021-12,COVID-19 Omicron Wave,Crisis,CY,1,0,0,0,0,0,0,0
 Cyprus,2022-01,COVID-19 Omicron Wave,Crisis,CY,1,0,0,0,0,0,0,0
 Cyprus,2022-02,COVID-19 Omicron Wave,Crisis,CY,1,0,0,0,0,0,0,0
+Czechia,2017-05,Prague Spring Music Festival,Cultural Festival,CZ,0,1,0,0,0,0,0,0
+Czechia,2018-05,Prague Spring Music Festival,Cultural Festival,CZ,0,1,0,0,0,0,0,0
+Czechia,2019-05,Prague Spring Music Festival,Cultural Festival,CZ,0,1,0,0,0,0,0,0
 Czechia,2020-03,COVID-19 Wave 1 Lockdown,Crisis,CZ,1,0,0,0,0,0,0,0
 Czechia,2020-04,COVID-19 Wave 1 Lockdown,Crisis,CZ,1,0,0,0,0,0,0,0
 Czechia,2020-05,COVID-19 Wave 1 Lockdown,Crisis,CZ,1,0,0,0,0,0,0,0
@@ -203,6 +215,9 @@ Estonia,2021-02,COVID-19 Wave 2 Lockdown,Crisis,EE,1,0,0,0,0,0,0,0
 Estonia,2021-12,COVID-19 Omicron Wave,Crisis,EE,1,0,0,0,0,0,0,0
 Estonia,2022-01,COVID-19 Omicron Wave,Crisis,EE,1,0,0,0,0,0,0,0
 Estonia,2022-02,COVID-19 Omicron Wave,Crisis,EE,1,0,0,0,0,0,0,0
+Finland,2017-06,Midsummer,National Holiday,FI,0,0,0,0,1,0,0,0
+Finland,2018-06,Midsummer,National Holiday,FI,0,0,0,0,1,0,0,0
+Finland,2019-06,Midsummer,National Holiday,FI,0,0,0,0,1,0,0,0
 Finland,2020-03,COVID-19 Wave 1 Lockdown,Crisis,FI,1,0,0,0,0,0,0,0
 Finland,2020-04,COVID-19 Wave 1 Lockdown,Crisis,FI,1,0,0,0,0,0,0,0
 Finland,2020-05,COVID-19 Wave 1 Lockdown,Crisis,FI,1,0,0,0,0,0,0,0
@@ -221,6 +236,18 @@ Finland,2022-06,Midsummer,National Holiday,FI,0,0,0,0,1,0,0,0
 Finland,2023-06,Midsummer,National Holiday,FI,0,0,0,0,1,0,0,0
 Finland,2024-06,Midsummer,National Holiday,FI,0,0,0,0,1,0,0,0
 Finland,2025-06,Midsummer,National Holiday,FI,0,0,0,0,1,0,0,0
+France,2017-02,Nice Carnival,Cultural Festival,FR,0,1,0,0,0,0,0,0
+France,2017-07,Bastille Day,National Holiday,FR,0,0,0,0,1,0,0,0
+France,2017-11,Christmas Markets,Cultural Festival,FR,0,1,0,0,0,0,0,0
+France,2017-12,Christmas Markets,Cultural Festival,FR,0,1,0,0,0,0,0,0
+France,2018-02,Nice Carnival,Cultural Festival,FR,0,1,0,0,0,0,0,0
+France,2018-07,Bastille Day,National Holiday,FR,0,0,0,0,1,0,0,0
+France,2018-11,Christmas Markets,Cultural Festival,FR,0,1,0,0,0,0,0,0
+France,2018-12,Christmas Markets,Cultural Festival,FR,0,1,0,0,0,0,0,0
+France,2019-02,Nice Carnival,Cultural Festival,FR,0,1,0,0,0,0,0,0
+France,2019-07,Bastille Day,National Holiday,FR,0,0,0,0,1,0,0,0
+France,2019-11,Christmas Markets,Cultural Festival,FR,0,1,0,0,0,0,0,0
+France,2019-12,Christmas Markets,Cultural Festival,FR,0,1,0,0,0,0,0,0
 France,2020-03,COVID-19 Wave 1 Lockdown,Crisis,FR,1,0,0,0,0,0,0,0
 France,2020-04,COVID-19 Wave 1 Lockdown,Crisis,FR,1,0,0,0,0,0,0,0
 France,2020-05,COVID-19 Wave 1 Lockdown,Crisis,FR,1,0,0,0,0,0,0,0
@@ -258,6 +285,21 @@ France,2025-02,Nice Carnival,Cultural Festival,FR,0,1,0,0,0,0,0,0
 France,2025-07,Bastille Day,National Holiday,FR,0,0,0,0,1,0,0,0
 France,2025-11,Christmas Markets,Cultural Festival,FR,0,1,0,0,0,0,0,0
 France,2025-12,Christmas Markets,Cultural Festival,FR,0,1,0,0,0,0,0,0
+Germany,2017-02,Cologne Carnival (Karneval),Cultural Festival,DE,0,1,0,0,0,0,0,0
+Germany,2017-09,Oktoberfest,Cultural Festival,DE,0,1,0,0,0,0,0,0
+Germany,2017-10,Oktoberfest,Cultural Festival,DE,0,1,0,0,0,0,0,0
+Germany,2017-11,Christmas Markets,Cultural Festival,DE,0,1,0,0,0,0,0,0
+Germany,2017-12,Christmas Markets,Cultural Festival,DE,0,1,0,0,0,0,0,0
+Germany,2018-02,Cologne Carnival (Karneval),Cultural Festival,DE,0,1,0,0,0,0,0,0
+Germany,2018-09,Oktoberfest,Cultural Festival,DE,0,1,0,0,0,0,0,0
+Germany,2018-10,Oktoberfest,Cultural Festival,DE,0,1,0,0,0,0,0,0
+Germany,2018-11,Christmas Markets,Cultural Festival,DE,0,1,0,0,0,0,0,0
+Germany,2018-12,Christmas Markets,Cultural Festival,DE,0,1,0,0,0,0,0,0
+Germany,2019-02,Cologne Carnival (Karneval),Cultural Festival,DE,0,1,0,0,0,0,0,0
+Germany,2019-09,Oktoberfest,Cultural Festival,DE,0,1,0,0,0,0,0,0
+Germany,2019-10,Oktoberfest,Cultural Festival,DE,0,1,0,0,0,0,0,0
+Germany,2019-11,Christmas Markets,Cultural Festival,DE,0,1,0,0,0,0,0,0
+Germany,2019-12,Christmas Markets,Cultural Festival,DE,0,1,0,0,0,0,0,0
 Germany,2020-03,COVID-19 Wave 1 Lockdown,Crisis,DE,1,0,0,0,0,0,0,0
 Germany,2020-04,COVID-19 Wave 1 Lockdown,Crisis,DE,1,0,0,0,0,0,0,0
 Germany,2020-05,COVID-19 Wave 1 Lockdown,Crisis,DE,1,0,0,0,0,0,0,0
@@ -308,6 +350,9 @@ Greece,2022-01,COVID-19 Omicron Wave,Crisis,GR,1,0,0,0,0,0,0,0
 Greece,2022-02,COVID-19 Omicron Wave,Crisis,GR,1,0,0,0,0,0,0,0
 Greece,2023-07,Greece Wildfires,Natural Disaster,GR,0,0,0,0,0,1,0,0
 Greece,2023-08,Greece Wildfires,Natural Disaster,GR,0,0,0,0,0,1,0,0
+Hungary,2017-08,Sziget Festival,Cultural Festival,HU,0,1,0,0,0,0,0,0
+Hungary,2018-08,Sziget Festival,Cultural Festival,HU,0,1,0,0,0,0,0,0
+Hungary,2019-08,Sziget Festival,Cultural Festival,HU,0,1,0,0,0,0,0,0
 Hungary,2020-03,COVID-19 Wave 1 Lockdown,Crisis,HU,1,0,0,0,0,0,0,0
 Hungary,2020-04,COVID-19 Wave 1 Lockdown,Crisis,HU,1,0,0,0,0,0,0,0
 Hungary,2020-05,COVID-19 Wave 1 Lockdown,Crisis,HU,1,0,0,0,0,0,0,0
@@ -338,6 +383,9 @@ Iceland,2021-02,COVID-19 Wave 2 Lockdown,Crisis,IS,1,0,0,0,0,0,0,0
 Iceland,2021-12,COVID-19 Omicron Wave,Crisis,IS,1,0,0,0,0,0,0,0
 Iceland,2022-01,COVID-19 Omicron Wave,Crisis,IS,1,0,0,0,0,0,0,0
 Iceland,2022-02,COVID-19 Omicron Wave,Crisis,IS,1,0,0,0,0,0,0,0
+Ireland,2017-03,St. Patrick's Day,National Holiday,IE,0,0,0,0,1,0,0,0
+Ireland,2018-03,St. Patrick's Day,National Holiday,IE,0,0,0,0,1,0,0,0
+Ireland,2019-03,St. Patrick's Day,National Holiday,IE,0,0,0,0,1,0,0,0
 Ireland,2020-03,COVID-19 Wave 1 Lockdown,Crisis,IE,1,0,0,0,0,0,0,0
 Ireland,2020-04,COVID-19 Wave 1 Lockdown,Crisis,IE,1,0,0,0,0,0,0,0
 Ireland,2020-05,COVID-19 Wave 1 Lockdown,Crisis,IE,1,0,0,0,0,0,0,0
@@ -356,6 +404,15 @@ Ireland,2023-03,St. Patrick's Day,National Holiday,IE,0,0,0,0,1,0,0,0
 Ireland,2024-03,St. Patrick's Day,National Holiday,IE,0,0,0,0,1,0,0,0
 Ireland,2025-03,St. Patrick's Day,National Holiday,IE,0,0,0,0,1,0,0,0
 Ireland,2026-03,St. Patrick's Day,National Holiday,IE,0,0,0,0,1,0,0,0
+Italy,2017-02,Venice Carnival,Cultural Festival,IT,0,1,0,0,0,0,0,0
+Italy,2017-08,Venice Film Festival,Cultural Festival,IT,0,1,0,0,0,0,0,0
+Italy,2017-09,Venice Film Festival,Cultural Festival,IT,0,1,0,0,0,0,0,0
+Italy,2018-02,Venice Carnival,Cultural Festival,IT,0,1,0,0,0,0,0,0
+Italy,2018-08,Venice Film Festival,Cultural Festival,IT,0,1,0,0,0,0,0,0
+Italy,2018-09,Venice Film Festival,Cultural Festival,IT,0,1,0,0,0,0,0,0
+Italy,2019-02,Venice Carnival,Cultural Festival,IT,0,1,0,0,0,0,0,0
+Italy,2019-08,Venice Film Festival,Cultural Festival,IT,0,1,0,0,0,0,0,0
+Italy,2019-09,Venice Film Festival,Cultural Festival,IT,0,1,0,0,0,0,0,0
 Italy,2020-03,COVID-19 Wave 1 Lockdown,Crisis,IT,1,0,0,0,0,0,0,0
 Italy,2020-04,COVID-19 Wave 1 Lockdown,Crisis,IT,1,0,0,0,0,0,0,0
 Italy,2020-05,COVID-19 Wave 1 Lockdown,Crisis,IT,1,0,0,0,0,0,0,0
@@ -520,6 +577,18 @@ Montenegro,2021-02,COVID-19 Wave 2 Lockdown,Crisis,ME,1,0,0,0,0,0,0,0
 Montenegro,2021-12,COVID-19 Omicron Wave,Crisis,ME,1,0,0,0,0,0,0,0
 Montenegro,2022-01,COVID-19 Omicron Wave,Crisis,ME,1,0,0,0,0,0,0,0
 Montenegro,2022-02,COVID-19 Omicron Wave,Crisis,ME,1,0,0,0,0,0,0,0
+Netherlands,2017-03,Keukenhof Tulip Festival,Cultural Festival,NL,0,1,0,0,0,0,0,0
+Netherlands,2017-04,Keukenhof Tulip Festival,Cultural Festival,NL,0,1,0,0,0,0,0,0
+Netherlands,2017-04,King's Day,National Holiday,NL,0,0,0,0,1,0,0,0
+Netherlands,2017-05,Keukenhof Tulip Festival,Cultural Festival,NL,0,1,0,0,0,0,0,0
+Netherlands,2018-03,Keukenhof Tulip Festival,Cultural Festival,NL,0,1,0,0,0,0,0,0
+Netherlands,2018-04,Keukenhof Tulip Festival,Cultural Festival,NL,0,1,0,0,0,0,0,0
+Netherlands,2018-04,King's Day,National Holiday,NL,0,0,0,0,1,0,0,0
+Netherlands,2018-05,Keukenhof Tulip Festival,Cultural Festival,NL,0,1,0,0,0,0,0,0
+Netherlands,2019-03,Keukenhof Tulip Festival,Cultural Festival,NL,0,1,0,0,0,0,0,0
+Netherlands,2019-04,Keukenhof Tulip Festival,Cultural Festival,NL,0,1,0,0,0,0,0,0
+Netherlands,2019-04,King's Day,National Holiday,NL,0,0,0,0,1,0,0,0
+Netherlands,2019-05,Keukenhof Tulip Festival,Cultural Festival,NL,0,1,0,0,0,0,0,0
 Netherlands,2020-03,COVID-19 Wave 1 Lockdown,Crisis,NL,1,0,0,0,0,0,0,0
 Netherlands,2020-04,COVID-19 Wave 1 Lockdown,Crisis,NL,1,0,0,0,0,0,0,0
 Netherlands,2020-05,COVID-19 Wave 1 Lockdown,Crisis,NL,1,0,0,0,0,0,0,0
@@ -566,6 +635,9 @@ North Macedonia,2021-02,COVID-19 Wave 2 Lockdown,Crisis,MK,1,0,0,0,0,0,0,0
 North Macedonia,2021-12,COVID-19 Omicron Wave,Crisis,MK,1,0,0,0,0,0,0,0
 North Macedonia,2022-01,COVID-19 Omicron Wave,Crisis,MK,1,0,0,0,0,0,0,0
 North Macedonia,2022-02,COVID-19 Omicron Wave,Crisis,MK,1,0,0,0,0,0,0,0
+Norway,2017-06,Midsummer,National Holiday,NO,0,0,0,0,1,0,0,0
+Norway,2018-06,Midsummer,National Holiday,NO,0,0,0,0,1,0,0,0
+Norway,2019-06,Midsummer,National Holiday,NO,0,0,0,0,1,0,0,0
 Norway,2020-03,COVID-19 Wave 1 Lockdown,Crisis,NO,1,0,0,0,0,0,0,0
 Norway,2020-04,COVID-19 Wave 1 Lockdown,Crisis,NO,1,0,0,0,0,0,0,0
 Norway,2020-05,COVID-19 Wave 1 Lockdown,Crisis,NO,1,0,0,0,0,0,0,0
@@ -596,6 +668,10 @@ Poland,2021-02,COVID-19 Wave 2 Lockdown,Crisis,PL,1,0,0,0,0,0,0,0
 Poland,2021-12,COVID-19 Omicron Wave,Crisis,PL,1,0,0,0,0,0,0,0
 Poland,2022-01,COVID-19 Omicron Wave,Crisis,PL,1,0,0,0,0,0,0,0
 Poland,2022-02,COVID-19 Omicron Wave,Crisis,PL,1,0,0,0,0,0,0,0
+Portugal,2017-06,Festa de Lisboa,National Holiday,PT,0,0,0,0,1,0,0,0
+Portugal,2018-05,Eurovision 2018,Cultural Event,PT,0,0,0,0,0,0,1,0
+Portugal,2018-06,Festa de Lisboa,National Holiday,PT,0,0,0,0,1,0,0,0
+Portugal,2019-06,Festa de Lisboa,National Holiday,PT,0,0,0,0,1,0,0,0
 Portugal,2020-03,COVID-19 Wave 1 Lockdown,Crisis,PT,1,0,0,0,0,0,0,0
 Portugal,2020-04,COVID-19 Wave 1 Lockdown,Crisis,PT,1,0,0,0,0,0,0,0
 Portugal,2020-05,COVID-19 Wave 1 Lockdown,Crisis,PT,1,0,0,0,0,0,0,0
@@ -613,6 +689,9 @@ Portugal,2022-06,Festa de Lisboa,National Holiday,PT,0,0,0,0,1,0,0,0
 Portugal,2023-06,Festa de Lisboa,National Holiday,PT,0,0,0,0,1,0,0,0
 Portugal,2024-06,Festa de Lisboa,National Holiday,PT,0,0,0,0,1,0,0,0
 Portugal,2025-06,Festa de Lisboa,National Holiday,PT,0,0,0,0,1,0,0,0
+Romania,2017-08,Untold Festival,Cultural Festival,RO,0,1,0,0,0,0,0,0
+Romania,2018-08,Untold Festival,Cultural Festival,RO,0,1,0,0,0,0,0,0
+Romania,2019-08,Untold Festival,Cultural Festival,RO,0,1,0,0,0,0,0,0
 Romania,2020-03,COVID-19 Wave 1 Lockdown,Crisis,RO,1,0,0,0,0,0,0,0
 Romania,2020-04,COVID-19 Wave 1 Lockdown,Crisis,RO,1,0,0,0,0,0,0,0
 Romania,2020-05,COVID-19 Wave 1 Lockdown,Crisis,RO,1,0,0,0,0,0,0,0
@@ -632,6 +711,8 @@ Romania,2022-08,Untold Festival,Cultural Festival,RO,0,1,0,0,0,0,0,0
 Romania,2023-08,Untold Festival,Cultural Festival,RO,0,1,0,0,0,0,0,0
 Romania,2024-08,Untold Festival,Cultural Festival,RO,0,1,0,0,0,0,0,0
 Romania,2025-08,Untold Festival,Cultural Festival,RO,0,1,0,0,0,0,0,0
+Russia,2018-06,FIFA World Cup 2018,Sporting Event,RU,0,0,0,1,0,0,0,0
+Russia,2018-07,FIFA World Cup 2018,Sporting Event,RU,0,0,0,1,0,0,0,0
 Russia,2020-03,COVID-19 Wave 1 Lockdown,Crisis,RU,1,0,0,0,0,0,0,0
 Russia,2020-04,COVID-19 Wave 1 Lockdown,Crisis,RU,1,0,0,0,0,0,0,0
 Russia,2020-05,COVID-19 Wave 1 Lockdown,Crisis,RU,1,0,0,0,0,0,0,0
@@ -768,6 +849,19 @@ Slovenia,2021-02,COVID-19 Wave 2 Lockdown,Crisis,SI,1,0,0,0,0,0,0,0
 Slovenia,2021-12,COVID-19 Omicron Wave,Crisis,SI,1,0,0,0,0,0,0,0
 Slovenia,2022-01,COVID-19 Omicron Wave,Crisis,SI,1,0,0,0,0,0,0,0
 Slovenia,2022-02,COVID-19 Omicron Wave,Crisis,SI,1,0,0,0,0,0,0,0
+Spain,2017-03,Las Fallas,Cultural Festival,ES,0,1,0,0,0,0,0,0
+Spain,2017-04,Feria de Abril,Cultural Festival,ES,0,1,0,0,0,0,0,0
+Spain,2017-07,San Fermin (Running of Bulls),Cultural Festival,ES,0,1,0,0,0,0,0,0
+Spain,2017-08,La Tomatina,Cultural Festival,ES,0,1,0,0,0,0,0,0
+Spain,2018-03,Las Fallas,Cultural Festival,ES,0,1,0,0,0,0,0,0
+Spain,2018-04,Feria de Abril,Cultural Festival,ES,0,1,0,0,0,0,0,0
+Spain,2018-07,San Fermin (Running of Bulls),Cultural Festival,ES,0,1,0,0,0,0,0,0
+Spain,2018-08,La Tomatina,Cultural Festival,ES,0,1,0,0,0,0,0,0
+Spain,2019-03,Las Fallas,Cultural Festival,ES,0,1,0,0,0,0,0,0
+Spain,2019-04,Feria de Abril,Cultural Festival,ES,0,1,0,0,0,0,0,0
+Spain,2019-06,UEFA CL Final 2019,Sporting Event,ES,0,0,0,1,0,0,0,0
+Spain,2019-07,San Fermin (Running of Bulls),Cultural Festival,ES,0,1,0,0,0,0,0,0
+Spain,2019-08,La Tomatina,Cultural Festival,ES,0,1,0,0,0,0,0,0
 Spain,2020-03,COVID-19 Wave 1 Lockdown,Crisis,ES,1,0,0,0,0,0,0,0
 Spain,2020-04,COVID-19 Wave 1 Lockdown,Crisis,ES,1,0,0,0,0,0,0,0
 Spain,2020-05,COVID-19 Wave 1 Lockdown,Crisis,ES,1,0,0,0,0,0,0,0
@@ -801,6 +895,9 @@ Spain,2025-04,Feria de Abril,Cultural Festival,ES,0,1,0,0,0,0,0,0
 Spain,2025-07,San Fermin (Running of Bulls),Cultural Festival,ES,0,1,0,0,0,0,0,0
 Spain,2025-08,La Tomatina,Cultural Festival,ES,0,1,0,0,0,0,0,0
 Spain,2026-03,Las Fallas,Cultural Festival,ES,0,1,0,0,0,0,0,0
+Sweden,2017-06,Midsummer,National Holiday,SE,0,0,0,0,1,0,0,0
+Sweden,2018-06,Midsummer,National Holiday,SE,0,0,0,0,1,0,0,0
+Sweden,2019-06,Midsummer,National Holiday,SE,0,0,0,0,1,0,0,0
 Sweden,2020-03,COVID-19 Wave 1 Lockdown,Crisis,SE,1,0,0,0,0,0,0,0
 Sweden,2020-04,COVID-19 Wave 1 Lockdown,Crisis,SE,1,0,0,0,0,0,0,0
 Sweden,2020-05,COVID-19 Wave 1 Lockdown,Crisis,SE,1,0,0,0,0,0,0,0
@@ -820,6 +917,12 @@ Sweden,2023-06,Midsummer,National Holiday,SE,0,0,0,0,1,0,0,0
 Sweden,2024-05,Eurovision 2024,Cultural Event,SE,0,0,0,0,0,0,1,0
 Sweden,2024-06,Midsummer,National Holiday,SE,0,0,0,0,1,0,0,0
 Sweden,2025-06,Midsummer,National Holiday,SE,0,0,0,0,1,0,0,0
+Switzerland,2017-11,Christmas Markets,Cultural Festival,CH,0,1,0,0,0,0,0,0
+Switzerland,2017-12,Christmas Markets,Cultural Festival,CH,0,1,0,0,0,0,0,0
+Switzerland,2018-11,Christmas Markets,Cultural Festival,CH,0,1,0,0,0,0,0,0
+Switzerland,2018-12,Christmas Markets,Cultural Festival,CH,0,1,0,0,0,0,0,0
+Switzerland,2019-11,Christmas Markets,Cultural Festival,CH,0,1,0,0,0,0,0,0
+Switzerland,2019-12,Christmas Markets,Cultural Festival,CH,0,1,0,0,0,0,0,0
 Switzerland,2020-03,COVID-19 Wave 1 Lockdown,Crisis,CH,1,0,0,0,0,0,0,0
 Switzerland,2020-04,COVID-19 Wave 1 Lockdown,Crisis,CH,1,0,0,0,0,0,0,0
 Switzerland,2020-05,COVID-19 Wave 1 Lockdown,Crisis,CH,1,0,0,0,0,0,0,0
@@ -891,6 +994,8 @@ Turkey,2023-09,Turkey Hyperinflation,Political,TR,0,0,0,0,0,0,0,1
 Turkey,2023-10,Turkey Hyperinflation,Political,TR,0,0,0,0,0,0,0,1
 Turkey,2023-11,Turkey Hyperinflation,Political,TR,0,0,0,0,0,0,0,1
 Turkey,2023-12,Turkey Hyperinflation,Political,TR,0,0,0,0,0,0,0,1
+Ukraine,2017-05,Eurovision 2017,Cultural Event,UA,0,0,0,0,0,0,1,0
+Ukraine,2018-05,UEFA CL Final 2018,Sporting Event,UA,0,0,0,1,0,0,0,0
 Ukraine,2020-03,COVID-19 Wave 1 Lockdown,Crisis,UA,1,0,0,0,0,0,0,0
 Ukraine,2020-04,COVID-19 Wave 1 Lockdown,Crisis,UA,1,0,0,0,0,0,0,0
 Ukraine,2020-05,COVID-19 Wave 1 Lockdown,Crisis,UA,1,0,0,0,0,0,0,0
@@ -953,6 +1058,13 @@ Ukraine,2025-12,Russia-Ukraine War,Conflict,UA,0,0,1,0,0,0,0,0
 Ukraine,2026-01,Russia-Ukraine War,Conflict,UA,0,0,1,0,0,0,0,0
 Ukraine,2026-02,Russia-Ukraine War,Conflict,UA,0,0,1,0,0,0,0,0
 Ukraine,2026-03,Russia-Ukraine War,Conflict,UA,0,0,1,0,0,0,0,0
+United Kingdom,2017-06,Glastonbury Festival,Cultural Festival,GB,0,1,0,0,0,0,0,0
+United Kingdom,2017-06,UEFA CL Final 2017,Sporting Event,GB,0,0,0,1,0,0,0,0
+United Kingdom,2017-08,Edinburgh Fringe Festival,Cultural Festival,GB,0,1,0,0,0,0,0,0
+United Kingdom,2018-06,Glastonbury Festival,Cultural Festival,GB,0,1,0,0,0,0,0,0
+United Kingdom,2018-08,Edinburgh Fringe Festival,Cultural Festival,GB,0,1,0,0,0,0,0,0
+United Kingdom,2019-06,Glastonbury Festival,Cultural Festival,GB,0,1,0,0,0,0,0,0
+United Kingdom,2019-08,Edinburgh Fringe Festival,Cultural Festival,GB,0,1,0,0,0,0,0,0
 United Kingdom,2020-03,COVID-19 Wave 1 Lockdown,Crisis,GB,1,0,0,0,0,0,0,0
 United Kingdom,2020-04,COVID-19 Wave 1 Lockdown,Crisis,GB,1,0,0,0,0,0,0,0
 United Kingdom,2020-05,COVID-19 Wave 1 Lockdown,Crisis,GB,1,0,0,0,0,0,0,0
