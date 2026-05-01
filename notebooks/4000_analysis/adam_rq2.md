@@ -1,67 +1,31 @@
-## **RQ2. How Does Seasonality Influence Travel Demand Across European Countries?**
+## RQ2 — How Does Seasonality Influence Travel Demand Across European Countries?
 
-This RQ asks whether European countries all follow the same seasonal tourism pattern, or whether distinct archetypes exist, and if so, what drives them. The answer is that there are three clearly distinguishable patterns rather than one, and the shape a country follows is partially but not entirely explained by its winter climate.
+RQ1 established that European tourism peaks in July-August and troughs in January, with mean arrivals roughly tripling across that range. But that was an average over 37 countries. This RQ asks whether that single curve is actually the right description, or whether different countries follow different seasonal patterns, and if so, what drives the differences.
 
-### **Datasets**
+### Datasets
 
-The main monthly dataset covers 37 European countries from 2017 to 2024, with monthly tourist arrivals per country. Six non-COVID years are used (2017–2019 and 2022–2024); 2020–2021 are excluded because lockdown timing and phased reopening distorted monthly shares in ways that reflect policy rather than seasonality. The dataset was extended for this RQ with monthly average temperature data at each country's capital city, sourced from the Open-Meteo historical weather archive (ERA5 reanalysis) and merged into the main panel by the 2998 pipeline step.
+The same main monthly dataset from RQ1 is used here, covering 37 European countries from 2017 to 2024. COVID years (2020-2021) are excluded because lockdown timing distorted monthly shares in ways that reflect policy, not seasonality. Temperature data comes from the Open-Meteo historical weather archive (ERA5 reanalysis), measured at each country's capital city and merged into the monthly panel.
 
-### **Approach**
+### Approach
 
-Each country's monthly arrivals are converted to a share of its annual total, so every country's profile sums to 100% across the 12 months regardless of its absolute size. This normalisation means Germany and Montenegro are directly comparable in terms of seasonal shape. A perfectly unseasonal country would show 8.3% every month.
+To compare countries that differ wildly in absolute tourist volume, each country's monthly arrivals are normalised to a share of its annual total. Each country's 12 monthly shares sum to 100%, so a country with perfectly flat tourism would show 8.3% every month. This makes the shape of seasonality comparable across countries regardless of size. The pooled European average, with arrivals peaking at ~4.0 million in August and troughing at ~1.4 million in January (a ratio of about 2.8x), serves as the starting point but turns out to hide a lot of variation.
 
-The analysis builds in four stages. First, the pooled European average is shown to confirm the overall summer peak established in RQ1. Second, a country × month heatmap sorts all 37 countries by their Dec–Mar share, making the three bands visible directly. Third, KMeans clustering (k=3) on the 12-month share vectors assigns every country to a cluster in a data-driven way, and the cluster mean profiles are plotted alongside individual country lines to show how tightly each archetype holds. Fourth, a scatter of winter temperature vs winter share and summer temperature vs summer share tests whether climate explains the observed groupings.
+### Results
 
-### **Results**
+Figure 1 shows every country's monthly arrival share as a heatmap, sorted by winter share (Dec-Mar). Three distinct bands are visible. At the top, Mediterranean countries like Croatia, Greece, and Montenegro show a single intense summer stripe, with Croatia putting roughly a quarter of its annual arrivals into August alone and almost nothing in winter. In the middle, city-break countries like Germany, France, and the UK show a broader summer hump with meaningful shoulder seasons. At the bottom, Alpine and winter-supported countries like Austria, Finland, and Switzerland show winter months almost as busy as summer, creating a bimodal pattern.
 
-The pooled average reproduces the RQ1 finding: mean arrivals triple from ~1.5M in January to ~4.2M in August. But this curve is an average of very different shapes, not a universal pattern.
+*[Figure X. Monthly share of annual arrivals by country, sorted by winter share. Three bands emerge: Mediterranean summer-only (top), city-break moderate (middle), and Alpine/winter-supported (bottom).]*
 
-![][image1]
+To check whether these three bands hold up beyond eyeballing, I ran a KMeans clustering (k=3) on each country's 12-dimensional vector of monthly arrival shares. KMeans assigns each country to a cluster by minimising the distance between its monthly profile and the cluster centroid. Figure 2 shows the result. The algorithm finds three groups that match the heatmap bands closely: a 14-country coastal/summer peak cluster, a 4-country extreme Mediterranean cluster (Albania, Croatia, Greece, Montenegro), and a 19-country Alpine/bimodal cluster. Each panel shows all member countries as thin lines with the bold cluster mean overlaid.
 
-*Figure 1. Pooled mean monthly arrivals across all 37 countries (2017–2024, COVID excluded). The single summer peak is a feature of the average, not of every individual country.*
+*[Figure X. KMeans (k=3) seasonality archetypes. Each panel shows member countries (thin lines) and the cluster mean (bold). The three clusters correspond to the bands visible in the heatmap.]*
 
-The heatmap in Figure 2 makes the country-level heterogeneity immediate. Sorting countries by their Dec–Mar share produces three visually distinct bands. At the top, Croatia, Greece, Montenegro, Albania, and Cyprus show a single incandescent July–August stripe with near-zero winter. In the middle, France, Germany, the UK, and Poland show a broad summer peak with meaningful shoulder seasons. At the bottom, Austria, Finland, Switzerland, and Slovakia show a winter band almost as warm as the summer peak.
+The heatmap already hints at what separates these groups: countries at the top are warm in winter, countries at the bottom are cold. Figure 3 tests this directly. The left panel plots each country's mean winter temperature (capital city, Dec-Mar) against its winter share of arrivals. The correlation is negative and significant (Pearson r = -0.33, p = 0.04), meaning colder-winter countries do capture more winter arrivals. Austria sits well above the trend as the extreme Alpine outlier, while Croatia sits far below it, with a mild winter but almost no winter tourism because its product is entirely coastal. The right panel asks the same question for summer: does hotter weather predict a higher summer share? The answer is no (r = +0.11, p = 0.51). Even cool-summer countries like Norway put ~40-45% of their arrivals into June-August. Summer tourism across Europe is driven by institutional factors like school holidays and paid leave calendars, not by temperature.
 
-![][image2]
+*[Figure X. Left: winter temperature vs winter share (r = -0.33, p = 0.04). Right: summer temperature vs summer share (r = +0.11, p = 0.51). Climate predicts winter seasonality but not summer.]*
 
-*Figure 2. Country × month heatmap of arrival shares (% of annual total), sorted by Dec–Mar share low to high. Three bands are visible: Mediterranean summer-only at the top, city-break moderate in the middle, Alpine bimodal at the bottom.*
+### Discussion
 
-Figure 3 shows one country from each band as a profile plot. Croatia's curve is a single sharp spike. Germany's is a broad rounded hump. Austria's is clearly bimodal — a Jan–Mar plateau almost as high as the Jul–Aug peak, with dips in April–May and November separating the two seasons. The bimodality is the signature of a ski economy layered on top of ordinary summer tourism.
+There isn't one European seasonality, there are three. The Mediterranean, city-break, and Alpine patterns each describe a genuinely different relationship between the time of year and travel demand. Cold winters are necessary for a major winter tourism season, but not sufficient on their own. Finland and Norway are cold but only reach moderate winter shares, likely because they lack the ski infrastructure and proximity to the European population centre that Austria has. Summer concentration, on the other hand, appears to be a cultural and institutional feature rather than a climatic one.
 
-![][image3]
-
-*Figure 3. Seasonal profiles for one example country per band: Croatia (Mediterranean), Germany (city-break), Austria (Alpine/bimodal). The dashed line marks the flat-year expectation of 8.3% per month.*
-
-KMeans clustering on all 37 countries confirms the three groups without relying on hand-picked examples. Figure 4 shows each cluster's individual country lines (thin, semi-transparent) and bold cluster mean. The Alpine cluster is tightly grouped around a bimodal shape; the Coastal cluster is tight around a strong summer peak; the City-break cluster is the most internally varied, reflecting the range of moderate cases.
-
-![][image4]
-
-*Figure 4. Data-driven seasonality archetypes (KMeans, k=3). Each panel shows all member country profiles as thin lines and the cluster mean as a bold line. Coastal/Summer Peak (red), City Break/Year-Round (green), Alpine/Bimodal (purple).*
-
-Ranking all countries by Dec–Mar share in Figure 5 makes Austria's position as a statistical outlier concrete. Austria sits at ~32%, almost the full flat-year share for that four-month window, and is more than two standard deviations above the European mean. Finland, Switzerland, and Norway follow. Croatia, Greece, and Montenegro sit below 10%.
-
-![][image5]
-
-*Figure 5. All 37 countries ranked by percentage of annual arrivals falling in Dec–Mar. The dashed line marks the flat-year expectation (33.3%). Austria is the clear outlier at the cold end; Croatia and Greece at the warm end.*
-
-The climate scatter in Figure 6 tests whether these patterns follow from temperature. The winter panel shows a moderate negative correlation between capital-city winter temperature and winter share of arrivals (r = −0.33, p ≈ 0.04): colder-winter countries do tend to capture more winter arrivals. Austria sits well above the trend, Croatia well below it. The summer panel shows essentially no relationship (r = +0.11, p ≈ 0.5): summer-peaking tourism is near-universal regardless of how hot the country is.
-
-![][image6]
-
-*Figure 6. Left: winter temperature (Dec–Mar, capital city) vs winter share of arrivals — moderate negative correlation (r = −0.33, p ≈ 0.04). Right: summer temperature vs summer share — no significant relationship (r = +0.11, p ≈ 0.5). Notable countries labelled.*
-
-A sensitivity check across five different window definitions (Oct–Dec, Nov–Jan, Dec–Feb, Dec–Mar, Jan–Mar) confirms the winter correlation is not specific to the Dec–Mar choice. Four of the five windows produce a negative r significant at p < 0.10, with Dec–Feb and Dec–Mar both clearing p < 0.05.
-
-![][image7]
-
-*Figure 7. Sensitivity of the winter temperature vs winter share correlation to window definition. The negative relationship holds across all five windows tested.*
-
-### **Discussion**
-
-European seasonality is better described by three archetypes than one curve. The groupings are consistent whether you use the heatmap, hand-picked examples, or unsupervised KMeans clustering: a Mediterranean summer-only pattern, a city-break moderate pattern, and an Alpine bimodal pattern.
-
-Climate is a real but partial driver. Cold winter is apparently necessary for a substantial winter tourism season — there are no warm-winter countries with a high winter share — but it is not sufficient on its own. Austria's outlier position above the trend reflects ski infrastructure, rail connectivity, and an established winter-break market, not just temperature. Croatia's position below the trend reflects a product (Adriatic coast) that is aggressively summer-only despite a mild winter. Portugal sits near the European average in winter share despite a warm winter, because Lisbon and Porto run year-round city-break tourism independent of season. The findings suggest that infrastructure and destination type are at least as important as climate in determining seasonal shape.
-
-The summer result is arguably more interesting: warmer summer temperatures do not predict a more summer-concentrated arrival pattern. The driver of summer peaks is institutional — the same June–August school holiday and paid-leave calendars operate across Europe regardless of latitude. This implies that policies targeting summer overcrowding (shoulder-season promotions, school-holiday staggering) would need to work against an entrenched cultural calendar, not just climate preferences.
-
-Two limitations apply. First, capital-city temperature is a country-level proxy that understates coastal warmth for beach destinations and mountain cold for ski resort countries. A tourism-weighted destination temperature would be more accurate. Second, country-level aggregation masks intra-country heterogeneity: Austria's bimodal pattern is driven by a handful of alpine states, while Vienna's own curve would look much closer to Germany's.
+The main limitation is that capital-city temperature is a rough proxy. For countries where tourism concentrates on coasts or in mountain regions far from the capital, the temperature measure understates the variation tourists actually experience. A destination-weighted temperature would be more accurate but harder to construct. Country-level aggregation also hides within-country variation: Austria's bimodal pattern is really a Tyrol and Salzburg story, while Vienna on its own would look closer to Germany.
