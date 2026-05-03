@@ -1,0 +1,25 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                    GDP   R-squared:                       0.771
+Model:                            OLS   Adj. R-squared:                  0.769
+Method:                 Least Squares   F-statistic:                     488.0
+Date:                Sun, 03 May 2026   Prob (F-statistic):           2.97e-48
+Time:                        15:33:15   Log-Likelihood:                -100.26
+No. Observations:                 147   AIC:                             204.5
+Df Residuals:                     145   BIC:                             210.5
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const      -2.429e-17      0.040  -6.11e-16      1.000      -0.079       0.079
+Arrivals       0.8780      0.040     22.091      0.000       0.799       0.957
+==============================================================================
+Omnibus:                       62.834   Durbin-Watson:                   0.585
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              264.634
+Skew:                           1.525   Prob(JB):                     3.43e-58
+Kurtosis:                       8.822   Cond. No.                         1.00
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

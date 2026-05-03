@@ -1,0 +1,41 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                    GDP   R-squared:                       0.988
+Model:                            OLS   Adj. R-squared:                  0.986
+Method:                 Least Squares   F-statistic:                     609.3
+Date:                Sun, 03 May 2026   Prob (F-statistic):          2.48e-114
+Time:                        15:33:15   Log-Likelihood:                 114.67
+No. Observations:                 147   AIC:                            -193.3
+Df Residuals:                     129   BIC:                            -139.5
+Df Model:                          17                                         
+Covariance Type:            nonrobust                                         
+==========================================================================================
+                             coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------------------
+Intercept                 -0.5079      0.040    -12.559      0.000      -0.588      -0.428
+C(Country_Code)[T.BEL]     0.1209      0.057      2.125      0.035       0.008       0.233
+C(Country_Code)[T.CHE]     0.3046      0.056      5.411      0.000       0.193       0.416
+C(Country_Code)[T.CZE]    -0.1431      0.057     -2.529      0.013      -0.255      -0.031
+C(Country_Code)[T.DEU]     3.0822      0.088     35.009      0.000       2.908       3.256
+C(Country_Code)[T.DNK]    -0.0423      0.058     -0.731      0.466      -0.157       0.072
+C(Country_Code)[T.ESP]     0.7535      0.073     10.323      0.000       0.609       0.898
+C(Country_Code)[T.FRA]     1.9125      0.087     21.895      0.000       1.740       2.085
+C(Country_Code)[T.GBR]     1.9841      0.073     27.143      0.000       1.839       2.129
+C(Country_Code)[T.GRC]    -0.2075      0.056     -3.709      0.000      -0.318      -0.097
+C(Country_Code)[T.HUN]    -0.2226      0.057     -3.876      0.000      -0.336      -0.109
+C(Country_Code)[T.IRL]     0.0624      0.061      1.016      0.312      -0.059       0.184
+C(Country_Code)[T.ITA]     1.3452      0.071     18.929      0.000       1.205       1.486
+C(Country_Code)[T.LVA]    -0.3324      0.059     -5.655      0.000      -0.449      -0.216
+C(Country_Code)[T.NLD]     0.4591      0.056      8.208      0.000       0.348       0.570
+C(Country_Code)[T.NOR]     0.0154      0.057      0.272      0.786      -0.097       0.128
+C(Country_Code)[T.SWE]     0.0990      0.056      1.770      0.079      -0.012       0.210
+Arrivals                   0.0753      0.031      2.448      0.016       0.014       0.136
+==============================================================================
+Omnibus:                       26.973   Durbin-Watson:                   1.351
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              209.293
+Skew:                           0.032   Prob(JB):                     3.57e-46
+Kurtosis:                       8.845   Cond. No.                         18.6
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
