@@ -3,8 +3,8 @@
 Dep. Variable:               Arrivals   R-squared:                       0.947
 Model:                            OLS   Adj. R-squared:                  0.936
 Method:                 Least Squares   F-statistic:                     86.91
-Date:                Sun, 03 May 2026   Prob (F-statistic):           1.85e-65
-Time:                        15:33:16   Log-Likelihood:                 7.6676
+Date:                Wed, 06 May 2026   Prob (F-statistic):           1.85e-65
+Time:                        15:18:28   Log-Likelihood:                 7.6676
 No. Observations:                 147   AIC:                             36.66
 Df Residuals:                     121   BIC:                             114.4
 Df Model:                          25                                         

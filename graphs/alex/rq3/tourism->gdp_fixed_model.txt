@@ -3,8 +3,8 @@
 Dep. Variable:                    GDP   R-squared:                       0.988
 Model:                            OLS   Adj. R-squared:                  0.986
 Method:                 Least Squares   F-statistic:                     609.3
-Date:                Sun, 03 May 2026   Prob (F-statistic):          2.48e-114
-Time:                        15:33:15   Log-Likelihood:                 114.67
+Date:                Wed, 06 May 2026   Prob (F-statistic):          2.48e-114
+Time:                        15:18:21   Log-Likelihood:                 114.67
 No. Observations:                 147   AIC:                            -193.3
 Df Residuals:                     129   BIC:                            -139.5
 Df Model:                          17                                         
