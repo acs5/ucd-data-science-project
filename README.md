@@ -1,252 +1,678 @@
-# What factors influence tourist travel patterns and behavior across Europe?
+# What Factors Influence Tourist Travel Patterns and Behaviour Across Europe?
+*A Data Science in Practice Group Project*
 
-**Module:** COMP 30780 — Data Science in Practice
-**Institution:** University College Dublin
-**Lecturer:** Barry Smyth
-**Semester:** January 2026
-**Group:** 2
+This repository contains the notebooks used in a group data science project exploring the question:
 
----
+> **What factors influence tourist travel patterns and behaviour across Europe?**
 
-## Team Members
+The project investigates European tourism from four angles: what drives demand (events, seasonality, social media), what impact tourism has on host countries (housing, pollution, GDP), what constrains traveller choices (cost, affordability), and what determines route-level value (price, ratings, transport mode).
 
-| Person | Name | Research Focus |
-|--------|------|----------------|
-| Person 1 | Will | Budget constraints, travel costs, and destination affordability |
-| Person 2 | Adam | Major events, social media, and seasonality |
-| Person 3 | Alex | Tourism impacts on local communities and economies |
-| Person 4 | Emma | Mode of transport choice (flights, ferries, trains) |
+The notebooks are designed for **educational purposes** and are used in teaching **4th year Data Science students** as an example of a complete end-to-end data science workflow.
+
+Students are **not expected to run the notebooks**. Instead, they should read through them to understand the workflow, methodology, and analysis.
 
 ---
 
-## Research Questions
+# Project Overview
 
-### Will (Person 1) — Budget & Affordability
-**"How do budget constraints, travel costs, and country affordability influence tourists' destination choices and travel distances in Europe?"**
+The goal of this project is to analyse **European tourism** from multiple complementary perspectives, across 37 countries and approximately 10 years of data (2016–2026). The analysis is split across four team members, each addressing a different dimension of the question.
 
-- **RQ1:** Using only planes, what is the maximum distance a traveler can cover in Europe given a fixed budget and travel time?
-  - Can be computed for different starting points (cities or countries).
-- **RQ2:** Are tourists more likely to visit countries with lower accommodation, food, and flight costs?
-  - Sub-question: Is there a correlation between the average price of a pint and the proportion of tourists visiting a country?
+### Will (Person 1) — Exploratory Analysis & Destination Affordability
 
-**Key columns:** Avg_Flight_Cost, Avg_Train_Cost, Avg_Ferry_Cost, Avg_Accommodation_Cost, Avg_Food_Cost, pint_price
+**RQ0 — What does the main dataset look like?**
+An exploratory sweep of the monthly panel dataset covering distributions, correlations, data quality, and seasonality patterns.
+
+**RQ1 — How do budget constraints and affordability influence tourism destination choice?**
+Does the cost of living in a country predict how many tourists it receives? Are high-cost countries disadvantaged, or do other factors dominate?
+
+**RQ2 — Why do some high-cost countries (especially Iceland) attract exceptionally high tourism per capita?**
+A case study unpacking the apparent paradox of Iceland — very expensive, yet among the highest in tourists per resident in Europe.
 
 ---
 
-### Adam (Person 2) — Events, Social Media & Seasonality
-**"How do major events, social media activity, and seasonal weather affect travel demand, destination choice, and transport pricing across European countries?"**
+### Adam (Person 2) — Events, Seasonality & Social Media
 
-- **RQ1:** How do major events (e.g., the World Cup, St. Patrick's Day) influence regional travel volumes as well as transportation and accommodation prices?
-- **RQ2:** How does seasonality influence travel demand and pricing patterns across European countries?
-- **RQ3:** Is there a measurable correlation between social media activity and short-term increases in regional tourism?
+**RQ1 — How do major events influence regional tourism volumes?**
+Do the Olympics, Rugby World Cup, Eurovision, or St. Patrick's Day produce measurable arrival spikes? How does event impact vary by country?
 
-**Key columns:** Tourist_Arrivals, Event, Event_Impact_Index, Google_Trends_Interest, Reddit_Posts, Wikipedia_Views, Avg_Temperature_C, Avg_Flight_Cost, Avg_Transport_Cost, Avg_Accommodation_Cost, Avg_Taxi_Bus_Cost
+**RQ2 — How does seasonality vary across European countries?**
+Is there one European seasonality pattern, or several? What role does climate play in shaping a country's seasonal tourism profile?
+
+**RQ3 — Is there a measurable correlation between social media activity and short-term tourism increases?**
+Do Google Trends, Wikipedia page views, or Reddit engagement lead or correlate with tourist arrivals at the country–month level?
 
 ---
 
 ### Alex (Person 3) — Local & Economic Impacts
-**"How does tourism intensity affect local communities and economies, including housing costs, pollution, and GDP, across European destinations?"**
 
-- **RQ1:** What is the effect of high tourist activity on housing costs and living expenses for locals in European countries? *(Collaboration with Adam — Person 2)*
-- **RQ2:** What is the relationship between tourism intensity and environmental impact, such as pollution levels, in European countries?
-- **RQ3:** How does tourism contribute to national and regional GDP across Europe?
+**RQ1 — What is the effect of high tourist activity on housing costs and living expenses for locals?**
+Does a country with more tourists tend to have higher rents and cost of living, even after accounting for overall wealth?
 
-**Key columns:** Housing_Cost_Index, Cost_of_Living_Index, GDP_Tourism_Percent, GDP, Tourist_Arrivals, Pollution_Index, Population_Trend
+**RQ2 — What is the relationship between tourism intensity and pollution?**
+Do tourism peaks correlate with higher pollution levels? Is the relationship consistent across countries and pollutant types?
 
----
-
-### Emma (Person 4) — Mode of Transport Choice
-**"How do price, service quality, and route characteristics influence tourists' choice between flights, ferries, and trains across Europe?"**
-
-- **RQ1:** How do airline ticket prices and customer review ratings jointly influence tourists' choice of destinations and flights in Europe? *(Collaboration with Will — Person 1)*
-- **RQ2:** What factors determine tourists' selection between flights, ferries, and trains across European routes? (cost, duration, convenience, traveler demographics, scenic vs non-scenic routes, delays, and when each mode is most appropriate)
-
-**Key columns:** mode_of_transport, avg_cost, travel_time_hours, customer_rating, distance_km, avg_departure_delay_min, avg_arrival_delay_min, scenic
+**RQ3 — How does tourism contribute to national GDP across Europe?**
+Is there a within-country relationship between arrivals and economic output? Is the relationship bidirectional?
 
 ---
 
-## Collaboration Notes
+### Emma (Person 4) — Route Value & Transport Mode
 
-| Collaboration | Topic |
-|---------------|-------|
-| Alex (RQ1) ↔ Adam | Effect of high tourist activity on housing/living costs — overlaps with Adam's event-driven demand analysis |
-| Emma (RQ1) ↔ Will | Airline ticket prices and review ratings jointly influencing destination choice |
+**RQ0 — What does the European transport routes dataset look like?**
+An exploratory analysis of 18,730 routes covering flights, ferries, and trains — costs, distances, travel times, ratings, and carrier profiles.
 
----
+**RQ1 — Which European airline routes offer the best value for money?**
+Using a combined price-and-rating value score, which routes and carriers stand out? How does value differ by traveller type and seat class?
 
-## Datasets
-
-### Main Dataset
-**Composite primary key:** (Country, City, Date)
-**Granularity:** Top 3 cities per European country, monthly
-**Time range:** 2020 (COVID era) through 2026
-
-| Column | Description |
-|--------|-------------|
-| Country | European country |
-| City | City within the country |
-| Date | Month/year of observation |
-| Avg_Flight_Cost | Average flight cost to/from city |
-| Avg_Accommodation_Cost | Average accommodation cost (hotel/BnB/Airbnb) |
-| Avg_Food_Cost | Average food/meal cost |
-| Tourist_Arrivals | Number of tourist arrivals |
-| Avg_Stay_Days | Average length of tourist stay (days) |
-| Event | Name of major event (if any) |
-| Event_Impact_Index | Quantified impact score of the event |
-| Avg_Temperature_C | Median temperature in Celsius |
-| Transport_Mode | Primary transport mode |
-| Avg_Transport_Cost | Average transport cost |
-| Housing_Cost_Index | Local housing cost index |
-| Pollution_Index | Environmental pollution index |
-| GDP_Tourism_Percent | Tourism as a percentage of national GDP |
-| GDP | National GDP (billions) |
-| Google_Trends_Interest | Google Trends interest score |
-| Reddit_Posts | Number of Reddit posts mentioning the location |
-| Wikipedia_Views | Wikipedia page views for the destination |
-
-**Sample file:** `data/Copy_of_Group_2__Sample_Dataset__Idea.csv`
+**RQ2 — What factors determine tourists' choice between flights, ferries, and trains?**
+How do distance, cost, geography (island vs mainland), and travel time interact to shape mode selection?
 
 ---
 
-### Secondary Dataset
-**Granularity:** Route-level data between European cities
+To answer these questions we combine and analyse data from several sources:
 
-| Column | Description |
-|--------|-------------|
-| origin_city | Departure city |
-| destination_city | Arrival city |
-| distance_km | Route distance in kilometres |
-| avg_cost | Average ticket cost |
-| travel_time_hours | Average travel time |
-| mode_of_transport | Flight / Ferry / Train |
-| budget | Traveler budget category |
-| within_budget | Boolean — route within budget |
-| transportation_company | Carrier/operator name |
-| customer_rating | Average customer review rating |
-| baggage_included | Boolean — baggage included in price |
-| pint_price | Average pint price at destination |
-| avg_departure_delay_min | Average departure delay (minutes) |
-| avg_arrival_delay_min | Average arrival delay (minutes) |
+- **Eurostat** (monthly tourist arrivals, air transport statistics)
+- **Numbeo** (cost-of-living indices, pollution indices, rent indices)
+- **Inside Airbnb** (accommodation listings and pricing)
+- **Open-Meteo / ERA5** (weather and temperature data)
+- **Nager.at / HuggingFace** (public holidays and cultural event flags)
+- **Eurocontrol / ANS Performance** (airline routes, pricing, delays)
+- **Google Trends, Wikipedia, Reddit** (online interest proxies)
+- **World Bank / Eurostat** (GDP data)
 
 ---
 
-## Data Sources
+# Project Workflow
 
-| Source | URL |
-|--------|-----|
-| Numbeo — Cost of Living | https://www.numbeo.com/cost-of-living/ |
-| Numbeo — Pollution Rankings | https://www.numbeo.com/pollution/rankings_by_country.jsp?region=150 |
-| Kaggle — Big Mac Index | https://www.kaggle.com/datasets/mrmorj/big-mac-index-data |
-| Kaggle — European Flights Dataset | https://www.kaggle.com/datasets/umerhaddii/european-flights-dataset |
-| Kaggle — Eurovision Song Contest | https://www.kaggle.com/datasets/evangower/eurovision-song-contest |
-| Kaggle — World Holidays | https://www.kaggle.com/datasets/dhavalrupapara/world-countries-holidays-dataset-2023 |
-| Eurocontrol — Aviation Data | https://www.eurocontrol.int/dashboard/aviation-data-research |
-| Eurocontrol — Our Data | https://www.eurocontrol.int/our-data |
-| ANS Performance — Delays & Traffic | https://ansperformance.eu/capacity/tot_dly/ |
-| ANS Performance — CSV Data | https://ansperformance.eu/csv/ |
-| Eurostat — Trips by Country/Age | https://ec.europa.eu/eurostat/databrowser/view/tour_dem_ttage/default/table?lang=en |
-| Eurostat — Air Transport Monthly | https://ec.europa.eu/eurostat/databrowser/view/ttr00016/default/table?lang=en |
-| Hotels-Europe (Gabors Data Analysis) | https://gabors-data-analysis.com/datasets/hotels-europe/ |
-| Hotels-Europe Data Repository | https://osf.io/r6uqb/overview |
-| Inside Airbnb | https://insideairbnb.com/get-the-data/ |
-| OpenFlights (airports, routes) | https://openflights.org/data |
-| Nager.at — Public Holidays API | https://date.nager.at/ |
-| HuggingFace — Global Festivals Wiki | https://huggingface.co/datasets/ciol-research/global-festivals-wiki/viewer/default/train |
-| Europa.eu Data Portal | https://data.europa.eu/data/datasets/gpvnummrbchhslovh9cuda?locale=en |
-| Swiss Transport API | https://transport.opendata.ch/ |
-
----
-
-## Repository Structure
+This project follows a typical **end-to-end data science pipeline**.
+The notebooks are organised to reflect this workflow.
 
 ```
-/
-├── README.md                                        # This file
-├── requirements.txt                                 # Python dependencies
-├── .gitignore
-├── data/
-│   ├── Copy_of_Group_2__Sample_Dataset__Idea.csv   # Sample dataset template
-│   └── prep/                                        # Intermediate processed CSVs (git-tracked, contents ignored)
+DATA COLLECTION
+───────────────
+1000_travel_volume          1100_airline_routes
+1001_travel_departures      1101_airline_pricing
+1002_travel_arrivals        1102_airline_merge
+                            1104_airline_reviews
+1106_airfare_price_index    1106_airfare_price_index
+1110_ferry_routes
+1120_train_routes
+
+1200_airbnb_listings        1300_events
+1201_hotel_listings         1301_online_interest
+
+1400_cost_of_living         1500_pollution
+1401_cost_of_living_metric  1600_holidays
+1402_gdp                    1750_tourist_arrivals
+                            1850_weather_data
+        ▼
+
+DATA CLEANING
+─────────────
+2000_clean_travel_volume    2106_clean_airfare_price_index
+2200_clean_airbnb           2201_clean_hotels
+2300_clean_events           2301_clean_online_interest
+2400_clean_cost_of_living   2401_clean_cost_of_living_metrics
+2402_clean_gdp              2500_clean_pollution
+2850_weather_cleaning       2875_joining_weather
+2925_clean_tourist_arrivals 2950_clean_tourism_nights
+        │
+        ▼
+2998_joining_monthly  ──►  data/final/2998_main_monthly.csv   (4,273 rows × 30 cols)
+2999_joining_yearly   ──►  data/final/2999_main_yearly.csv    (370 rows × 41 cols)
+        ▼
+
+SECONDARY CLEANING (ROUTES PIPELINE)
+─────────────────────────────────────
+3100_clean_airline_routes   3101_clean_airline_flight_pricing
+3104_clean_airline_reviews  3110_clean_ferry_routes
+3120_clean_train_routes     3200_clean_airbnb_listings
+3201_clean_hotel_listings   3401_clean_cost_of_living_metrics
+        │
+3600_merge_routes
+3700_merge_costs_time
+3800_merge_ratings_accommodation  ──►  data/final/3800_routes_final.csv  (18,730 rows)
+        ▼
+
+DATA ANALYSIS
+─────────────
+Will                      Adam
+will_RQ0  (EDA)           adam_RQ1  (Events)
+will_RQ1  (Affordability) adam_RQ2  (Seasonality)
+will_RQ2  (Iceland)       adam_RQ3  (Social media)
+
+Alex                      Emma
+alex_RQ1  (Housing costs) emma_RQ0  (Routes EDA)
+alex_RQ2  (Pollution)     emma_RQ1  (Route value)
+alex_RQ3  (GDP)           emma_RQ2  (Mode choice)
+```
+
+This structure mirrors the **typical stages of a real data science project**:
+
+1. Collect data from multiple sources
+2. Clean and validate each source individually
+3. Join sources into analysis-ready panel datasets
+4. Perform exploratory analysis
+5. Answer research questions with statistical rigour
+
+---
+
+# Repository Structure
+
+```
+group-2-comp30780-project/
+│
 ├── notebooks/
-│   ├── 1000_data/                                   # Data collection notebooks
-│   │   ├── 1000_data_source_1.ipynb
-│   │   └── 1200_data_source_2.ipynb
-│   ├── 2000_cleaning/                               # Data cleaning & integration
-│   │   ├── 2100_combine_datasets.ipynb
-│   │   ├── 2200_clean_dataset.ipynb
-│   │   └── 2300_feature_engineering.ipynb
-│   ├── 3000_analysis/                               # Analysis notebooks (placeholder names)
-│   │   ├── 3100_RQ1a_placeholder.ipynb
-│   │   ├── 3110_RQ1b_placeholder.ipynb
-│   │   ├── 3200_RQ2a_placeholder.ipynb
-│   │   ├── 3210_RQ2b_placeholder.ipynb
-│   │   └── 3300_RQ3a_placeholder.ipynb
-│   ├── Research_Question_1_Adam.ipynb               # Events & travel demand
-│   ├── Research_Question_2_Adam.ipynb               # Seasonality
-│   ├── Research_Question_3_Adam.ipynb               # Social media & tourism
-│   ├── Research_Question_1_Emma.ipynb               # Airline prices & ratings
-│   ├── Research_Question_2_Emma.ipynb               # Mode of transport choice
-│   ├── Research_Question_1_Alex.ipynb               # Tourism & housing costs
-│   ├── Research_Question_2_Alex.ipynb               # Tourism & pollution
-│   ├── Research_Question_3_Alex.ipynb               # Tourism & GDP
-│   ├── Research_Question_1_Will.ipynb               # Max distance on a budget
-│   └── Research_Question_2_Will.ipynb               # Affordability & destination choice
-└── docs/                                            # Reference materials
+│
+│   1000_data/
+│   Data acquisition notebooks — one per source
+│
+│   2000_cleaning/
+│   Per-source cleaning notebooks, plus the two joining notebooks
+│   that produce the final monthly and yearly panels
+│
+│   3000_secondary_cleaning/
+│   Route-specific cleaning and merging notebooks
+│   that produce the final routes dataset
+│
+│   4000_analysis/
+│   Analysis notebooks — one per research question per person
+│
+├── data/
+│
+│   raw/
+│   Raw files downloaded or scraped by the 1000-series notebooks
+│
+│   prep/
+│   Cleaned single-source datasets produced by the 2000- and 3000-series notebooks
+│
+│   final/
+│   The three analysis-ready datasets used by all 4000-series notebooks
+│
+└── graphs/
+    Figures produced during analysis, organised by person and research question
+    graphs/adam/rq1/, graphs/adam/rq2/, graphs/adam/rq3/
+    graphs/Will/RQ0/, graphs/Will/RQ1/, graphs/Will/RQ2/
+    graphs/alex/rq1/, graphs/alex/rq2/, graphs/alex/rq3/
+    graphs/Emma/RQ0/, graphs/Emma/RQ1/, graphs/Emma/RQ2/
 ```
 
-**Numbering convention for pipeline notebooks:**
-- `1000s` — data collection
-- `2000s` — cleaning & integration
-- `3000s` — analysis (tens digit = sub-question: 3100 = RQ1a, 3110 = RQ1b, 3200 = RQ2a, …)
+The numbering scheme reflects the **order in which the notebooks were originally executed**.
 
 ---
 
-## Timeline & Milestones
+# Data Pipeline
 
-| Date | Milestone |
-|------|-----------|
-| Weeks 1–4 (by Mar 27, 2026) | Project planning & dataset collection (bootcamp week Mar 23–27) |
-| **Apr 2, 2026** | **Proposal Presentation** |
-| Apr 10, 2026 | RQ1 status update |
-| Apr 13–17, 2026 | RQ2 status update |
-| Apr 20–24, 2026 | RQ3 status update |
-| Apr 27, 2026 | Final Technical Week begins |
-| **May 8, 2026** | **Final Presentation** |
-| **May 15, 2026** | **Report Due** |
+The project produces three final analysis-ready datasets stored in `data/final/`.
+
+| Dataset | Rows | Cols | Description |
+|---------|------|------|-------------|
+| `2998_main_monthly.csv` | 4,273 | 30 | Monthly panel: 37 European countries × months. Key variables: Tourist Arrivals, Airfare Index, Pollution (5 metrics), Temperature, Event flags (8 types), Online interest (Wikipedia, Google Trends, Reddit), Accommodation costs |
+| `2999_main_yearly.csv` | 370 | 41 | Yearly panel: same 37 countries × years. Adds GDP, Cost-of-living indices (6 types), Outbound Trips, and aggregated versions of all monthly variables |
+| `3800_routes_final.csv` | 18,730 | 15 | Route-level dataset: flights, ferries, and trains across Europe. Key variables: Origin, Destination, Distance (km), Ticket Cost, Travel Time, Carrier, Transport Mode, Customer Rating, Seat Class, Traveller Type, Island flags |
+
+All intermediate per-source datasets are stored in `data/prep/`. Each file name begins with the notebook number that produced it.
+
+| Dataset | Produced by | Description |
+|---------|-------------|-------------|
+| `2000_travel_volume_clean.csv` | 2000 | Cleaned monthly tourism volume by country |
+| `2106_airfare_price_index_clean.csv` | 2106 | Cleaned airfare price index time series |
+| `2200_airbnb_clean.csv` | 2200 | Cleaned Airbnb listing and pricing data |
+| `2201_hotels_clean.csv` | 2201 | Cleaned hotel listing and pricing data |
+| `2300_events_clean.csv` | 2300 | Cleaned event calendar with country–month flags |
+| `2301_online_interest_clean.csv` | 2301 | Cleaned Wikipedia, Google Trends, and Reddit data |
+| `2400_cost_of_living_clean.csv` | 2400 | Cleaned Numbeo cost-of-living indices |
+| `2401_cost_of_living_metrics_clean.csv` | 2401 | Cleaned granular cost metrics (rent, groceries, restaurants) |
+| `2402_gdp_clean.csv` | 2402 | Cleaned GDP per country per year |
+| `2500_pollution_clean.csv` | 2500 | Cleaned pollution metrics (NO2, PM2.5, PM10, O3, SO2) |
+| `2850_weather_cleaning.csv` | 2850 | Cleaned ERA5 temperature data |
+| `2925_tourist_arrivals_clean.csv` | 2925 | Cleaned long-form tourist arrivals series |
+| `3100_clean_airline_routes.csv` | 3100 | Cleaned airline route network |
+| `3101_clean_airline_flight_pricing.csv` | 3101 | Cleaned flight pricing per route |
+| `3104_clean_airline_reviews.csv` | 3104 | Cleaned airline customer reviews |
+| `3110_clean_ferry_routes.csv` | 3110 | Cleaned ferry route data |
+| `3120_clean_train_routes.csv` | 3120 | Cleaned rail route data |
+| `3200_clean_airbnb_listings.csv` | 3200 | Cleaned per-city Airbnb listings |
+| `3201_clean_hotel_listings.csv` | 3201 | Cleaned per-city hotel listings |
+| `3600_merged_routes.csv` | 3600 | All transport modes merged on origin–destination |
+| `3700_routes_with_costs.csv` | 3700 | Routes dataset enriched with accommodation costs |
 
 ---
 
-## Assessment
+# Stage 1 — Data Collection
 
-| Component | Weight |
-|-----------|--------|
-| Conduct & contribution (in-class / demonstrator meetings) | 10% |
-| Project Proposal presentation | 20% |
-| Project code | 25% |
-| Final report | 25% |
-| Final presentation | 20% |
+### 1000_travel_volume.ipynb / 1001_monthly_travel_departures.ipynb / 1002_monthly_travel_arrivals.ipynb
+
+Download and process **Eurostat tourism statistics** covering monthly tourist arrivals and departures by country. These notebooks form the backbone of the main monthly panel.
 
 ---
 
-## Setup & Running
+### 1100_airline_routes.ipynb / 1101_airline_flight_pricing.ipynb / 1102_airline_merge.ipynb / 1104_airline_reviews.ipynb
 
-```bash
-# 1. Clone the repository
-git clone <repo-url>
-cd group-2-comp30780-project
+Collect the **airline route network** for Europe including:
 
-# 2. Create and activate a virtual environment (recommended)
-python -m venv .venv
-source .venv/bin/activate        # Linux/macOS
-.venv\Scripts\activate           # Windows
+- route origin and destination
+- ticket pricing by carrier
+- customer review scores
+- flight delay statistics
 
-# 3. Install dependencies
-pip install -r requirements.txt
+These notebooks feed the routes pipeline separately from the main panel.
 
-# 4. Launch Jupyter
-jupyter notebook
-# or
-jupyter lab
-```
+---
 
-Notebooks are in `notebooks/`. Data files are in `data/`. Intermediate processed files are saved to `data/prep/` by the pipeline notebooks.
+### 1106_airfare_price_index.ipynb
+
+Constructs a monthly **airfare price index** for each country, used as a cost signal in the main monthly panel.
+
+---
+
+### 1110_ferry_routes.ipynb / 1120_train_routes.ipynb
+
+Collect **ferry and train route** data covering major European services. Used alongside the airline data to build the multi-modal routes dataset.
+
+---
+
+### 1200_airbnb_listings.ipynb / 1201_hotel_listings.ipynb
+
+Collect **accommodation pricing** from Inside Airbnb and a hotel listings dataset. Used to produce per-country accommodation cost estimates.
+
+---
+
+### 1300_events.ipynb
+
+Collects **event calendar flags** by country and month, covering:
+
+- sporting events (Olympics, Rugby World Cup, UEFA championships)
+- cultural events (festivals, Eurovision)
+- national holidays and commemorations
+
+---
+
+### 1301_online_interest.ipynb
+
+Collects **online interest proxies** including Google Trends search indices, Wikipedia page view counts for country tourism pages, and Reddit subscriber counts for country subreddits.
+
+---
+
+### 1400_cost_of_living.ipynb / 1401_cost_of_living_metric.ipynb / 1402_gdp.ipynb
+
+Collect **economic variables** from Numbeo (cost-of-living, rent, groceries) and World Bank / Eurostat (GDP by country and year).
+
+---
+
+### 1500_pollution.ipynb
+
+Collects **air quality metrics** including NO2, PM2.5, PM10, O3, and SO2 from Numbeo pollution rankings.
+
+---
+
+### 1750_tourist_arrivals.ipynb / 1850_weather_data.ipynb
+
+Collect long-form **annual tourist arrivals** and monthly **temperature data** from ERA5 reanalysis, completing the variable set for the main panels.
+
+---
+
+# Stage 2 — Data Cleaning
+
+The 2000-series notebooks clean each data source individually. Each produces one or more files in `data/prep/` whose names begin with the notebook number.
+
+Key steps common across all cleaning notebooks:
+
+- Standardise country names to a consistent 37-country European list
+- Parse and align date formats to a common monthly index
+- Remove duplicates, filter outliers, and handle missing values
+- Document any data quality issues found
+
+---
+
+### 2998_joining_monthly.ipynb
+
+Joins all cleaned monthly-level sources into a single panel dataset:
+
+**`data/final/2998_main_monthly.csv`** (4,273 rows × 30 columns)
+
+This is the primary dataset used by Will's RQ0, Adam's RQ1–RQ3, and Alex's RQ2.
+
+---
+
+### 2999_joining_yearly.ipynb
+
+Joins all cleaned yearly-level sources into a single panel dataset:
+
+**`data/final/2999_main_yearly.csv`** (370 rows × 41 columns)
+
+This is the primary dataset used by Will's RQ1–RQ2, Alex's RQ1 and RQ3.
+
+---
+
+# Stage 3 — Secondary Cleaning & Route Building
+
+The 3000-series notebooks clean the route-level datasets and build the final merged routes file used by Emma's analysis.
+
+---
+
+### 3600_merge_routes.ipynb
+
+Merges the cleaned airline, ferry, and train route datasets on a common origin–destination key.
+
+---
+
+### 3700_merge_costs_time.ipynb
+
+Enriches the merged routes with per-destination accommodation costs, enabling cost comparisons that span both transport and lodging.
+
+---
+
+### 3800_merge_ratings_accommodation.ipynb
+
+Joins airline customer reviews onto the route dataset and produces the final:
+
+**`data/final/3800_routes_final.csv`** (18,730 routes × 15 columns)
+
+---
+
+# Stage 4 — Data Analysis
+
+The analysis notebooks are in `notebooks/4000_analysis/`. Each notebook answers one or two research questions using one of the three final datasets.
+
+---
+
+## Will (Person 1) — Exploratory Analysis & Affordability
+
+---
+
+### will_RQ0.ipynb — Exploratory Data Analysis of the Main Dataset
+
+**Input:** `data/final/2998_main_monthly.csv`, `data/final/2999_main_yearly.csv`
+
+This notebook provides a thorough exploratory sweep of the main panel before any hypothesis-driven analysis. It covers:
+
+- Distribution of tourist arrivals across countries (right-skewed; France, Spain, Italy dominate)
+- Global arrivals trend over time (COVID shock 2020, recovery 2022+)
+- Average monthly seasonality (July–August peak, January trough)
+- Correlation heatmaps between arrivals and economic, cost, and online variables
+- Data quality audit (online interest columns ~90% null; event flags sparse)
+
+Key diagnostics: arrival volumes are heavily right-skewed; cost-of-living shows weak cross-country correlation with arrivals; GDP and outbound trips are the strongest correlates (cross-country wealth effect).
+
+---
+
+### will_RQ1.ipynb — Budget Constraints and Destination Affordability
+
+**Input:** `data/final/2999_main_yearly.csv`, `data/prep/will_RQ1_population.csv`
+
+Investigates whether cost of living predicts tourist flows, with a focus on why **Iceland** (one of the most expensive countries in Europe) attracts an exceptionally high number of tourists per resident.
+
+Key analyses:
+
+- Per-capita arrivals ranking vs cost-of-living ranking across all 37 countries
+- Comparison of Iceland, Croatia, and Luxembourg across cost, seasonality, events, online interest, and growth trajectory
+- Log-log scatter of population vs arrivals to isolate the population-denominator effect
+
+---
+
+### will_RQ2.ipynb — The Iceland Per-Capita Paradox
+
+**Input:** `data/final/2999_main_yearly.csv`, `data/final/2998_main_monthly.csv`, `data/prep/will_RQ1_population.csv`
+
+Extends RQ1 to fully explain Iceland's anomalous per-capita position. Analyses growth trajectories (pre-COVID CAGR), online visibility, seasonal profile (year-round appeal), temperature, and event activity to isolate the true drivers.
+
+---
+
+## Adam (Person 2) — Events, Seasonality & Social Media
+
+---
+
+### adam_RQ1.ipynb — How Do Major Events Influence Tourism Volumes?
+
+**Input:** `data/final/2998_main_monthly.csv`
+
+Tests whether identifiable major events (Olympics, Rugby World Cup, St. Patrick's Day, Eurovision) produce measurable arrival spikes above a country's expected baseline.
+
+Key analyses:
+
+- Z-score ranking of event-month arrivals relative to country–month expectations
+- Country-level comparison of event vs non-event months
+- Heatmap of event type × country for arrival uplift magnitude
+
+---
+
+### adam_RQ2.ipynb — How Does Seasonality Vary Across European Countries?
+
+**Input:** `data/final/2998_main_monthly.csv`
+
+Tests whether there is a single European seasonal pattern or multiple distinct archetypes. Uses k-means clustering on 37 countries' monthly arrival distributions.
+
+Key analyses:
+
+- Pooled monthly arrivals baseline (July–August peak, January trough)
+- 37-country heatmap sorted by winter-share (Dec–Mar arrivals as fraction of annual)
+- K-means clustering (k=3): Mediterranean summer-only, city-break moderate, Alpine/winter-supported
+- Scatter of mean winter temperature vs winter-share (r = −0.33, p = 0.04)
+- Robustness check across five alternative winter window definitions
+
+---
+
+### adam_RQ3.ipynb — Social Media as a Leading Indicator of Tourism
+
+**Input:** `data/final/2998_main_monthly.csv`
+
+Tests whether Google Trends search interest, Wikipedia page views, or Reddit engagement provide a measurable short-term signal ahead of tourist arrivals, after controlling for seasonality.
+
+Key analyses:
+
+- Pooled level correlations (log-log): Wikipedia r = +0.61, Google Trends r ≈ 0
+- Cross-correlation function across lags −6 to +6: Google Trends peaks at lag −1 (r ≈ +0.35)
+- De-seasonalised anomaly correlations: Trends r = +0.12 (p = 0.01), Wikipedia r = −0.02 (p = 0.66)
+- Per-country leading-indicator test: Trends lag −1 outperforms same-month in 23 of 36 countries
+- Cross-sectional Reddit analysis: subreddit size vs annual arrivals (log-log r ≈ +0.7)
+
+---
+
+## Alex (Person 3) — Local & Economic Impacts
+
+---
+
+### alex_RQ1.ipynb — Does Tourism Drive Up Housing and Living Costs?
+
+**Input:** `data/final/2999_main_yearly.csv`
+
+Tests whether high tourist activity is associated with higher housing and living costs for residents, using pooled cross-country analysis, country fixed effects, and a COVID natural experiment.
+
+Key analyses:
+
+- Pooled cross-country scatter: arrivals vs Rent Index, Cost Index, Groceries, Restaurants (positive but confounded by wealth)
+- Country fixed-effects regression: removes wealth confound; within-country coefficient is near zero (coef = −1.65e-08, p = 0.391 for Rent)
+- Lagged growth regression: lag-1 tourism growth predicts a small negative cost change (coef = −0.047, p = 0.011)
+- COVID experiment: high-tourism countries did not show larger cost drops in 2020
+
+---
+
+### alex_RQ2.ipynb — Tourism and Pollution
+
+**Input:** `data/final/2998_main_monthly.csv`
+
+Tests whether tourism peaks coincide with pollution peaks using within-country time series, seasonal decomposition, and a COVID natural experiment.
+
+Key analyses:
+
+- Normalised time-series overlays: Pollution Index vs Arrivals for 16 countries (4×4 grid)
+- Bidirectional regression scatter (tourism → pollution and pollution → tourism, same-month and lagged)
+- Percentage-change correlation heatmap across 16 countries
+- Seasonal decomposition: pollution by season (Winter, Spring, Summer, Autumn)
+- Per-pollutant breakdown: traffic-related (NO2, PM2.5, PM10) vs non-traffic (O3, SO2)
+
+---
+
+### alex_RQ3.ipynb — Tourism and GDP
+
+**Input:** `data/final/2999_main_yearly.csv`
+
+Tests the within-country relationship between tourist arrivals and GDP using progressively controlled regression models.
+
+Key analyses:
+
+- Basic OLS: arrivals and GDP (r² = 0.73, cross-country wealth confounded)
+- Country fixed effects: removes between-country differences (coef = 0.18 SD, r² = 0.97)
+- Country + year fixed effects: removes global macro shocks (coef = 0.15 SD, r² = 0.997, p < 0.001)
+- Bidirectional test: GDP → Tourism estimated with same model sequence
+- COVID vulnerability scatter: 2019 tourism intensity vs 2019→2020 GDP change
+
+---
+
+## Emma (Person 4) — Route Value & Transport Mode
+
+---
+
+### emma_RQ0.ipynb — Exploratory Analysis of the Routes Dataset
+
+**Input:** `data/final/3800_routes_final.csv`
+
+Provides a thorough exploratory analysis of the 18,730-route dataset before hypothesis-driven analysis. It covers:
+
+- Correlation heatmap of all numeric variables
+- Distribution plots for cost, distance, and travel time (all right-skewed)
+- Cost and time by transport mode (Airplane, Ferry, Train)
+- Hotel and Airbnb prices vs destination cost-of-living
+- Rating vs cost (binned) and rating vs distance (binned)
+
+Key summary statistics: dataset dominated by flights (17,963 of 18,730 routes); most routes are short-haul under 1,500 km; top carriers are Ryanair, easyJet, Lufthansa, Iberia, Norwegian; busiest routes connect London to Mediterranean beach destinations.
+
+---
+
+### emma_RQ1.ipynb — Which European Airline Routes Offer the Best Value?
+
+**Input:** `data/final/3800_routes_final.csv`
+
+Constructs a **value score** for airline routes by z-score standardising ticket price and customer rating and computing:
+
+`value_score = z_rating − z_cost`
+
+Key analyses:
+
+- 2×2 matrix of High/Low cost × High/Low rating with mean value scores per quadrant
+- Top 10 and bottom 10 routes by value, cost, and rating
+- Value scores segmented by seat class (Economy vs Business)
+- Value scores segmented by traveller type (Solo, Couple, Family, Business)
+- Statistical validation: t-test comparing high-value vs low-value route ratings (t = 28.7, p ≈ 0)
+
+---
+
+### emma_RQ2.ipynb — What Determines Transport Mode Choice?
+
+**Input:** `data/final/3800_routes_final.csv`
+
+Tests what structural factors predict whether a route is served by plane, ferry, or train.
+
+Key analyses:
+
+- Scatter of cost vs time, and distance vs time, coloured by transport mode
+- Distance distribution by mode (jittered scatter)
+- Island vs mainland route breakdown per mode
+- Z-score comparison across modes for distance, time, and cost
+
+---
+
+# Key Findings
+
+### 1. European seasonality is not uniform — there are three distinct archetypes
+
+K-means clustering on monthly arrival distributions identifies three country types: Mediterranean summer-only (Croatia, Greece, Cyprus), moderate city-break (Germany, Netherlands, UK), and Alpine/winter-supported (Austria, Finland, Switzerland). Austria stands furthest from pure summer seasonality, with ~32% of arrivals in December–March. Climate is a partial driver (r = −0.33 between winter temperature and winter share, p = 0.04), but infrastructure and proximity to source markets matter equally.
+
+---
+
+### 2. Google Trends is a genuine leading indicator; Wikipedia is not
+
+After de-seasonalisation, Google Trends search interest leads tourist arrivals by approximately one month (anomaly r ≈ +0.12, p = 0.01; lag −1 cross-correlation r ≈ +0.35). This is consistent with a booking-to-travel lead time. Wikipedia country-page traffic is dominated by news and current-affairs cycles and shows no tourism signal (de-seasonalised r ≈ −0.02, p = 0.66).
+
+---
+
+### 3. Tourism's GDP relationship survives all statistical controls
+
+A basic OLS regression of arrivals on GDP shows r² = 0.73, but this is largely a cross-country wealth confound. After country fixed effects and country-plus-year fixed effects, the within-country coefficient remains significant (p < 0.001, r² = 0.997). The relationship is bidirectional: GDP also predicts arrivals with similar strength, suggesting a mutually reinforcing dynamic. The COVID natural experiment confirms materiality — tourism-intensive economies experienced larger GDP contractions in 2020.
+
+---
+
+### 4. Tourism does not obviously drive up national housing costs
+
+Pooled cross-country regressions show a positive correlation between arrivals and rent indices, but this is driven by the wealth confound (rich countries attract more tourists and have higher rents). Within-country fixed effects find no significant effect of tourism on housing or living costs. A lagged growth regression finds a small negative effect (higher tourism growth precedes slightly lower cost growth), possibly reflecting supply-side investment. Notably, high-tourism countries did not see larger cost drops during COVID, further undermining the causal claim at national scale.
+
+---
+
+### 5. Iceland's per-capita tourism is an artefact of a small population — not exceptional pull
+
+With 386,000 residents, Iceland registers 15.6 tourists per resident, placing it top in Europe on that metric. After controlling for population size, Iceland sits on the normal trend line. Its high absolute growth (pre-COVID) reflects a unique experiential niche (Northern Lights, midnight sun, adventure tourism) with no close substitutes, not an unusual response to cost or event activity.
+
+---
+
+### 6. Route value is real and measurable — but varies sharply by traveller profile
+
+After z-score standardisation, the best-value routes are short-haul budget flights with above-average ratings (Aer Lingus, Vueling, easyJet). The worst-value routes are high-cost or persistently low-rated. Traveller type strongly segments findings: solo and couple travellers prioritise price; family travellers favour leisure destinations with mid-tier carriers; business travellers use hub-to-hub full-service connections.
+
+---
+
+### 7. Transport mode is determined by distance and geography, not cost alone
+
+Distance is the primary predictor of mode: aircraft dominate long routes (mean 1,247 km, 2.2 hr), ferries serve short coastal crossings (mean 336 km, 11.7 hr), and trains occupy a middle ground (mean 1,081 km, 11.3 hr) with high variance from multi-modal outliers. Island geography constrains choice dramatically — island routes are overwhelmingly served by aircraft or ferry.
+
+---
+
+# Limitations
+
+Several important limitations should be considered when interpreting the results:
+
+- **National aggregation hides local effects.** Housing cost and pollution analyses use country-level data. Well-documented local overtourism effects in cities like Venice, Barcelona, and Lisbon occur at a sub-national scale not visible in this dataset.
+- **Online interest data is sparse.** Google Trends, Wikipedia, and Reddit variables have approximately 90% null coverage in the monthly panel. Findings from RQ3 apply only to the subset of country–months with coverage, which may not be representative.
+- **Event flags are incomplete.** The events dataset covers major identifiable events but misses many mid-tier festivals and regional events. This likely underestimates event-driven effects.
+- **Cross-sectional vs longitudinal.** Reddit subscriber counts are a snapshot (cross-sectional), so RQ3's Reddit findings cannot test whether social media activity leads or lags tourism flows.
+- **Routes dataset has sparse ratings.** Only ~10% of routes in the routes dataset have customer ratings. Emma's value analysis applies only to this rated subset, which skews towards higher-traffic, higher-visibility routes.
+- **COVID distortion.** The period 2020–2021 is an extreme outlier in all time-series analyses. Notebooks handling seasonality and social media exclude these years where noted; GDP and housing cost analyses include them and treat COVID as a natural experiment.
+- **Pollution causality.** The pollution analysis finds no consistent pan-European signal linking tourism to pollution levels, but this does not rule out local, transport-specific, or summer-specific effects that may be diluted in national aggregates.
+
+---
+
+# How to Read This Project
+
+Read the notebooks **in numerical order** for the intended end-to-end experience.
+
+Suggested approach by stage:
+
+1. Start with **data collection** (`notebooks/1000_data/`) to understand what raw sources are used and their limitations
+2. Skim the **cleaning notebooks** (`notebooks/2000_cleaning/`) to understand what transformations were applied
+3. Focus on the **joining notebooks** (2998, 2999) to understand how the final panels were constructed
+4. Read the **secondary cleaning** (`notebooks/3000_secondary_cleaning/`) for the routes pipeline
+5. Work through the **analysis notebooks** (`notebooks/4000_analysis/`) — start with `will_RQ0` and `emma_RQ0` for the dataset overviews before reading hypothesis-driven notebooks
+
+Within the analysis stage, the four strands are independent and can be read in any order. Cross-references between team members are noted where relevant (e.g., Adam's seasonality clusters are referenced in Will's Iceland analysis; Alex's GDP regression complements Adam's event uplift findings).
+
+---
+
+# What This Project Demonstrates
+
+This project illustrates several realities of real-world data science:
+
+- **Most effort is spent collecting and cleaning data.** Of the 65 notebooks in this repository, roughly 50 are dedicated to collection, cleaning, and joining. The 12 analysis notebooks are the visible output of a much larger pipeline.
+- **Data rarely comes in a single ready-to-use form.** The main monthly panel combines more than a dozen separate sources, each with different granularity, coverage, and quality issues.
+- **Correlation at one level of aggregation does not imply the same at another.** Tourism correlates with GDP nationally. Tourism does not obviously drive up rents nationally. Both findings are correct — they operate at different scales and timescales.
+- **Natural experiments are powerful.** COVID-19 provides an exogenous shock that allows quasi-causal claims about GDP dependence and housing cost pass-through that observational time series alone cannot support.
+- **Negative results are informative.** Wikipedia page traffic does not predict arrivals. National housing costs do not respond to tourism. Pollution does not peak in summer across Europe. These are genuine findings, not failures of analysis.
+
+---
+
+# Data Sources
+
+| Source | Data |
+|--------|------|
+| Eurostat | Monthly tourist arrivals, air transport statistics |
+| Numbeo | Cost-of-living indices, rent indices, pollution rankings |
+| Inside Airbnb | Accommodation listings and pricing |
+| Open-Meteo / ERA5 | Monthly temperature data |
+| Nager.at | Public holiday calendars |
+| HuggingFace (ciol-research) | Global festival and event data |
+| Eurocontrol / ANS Performance | Airline routes, flight pricing, delays |
+| World Bank | GDP by country and year |
+| Google Trends | Search interest time series |
+| Wikipedia | Page view counts for country tourism pages |
+| Reddit | Subreddit subscriber counts |
+| OpenFlights | Airport and route network data |
+| Swiss Transport API | Train route data |
