@@ -230,6 +230,22 @@ All intermediate per-source datasets are stored in `data/prep/`. Each file name 
 
 ---
 
+# Data Not Included in This Repository
+
+Five data files are missing from this copy of the project because they are over GitHub's 50 MB recommended file size (two are over its 100 MB hard limit). They were removed from the whole commit history, not only the latest commit. Every other dataset, including the three final datasets in `data/final/`, is included, so all 4000-series analysis notebooks run as-is.
+
+| File | Size | Source | To recreate it, run |
+|------|------|--------|---------------------|
+| `data/raw/1121_train_station_delays.csv` | 412 MB | [Railway network dataset (Figshare)](https://figshare.com/articles/dataset/_b_A_Railway_Network_Dataset_Incorporating_Multi-Type_Train_Operation_Records_and_Train_Scheduling_b_/28891607/2?file=58118854) | `notebooks/1000_data/1121_train_station_delays.ipynb` |
+| `data/raw/1200_airbnb_listings.csv` | 116 MB | [Inside Airbnb](https://insideairbnb.com/get-the-data/) | `notebooks/1000_data/1200_airbnb_listings.ipynb` |
+| `data/raw/1750_tourist_arrivals.csv` | 53 MB | [Eurostat `tour_occ_arm`](https://ec.europa.eu/eurostat/databrowser/view/tour_occ_arm/default/table?lang=en) | `notebooks/1000_data/1750_tourist_arrivals.ipynb` |
+| `data/prep/2925_tourist_arrivals.csv` | 57 MB | Built from `1750_tourist_arrivals.csv` | `notebooks/2000_cleaning/2925_clean_tourist_arrivals.ipynb` |
+| `data/prep/3121_clean_train_station_delays.csv` | 74 MB | Built from `1121_train_station_delays.csv` | `notebooks/3000_secondary_cleaning/3121_clean_train_station_delays.ipynb` |
+
+To re-run the full pipeline, run the three 1000-series notebooks above first to download the raw files. The notebooks that read the missing files are `2200_clean_airbnb`, `2925_clean_tourist_arrivals`, `3121_clean_train_station_delays`, `3200_clean_airbnb_listings` and `3800_merge_ratings_accommodation`.
+
+---
+
 # Stage 1 — Data Collection
 
 ### 1000_travel_volume.ipynb / 1001_monthly_travel_departures.ipynb / 1002_monthly_travel_arrivals.ipynb
